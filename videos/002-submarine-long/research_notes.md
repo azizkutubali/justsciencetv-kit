@@ -60,3 +60,6 @@ Look at the top long-form results for "USS Thresher" and "submarine crush depth"
 | Support ship on the surface received "minor difficulties ... attempting to blow", then garbled messages | 18 | yes | Exact wording of later messages disputed; script says only "garbled" |
 | After the flooding she lost propulsion power | 1, 19 | softened | Script: "soon she lost the power she needed"; no "reactor scram" claim |
 | Lost in the Atlantic off New England | 2 | yes | No exact distance spoken |
+
+## Music
+- Track: "Heaven and Hell" by Jeremy Blake, YouTube Audio Library (same licence as the 002 Short, no attribution required). Looped once with a 4 s crossfade to cover 5:37; about 22 dB under the voice, compressed, 1.5 s fade in, 5 s fade out. Final mix -16.3 LUFS (audio/final_mix.mp3).

@@ -1,7 +1,7 @@
 # Handoff: video 002 long-form (in progress)
 Start: "Read CHANNEL_RULES.md (esp. A3 and H), workflow/00_CHECKLIST.md, this file and videos/002-submarine-long/gate1_plan.md, then continue video 002 long-form from where it stopped."
 
-- Status (2026-12-03): Gate 4 approved (owner listened). Gate 5: Remotion project in videos/002-submarine-long/remotion (Parts.tsx drawings, Scenes.tsx 34 scenes, stills.mjs for per-scene stills). Draft render out/video.mp4 (voice only; music bed still to add). Waiting for owner review of the draft.
+- Status (2026-12-03): Gate 5 done: draft approved, music added (render with --props={"music":true}). Next: Gate 6 package (SRT, thumbnail via make_thumbnail.py, youtube_package_longform_template.md with chapters).
 - The 9:16 Short `videos/002-submarine-too-deep/` is finished and approved but NOT published. It becomes the Short cut for the long video; log it when published.
 - FORMAT: long-form 16:9, 6-10 min, chapters; then cut 1-2 Shorts. Goal is YPP (1,000 subs + 4,000 watch hours).
 - LOOK: video 001 cartoon cutaway with REAL camera movement; new drawings; palette deep navy + amber. No 3D, no stick figure.

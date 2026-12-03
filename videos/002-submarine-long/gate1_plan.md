@@ -46,5 +46,6 @@ Result (2026-12-03): **VARIETY CHECK PASSED** (compared with 001-elevator-cable-
 ## Owner decisions
 - 2026-12-03: Long-form first (rule H). 001 look with camera movement; no 3D; no stick figure.
 - 2026-12-03: Gate 1 approved; Gate 2 (research) approved; Gate 3 (script, 34 scenes, 1,131 words) approved.
+- 2026-12-03: Gate 4 approved (owner listened). Gate 5 draft approved by owner; music added (Heaven and Hell, -16.3 LUFS).
 - 2026-12-03: Voiceover generated (5:36). Owner decision: keep 5:36, below the 6 min target in rule H, because retention matters more than length.
-- Waiting: owner listens to the full voiceover (Gate 4 step 13).
+- Next: Gate 6 package (SRT, thumbnail, description with chapters), then cut 1-2 Shorts.
