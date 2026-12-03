@@ -1,0 +1,12 @@
+# Big or rebuildable files stay out of the repo
+node_modules/
+out/
+*.mp4
+*.mp3
+*.wav
+tools/kokoro.onnx
+tools/voices.bin
+.claude/settings.local.json
+__pycache__/
+.venv/
+*.png.tmp

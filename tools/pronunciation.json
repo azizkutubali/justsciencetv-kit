@@ -1,0 +1,17 @@
+{
+  "_help": "spoken = text replaced BEFORE the voice reads it (years, numbers, names). phoneme = replacements applied to the phonemes after phonemizing. Add every fix here so it stays fixed in all future videos.",
+  "spoken": {
+    "1852": "eighteen fifty-two",
+    "1963": "nineteen sixty-three",
+    "SUBSAFE": "sub safe"
+  },
+  "phoneme": {
+    "wˈɪnd ɪɾ": "wˈaɪnd ɪɾ"
+  },
+  "_known_traps": [
+    "Years are read as quantities (1852 becomes one thousand eight hundred fifty-two): write the spoken form here.",
+    "Heteronyms: wind (verb vs noun), read, lead, live, close, tear, bass, wound.",
+    "Very short stand-alone sentences come out unclear: avoid them (voice_gen.py merges them automatically).",
+    "Numbers with units: spell out if unclear, e.g. 900 ft = nine hundred feet."
+  ]
+}

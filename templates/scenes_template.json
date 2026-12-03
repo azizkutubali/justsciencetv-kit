@@ -1,0 +1,35 @@
+{
+  "project": "NNN_short_name",
+  "status": "draft_v1",
+  "format": { "aspect": "9:16", "width": 1080, "height": 1920, "fps": 30 },
+  "voice": { "engine": "kokoro", "voice": "am_liam", "speed": 1.0 },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "Write the spoken sentence(s) for this scene here. Avoid stand-alone sentences of three words or fewer.",
+      "emphasis": ["key", "words"],
+      "visual": "What is on screen.",
+      "camera": "Camera movement.",
+      "overlays": ["labels, badges, arrows"],
+      "sfx": ["optional sound effects"]
+    },
+    {
+      "id": "S02_next_beat",
+      "beat": "problem",
+      "narration": "Next scene text.",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "overlays": [],
+      "sfx": []
+    }
+  ],
+  "youtube": {
+    "title": "",
+    "description": "",
+    "tags": []
+  },
+  "sources_checked": [],
+  "unverified": []
+}

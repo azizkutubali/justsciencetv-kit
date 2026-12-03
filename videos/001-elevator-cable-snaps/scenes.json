@@ -1,0 +1,2569 @@
+{
+  "project": "justsciencetv_elevator_safety_short",
+  "status": "draft_v1",
+  "sync_note": "Timings from the am_liam voiceover (Kokoro, pronunciation-checked). Sentence timings exact; word times estimated by word length.",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "target_length_sec": 107.5,
+    "word_count": 365
+  },
+  "style": {
+    "look": "Cel-shaded cutaway/cross-section scenes with ink outlines, soft painted gradients, one elevator that gains a safety part at each step. Pick the final look (toon cutaway vs low-poly) to match the chosen render engine.",
+    "palette": "Sky-blue to pale background, warm yellow/orange for the car and key parts, red for danger, green for safe.",
+    "captions": {
+      "position": "upper third",
+      "mode": "word-by-word reveal with soft fade",
+      "size": "very large, bold",
+      "max_lines": 4,
+      "emphasis": "bold on listed key words",
+      "contrast": "dark text on light areas, white or red with outline on busy or dark areas"
+    },
+    "overlays": "Arrows for forces, number badges, short term labels ('SAFETY BRAKE', 'GOVERNOR', 'BUFFER'), tiny human figure for scale.",
+    "audio": {
+      "voice": "to be decided (human or TTS), steady and energetic, ~195 wpm",
+      "music": "continuous low music bed under narration, no silent gaps",
+      "loudness": "keep one consistent level across all videos"
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "start": 0.2,
+      "end": 4.229,
+      "duration": 4.029,
+      "word_count": 18,
+      "narration": "If you hang a platform on a rope and wind it up a shaft, you've got an elevator.",
+      "visual": "Side cutaway of an empty shaft. A simple platform hangs from a rope and is wound up by a wheel at the top.",
+      "camera": "Slow push-in, then settle on the platform.",
+      "overlays": [],
+      "sfx": [
+        "rope creak",
+        "soft winch whirr"
+      ],
+      "captions": [
+        {
+          "word": "If",
+          "start": 0.2,
+          "end": 0.349,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 0.349,
+          "end": 0.536,
+          "bold": false
+        },
+        {
+          "word": "hang",
+          "start": 0.536,
+          "end": 0.759,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 0.759,
+          "end": 0.871,
+          "bold": false
+        },
+        {
+          "word": "platform",
+          "start": 0.871,
+          "end": 1.244,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 1.244,
+          "end": 1.393,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 1.393,
+          "end": 1.505,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 1.505,
+          "end": 1.729,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 1.729,
+          "end": 1.916,
+          "bold": false
+        },
+        {
+          "word": "wind",
+          "start": 1.916,
+          "end": 2.139,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 2.139,
+          "end": 2.289,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 2.289,
+          "end": 2.438,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 2.438,
+          "end": 2.55,
+          "bold": false
+        },
+        {
+          "word": "shaft,",
+          "start": 2.55,
+          "end": 2.96,
+          "bold": false
+        },
+        {
+          "word": "you've",
+          "start": 2.96,
+          "end": 3.221,
+          "bold": false
+        },
+        {
+          "word": "got",
+          "start": 3.221,
+          "end": 3.407,
+          "bold": false
+        },
+        {
+          "word": "an",
+          "start": 3.407,
+          "end": 3.557,
+          "bold": false
+        },
+        {
+          "word": "elevator.",
+          "start": 3.557,
+          "end": 3.929,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S02_problem_rope_breaks",
+      "beat": "problem",
+      "start": 4.229,
+      "end": 9.499,
+      "duration": 5.27,
+      "word_count": 20,
+      "narration": "But a rope can snap. And a platform full of people dropping down a shaft is how this story ends.",
+      "visual": "Rope snaps with a flash. Platform with tiny cartoon passengers falls fast down the shaft.",
+      "camera": "Quick shake on the snap, then fast follow-down.",
+      "overlays": [
+        "red vignette"
+      ],
+      "sfx": [
+        "snap",
+        "falling whoosh"
+      ],
+      "captions": [
+        {
+          "word": "But",
+          "start": 4.229,
+          "end": 4.453,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 4.453,
+          "end": 4.588,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 4.588,
+          "end": 4.857,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 4.857,
+          "end": 5.08,
+          "bold": false
+        },
+        {
+          "word": "snap.",
+          "start": 5.08,
+          "end": 5.349,
+          "bold": true
+        },
+        {
+          "word": "And",
+          "start": 5.549,
+          "end": 5.752,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 5.752,
+          "end": 5.874,
+          "bold": false
+        },
+        {
+          "word": "platform",
+          "start": 5.874,
+          "end": 6.279,
+          "bold": false
+        },
+        {
+          "word": "full",
+          "start": 6.279,
+          "end": 6.523,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 6.523,
+          "end": 6.685,
+          "bold": false
+        },
+        {
+          "word": "people",
+          "start": 6.685,
+          "end": 7.009,
+          "bold": false
+        },
+        {
+          "word": "dropping",
+          "start": 7.009,
+          "end": 7.415,
+          "bold": true
+        },
+        {
+          "word": "down",
+          "start": 7.415,
+          "end": 7.658,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 7.658,
+          "end": 7.78,
+          "bold": false
+        },
+        {
+          "word": "shaft",
+          "start": 7.78,
+          "end": 8.064,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 8.064,
+          "end": 8.226,
+          "bold": false
+        },
+        {
+          "word": "how",
+          "start": 8.226,
+          "end": 8.429,
+          "bold": false
+        },
+        {
+          "word": "this",
+          "start": 8.429,
+          "end": 8.672,
+          "bold": false
+        },
+        {
+          "word": "story",
+          "start": 8.672,
+          "end": 8.956,
+          "bold": false
+        },
+        {
+          "word": "ends.",
+          "start": 8.956,
+          "end": 9.199,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S03_fix_spring_latches",
+      "beat": "fix",
+      "start": 9.499,
+      "end": 19.211,
+      "duration": 9.712,
+      "word_count": 35,
+      "narration": "So you hang the platform from a spring. Beside it, two latches point at notched rails on the shaft walls. While the rope pulls tight, the spring stays stretched and the latches stay tucked in.",
+      "visual": "Zoom to the top of the platform: rope pulls a stretched spring; two latches held in. Notched rails on both walls glow softly.",
+      "camera": "Push-in on spring, pan to latches, pan to rails.",
+      "overlays": [
+        "highlight outlines on spring, latches, rails"
+      ],
+      "sfx": [
+        "soft tension hum"
+      ],
+      "captions": [
+        {
+          "word": "So",
+          "start": 9.499,
+          "end": 9.668,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 9.668,
+          "end": 9.88,
+          "bold": false
+        },
+        {
+          "word": "hang",
+          "start": 9.88,
+          "end": 10.133,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 10.133,
+          "end": 10.345,
+          "bold": false
+        },
+        {
+          "word": "platform",
+          "start": 10.345,
+          "end": 10.767,
+          "bold": false
+        },
+        {
+          "word": "from",
+          "start": 10.767,
+          "end": 11.021,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 11.021,
+          "end": 11.148,
+          "bold": false
+        },
+        {
+          "word": "spring.",
+          "start": 11.148,
+          "end": 11.486,
+          "bold": true
+        },
+        {
+          "word": "Beside",
+          "start": 11.686,
+          "end": 12.005,
+          "bold": false
+        },
+        {
+          "word": "it,",
+          "start": 12.005,
+          "end": 12.323,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 12.323,
+          "end": 12.523,
+          "bold": false
+        },
+        {
+          "word": "latches",
+          "start": 12.523,
+          "end": 12.881,
+          "bold": true
+        },
+        {
+          "word": "point",
+          "start": 12.881,
+          "end": 13.16,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 13.16,
+          "end": 13.319,
+          "bold": false
+        },
+        {
+          "word": "notched",
+          "start": 13.319,
+          "end": 13.678,
+          "bold": true
+        },
+        {
+          "word": "rails",
+          "start": 13.678,
+          "end": 13.957,
+          "bold": true
+        },
+        {
+          "word": "on",
+          "start": 13.957,
+          "end": 14.116,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 14.116,
+          "end": 14.315,
+          "bold": false
+        },
+        {
+          "word": "shaft",
+          "start": 14.315,
+          "end": 14.594,
+          "bold": false
+        },
+        {
+          "word": "walls.",
+          "start": 14.594,
+          "end": 14.873,
+          "bold": false
+        },
+        {
+          "word": "While",
+          "start": 15.073,
+          "end": 15.331,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 15.331,
+          "end": 15.516,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 15.516,
+          "end": 15.737,
+          "bold": false
+        },
+        {
+          "word": "pulls",
+          "start": 15.737,
+          "end": 15.995,
+          "bold": false
+        },
+        {
+          "word": "tight,",
+          "start": 15.995,
+          "end": 16.401,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 16.401,
+          "end": 16.586,
+          "bold": false
+        },
+        {
+          "word": "spring",
+          "start": 16.586,
+          "end": 16.881,
+          "bold": true
+        },
+        {
+          "word": "stays",
+          "start": 16.881,
+          "end": 17.139,
+          "bold": false
+        },
+        {
+          "word": "stretched",
+          "start": 17.139,
+          "end": 17.545,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 17.545,
+          "end": 17.73,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 17.73,
+          "end": 17.914,
+          "bold": false
+        },
+        {
+          "word": "latches",
+          "start": 17.914,
+          "end": 18.247,
+          "bold": true
+        },
+        {
+          "word": "stay",
+          "start": 18.247,
+          "end": 18.468,
+          "bold": false
+        },
+        {
+          "word": "tucked",
+          "start": 18.468,
+          "end": 18.763,
+          "bold": false
+        },
+        {
+          "word": "in.",
+          "start": 18.763,
+          "end": 18.911,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S04_safety_brake",
+      "beat": "fix",
+      "start": 19.211,
+      "end": 26.859,
+      "duration": 7.648,
+      "word_count": 24,
+      "narration": "Watch the rope. If it snaps, the spring lets go, the latches swing out, and they bite into the notches. That's the safety brake.",
+      "visual": "Slow-motion rope snap. Spring recoils, latches fly out and lock into the notches. Platform stops with a small jolt.",
+      "camera": "Hold wide, then slow-motion close-up on the latches.",
+      "overlays": [
+        "label badge: SAFETY BRAKE"
+      ],
+      "sfx": [
+        "snap",
+        "metal clank",
+        "thunk"
+      ],
+      "captions": [
+        {
+          "word": "Watch",
+          "start": 19.211,
+          "end": 19.631,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 19.631,
+          "end": 19.932,
+          "bold": false
+        },
+        {
+          "word": "rope.",
+          "start": 19.932,
+          "end": 20.292,
+          "bold": false
+        },
+        {
+          "word": "If",
+          "start": 20.492,
+          "end": 20.649,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 20.649,
+          "end": 20.805,
+          "bold": false
+        },
+        {
+          "word": "snaps,",
+          "start": 20.805,
+          "end": 21.234,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 21.234,
+          "end": 21.429,
+          "bold": false
+        },
+        {
+          "word": "spring",
+          "start": 21.429,
+          "end": 21.742,
+          "bold": false
+        },
+        {
+          "word": "lets",
+          "start": 21.742,
+          "end": 21.976,
+          "bold": false
+        },
+        {
+          "word": "go,",
+          "start": 21.976,
+          "end": 22.288,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 22.288,
+          "end": 22.484,
+          "bold": false
+        },
+        {
+          "word": "latches",
+          "start": 22.484,
+          "end": 22.835,
+          "bold": false
+        },
+        {
+          "word": "swing",
+          "start": 22.835,
+          "end": 23.108,
+          "bold": false
+        },
+        {
+          "word": "out,",
+          "start": 23.108,
+          "end": 23.46,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 23.46,
+          "end": 23.655,
+          "bold": false
+        },
+        {
+          "word": "they",
+          "start": 23.655,
+          "end": 23.889,
+          "bold": false
+        },
+        {
+          "word": "bite",
+          "start": 23.889,
+          "end": 24.123,
+          "bold": true
+        },
+        {
+          "word": "into",
+          "start": 24.123,
+          "end": 24.357,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 24.357,
+          "end": 24.553,
+          "bold": false
+        },
+        {
+          "word": "notches.",
+          "start": 24.553,
+          "end": 24.904,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 25.104,
+          "end": 25.481,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 25.481,
+          "end": 25.751,
+          "bold": false
+        },
+        {
+          "word": "safety",
+          "start": 25.751,
+          "end": 26.182,
+          "bold": true
+        },
+        {
+          "word": "brake.",
+          "start": 26.182,
+          "end": 26.559,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S05_otis_demo",
+      "beat": "history",
+      "start": 26.859,
+      "end": 36.306,
+      "duration": 9.447,
+      "word_count": 31,
+      "narration": "In 1852, Elisha Otis built one. To prove it, he stood on a platform high above a crowd and had the rope cut. The platform dropped a few inches and stopped.",
+      "visual": "Old-time scene: generic top-hatted silhouette (no real face) on a high platform, crowd below. Rope is cut, platform drops only a few inches and stops.",
+      "camera": "Low angle up at the platform, small drop, then stop.",
+      "overlays": [
+        "year badge: 1852"
+      ],
+      "sfx": [
+        "crowd murmur",
+        "snap",
+        "clank"
+      ],
+      "captions": [
+        {
+          "word": "In",
+          "start": 26.859,
+          "end": 27.069,
+          "bold": false
+        },
+        {
+          "word": "1852,",
+          "start": 27.069,
+          "end": 28.225,
+          "bold": true
+        },
+        {
+          "word": "Elisha",
+          "start": 28.225,
+          "end": 28.645,
+          "bold": false
+        },
+        {
+          "word": "Otis",
+          "start": 28.645,
+          "end": 28.96,
+          "bold": false
+        },
+        {
+          "word": "built",
+          "start": 28.96,
+          "end": 29.328,
+          "bold": false
+        },
+        {
+          "word": "one.",
+          "start": 29.328,
+          "end": 29.59,
+          "bold": false
+        },
+        {
+          "word": "To",
+          "start": 29.79,
+          "end": 29.944,
+          "bold": false
+        },
+        {
+          "word": "prove",
+          "start": 29.944,
+          "end": 30.213,
+          "bold": true
+        },
+        {
+          "word": "it,",
+          "start": 30.213,
+          "end": 30.521,
+          "bold": false
+        },
+        {
+          "word": "he",
+          "start": 30.521,
+          "end": 30.675,
+          "bold": false
+        },
+        {
+          "word": "stood",
+          "start": 30.675,
+          "end": 30.944,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 30.944,
+          "end": 31.098,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 31.098,
+          "end": 31.214,
+          "bold": false
+        },
+        {
+          "word": "platform",
+          "start": 31.214,
+          "end": 31.598,
+          "bold": false
+        },
+        {
+          "word": "high",
+          "start": 31.598,
+          "end": 31.829,
+          "bold": false
+        },
+        {
+          "word": "above",
+          "start": 31.829,
+          "end": 32.099,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 32.099,
+          "end": 32.214,
+          "bold": false
+        },
+        {
+          "word": "crowd",
+          "start": 32.214,
+          "end": 32.483,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 32.483,
+          "end": 32.676,
+          "bold": false
+        },
+        {
+          "word": "had",
+          "start": 32.676,
+          "end": 32.868,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 32.868,
+          "end": 33.06,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 33.06,
+          "end": 33.291,
+          "bold": false
+        },
+        {
+          "word": "cut.",
+          "start": 33.291,
+          "end": 33.484,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 33.684,
+          "end": 33.899,
+          "bold": false
+        },
+        {
+          "word": "platform",
+          "start": 33.899,
+          "end": 34.329,
+          "bold": false
+        },
+        {
+          "word": "dropped",
+          "start": 34.329,
+          "end": 34.716,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 34.716,
+          "end": 34.845,
+          "bold": false
+        },
+        {
+          "word": "few",
+          "start": 34.845,
+          "end": 35.06,
+          "bold": true
+        },
+        {
+          "word": "inches",
+          "start": 35.06,
+          "end": 35.404,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 35.404,
+          "end": 35.619,
+          "bold": false
+        },
+        {
+          "word": "stopped.",
+          "start": 35.619,
+          "end": 36.006,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S06_problem_runaway",
+      "beat": "problem",
+      "start": 36.306,
+      "end": 43.405,
+      "duration": 7.099,
+      "word_count": 27,
+      "narration": "But a rope doesn't have to snap for the car to fall. If the motor runs away, the rope stays tight, and the spring never lets go.",
+      "visual": "Car accelerates while the rope stays taut and the spring stays stretched. Motor at the top spins wildly. Speed lines.",
+      "camera": "Fast follow of the car, then cut to taut rope and stretched spring.",
+      "overlays": [
+        "red warning flicker"
+      ],
+      "sfx": [
+        "motor whine rising"
+      ],
+      "captions": [
+        {
+          "word": "But",
+          "start": 36.306,
+          "end": 36.517,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 36.517,
+          "end": 36.644,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 36.644,
+          "end": 36.897,
+          "bold": false
+        },
+        {
+          "word": "doesn't",
+          "start": 36.897,
+          "end": 37.234,
+          "bold": false
+        },
+        {
+          "word": "have",
+          "start": 37.234,
+          "end": 37.487,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 37.487,
+          "end": 37.656,
+          "bold": false
+        },
+        {
+          "word": "snap",
+          "start": 37.656,
+          "end": 37.909,
+          "bold": true
+        },
+        {
+          "word": "for",
+          "start": 37.909,
+          "end": 38.119,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 38.119,
+          "end": 38.33,
+          "bold": false
+        },
+        {
+          "word": "car",
+          "start": 38.33,
+          "end": 38.541,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 38.541,
+          "end": 38.71,
+          "bold": false
+        },
+        {
+          "word": "fall.",
+          "start": 38.71,
+          "end": 38.963,
+          "bold": false
+        },
+        {
+          "word": "If",
+          "start": 39.163,
+          "end": 39.327,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 39.327,
+          "end": 39.532,
+          "bold": false
+        },
+        {
+          "word": "motor",
+          "start": 39.532,
+          "end": 39.82,
+          "bold": false
+        },
+        {
+          "word": "runs",
+          "start": 39.82,
+          "end": 40.066,
+          "bold": true
+        },
+        {
+          "word": "away,",
+          "start": 40.066,
+          "end": 40.477,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 40.477,
+          "end": 40.682,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 40.682,
+          "end": 40.929,
+          "bold": false
+        },
+        {
+          "word": "stays",
+          "start": 40.929,
+          "end": 41.216,
+          "bold": false
+        },
+        {
+          "word": "tight,",
+          "start": 41.216,
+          "end": 41.668,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 41.668,
+          "end": 41.873,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 41.873,
+          "end": 42.079,
+          "bold": false
+        },
+        {
+          "word": "spring",
+          "start": 42.079,
+          "end": 42.407,
+          "bold": false
+        },
+        {
+          "word": "never",
+          "start": 42.407,
+          "end": 42.695,
+          "bold": true
+        },
+        {
+          "word": "lets",
+          "start": 42.695,
+          "end": 42.941,
+          "bold": false
+        },
+        {
+          "word": "go.",
+          "start": 42.941,
+          "end": 43.105,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S07_governor_wheel",
+      "beat": "fix",
+      "start": 43.405,
+      "end": 50.749,
+      "duration": 7.344,
+      "word_count": 28,
+      "narration": "So you add a spinning wheel at the top, with its own rope looped down around the car. The faster the car moves, the faster the wheel spins.",
+      "visual": "Governor wheel at the top; its rope loops down to the car and around a pulley in the pit. Wheel spin speed matches car speed.",
+      "camera": "Pull back to show the rope loop, then close on the wheel.",
+      "overlays": [
+        "highlight outline on governor rope loop"
+      ],
+      "sfx": [
+        "wheel whirr scaling with speed"
+      ],
+      "captions": [
+        {
+          "word": "So",
+          "start": 43.405,
+          "end": 43.563,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 43.563,
+          "end": 43.76,
+          "bold": false
+        },
+        {
+          "word": "add",
+          "start": 43.76,
+          "end": 43.956,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 43.956,
+          "end": 44.074,
+          "bold": false
+        },
+        {
+          "word": "spinning",
+          "start": 44.074,
+          "end": 44.468,
+          "bold": true
+        },
+        {
+          "word": "wheel",
+          "start": 44.468,
+          "end": 44.743,
+          "bold": true
+        },
+        {
+          "word": "at",
+          "start": 44.743,
+          "end": 44.901,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 44.901,
+          "end": 45.098,
+          "bold": false
+        },
+        {
+          "word": "top,",
+          "start": 45.098,
+          "end": 45.452,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 45.452,
+          "end": 45.688,
+          "bold": false
+        },
+        {
+          "word": "its",
+          "start": 45.688,
+          "end": 45.885,
+          "bold": false
+        },
+        {
+          "word": "own",
+          "start": 45.885,
+          "end": 46.082,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 46.082,
+          "end": 46.318,
+          "bold": false
+        },
+        {
+          "word": "looped",
+          "start": 46.318,
+          "end": 46.633,
+          "bold": false
+        },
+        {
+          "word": "down",
+          "start": 46.633,
+          "end": 46.869,
+          "bold": false
+        },
+        {
+          "word": "around",
+          "start": 46.869,
+          "end": 47.184,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 47.184,
+          "end": 47.38,
+          "bold": false
+        },
+        {
+          "word": "car.",
+          "start": 47.38,
+          "end": 47.577,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 47.777,
+          "end": 47.979,
+          "bold": false
+        },
+        {
+          "word": "faster",
+          "start": 47.979,
+          "end": 48.303,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 48.303,
+          "end": 48.506,
+          "bold": false
+        },
+        {
+          "word": "car",
+          "start": 48.506,
+          "end": 48.708,
+          "bold": false
+        },
+        {
+          "word": "moves,",
+          "start": 48.708,
+          "end": 49.153,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 49.153,
+          "end": 49.356,
+          "bold": false
+        },
+        {
+          "word": "faster",
+          "start": 49.356,
+          "end": 49.68,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 49.68,
+          "end": 49.882,
+          "bold": false
+        },
+        {
+          "word": "wheel",
+          "start": 49.882,
+          "end": 50.165,
+          "bold": true
+        },
+        {
+          "word": "spins.",
+          "start": 50.165,
+          "end": 50.449,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S08_flyweights",
+      "beat": "fix",
+      "start": 50.749,
+      "end": 59.038,
+      "duration": 8.289,
+      "word_count": 25,
+      "narration": "Watch the weights inside. They swing outward, like riders on a merry-go-round. Too fast, and they fling out, catch a ratchet, and lock the wheel.",
+      "visual": "Cutaway of the governor: two weights swing outward as speed rises, hook a ratchet, wheel stops. Small inset: merry-go-round with riders flung outward.",
+      "camera": "Close-up cutaway, locked on the weights.",
+      "overlays": [
+        "inset merry-go-round icon"
+      ],
+      "sfx": [
+        "ratchet clicks accelerating",
+        "hard clunk on lock"
+      ],
+      "captions": [
+        {
+          "word": "Watch",
+          "start": 50.749,
+          "end": 51.135,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 51.135,
+          "end": 51.41,
+          "bold": false
+        },
+        {
+          "word": "weights",
+          "start": 51.41,
+          "end": 51.906,
+          "bold": true
+        },
+        {
+          "word": "inside.",
+          "start": 51.906,
+          "end": 52.347,
+          "bold": false
+        },
+        {
+          "word": "They",
+          "start": 52.547,
+          "end": 52.831,
+          "bold": false
+        },
+        {
+          "word": "swing",
+          "start": 52.831,
+          "end": 53.162,
+          "bold": false
+        },
+        {
+          "word": "outward,",
+          "start": 53.162,
+          "end": 53.778,
+          "bold": true
+        },
+        {
+          "word": "like",
+          "start": 53.778,
+          "end": 54.062,
+          "bold": false
+        },
+        {
+          "word": "riders",
+          "start": 54.062,
+          "end": 54.441,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 54.441,
+          "end": 54.63,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 54.63,
+          "end": 54.772,
+          "bold": false
+        },
+        {
+          "word": "merry-go-round.",
+          "start": 54.772,
+          "end": 55.435,
+          "bold": false
+        },
+        {
+          "word": "Too",
+          "start": 55.635,
+          "end": 55.812,
+          "bold": false
+        },
+        {
+          "word": "fast,",
+          "start": 55.812,
+          "end": 56.164,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 56.164,
+          "end": 56.34,
+          "bold": false
+        },
+        {
+          "word": "they",
+          "start": 56.34,
+          "end": 56.552,
+          "bold": false
+        },
+        {
+          "word": "fling",
+          "start": 56.552,
+          "end": 56.799,
+          "bold": true
+        },
+        {
+          "word": "out,",
+          "start": 56.799,
+          "end": 57.116,
+          "bold": false
+        },
+        {
+          "word": "catch",
+          "start": 57.116,
+          "end": 57.363,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 57.363,
+          "end": 57.468,
+          "bold": false
+        },
+        {
+          "word": "ratchet,",
+          "start": 57.468,
+          "end": 57.927,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 57.927,
+          "end": 58.103,
+          "bold": false
+        },
+        {
+          "word": "lock",
+          "start": 58.103,
+          "end": 58.315,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 58.315,
+          "end": 58.491,
+          "bold": false
+        },
+        {
+          "word": "wheel.",
+          "start": 58.491,
+          "end": 58.738,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S09_governor_trip",
+      "beat": "fix",
+      "start": 59.038,
+      "end": 65.527,
+      "duration": 6.49,
+      "word_count": 22,
+      "narration": "Now the car is dragging a rope that can't move, and that tug pulls the latches onto the rails. That's the governor.",
+      "visual": "Locked wheel, rope pulled taut by the moving car; a linkage tugs the latches onto the rails and the car stops.",
+      "camera": "Follow the rope from wheel down to the car, ending on the latches.",
+      "overlays": [
+        "label badge: GOVERNOR"
+      ],
+      "sfx": [
+        "rope tension twang",
+        "metal clamp",
+        "thunk"
+      ],
+      "captions": [
+        {
+          "word": "Now",
+          "start": 59.038,
+          "end": 59.249,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 59.249,
+          "end": 59.461,
+          "bold": false
+        },
+        {
+          "word": "car",
+          "start": 59.461,
+          "end": 59.673,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 59.673,
+          "end": 59.843,
+          "bold": false
+        },
+        {
+          "word": "dragging",
+          "start": 59.843,
+          "end": 60.267,
+          "bold": true
+        },
+        {
+          "word": "a",
+          "start": 60.267,
+          "end": 60.394,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 60.394,
+          "end": 60.648,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 60.648,
+          "end": 60.903,
+          "bold": false
+        },
+        {
+          "word": "can't",
+          "start": 60.903,
+          "end": 61.157,
+          "bold": false
+        },
+        {
+          "word": "move,",
+          "start": 61.157,
+          "end": 61.581,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 61.581,
+          "end": 61.793,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 61.793,
+          "end": 62.047,
+          "bold": false
+        },
+        {
+          "word": "tug",
+          "start": 62.047,
+          "end": 62.259,
+          "bold": true
+        },
+        {
+          "word": "pulls",
+          "start": 62.259,
+          "end": 62.556,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 62.556,
+          "end": 62.768,
+          "bold": false
+        },
+        {
+          "word": "latches",
+          "start": 62.768,
+          "end": 63.149,
+          "bold": false
+        },
+        {
+          "word": "onto",
+          "start": 63.149,
+          "end": 63.403,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 63.403,
+          "end": 63.615,
+          "bold": false
+        },
+        {
+          "word": "rails.",
+          "start": 63.615,
+          "end": 63.912,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 64.112,
+          "end": 64.467,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 64.467,
+          "end": 64.72,
+          "bold": false
+        },
+        {
+          "word": "governor.",
+          "start": 64.72,
+          "end": 65.227,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S10_gentler_layers",
+      "beat": "escalation",
+      "start": 65.527,
+      "end": 77.376,
+      "duration": 11.848,
+      "word_count": 38,
+      "narration": "But slamming onto the rails is rough. So the system tries gentler fixes first. Cut the power to the motor. Clamp the brake on the machine. Only if the car keeps speeding up does the governor step in.",
+      "visual": "Three stacked layers light up in order beside the shaft: 1 cut motor power, 2 machine brake, 3 governor.",
+      "camera": "Slow pan down the stack as each layer lights.",
+      "overlays": [
+        "number badges 1, 2, 3"
+      ],
+      "sfx": [
+        "ding for each layer"
+      ],
+      "captions": [
+        {
+          "word": "But",
+          "start": 65.527,
+          "end": 65.751,
+          "bold": false
+        },
+        {
+          "word": "slamming",
+          "start": 65.751,
+          "end": 66.198,
+          "bold": false
+        },
+        {
+          "word": "onto",
+          "start": 66.198,
+          "end": 66.466,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 66.466,
+          "end": 66.689,
+          "bold": false
+        },
+        {
+          "word": "rails",
+          "start": 66.689,
+          "end": 67.002,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 67.002,
+          "end": 67.18,
+          "bold": false
+        },
+        {
+          "word": "rough.",
+          "start": 67.18,
+          "end": 67.493,
+          "bold": true
+        },
+        {
+          "word": "So",
+          "start": 67.693,
+          "end": 67.907,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 67.907,
+          "end": 68.175,
+          "bold": false
+        },
+        {
+          "word": "system",
+          "start": 68.175,
+          "end": 68.603,
+          "bold": false
+        },
+        {
+          "word": "tries",
+          "start": 68.603,
+          "end": 68.978,
+          "bold": false
+        },
+        {
+          "word": "gentler",
+          "start": 68.978,
+          "end": 69.459,
+          "bold": true
+        },
+        {
+          "word": "fixes",
+          "start": 69.459,
+          "end": 69.834,
+          "bold": false
+        },
+        {
+          "word": "first.",
+          "start": 69.834,
+          "end": 70.209,
+          "bold": false
+        },
+        {
+          "word": "Cut",
+          "start": 70.408,
+          "end": 70.641,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 70.641,
+          "end": 70.873,
+          "bold": false
+        },
+        {
+          "word": "power",
+          "start": 70.873,
+          "end": 71.198,
+          "bold": true
+        },
+        {
+          "word": "to",
+          "start": 71.198,
+          "end": 71.384,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 71.384,
+          "end": 71.616,
+          "bold": false
+        },
+        {
+          "word": "motor.",
+          "start": 71.616,
+          "end": 71.941,
+          "bold": false
+        },
+        {
+          "word": "Clamp",
+          "start": 72.141,
+          "end": 72.459,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 72.459,
+          "end": 72.686,
+          "bold": false
+        },
+        {
+          "word": "brake",
+          "start": 72.686,
+          "end": 73.004,
+          "bold": true
+        },
+        {
+          "word": "on",
+          "start": 73.004,
+          "end": 73.186,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 73.186,
+          "end": 73.413,
+          "bold": false
+        },
+        {
+          "word": "machine.",
+          "start": 73.413,
+          "end": 73.822,
+          "bold": false
+        },
+        {
+          "word": "Only",
+          "start": 74.022,
+          "end": 74.276,
+          "bold": false
+        },
+        {
+          "word": "if",
+          "start": 74.276,
+          "end": 74.446,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 74.446,
+          "end": 74.658,
+          "bold": false
+        },
+        {
+          "word": "car",
+          "start": 74.658,
+          "end": 74.87,
+          "bold": false
+        },
+        {
+          "word": "keeps",
+          "start": 74.87,
+          "end": 75.167,
+          "bold": false
+        },
+        {
+          "word": "speeding",
+          "start": 75.167,
+          "end": 75.591,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 75.591,
+          "end": 75.761,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 75.761,
+          "end": 76.015,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 76.015,
+          "end": 76.227,
+          "bold": false
+        },
+        {
+          "word": "governor",
+          "start": 76.227,
+          "end": 76.651,
+          "bold": true
+        },
+        {
+          "word": "step",
+          "start": 76.651,
+          "end": 76.906,
+          "bold": false
+        },
+        {
+          "word": "in.",
+          "start": 76.906,
+          "end": 77.076,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S11_failsafe_brake",
+      "beat": "fix",
+      "start": 77.376,
+      "end": 84.431,
+      "duration": 7.056,
+      "word_count": 22,
+      "narration": "And that brake is held open by electricity, so if the power ever dies, it clamps shut by itself. Safe by default.",
+      "visual": "Electromagnet holds the brake open (glowing). Power switch flips off, the glow dies, a spring snaps the brake shut.",
+      "camera": "Close-up on the brake, snap zoom on the clamp.",
+      "overlays": [
+        "badge: POWER OFF = BRAKE ON"
+      ],
+      "sfx": [
+        "electric hum",
+        "power-down",
+        "clamp"
+      ],
+      "captions": [
+        {
+          "word": "And",
+          "start": 77.376,
+          "end": 77.591,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 77.591,
+          "end": 77.85,
+          "bold": false
+        },
+        {
+          "word": "brake",
+          "start": 77.85,
+          "end": 78.152,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 78.152,
+          "end": 78.324,
+          "bold": false
+        },
+        {
+          "word": "held",
+          "start": 78.324,
+          "end": 78.583,
+          "bold": false
+        },
+        {
+          "word": "open",
+          "start": 78.583,
+          "end": 78.842,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 78.842,
+          "end": 79.014,
+          "bold": false
+        },
+        {
+          "word": "electricity,",
+          "start": 79.014,
+          "end": 79.747,
+          "bold": true
+        },
+        {
+          "word": "so",
+          "start": 79.747,
+          "end": 79.92,
+          "bold": false
+        },
+        {
+          "word": "if",
+          "start": 79.92,
+          "end": 80.092,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 80.092,
+          "end": 80.308,
+          "bold": false
+        },
+        {
+          "word": "power",
+          "start": 80.308,
+          "end": 80.61,
+          "bold": false
+        },
+        {
+          "word": "ever",
+          "start": 80.61,
+          "end": 80.869,
+          "bold": false
+        },
+        {
+          "word": "dies,",
+          "start": 80.869,
+          "end": 81.3,
+          "bold": true
+        },
+        {
+          "word": "it",
+          "start": 81.3,
+          "end": 81.472,
+          "bold": false
+        },
+        {
+          "word": "clamps",
+          "start": 81.472,
+          "end": 81.817,
+          "bold": true
+        },
+        {
+          "word": "shut",
+          "start": 81.817,
+          "end": 82.076,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 82.076,
+          "end": 82.248,
+          "bold": false
+        },
+        {
+          "word": "itself.",
+          "start": 82.248,
+          "end": 82.593,
+          "bold": false
+        },
+        {
+          "word": "Safe",
+          "start": 82.793,
+          "end": 83.216,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 83.216,
+          "end": 83.498,
+          "bold": false
+        },
+        {
+          "word": "default.",
+          "start": 83.498,
+          "end": 84.131,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S12_buffers",
+      "beat": "fix",
+      "start": 84.431,
+      "end": 92.765,
+      "duration": 8.333,
+      "word_count": 28,
+      "narration": "And if every layer fails, the car still has to stop somewhere. So at the bottom of the shaft, buffers soak up the final slow-down. That's the buffer.",
+      "visual": "Pit at the bottom of the shaft. The car arrives and the buffers compress, bringing it to a gentle stop.",
+      "camera": "Low angle in the pit, slight tilt up as the car settles.",
+      "overlays": [
+        "label badge: BUFFER"
+      ],
+      "sfx": [
+        "compress squeak",
+        "soft thud"
+      ],
+      "captions": [
+        {
+          "word": "And",
+          "start": 84.431,
+          "end": 84.642,
+          "bold": false
+        },
+        {
+          "word": "if",
+          "start": 84.642,
+          "end": 84.81,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 84.81,
+          "end": 85.104,
+          "bold": true
+        },
+        {
+          "word": "layer",
+          "start": 85.104,
+          "end": 85.399,
+          "bold": false
+        },
+        {
+          "word": "fails,",
+          "start": 85.399,
+          "end": 85.861,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 85.861,
+          "end": 86.072,
+          "bold": false
+        },
+        {
+          "word": "car",
+          "start": 86.072,
+          "end": 86.282,
+          "bold": false
+        },
+        {
+          "word": "still",
+          "start": 86.282,
+          "end": 86.576,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 86.576,
+          "end": 86.787,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 86.787,
+          "end": 86.955,
+          "bold": false
+        },
+        {
+          "word": "stop",
+          "start": 86.955,
+          "end": 87.207,
+          "bold": false
+        },
+        {
+          "word": "somewhere.",
+          "start": 87.207,
+          "end": 87.67,
+          "bold": false
+        },
+        {
+          "word": "So",
+          "start": 87.87,
+          "end": 88.034,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 88.034,
+          "end": 88.198,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 88.198,
+          "end": 88.403,
+          "bold": false
+        },
+        {
+          "word": "bottom",
+          "start": 88.403,
+          "end": 88.731,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 88.731,
+          "end": 88.895,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 88.895,
+          "end": 89.1,
+          "bold": false
+        },
+        {
+          "word": "shaft,",
+          "start": 89.1,
+          "end": 89.551,
+          "bold": false
+        },
+        {
+          "word": "buffers",
+          "start": 89.551,
+          "end": 89.92,
+          "bold": true
+        },
+        {
+          "word": "soak",
+          "start": 89.92,
+          "end": 90.166,
+          "bold": true
+        },
+        {
+          "word": "up",
+          "start": 90.166,
+          "end": 90.33,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 90.33,
+          "end": 90.535,
+          "bold": false
+        },
+        {
+          "word": "final",
+          "start": 90.535,
+          "end": 90.822,
+          "bold": false
+        },
+        {
+          "word": "slow-down.",
+          "start": 90.822,
+          "end": 91.232,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 91.432,
+          "end": 91.793,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 91.793,
+          "end": 92.052,
+          "bold": false
+        },
+        {
+          "word": "buffer.",
+          "start": 92.052,
+          "end": 92.465,
+          "bold": false
+        }
+      ],
+      "verify": "Buffer details are general knowledge; verify and source before final."
+    },
+    {
+      "id": "S13_thesis",
+      "beat": "thesis",
+      "start": 92.765,
+      "end": 99.148,
+      "duration": 6.383,
+      "word_count": 21,
+      "narration": "So an elevator isn't safe because its rope is strong. It's safe because every layer assumes the one before it failed.",
+      "visual": "Pull out to the whole shaft. All safety layers glow as one stack: brake, governor, machine brake, buffer.",
+      "camera": "Smooth pull-back to a wide shot of the full cutaway.",
+      "overlays": [
+        "all layer outlines lit"
+      ],
+      "sfx": [
+        "swell"
+      ],
+      "captions": [
+        {
+          "word": "So",
+          "start": 92.765,
+          "end": 92.948,
+          "bold": false
+        },
+        {
+          "word": "an",
+          "start": 92.948,
+          "end": 93.131,
+          "bold": false
+        },
+        {
+          "word": "elevator",
+          "start": 93.131,
+          "end": 93.59,
+          "bold": false
+        },
+        {
+          "word": "isn't",
+          "start": 93.59,
+          "end": 93.865,
+          "bold": false
+        },
+        {
+          "word": "safe",
+          "start": 93.865,
+          "end": 94.14,
+          "bold": false
+        },
+        {
+          "word": "because",
+          "start": 94.14,
+          "end": 94.552,
+          "bold": false
+        },
+        {
+          "word": "its",
+          "start": 94.552,
+          "end": 94.781,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 94.781,
+          "end": 95.056,
+          "bold": true
+        },
+        {
+          "word": "is",
+          "start": 95.056,
+          "end": 95.24,
+          "bold": false
+        },
+        {
+          "word": "strong.",
+          "start": 95.24,
+          "end": 95.606,
+          "bold": true
+        },
+        {
+          "word": "It's",
+          "start": 95.806,
+          "end": 96.015,
+          "bold": false
+        },
+        {
+          "word": "safe",
+          "start": 96.015,
+          "end": 96.265,
+          "bold": false
+        },
+        {
+          "word": "because",
+          "start": 96.265,
+          "end": 96.64,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 96.64,
+          "end": 96.931,
+          "bold": true
+        },
+        {
+          "word": "layer",
+          "start": 96.931,
+          "end": 97.223,
+          "bold": true
+        },
+        {
+          "word": "assumes",
+          "start": 97.223,
+          "end": 97.598,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 97.598,
+          "end": 97.806,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 97.806,
+          "end": 98.015,
+          "bold": false
+        },
+        {
+          "word": "before",
+          "start": 98.015,
+          "end": 98.348,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 98.348,
+          "end": 98.515,
+          "bold": false
+        },
+        {
+          "word": "failed.",
+          "start": 98.515,
+          "end": 98.848,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S14_skyscraper",
+      "beat": "payoff",
+      "start": 99.148,
+      "end": 103.525,
+      "duration": 4.377,
+      "word_count": 14,
+      "narration": "And that box on a rope is widely credited with making the skyscraper possible.",
+      "visual": "The shaft extends upward into a tall tower; camera rises over a skyline of towers.",
+      "camera": "Vertical rise ending on a wide skyline.",
+      "overlays": [],
+      "sfx": [
+        "soft rising pad"
+      ],
+      "captions": [
+        {
+          "word": "And",
+          "start": 99.148,
+          "end": 99.37,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 99.37,
+          "end": 99.635,
+          "bold": false
+        },
+        {
+          "word": "box",
+          "start": 99.635,
+          "end": 99.857,
+          "bold": true
+        },
+        {
+          "word": "on",
+          "start": 99.857,
+          "end": 100.034,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 100.034,
+          "end": 100.167,
+          "bold": false
+        },
+        {
+          "word": "rope",
+          "start": 100.167,
+          "end": 100.433,
+          "bold": true
+        },
+        {
+          "word": "is",
+          "start": 100.433,
+          "end": 100.61,
+          "bold": false
+        },
+        {
+          "word": "widely",
+          "start": 100.61,
+          "end": 100.965,
+          "bold": false
+        },
+        {
+          "word": "credited",
+          "start": 100.965,
+          "end": 101.408,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 101.408,
+          "end": 101.674,
+          "bold": false
+        },
+        {
+          "word": "making",
+          "start": 101.674,
+          "end": 102.029,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 102.029,
+          "end": 102.25,
+          "bold": false
+        },
+        {
+          "word": "skyscraper",
+          "start": 102.25,
+          "end": 102.782,
+          "bold": true
+        },
+        {
+          "word": "possible.",
+          "start": 102.782,
+          "end": 103.225,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S15_cta",
+      "beat": "cta",
+      "start": 103.525,
+      "end": 107.46,
+      "duration": 3.935,
+      "word_count": 14,
+      "narration": "Follow us and send this to that friend who holds their breath in elevators.",
+      "visual": "Tiny character in an elevator, cheeks puffed, holding their breath. Ends on an end card with @justsciencetv.",
+      "camera": "Static, slight zoom-in on the character.",
+      "overlays": [
+        "end card: @justsciencetv"
+      ],
+      "sfx": [
+        "ding"
+      ],
+      "captions": [
+        {
+          "word": "Follow",
+          "start": 103.525,
+          "end": 103.852,
+          "bold": true
+        },
+        {
+          "word": "us",
+          "start": 103.852,
+          "end": 104.015,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 104.015,
+          "end": 104.219,
+          "bold": false
+        },
+        {
+          "word": "send",
+          "start": 104.219,
+          "end": 104.464,
+          "bold": false
+        },
+        {
+          "word": "this",
+          "start": 104.464,
+          "end": 104.71,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 104.71,
+          "end": 104.873,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 104.873,
+          "end": 105.118,
+          "bold": false
+        },
+        {
+          "word": "friend",
+          "start": 105.118,
+          "end": 105.445,
+          "bold": true
+        },
+        {
+          "word": "who",
+          "start": 105.445,
+          "end": 105.649,
+          "bold": false
+        },
+        {
+          "word": "holds",
+          "start": 105.649,
+          "end": 105.935,
+          "bold": false
+        },
+        {
+          "word": "their",
+          "start": 105.935,
+          "end": 106.221,
+          "bold": false
+        },
+        {
+          "word": "breath",
+          "start": 106.221,
+          "end": 106.547,
+          "bold": true
+        },
+        {
+          "word": "in",
+          "start": 106.547,
+          "end": 106.711,
+          "bold": false
+        },
+        {
+          "word": "elevators.",
+          "start": 106.711,
+          "end": 107.16,
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "What Happens When an Elevator Cable Snaps?",
+    "description": "What actually stops an elevator from falling if its cable snaps? Build it step by step: the spring-loaded safety brake Elisha Otis invented in 1852, the governor that catches a runaway car, brakes that clamp shut when power is lost, and the buffers at the bottom of the shaft.\n\nEvery layer of elevator safety assumes the one before it failed.\n\nFollow @justsciencetv for more how-things-work explainers.\n\n#elevator #howthingswork #engineering #science #shorts",
+    "tags": [
+      "elevator safety",
+      "how elevators work",
+      "elevator safety brake",
+      "elevator governor",
+      "Elisha Otis",
+      "what happens if an elevator cable breaks",
+      "engineering explained",
+      "how things work",
+      "science shorts"
+    ]
+  },
+  "sources_checked": [
+    {
+      "claim": "Otis invented the elevator safety brake in 1852",
+      "url": "https://www.otis.com/tools-resources/high-rise-safety-systems"
+    },
+    {
+      "claim": "Otis demonstration: rope cut, platform dropped a few inches, brake held",
+      "url": "https://elevatorworld.com/?p=77825"
+    },
+    {
+      "claim": "Governor flyweights, governor rope, safeties on rails; power cut then machine brake then governor; brake applies when power is lost",
+      "url": "https://www.otis.com/bs/ba/tools-resources/high-rise-safety-systems"
+    },
+    {
+      "claim": "Flyweights catch a ratchet and stop the governor",
+      "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm"
+    },
+    {
+      "claim": "Spring relaxes when cable breaks, locking into guide rails",
+      "url": "https://tuev-nord.de/explore/en/tells-stories/a-brief-history-of-the-lift"
+    }
+  ],
+  "unverified": [
+    "Buffer description in S12"
+  ]
+}

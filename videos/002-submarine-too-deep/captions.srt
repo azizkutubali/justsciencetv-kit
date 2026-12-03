@@ -1,0 +1,247 @@
+1
+00:00:00,700 --> 00:00:02,531
+If a submarine starts sinking deeper
+
+2
+00:00:02,551 --> 00:00:04,338
+than its hull can take, the fix
+
+3
+00:00:04,358 --> 00:00:05,227
+seems obvious.
+
+4
+00:00:05,247 --> 00:00:06,667
+Blow the water out of the tanks
+
+5
+00:00:06,687 --> 00:00:08,187
+and float back up, right?
+
+6
+00:00:08,207 --> 00:00:09,947
+That's exactly what one crew tried
+
+7
+00:00:09,967 --> 00:00:12,348
+in 1963, and it didn't work.
+
+8
+00:00:12,368 --> 00:00:14,243
+To see why, start with the water
+
+9
+00:00:14,263 --> 00:00:14,896
+itself.
+
+10
+00:00:14,916 --> 00:00:16,773
+Every ten metres down, the sea adds
+
+11
+00:00:16,793 --> 00:00:18,364
+the weight of a whole extra sky
+
+12
+00:00:18,384 --> 00:00:19,806
+of air pressing on you.
+
+13
+00:00:19,826 --> 00:00:22,209
+At three hundred metres, every postcard-sized
+
+14
+00:00:22,229 --> 00:00:24,033
+patch of hull is holding up about
+
+15
+00:00:24,053 --> 00:00:25,667
+the weight of three cars.
+
+16
+00:00:25,687 --> 00:00:28,020
+A submarine floats or sinks using ballast
+
+17
+00:00:28,040 --> 00:00:28,556
+tanks.
+
+18
+00:00:28,576 --> 00:00:30,375
+Fill them with seawater and it gets
+
+19
+00:00:30,395 --> 00:00:30,871
+heavy.
+
+20
+00:00:30,891 --> 00:00:32,574
+Push the water out with compressed
+
+21
+00:00:32,594 --> 00:00:34,287
+air and it gets light again.
+
+22
+00:00:34,307 --> 00:00:35,984
+But the hull has a limit.
+
+23
+00:00:36,004 --> 00:00:37,753
+Engineers test it to a depth they
+
+24
+00:00:37,773 --> 00:00:39,781
+trust, and they keep a safety margin
+
+25
+00:00:39,801 --> 00:00:40,542
+below that.
+
+26
+00:00:40,562 --> 00:00:42,607
+Past the margin, the hull doesn't dent
+
+27
+00:00:42,627 --> 00:00:43,151
+slowly.
+
+28
+00:00:43,171 --> 00:00:44,893
+It holds, and holds, and then it
+
+29
+00:00:44,913 --> 00:00:46,216
+gives way all at once.
+
+30
+00:00:46,236 --> 00:00:48,775
+On the tenth of April, 1963, the
+
+31
+00:00:48,795 --> 00:00:50,565
+nuclear submarine Thresher was on a
+
+32
+00:00:50,585 --> 00:00:52,741
+deep test dive in the North Atlantic.
+
+33
+00:00:52,761 --> 00:00:54,677
+Investigators believed a pipe joint
+
+34
+00:00:54,697 --> 00:00:56,530
+gave way and let seawater in.
+
+35
+00:00:56,550 --> 00:00:58,195
+So the crew did the obvious thing
+
+36
+00:00:58,215 --> 00:00:59,429
+and blew the tanks.
+
+37
+00:00:59,449 --> 00:01:01,047
+Watch the air lines.
+
+38
+00:01:01,067 --> 00:01:02,843
+Air rushing out of a high-pressure
+
+39
+00:01:02,863 --> 00:01:04,839
+tank gets very cold, very fast.
+
+40
+00:01:04,859 --> 00:01:06,648
+Inside the pipes sat small filters
+
+41
+00:01:06,668 --> 00:01:08,546
+called strainers, and any moisture
+
+42
+00:01:08,566 --> 00:01:10,258
+in that air froze on them.
+
+43
+00:01:10,278 --> 00:01:12,329
+Investigators believe that ice choked
+
+44
+00:01:12,349 --> 00:01:13,059
+the flow.
+
+45
+00:01:13,079 --> 00:01:15,081
+The tanks barely emptied, and Thresher
+
+46
+00:01:15,101 --> 00:01:17,025
+kept sinking past her test depth.
+
+47
+00:01:17,045 --> 00:01:19,930
+All 129 people aboard were lost.
+
+48
+00:01:19,950 --> 00:01:21,710
+Later, a full-pressure blow test on
+
+49
+00:01:21,730 --> 00:01:23,750
+her sister ship failed the same way.
+
+50
+00:01:23,770 --> 00:01:25,855
+The emergency blow had never been tested
+
+51
+00:01:25,875 --> 00:01:27,634
+at full power from that depth.
+
+52
+00:01:27,654 --> 00:01:29,794
+So the Navy started a program called
+
+53
+00:01:29,814 --> 00:01:30,436
+SUBSAFE.
+
+54
+00:01:30,456 --> 00:01:32,097
+Now the air has to be dried,
+
+55
+00:01:32,117 --> 00:01:33,929
+and the emergency blow must work at
+
+56
+00:01:33,949 --> 00:01:34,826
+every depth.
+
+57
+00:01:34,846 --> 00:01:36,753
+Since then, no submarine certified
+
+58
+00:01:36,773 --> 00:01:38,800
+under that program has been lost.
+
+59
+00:01:38,820 --> 00:01:40,525
+So the scariest part of the deep
+
+60
+00:01:40,545 --> 00:01:41,932
+isn't the crushing water.
+
+61
+00:01:41,952 --> 00:01:44,005
+It's trusting a rescue plan that nobody
+
+62
+00:01:44,025 --> 00:01:45,983
+has tried under real pressure.

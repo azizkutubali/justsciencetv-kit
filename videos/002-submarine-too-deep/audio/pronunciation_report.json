@@ -1,0 +1,234 @@
+[
+ {
+  "scene": "S06_limit",
+  "sentence": "But the hull has a limit.",
+  "score": 0.0,
+  "unheard": [
+   "hull",
+   "limit"
+  ]
+ },
+ {
+  "scene": "S09_ice",
+  "sentence": "Watch the air lines.",
+  "score": 0.5,
+  "unheard": [
+   "lines"
+  ]
+ },
+ {
+  "scene": "S10_choke",
+  "sentence": "The tanks barely emptied, and Thresher kept sinking past her test depth.",
+  "score": 0.56,
+  "unheard": [
+   "thresher",
+   "kept",
+   "past",
+   "depth"
+  ]
+ },
+ {
+  "scene": "S12_fix",
+  "sentence": "Now the air has to be dried, and the emergency blow must work at every depth.",
+  "score": 0.57,
+  "unheard": [
+   "dried",
+   "must",
+   "depth"
+  ]
+ },
+ {
+  "scene": "S06_limit",
+  "sentence": "Past the margin, the hull doesn't dent slowly.",
+  "score": 0.67,
+  "unheard": [
+   "hull",
+   "dent"
+  ]
+ },
+ {
+  "scene": "S08_leak",
+  "sentence": "Investigators believed a pipe joint gave way and let seawater in.",
+  "score": 0.67,
+  "unheard": [
+   "believed",
+   "seawater"
+  ]
+ },
+ {
+  "scene": "S04_picture",
+  "sentence": "At three hundred metres, every postcard-sized patch of hull is holding up about the weight of three cars.",
+  "score": 0.69,
+  "unheard": [
+   "metres",
+   "postcard",
+   "patch",
+   "hull"
+  ]
+ },
+ {
+  "scene": "S09_ice",
+  "sentence": "Inside the pipes sat small filters called strainers, and any moisture in that air froze on them.",
+  "score": 0.7,
+  "unheard": [
+   "pipes",
+   "called",
+   "strainers"
+  ]
+ },
+ {
+  "scene": "S06_limit",
+  "sentence": "Engineers test it to a depth they trust, and they keep a safety margin below that.",
+  "score": 0.73,
+  "unheard": [
+   "test",
+   "depth",
+   "below"
+  ]
+ },
+ {
+  "scene": "S03_pressure",
+  "sentence": "Every ten metres down, the sea adds the weight of a whole extra sky of air pressing on you.",
+  "score": 0.75,
+  "unheard": [
+   "metres",
+   "adds"
+  ]
+ },
+ {
+  "scene": "S07_thresher",
+  "sentence": "On the tenth of April, 1963, the nuclear submarine Thresher was on a deep test dive in the North Atlantic.",
+  "score": 0.77,
+  "unheard": [
+   "thresher",
+   "test",
+   "dive"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "If a submarine starts sinking deeper than its hull can take, the fix seems obvious.",
+  "score": 0.78,
+  "unheard": [
+   "starts",
+   "hull"
+  ]
+ },
+ {
+  "scene": "S02_setup",
+  "sentence": "That's exactly what one crew tried in 1963, and it didn't work.",
+  "score": 0.8,
+  "unheard": [
+   "tried",
+   "didn't"
+  ]
+ },
+ {
+  "scene": "S10_choke",
+  "sentence": "Investigators believe that ice choked the flow.",
+  "score": 0.8,
+  "unheard": [
+   "choked"
+  ]
+ },
+ {
+  "scene": "S12_fix",
+  "sentence": "So the Navy started a program called SUBSAFE.",
+  "score": 0.8,
+  "unheard": [
+   "started"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "Blow the water out of the tanks and float back up, right?",
+  "score": 0.83,
+  "unheard": [
+   "float"
+  ]
+ },
+ {
+  "scene": "S05_tanks",
+  "sentence": "Fill them with seawater and it gets heavy.",
+  "score": 0.83,
+  "unheard": [
+   "seawater"
+  ]
+ },
+ {
+  "scene": "S11_loss",
+  "sentence": "Later, a full-pressure blow test on her sister ship failed the same way.",
+  "score": 0.89,
+  "unheard": [
+   "full"
+  ]
+ },
+ {
+  "scene": "S12_fix",
+  "sentence": "The emergency blow had never been tested at full power from that depth.",
+  "score": 0.9,
+  "unheard": [
+   "depth"
+  ]
+ },
+ {
+  "scene": "S02_setup",
+  "sentence": "To see why, start with the water itself.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_tanks",
+  "sentence": "A submarine floats or sinks using ballast tanks.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_tanks",
+  "sentence": "Push the water out with compressed air and it gets light again.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S06_limit",
+  "sentence": "It holds, and holds, and then it gives way all at once.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S08_leak",
+  "sentence": "So the crew did the obvious thing and blew the tanks.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S09_ice",
+  "sentence": "Air rushing out of a high-pressure tank gets very cold, very fast.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S11_loss",
+  "sentence": "All 129 people aboard were lost.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S13_result",
+  "sentence": "Since then, no submarine certified under that program has been lost.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S14_ending",
+  "sentence": "So the scariest part of the deep isn't the crushing water.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S14_ending",
+  "sentence": "It's trusting a rescue plan that nobody has tried under real pressure.",
+  "score": 1.0,
+  "unheard": []
+ }
+]

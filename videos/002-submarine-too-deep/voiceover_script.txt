@@ -1,0 +1,31 @@
+[1] If a submarine starts sinking deeper than its hull can take, the fix seems obvious. Blow the water out of the tanks and float back up, right?
+
+[2] That's exactly what one crew tried in 1963, and it didn't work. To see why, start with the water itself.
+
+[3] Every ten metres down, the sea adds the weight of a whole extra sky of air pressing on you.
+
+[4] At three hundred metres, every postcard-sized patch of hull is holding up about the weight of three cars.
+
+[5] A submarine floats or sinks using ballast tanks. Fill them with seawater and it gets heavy. Push the water out with compressed air and it gets light again.
+
+[6] But the hull has a limit. Engineers test it to a depth they trust, and they keep a safety margin below that. Past the margin, the hull doesn't dent slowly. It holds, and holds, and then it gives way all at once.
+
+[7] On the tenth of April, 1963, the nuclear submarine Thresher was on a deep test dive in the North Atlantic.
+
+[8] Investigators believed a pipe joint gave way and let seawater in. So the crew did the obvious thing and blew the tanks.
+
+[9] Watch the air lines. Air rushing out of a high-pressure tank gets very cold, very fast. Inside the pipes sat small filters called strainers, and any moisture in that air froze on them.
+
+[10] Investigators believe that ice choked the flow. The tanks barely emptied, and Thresher kept sinking past her test depth.
+
+[11] All 129 people aboard were lost. Later, a full-pressure blow test on her sister ship failed the same way.
+
+[12] The emergency blow had never been tested at full power from that depth. So the Navy started a program called SUBSAFE. Now the air has to be dried, and the emergency blow must work at every depth.
+
+[13] Since then, no submarine certified under that program has been lost.
+
+[14] So the scariest part of the deep isn't the crushing water. It's trusting a rescue plan that nobody has tried under real pressure.
+
+Full text:
+
+If a submarine starts sinking deeper than its hull can take, the fix seems obvious. Blow the water out of the tanks and float back up, right? That's exactly what one crew tried in 1963, and it didn't work. To see why, start with the water itself. Every ten metres down, the sea adds the weight of a whole extra sky of air pressing on you. At three hundred metres, every postcard-sized patch of hull is holding up about the weight of three cars. A submarine floats or sinks using ballast tanks. Fill them with seawater and it gets heavy. Push the water out with compressed air and it gets light again. But the hull has a limit. Engineers test it to a depth they trust, and they keep a safety margin below that. Past the margin, the hull doesn't dent slowly. It holds, and holds, and then it gives way all at once. On the tenth of April, 1963, the nuclear submarine Thresher was on a deep test dive in the North Atlantic. Investigators believed a pipe joint gave way and let seawater in. So the crew did the obvious thing and blew the tanks. Watch the air lines. Air rushing out of a high-pressure tank gets very cold, very fast. Inside the pipes sat small filters called strainers, and any moisture in that air froze on them. Investigators believe that ice choked the flow. The tanks barely emptied, and Thresher kept sinking past her test depth. All 129 people aboard were lost. Later, a full-pressure blow test on her sister ship failed the same way. The emergency blow had never been tested at full power from that depth. So the Navy started a program called SUBSAFE. Now the air has to be dried, and the emergency blow must work at every depth. Since then, no submarine certified under that program has been lost. So the scariest part of the deep isn't the crushing water. It's trusting a rescue plan that nobody has tried under real pressure.

@@ -1,0 +1,5 @@
+- At session start, read CHANNEL_RULES.md, workflow/00_CHECKLIST.md and NEXT_VIDEO_HANDOFF.md before continuing video work.
+- Pick a script structure from templates/script_structures.md that differs from the last 3 videos.
+- Build new scene drawings for every video; never reuse a previous video's Stage with new labels.
+- Run `python tools/check_variety.py` with the video's details before production and again before publishing.
+- Use the default `python` for make_cover.py and make_thumbnail.py, since Pillow is installed there.

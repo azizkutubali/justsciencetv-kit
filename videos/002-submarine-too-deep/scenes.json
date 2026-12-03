@@ -1,0 +1,297 @@
+{
+  "project": "002-submarine-too-deep",
+  "status": "script_approved_2026-12-02",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "style": {
+    "structure": "naive fix on an extreme case",
+    "look": "Cartoon cutaway (house style): ink outlines, flat colours, one cutaway submarine reused across scenes, blue water darkening with depth.",
+    "palette": "deep navy gradient (darker with depth), coral orange for key parts and warnings, pale cyan for water/air, frost white for ice",
+    "captions": {
+      "position": "upper third",
+      "mode": "word-by-word",
+      "emphasis": "coral on listed key words"
+    },
+    "audio": {
+      "music": "tense, low bed, continuous",
+      "loudness": "-16 LUFS"
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "If a submarine starts sinking deeper than its hull can take, the fix seems obvious. Blow the water out of the tanks and float back up, right?",
+      "emphasis": [
+        "deeper",
+        "obvious",
+        "float"
+      ],
+      "visual": "3D: low-poly submarine sinking slowly through a navy gradient; a coral depth needle on a 2D gauge at the right edge (inside the safe 85% width) creeps down.",
+      "camera": "Slow 3D orbit, slight downward drift with the sub.",
+      "overlays": [
+        "depth gauge"
+      ],
+      "sfx": [
+        "low hull groan",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "S02_setup",
+      "beat": "setup",
+      "narration": "That's exactly what one crew tried in 1963, and it didn't work. To see why, start with the water itself.",
+      "emphasis": [
+        "1963",
+        "didn't"
+      ],
+      "visual": "2D: a paper-thin date card '1963' slides in, then the sub fades to a silhouette and the camera dives past it into open water.",
+      "camera": "Push down through the frame.",
+      "overlays": [
+        "1963"
+      ],
+      "sfx": [
+        "sonar ping"
+      ]
+    },
+    {
+      "id": "S03_pressure",
+      "beat": "naive fix fails: scale",
+      "narration": "Every ten metres down, the sea adds the weight of a whole extra sky of air pressing on you.",
+      "emphasis": [
+        "ten",
+        "extra sky"
+      ],
+      "visual": "2D depth ruler on the left; at each 10 m tick a new translucent 'sky slab' stacks on top of a small cube. Counter: 1 atm, 2 atm, 3 atm...",
+      "camera": "Fixed, ruler scrolls up as we go deeper.",
+      "overlays": [
+        "+1 atm every 10 m"
+      ],
+      "sfx": [
+        "soft tick per slab"
+      ]
+    },
+    {
+      "id": "S04_picture",
+      "beat": "number to picture",
+      "narration": "At three hundred metres, every postcard-sized patch of hull is holding up about the weight of three cars.",
+      "emphasis": [
+        "postcard",
+        "three cars"
+      ],
+      "visual": "3D hull section (rotating ring); a coral postcard rectangle glows on its skin; three simple low-poly cars stack on top of it.",
+      "camera": "Orbit 30 degrees, then hold.",
+      "overlays": [
+        "300 m",
+        "≈ 31 atm"
+      ],
+      "sfx": [
+        "thud x3"
+      ]
+    },
+    {
+      "id": "S05_tanks",
+      "beat": "how it normally works",
+      "narration": "A submarine floats or sinks using ballast tanks. Fill them with seawater and it gets heavy. Push the water out with compressed air and it gets light again.",
+      "emphasis": [
+        "ballast tanks",
+        "heavy",
+        "light"
+      ],
+      "visual": "2D cutaway side view of the hull: outer tanks fill blue (sub dips), then air bottles push the blue out (sub rises). Generic layout.",
+      "camera": "Fixed cutaway.",
+      "overlays": [
+        "BALLAST TANKS",
+        "AIR"
+      ],
+      "sfx": [
+        "water rush",
+        "air hiss"
+      ]
+    },
+    {
+      "id": "S06_limit",
+      "beat": "the real limit",
+      "narration": "But the hull has a limit. Engineers test it to a depth they trust, and they keep a safety margin below that. Past the margin, the hull doesn't dent slowly. It holds, and holds, and then it gives way all at once.",
+      "emphasis": [
+        "limit",
+        "margin",
+        "all at once"
+      ],
+      "visual": "2D depth scale with two lines: TEST DEPTH (coral) and a hatched SAFETY MARGIN band below. Then 3D ring section under pressure arrows: holds still... then snaps into a buckled shape in a few frames (generic).",
+      "camera": "Hold on the ring, sudden tiny shake on buckle.",
+      "overlays": [
+        "TEST DEPTH",
+        "SAFETY MARGIN",
+        "generic"
+      ],
+      "sfx": [
+        "creak",
+        "sharp crack"
+      ]
+    },
+    {
+      "id": "S07_thresher",
+      "beat": "real case",
+      "narration": "On the tenth of April, 1963, the nuclear submarine Thresher was on a deep test dive in the North Atlantic.",
+      "emphasis": [
+        "Thresher",
+        "test dive"
+      ],
+      "visual": "Paper-style map of the North Atlantic (no logos), small generic attack-sub silhouette with no hull number, a support ship silhouette on the surface.",
+      "camera": "Slow zoom onto the dive spot.",
+      "overlays": [
+        "USS THRESHER",
+        "10 APRIL 1963"
+      ],
+      "sfx": [
+        "calm sea"
+      ]
+    },
+    {
+      "id": "S08_leak",
+      "beat": "real case",
+      "narration": "Investigators believed a pipe joint gave way and let seawater in. So the crew did the obvious thing and blew the tanks.",
+      "emphasis": [
+        "pipe joint",
+        "blew the tanks"
+      ],
+      "visual": "2D cutaway: a small joint in an inside pipe sprays water. Then valve handles turn and arrows show air heading to the tanks.",
+      "camera": "Quick cut from joint close-up to whole cutaway.",
+      "overlays": [
+        "PIPE JOINT"
+      ],
+      "sfx": [
+        "spray",
+        "valve clunk"
+      ]
+    },
+    {
+      "id": "S09_ice",
+      "beat": "surprising danger",
+      "narration": "Watch the air lines. Air rushing out of a high-pressure tank gets very cold, very fast. Inside the pipes sat small filters called strainers, and any moisture in that air froze on them.",
+      "emphasis": [
+        "air lines",
+        "cold",
+        "strainers",
+        "froze"
+      ],
+      "visual": "Macro 2D zoom into one air pipe: fast blue air particles, a mesh strainer, frost crystals growing on the mesh. Temperature arrow drops.",
+      "camera": "Zoom from cutaway into the pipe.",
+      "overlays": [
+        "STRAINER",
+        "ICE",
+        "simplified"
+      ],
+      "sfx": [
+        "hiss",
+        "crackle of frost"
+      ]
+    },
+    {
+      "id": "S10_choke",
+      "beat": "surprising danger",
+      "narration": "Investigators believe that ice choked the flow. The tanks barely emptied, and Thresher kept sinking past her test depth.",
+      "emphasis": [
+        "choked",
+        "kept sinking"
+      ],
+      "visual": "Air particles slow to a trickle behind the iced strainer. Cut to depth scale: sub icon slides past the TEST DEPTH line into the margin band.",
+      "camera": "Split screen: pipe top half, depth scale bottom half (keep bottom 25% clear).",
+      "overlays": [
+        "TEST DEPTH"
+      ],
+      "sfx": [
+        "air trickle",
+        "low groan"
+      ]
+    },
+    {
+      "id": "S11_loss",
+      "beat": "consequence",
+      "narration": "All 129 people aboard were lost. Later, a full-pressure blow test on her sister ship failed the same way.",
+      "emphasis": [
+        "129"
+      ],
+      "visual": "Quiet, respectful: the depth scale fades to dark; 129 small dots appear as a calm grid (no faces). Then a dockside sister-ship silhouette with a red 'BLOW TEST: FAILED' stamp.",
+      "camera": "Very slow fade, no shake.",
+      "overlays": [
+        "129",
+        "BLOW TEST: FAILED"
+      ],
+      "sfx": [
+        "music dips"
+      ]
+    },
+    {
+      "id": "S12_fix",
+      "beat": "what changed",
+      "narration": "The emergency blow had never been tested at full power from that depth. So the Navy started a program called SUBSAFE. Now the air has to be dried, and the emergency blow must work at every depth.",
+      "emphasis": [
+        "never been tested",
+        "SUBSAFE",
+        "every depth"
+      ],
+      "visual": "Blueprint-style checklist card ticks on: DRY AIR, BLOW WORKS AT EVERY DEPTH. Air pipe from S09 shown again, now frost-free with a dryer box.",
+      "camera": "Fixed, checklist ticks on spoken words.",
+      "overlays": [
+        "SUBSAFE",
+        "DRY AIR",
+        "EVERY DEPTH"
+      ],
+      "sfx": [
+        "tick sounds"
+      ]
+    },
+    {
+      "id": "S13_result",
+      "beat": "what changed",
+      "narration": "Since then, no submarine certified under that program has been lost.",
+      "emphasis": [
+        "no submarine"
+      ],
+      "visual": "3D sub rises smoothly through the gradient toward light; depth gauge needle climbs back up.",
+      "camera": "Orbit up with the sub.",
+      "overlays": [],
+      "sfx": [
+        "bubbles rising"
+      ]
+    },
+    {
+      "id": "S14_ending",
+      "beat": "ending",
+      "narration": "So the scariest part of the deep isn't the crushing water. It's trusting a rescue plan that nobody has tried under real pressure.",
+      "emphasis": [
+        "scariest",
+        "nobody has tried"
+      ],
+      "visual": "Sub surfaces; frame splits: left the frozen strainer, right the dry one. Final line holds on the dry strainer.",
+      "camera": "Gentle pull-out.",
+      "overlays": [],
+      "sfx": [
+        "surface splash",
+        "music resolves"
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "",
+    "description": "",
+    "tags": []
+  },
+  "sources_checked": [
+    "see research_notes.md #1-#6"
+  ],
+  "unverified": [
+    "Thresher test depth number (not used in script)"
+  ]
+}
