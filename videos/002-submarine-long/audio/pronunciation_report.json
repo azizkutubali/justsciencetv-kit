@@ -1,0 +1,674 @@
+[
+ {
+  "scene": "S22_blow",
+  "sentence": "It should have been enough.",
+  "score": 0.25,
+  "unheard": [
+   "should",
+   "have",
+   "enough"
+  ]
+ },
+ {
+  "scene": "S25_deep",
+  "sentence": "To push water out of a tank, the air has to beat the pressure of the sea at the tank's openings.",
+  "score": 0.43,
+  "unheard": [
+   "push",
+   "water",
+   "beat",
+   "tank's"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "The fix sounds easy.",
+  "score": 0.5,
+  "unheard": [
+   "easy"
+  ]
+ },
+ {
+  "scene": "S12_whole",
+  "sentence": "That is the job of the hull.",
+  "score": 0.5,
+  "unheard": [
+   "hull"
+  ]
+ },
+ {
+  "scene": "S23_cold",
+  "sentence": "Watch the air lines.",
+  "score": 0.5,
+  "unheard": [
+   "lines"
+  ]
+ },
+ {
+  "scene": "S24_strainer",
+  "sentence": "Inside the pipes sat small mesh filters called strainers, there to catch dirt.",
+  "score": 0.5,
+  "unheard": [
+   "pipes",
+   "mesh",
+   "called",
+   "strainers",
+   "dirt"
+  ]
+ },
+ {
+  "scene": "S28_tinosa",
+  "sentence": "The air flow choked.",
+  "score": 0.5,
+  "unheard": [
+   "flow"
+  ]
+ },
+ {
+  "scene": "S17_allatonce",
+  "sentence": "A hull past its limit does not dent slowly like a can in your hand.",
+  "score": 0.67,
+  "unheard": [
+   "hull",
+   "limit",
+   "dent"
+  ]
+ },
+ {
+  "scene": "S21_leak",
+  "sentence": "Near her test depth, investigators believed a joint in a seawater pipe gave way.",
+  "score": 0.67,
+  "unheard": [
+   "depth",
+   "believed",
+   "seawater"
+  ]
+ },
+ {
+  "scene": "S25_deep",
+  "sentence": "The deeper you are, the harder the air has to push.",
+  "score": 0.67,
+  "unheard": [
+   "push"
+  ]
+ },
+ {
+  "scene": "S30_subsafe",
+  "sentence": "The air now has to be dried before it is stored.",
+  "score": 0.67,
+  "unheard": [
+   "dried"
+  ]
+ },
+ {
+  "scene": "S31_proof",
+  "sentence": "The big change was not a thicker hull.",
+  "score": 0.67,
+  "unheard": [
+   "hull"
+  ]
+ },
+ {
+  "scene": "S33_ending",
+  "sentence": "Engineers can plan for that.",
+  "score": 0.67,
+  "unheard": [
+   "that"
+  ]
+ },
+ {
+  "scene": "S04_tanks",
+  "sentence": "Open the vents at the top and seawater pours in through openings at the bottom.",
+  "score": 0.71,
+  "unheard": [
+   "vents",
+   "seawater"
+  ]
+ },
+ {
+  "scene": "S09_ten",
+  "sentence": "Every ten metres you go down, the sea adds about one more atmosphere.",
+  "score": 0.71,
+  "unheard": [
+   "metres",
+   "adds"
+  ]
+ },
+ {
+  "scene": "S29_strengthened",
+  "sentence": "And many pipe joints had never been properly checked.",
+  "score": 0.71,
+  "unheard": [
+   "pipe",
+   "joints"
+  ]
+ },
+ {
+  "scene": "S04_tanks",
+  "sentence": "The submarine gets heavier than the water it pushes aside, so it sinks.",
+  "score": 0.75,
+  "unheard": [
+   "aside",
+   "sinks"
+  ]
+ },
+ {
+  "scene": "S11_cars",
+  "sentence": "Draw a postcard on the side of the hull.",
+  "score": 0.75,
+  "unheard": [
+   "hull"
+  ]
+ },
+ {
+  "scene": "S13_rings",
+  "sentence": "A pressure hull is basically a long steel tube, stiffened on the inside by rings, like the hoops of a barrel.",
+  "score": 0.75,
+  "unheard": [
+   "hull",
+   "tube",
+   "stiffened"
+  ]
+ },
+ {
+  "scene": "S15_depths",
+  "sentence": "So engineers give every submarine a test depth, the deepest it is proven to go.",
+  "score": 0.75,
+  "unheard": [
+   "submarine",
+   "depth"
+  ]
+ },
+ {
+  "scene": "S15_depths",
+  "sentence": "Below the margin is collapse depth, where the hull is expected to fail.",
+  "score": 0.75,
+  "unheard": [
+   "where",
+   "hull"
+  ]
+ },
+ {
+  "scene": "S12_whole",
+  "sentence": "Thousands of them, each one carrying three cars, all squeezing inward at once.",
+  "score": 0.78,
+  "unheard": [
+   "inward",
+   "once"
+  ]
+ },
+ {
+  "scene": "S19_thresher",
+  "sentence": "On the tenth of April, nineteen sixty-three, the American nuclear submarine Thresher was on deep test dives in the Atlantic off New England, with a support ship waiting on the surface.",
+  "score": 0.79,
+  "unheard": [
+   "thresher",
+   "deep",
+   "test",
+   "dives"
+  ]
+ },
+ {
+  "scene": "S04_tanks",
+  "sentence": "Wrapped around the hull are ballast tanks.",
+  "score": 0.8,
+  "unheard": [
+   "hull"
+  ]
+ },
+ {
+  "scene": "S11_cars",
+  "sentence": "At that depth, the sea is pressing on that one postcard with about the weight of three cars.",
+  "score": 0.8,
+  "unheard": [
+   "about",
+   "weight"
+  ]
+ },
+ {
+  "scene": "S13_rings",
+  "sentence": "They keep the tube perfectly round.",
+  "score": 0.8,
+  "unheard": [
+   "tube"
+  ]
+ },
+ {
+  "scene": "S23_cold",
+  "sentence": "It is the same reason a spray can feels icy when you use it.",
+  "score": 0.8,
+  "unheard": [
+   "feels"
+  ]
+ },
+ {
+  "scene": "S24_strainer",
+  "sentence": "Investigators believe that moisture froze on the strainers and turned them into plugs of ice.",
+  "score": 0.8,
+  "unheard": [
+   "strainers",
+   "turned"
+  ]
+ },
+ {
+  "scene": "S26_choke",
+  "sentence": "Instead of rising, Thresher kept sinking, past her test depth and into the margin.",
+  "score": 0.8,
+  "unheard": [
+   "thresher",
+   "past"
+  ]
+ },
+ {
+  "scene": "S29_strengthened",
+  "sentence": "Reviews afterward found a deeper pattern.",
+  "score": 0.8,
+  "unheard": [
+   "found"
+  ]
+ },
+ {
+  "scene": "S26_choke",
+  "sentence": "With the strainers choking the flow, only a trickle reached the tanks, and they barely emptied.",
+  "score": 0.82,
+  "unheard": [
+   "strainers",
+   "reached"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "Blow the water out of the tanks, and float back up to the surface.",
+  "score": 0.83,
+  "unheard": [
+   "float"
+  ]
+ },
+ {
+  "scene": "S06_emergency",
+  "sentence": "Normally this is done gently, a little at a time.",
+  "score": 0.83,
+  "unheard": [
+   "done"
+  ]
+ },
+ {
+  "scene": "S10_300",
+  "sentence": "Take a submarine three hundred metres down.",
+  "score": 0.83,
+  "unheard": [
+   "metres"
+  ]
+ },
+ {
+  "scene": "S15_depths",
+  "sentence": "Below that, they leave a safety margin.",
+  "score": 0.83,
+  "unheard": [
+   "below"
+  ]
+ },
+ {
+  "scene": "S02_hook2",
+  "sentence": "By the end of this video, you will know why the obvious fix failed, and what the Navy changed so it would never fail that way again.",
+  "score": 0.86,
+  "unheard": [
+   "will",
+   "fail"
+  ]
+ },
+ {
+  "scene": "S03_float",
+  "sentence": "It is weight, and the trick is changing that weight while you are underwater.",
+  "score": 0.86,
+  "unheard": [
+   "underwater"
+  ]
+ },
+ {
+  "scene": "S08_atm",
+  "sentence": "Right now, the air above you presses on every part of your body.",
+  "score": 0.86,
+  "unheard": [
+   "above"
+  ]
+ },
+ {
+  "scene": "S09_ten",
+  "sentence": "That is like stacking a whole extra sky on top of you, again and again.",
+  "score": 0.86,
+  "unheard": [
+   "extra"
+  ]
+ },
+ {
+  "scene": "S30_subsafe",
+  "sentence": "The emergency blow must work at every depth the submarine can go.",
+  "score": 0.86,
+  "unheard": [
+   "depth"
+  ]
+ },
+ {
+  "scene": "S05_air",
+  "sentence": "The air shoves the water back out of the bottom, the submarine gets lighter, and up it goes.",
+  "score": 0.88,
+  "unheard": [
+   "shoves"
+  ]
+ },
+ {
+  "scene": "S07_simple",
+  "sentence": "Something goes wrong deep down, you hit the emergency blow, and you rise.",
+  "score": 0.88,
+  "unheard": [
+   "rise"
+  ]
+ },
+ {
+  "scene": "S10_300",
+  "sentence": "That difference is what the hull has to hold back, every second.",
+  "score": 0.88,
+  "unheard": [
+   "hull"
+  ]
+ },
+ {
+  "scene": "S27_loss",
+  "sentence": "Thresher was lost with all one hundred and twenty nine people aboard.",
+  "score": 0.88,
+  "unheard": [
+   "thresher"
+  ]
+ },
+ {
+  "scene": "S14_round",
+  "sentence": "Round matters because a perfect circle shares the squeeze evenly all the way around.",
+  "score": 0.89,
+  "unheard": [
+   "round"
+  ]
+ },
+ {
+  "scene": "S21_leak",
+  "sentence": "Seawater sprayed in, and soon she lost the power she needed to drive herself upward.",
+  "score": 0.89,
+  "unheard": [
+   "seawater"
+  ]
+ },
+ {
+  "scene": "S22_blow",
+  "sentence": "They hit the emergency blow, and high-pressure air rushed toward the ballast tanks.",
+  "score": 0.89,
+  "unheard": [
+   "rushed"
+  ]
+ },
+ {
+  "scene": "S28_tinosa",
+  "sentence": "Later, the Navy tried a full emergency blow at the dock on a sister submarine.",
+  "score": 0.89,
+  "unheard": [
+   "dock"
+  ]
+ },
+ {
+  "scene": "S06_emergency",
+  "sentence": "It dumps a big store of high-pressure air into the tanks all at once, to throw out the water as fast as possible.",
+  "score": 0.91,
+  "unheard": [
+   "dumps"
+  ]
+ },
+ {
+  "scene": "S20_new",
+  "sentence": "Thresher was one of the most advanced submarines of her time, built to dive deeper than the boats before her.",
+  "score": 0.91,
+  "unheard": [
+   "thresher"
+  ]
+ },
+ {
+  "scene": "S23_cold",
+  "sentence": "When air bursts out of a high-pressure bottle and expands, it gets very cold, very fast.",
+  "score": 0.91,
+  "unheard": [
+   "bursts"
+  ]
+ },
+ {
+  "scene": "S27_loss",
+  "sentence": "The ship on the surface heard a report of minor difficulties and an attempt to blow, then garbled messages, and then nothing.",
+  "score": 0.92,
+  "unheard": [
+   "messages"
+  ]
+ },
+ {
+  "scene": "S32_record",
+  "sentence": "The Navy says that since SUBSAFE began, no submarine certified under the program has been lost at sea.",
+  "score": 0.92,
+  "unheard": [
+   "submarine"
+  ]
+ },
+ {
+  "scene": "S29_strengthened",
+  "sentence": "Many of Thresher's systems were older designs that had been strengthened for more pressure, not designed for it from the start.",
+  "score": 0.93,
+  "unheard": [
+   "thresher's"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "Picture a submarine drifting down past the deepest point it was ever meant to reach.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_hook2",
+  "sentence": "In nineteen sixty-three, one crew tried exactly that, and it did not work.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_float",
+  "sentence": "First, how does a submarine go up and down at all?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_float",
+  "sentence": "It is not the propeller doing the work.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_air",
+  "sentence": "To come back up, the crew opens bottles of compressed air into the same tanks.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S06_emergency",
+  "sentence": "But there is also an emergency version.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S07_simple",
+  "sentence": "So the plan really does look simple.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S07_simple",
+  "sentence": "To see why it can fail, we need to look at the water itself.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S08_atm",
+  "sentence": "Scientists call that one atmosphere.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S08_atm",
+  "sentence": "You do not feel it, because the air inside you pushes back just as hard.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S09_ten",
+  "sentence": "Water is far heavier than air.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_300",
+  "sentence": "The water outside is pushing about thirty times harder than the air inside.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S11_cars",
+  "sentence": "Here is what that feels like.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S12_whole",
+  "sentence": "Now cover the whole submarine in postcards.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S13_rings",
+  "sentence": "The rings have one main job.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S14_round",
+  "sentence": "If one spot gets a little flatter, the pressure starts pushing that spot in even harder.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S16_secret",
+  "sentence": "The real numbers for military submarines are kept secret, so you will not see them here.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S16_secret",
+  "sentence": "What matters is the shape of the danger, and it is not what most people expect.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S17_allatonce",
+  "sentence": "It holds, and holds, and then the rings lose their round shape and the whole section gives way in a fraction of a second.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S18_noslow",
+  "sentence": "That is why there is no slow warning to wait for.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S18_noslow",
+  "sentence": "The only safe plan is to never get that deep, and if something goes wrong, to get back up long before the line.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S20_new",
+  "sentence": "On board were one hundred and twenty nine people, sailors and civilian technicians.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S22_blow",
+  "sentence": "So the crew did the obvious thing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S24_strainer",
+  "sentence": "The air carried a little moisture.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S25_deep",
+  "sentence": "And there is a second problem.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S28_tinosa",
+  "sentence": "The same thing happened.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S28_tinosa",
+  "sentence": "A system everyone trusted had never been tested at full power the way it would be used.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S30_subsafe",
+  "sentence": "So the Navy created a program called SUBSAFE.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S30_subsafe",
+  "sentence": "And critical joints are welded and inspected.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S31_proof",
+  "sentence": "It was proof, on paper and in testing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S31_proof",
+  "sentence": "Every part that keeps the sea out, or helps the boat recover from flooding, has to be certified, documented, and checked again and again.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S33_ending",
+  "sentence": "So the scariest part of the deep is not the crushing water.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S33_ending",
+  "sentence": "The scary part is trusting a rescue plan that nobody has tried under real pressure.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S34_cta",
+  "sentence": "Which safety system in your own life have you trusted without ever seeing it tested?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S34_cta",
+  "sentence": "Tell us in the comments, and subscribe for more of how things really work.",
+  "score": 1.0,
+  "unheard": []
+ }
+]

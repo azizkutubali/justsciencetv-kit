@@ -1,0 +1,7590 @@
+{
+  "project": "002-submarine-long",
+  "status": "gate3_draft_2026-12-03",
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "target_length_sec": 336.1
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "style": {
+    "structure": "naive fix on an extreme case",
+    "look": "Cartoon cutaway house look (as 001) with real camera moves; NEW submarine drawings.",
+    "palette": "deep navy water darkening with depth, amber for key parts, red only for danger lines, frost white for ice",
+    "captions": {
+      "position": "lower part (16:9 starter)",
+      "mode": "word-by-word",
+      "emphasis": "amber on listed key words"
+    },
+    "audio": {
+      "music": "tense, low bed, continuous",
+      "loudness": "-16 LUFS"
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "Picture a submarine drifting down past the deepest point it was ever meant to reach. The fix sounds easy. Blow the water out of the tanks, and float back up to the surface.",
+      "emphasis": [
+        "deepest",
+        "easy",
+        "float"
+      ],
+      "visual": "Navy water, one cutaway submarine sinking slowly; amber depth gauge on the right edge, needle creeping down past a dashed line.",
+      "camera": "Slow follow-shot downward with the sub; slight push-in.",
+      "overlays": [
+        "depth gauge"
+      ],
+      "sfx": [],
+      "start": 0.2,
+      "duration": 9.513,
+      "end": 9.713,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "Picture",
+          "start": 0.2,
+          "end": 0.593,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 0.593,
+          "end": 0.724,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 0.724,
+          "end": 1.204,
+          "bold": false
+        },
+        {
+          "word": "drifting",
+          "start": 1.204,
+          "end": 1.64,
+          "bold": false
+        },
+        {
+          "word": "down",
+          "start": 1.64,
+          "end": 1.902,
+          "bold": false
+        },
+        {
+          "word": "past",
+          "start": 1.902,
+          "end": 2.164,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 2.164,
+          "end": 2.382,
+          "bold": false
+        },
+        {
+          "word": "deepest",
+          "start": 2.382,
+          "end": 2.775,
+          "bold": true
+        },
+        {
+          "word": "point",
+          "start": 2.775,
+          "end": 3.081,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 3.081,
+          "end": 3.255,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 3.255,
+          "end": 3.473,
+          "bold": false
+        },
+        {
+          "word": "ever",
+          "start": 3.473,
+          "end": 3.735,
+          "bold": false
+        },
+        {
+          "word": "meant",
+          "start": 3.735,
+          "end": 4.041,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 4.041,
+          "end": 4.215,
+          "bold": false
+        },
+        {
+          "word": "reach.",
+          "start": 4.215,
+          "end": 4.521,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 4.721,
+          "end": 5.025,
+          "bold": false
+        },
+        {
+          "word": "fix",
+          "start": 5.025,
+          "end": 5.329,
+          "bold": false
+        },
+        {
+          "word": "sounds",
+          "start": 5.329,
+          "end": 5.816,
+          "bold": false
+        },
+        {
+          "word": "easy.",
+          "start": 5.816,
+          "end": 6.181,
+          "bold": true
+        },
+        {
+          "word": "Blow",
+          "start": 6.381,
+          "end": 6.601,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 6.601,
+          "end": 6.783,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 6.783,
+          "end": 7.039,
+          "bold": false
+        },
+        {
+          "word": "out",
+          "start": 7.039,
+          "end": 7.222,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 7.222,
+          "end": 7.368,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 7.368,
+          "end": 7.55,
+          "bold": false
+        },
+        {
+          "word": "tanks,",
+          "start": 7.55,
+          "end": 7.952,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 7.952,
+          "end": 8.135,
+          "bold": false
+        },
+        {
+          "word": "float",
+          "start": 8.135,
+          "end": 8.391,
+          "bold": true
+        },
+        {
+          "word": "back",
+          "start": 8.391,
+          "end": 8.61,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 8.61,
+          "end": 8.756,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 8.756,
+          "end": 8.902,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 8.902,
+          "end": 9.085,
+          "bold": false
+        },
+        {
+          "word": "surface.",
+          "start": 9.085,
+          "end": 9.413,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S02_hook2",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "In nineteen sixty-three, one crew tried exactly that, and it did not work. By the end of this video, you will know why the obvious fix failed, and what the Navy changed so it would never fail that way again.",
+      "emphasis": [
+        "1963",
+        "did not work",
+        "never"
+      ],
+      "visual": "A '1963' date card slides in; the sub fades to a dark silhouette; title card 'WHY COULDN'T IT FLOAT BACK UP?'.",
+      "camera": "Pan down past the silhouette into darker water.",
+      "overlays": [
+        "1963"
+      ],
+      "sfx": [],
+      "start": 9.713,
+      "duration": 10.866,
+      "end": 20.579,
+      "word_count": 40,
+      "captions": [
+        {
+          "word": "In",
+          "start": 9.713,
+          "end": 9.887,
+          "bold": false
+        },
+        {
+          "word": "nineteen",
+          "start": 9.887,
+          "end": 10.321,
+          "bold": false
+        },
+        {
+          "word": "sixty-three,",
+          "start": 10.321,
+          "end": 11.014,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 11.014,
+          "end": 11.231,
+          "bold": false
+        },
+        {
+          "word": "crew",
+          "start": 11.231,
+          "end": 11.491,
+          "bold": false
+        },
+        {
+          "word": "tried",
+          "start": 11.491,
+          "end": 11.795,
+          "bold": false
+        },
+        {
+          "word": "exactly",
+          "start": 11.795,
+          "end": 12.185,
+          "bold": false
+        },
+        {
+          "word": "that,",
+          "start": 12.185,
+          "end": 12.619,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 12.619,
+          "end": 12.836,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 12.836,
+          "end": 13.009,
+          "bold": false
+        },
+        {
+          "word": "did",
+          "start": 13.009,
+          "end": 13.226,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 13.226,
+          "end": 13.443,
+          "bold": false
+        },
+        {
+          "word": "work.",
+          "start": 13.443,
+          "end": 13.703,
+          "bold": false
+        },
+        {
+          "word": "By",
+          "start": 13.903,
+          "end": 14.057,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 14.057,
+          "end": 14.251,
+          "bold": false
+        },
+        {
+          "word": "end",
+          "start": 14.251,
+          "end": 14.444,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 14.444,
+          "end": 14.598,
+          "bold": false
+        },
+        {
+          "word": "this",
+          "start": 14.598,
+          "end": 14.83,
+          "bold": false
+        },
+        {
+          "word": "video,",
+          "start": 14.83,
+          "end": 15.255,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 15.255,
+          "end": 15.449,
+          "bold": false
+        },
+        {
+          "word": "will",
+          "start": 15.449,
+          "end": 15.681,
+          "bold": false
+        },
+        {
+          "word": "know",
+          "start": 15.681,
+          "end": 15.912,
+          "bold": false
+        },
+        {
+          "word": "why",
+          "start": 15.912,
+          "end": 16.106,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 16.106,
+          "end": 16.299,
+          "bold": false
+        },
+        {
+          "word": "obvious",
+          "start": 16.299,
+          "end": 16.647,
+          "bold": false
+        },
+        {
+          "word": "fix",
+          "start": 16.647,
+          "end": 16.84,
+          "bold": false
+        },
+        {
+          "word": "failed,",
+          "start": 16.84,
+          "end": 17.304,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 17.304,
+          "end": 17.497,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 17.497,
+          "end": 17.729,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 17.729,
+          "end": 17.922,
+          "bold": false
+        },
+        {
+          "word": "Navy",
+          "start": 17.922,
+          "end": 18.154,
+          "bold": false
+        },
+        {
+          "word": "changed",
+          "start": 18.154,
+          "end": 18.502,
+          "bold": false
+        },
+        {
+          "word": "so",
+          "start": 18.502,
+          "end": 18.656,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 18.656,
+          "end": 18.811,
+          "bold": false
+        },
+        {
+          "word": "would",
+          "start": 18.811,
+          "end": 19.081,
+          "bold": false
+        },
+        {
+          "word": "never",
+          "start": 19.081,
+          "end": 19.352,
+          "bold": true
+        },
+        {
+          "word": "fail",
+          "start": 19.352,
+          "end": 19.584,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 19.584,
+          "end": 19.816,
+          "bold": false
+        },
+        {
+          "word": "way",
+          "start": 19.816,
+          "end": 20.009,
+          "bold": false
+        },
+        {
+          "word": "again.",
+          "start": 20.009,
+          "end": 20.279,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S03_float",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "First, how does a submarine go up and down at all? It is not the propeller doing the work. It is weight, and the trick is changing that weight while you are underwater.",
+      "emphasis": [
+        "up and down",
+        "weight"
+      ],
+      "visual": "Cutaway submarine at the surface; a big 'WEIGHT?' question tag hangs off it; propeller spins but an X appears over it.",
+      "camera": "Push-in from wide shot to the hull.",
+      "overlays": [
+        "NOT THE PROPELLER"
+      ],
+      "sfx": [],
+      "start": 20.579,
+      "duration": 8.687,
+      "end": 29.266,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "First,",
+          "start": 20.579,
+          "end": 21.001,
+          "bold": false
+        },
+        {
+          "word": "how",
+          "start": 21.001,
+          "end": 21.193,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 21.193,
+          "end": 21.423,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 21.423,
+          "end": 21.538,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 21.538,
+          "end": 21.959,
+          "bold": false
+        },
+        {
+          "word": "go",
+          "start": 21.959,
+          "end": 22.113,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 22.113,
+          "end": 22.266,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 22.266,
+          "end": 22.458,
+          "bold": false
+        },
+        {
+          "word": "down",
+          "start": 22.458,
+          "end": 22.688,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 22.688,
+          "end": 22.841,
+          "bold": false
+        },
+        {
+          "word": "all?",
+          "start": 22.841,
+          "end": 23.032,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 23.232,
+          "end": 23.41,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 23.41,
+          "end": 23.587,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 23.587,
+          "end": 23.809,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 23.809,
+          "end": 24.03,
+          "bold": false
+        },
+        {
+          "word": "propeller",
+          "start": 24.03,
+          "end": 24.518,
+          "bold": false
+        },
+        {
+          "word": "doing",
+          "start": 24.518,
+          "end": 24.828,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 24.828,
+          "end": 25.049,
+          "bold": false
+        },
+        {
+          "word": "work.",
+          "start": 25.049,
+          "end": 25.315,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 25.515,
+          "end": 25.662,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 25.662,
+          "end": 25.809,
+          "bold": false
+        },
+        {
+          "word": "weight,",
+          "start": 25.809,
+          "end": 26.249,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 26.249,
+          "end": 26.433,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 26.433,
+          "end": 26.617,
+          "bold": false
+        },
+        {
+          "word": "trick",
+          "start": 26.617,
+          "end": 26.874,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 26.874,
+          "end": 27.02,
+          "bold": false
+        },
+        {
+          "word": "changing",
+          "start": 27.02,
+          "end": 27.388,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 27.388,
+          "end": 27.608,
+          "bold": false
+        },
+        {
+          "word": "weight",
+          "start": 27.608,
+          "end": 27.902,
+          "bold": true
+        },
+        {
+          "word": "while",
+          "start": 27.902,
+          "end": 28.159,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 28.159,
+          "end": 28.342,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 28.342,
+          "end": 28.526,
+          "bold": false
+        },
+        {
+          "word": "underwater.",
+          "start": 28.526,
+          "end": 28.966,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S04_tanks",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "Wrapped around the hull are ballast tanks. Open the vents at the top and seawater pours in through openings at the bottom. The submarine gets heavier than the water it pushes aside, so it sinks.",
+      "emphasis": [
+        "ballast tanks",
+        "heavier",
+        "sinks"
+      ],
+      "visual": "Cutaway: outer tanks highlighted amber; vents open at top (air puffs out), water fills from bottom flood openings; sub dips.",
+      "camera": "Hold, then slow tilt down as the sub sinks.",
+      "overlays": [
+        "BALLAST TANKS",
+        "VENTS",
+        "FLOOD OPENINGS"
+      ],
+      "sfx": [],
+      "start": 29.266,
+      "duration": 10.106,
+      "end": 39.372,
+      "word_count": 35,
+      "captions": [
+        {
+          "word": "Wrapped",
+          "start": 29.266,
+          "end": 29.657,
+          "bold": false
+        },
+        {
+          "word": "around",
+          "start": 29.657,
+          "end": 30.004,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 30.004,
+          "end": 30.222,
+          "bold": false
+        },
+        {
+          "word": "hull",
+          "start": 30.222,
+          "end": 30.482,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 30.482,
+          "end": 30.699,
+          "bold": false
+        },
+        {
+          "word": "ballast",
+          "start": 30.699,
+          "end": 31.09,
+          "bold": false
+        },
+        {
+          "word": "tanks.",
+          "start": 31.09,
+          "end": 31.394,
+          "bold": false
+        },
+        {
+          "word": "Open",
+          "start": 31.594,
+          "end": 31.832,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 31.832,
+          "end": 32.031,
+          "bold": false
+        },
+        {
+          "word": "vents",
+          "start": 32.031,
+          "end": 32.309,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 32.309,
+          "end": 32.468,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 32.468,
+          "end": 32.667,
+          "bold": false
+        },
+        {
+          "word": "top",
+          "start": 32.667,
+          "end": 32.865,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 32.865,
+          "end": 33.064,
+          "bold": false
+        },
+        {
+          "word": "seawater",
+          "start": 33.064,
+          "end": 33.461,
+          "bold": false
+        },
+        {
+          "word": "pours",
+          "start": 33.461,
+          "end": 33.739,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 33.739,
+          "end": 33.898,
+          "bold": false
+        },
+        {
+          "word": "through",
+          "start": 33.898,
+          "end": 34.256,
+          "bold": false
+        },
+        {
+          "word": "openings",
+          "start": 34.256,
+          "end": 34.653,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 34.653,
+          "end": 34.812,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 34.812,
+          "end": 35.01,
+          "bold": false
+        },
+        {
+          "word": "bottom.",
+          "start": 35.01,
+          "end": 35.328,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 35.528,
+          "end": 35.732,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 35.732,
+          "end": 36.18,
+          "bold": false
+        },
+        {
+          "word": "gets",
+          "start": 36.18,
+          "end": 36.424,
+          "bold": false
+        },
+        {
+          "word": "heavier",
+          "start": 36.424,
+          "end": 36.791,
+          "bold": true
+        },
+        {
+          "word": "than",
+          "start": 36.791,
+          "end": 37.035,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 37.035,
+          "end": 37.239,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 37.239,
+          "end": 37.524,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 37.524,
+          "end": 37.687,
+          "bold": false
+        },
+        {
+          "word": "pushes",
+          "start": 37.687,
+          "end": 38.013,
+          "bold": false
+        },
+        {
+          "word": "aside,",
+          "start": 38.013,
+          "end": 38.461,
+          "bold": false
+        },
+        {
+          "word": "so",
+          "start": 38.461,
+          "end": 38.624,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 38.624,
+          "end": 38.787,
+          "bold": false
+        },
+        {
+          "word": "sinks.",
+          "start": 38.787,
+          "end": 39.072,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S05_air",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "To come back up, the crew opens bottles of compressed air into the same tanks. The air shoves the water back out of the bottom, the submarine gets lighter, and up it goes.",
+      "emphasis": [
+        "compressed air",
+        "lighter"
+      ],
+      "visual": "Air bottles (flasks) inside the hull glow; arrows run through pipes to the tanks; blue water pushed out the bottom; sub rises.",
+      "camera": "Follow the air along the pipe, then pull back to see the whole boat rise.",
+      "overlays": [
+        "AIR FLASKS"
+      ],
+      "sfx": [],
+      "start": 39.372,
+      "duration": 9.025,
+      "end": 48.397,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "To",
+          "start": 39.372,
+          "end": 39.538,
+          "bold": false
+        },
+        {
+          "word": "come",
+          "start": 39.538,
+          "end": 39.787,
+          "bold": false
+        },
+        {
+          "word": "back",
+          "start": 39.787,
+          "end": 40.036,
+          "bold": false
+        },
+        {
+          "word": "up,",
+          "start": 40.036,
+          "end": 40.368,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 40.368,
+          "end": 40.575,
+          "bold": false
+        },
+        {
+          "word": "crew",
+          "start": 40.575,
+          "end": 40.824,
+          "bold": false
+        },
+        {
+          "word": "opens",
+          "start": 40.824,
+          "end": 41.115,
+          "bold": false
+        },
+        {
+          "word": "bottles",
+          "start": 41.115,
+          "end": 41.488,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 41.488,
+          "end": 41.654,
+          "bold": false
+        },
+        {
+          "word": "compressed",
+          "start": 41.654,
+          "end": 42.152,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 42.152,
+          "end": 42.36,
+          "bold": false
+        },
+        {
+          "word": "into",
+          "start": 42.36,
+          "end": 42.609,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 42.609,
+          "end": 42.816,
+          "bold": false
+        },
+        {
+          "word": "same",
+          "start": 42.816,
+          "end": 43.065,
+          "bold": false
+        },
+        {
+          "word": "tanks.",
+          "start": 43.065,
+          "end": 43.356,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 43.556,
+          "end": 43.752,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 43.752,
+          "end": 43.947,
+          "bold": false
+        },
+        {
+          "word": "shoves",
+          "start": 43.947,
+          "end": 44.261,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 44.261,
+          "end": 44.456,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 44.456,
+          "end": 44.73,
+          "bold": false
+        },
+        {
+          "word": "back",
+          "start": 44.73,
+          "end": 44.965,
+          "bold": false
+        },
+        {
+          "word": "out",
+          "start": 44.965,
+          "end": 45.161,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 45.161,
+          "end": 45.318,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 45.318,
+          "end": 45.513,
+          "bold": false
+        },
+        {
+          "word": "bottom,",
+          "start": 45.513,
+          "end": 45.983,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 45.983,
+          "end": 46.179,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 46.179,
+          "end": 46.61,
+          "bold": false
+        },
+        {
+          "word": "gets",
+          "start": 46.61,
+          "end": 46.844,
+          "bold": false
+        },
+        {
+          "word": "lighter,",
+          "start": 46.844,
+          "end": 47.353,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 47.353,
+          "end": 47.549,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 47.549,
+          "end": 47.706,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 47.706,
+          "end": 47.862,
+          "bold": false
+        },
+        {
+          "word": "goes.",
+          "start": 47.862,
+          "end": 48.097,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S06_emergency",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "Normally this is done gently, a little at a time. But there is also an emergency version. It dumps a big store of high-pressure air into the tanks all at once, to throw out the water as fast as possible.",
+      "emphasis": [
+        "gently",
+        "emergency",
+        "all at once"
+      ],
+      "visual": "Split frame: left, a slow trickle of bubbles labelled NORMAL; right, a red EMERGENCY BLOW handle pulled and a burst of air.",
+      "camera": "Side-by-side, quick push onto the emergency side.",
+      "overlays": [
+        "NORMAL",
+        "EMERGENCY BLOW"
+      ],
+      "sfx": [],
+      "start": 48.397,
+      "duration": 11.274,
+      "end": 59.671,
+      "word_count": 40,
+      "captions": [
+        {
+          "word": "Normally",
+          "start": 48.397,
+          "end": 48.84,
+          "bold": false
+        },
+        {
+          "word": "this",
+          "start": 48.84,
+          "end": 49.105,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 49.105,
+          "end": 49.282,
+          "bold": false
+        },
+        {
+          "word": "done",
+          "start": 49.282,
+          "end": 49.548,
+          "bold": false
+        },
+        {
+          "word": "gently,",
+          "start": 49.548,
+          "end": 50.078,
+          "bold": true
+        },
+        {
+          "word": "a",
+          "start": 50.078,
+          "end": 50.211,
+          "bold": false
+        },
+        {
+          "word": "little",
+          "start": 50.211,
+          "end": 50.565,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 50.565,
+          "end": 50.742,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 50.742,
+          "end": 50.875,
+          "bold": false
+        },
+        {
+          "word": "time.",
+          "start": 50.875,
+          "end": 51.14,
+          "bold": false
+        },
+        {
+          "word": "But",
+          "start": 51.34,
+          "end": 51.574,
+          "bold": false
+        },
+        {
+          "word": "there",
+          "start": 51.574,
+          "end": 51.902,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 51.902,
+          "end": 52.089,
+          "bold": false
+        },
+        {
+          "word": "also",
+          "start": 52.089,
+          "end": 52.37,
+          "bold": false
+        },
+        {
+          "word": "an",
+          "start": 52.37,
+          "end": 52.557,
+          "bold": false
+        },
+        {
+          "word": "emergency",
+          "start": 52.557,
+          "end": 53.071,
+          "bold": true
+        },
+        {
+          "word": "version.",
+          "start": 53.071,
+          "end": 53.492,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 53.692,
+          "end": 53.857,
+          "bold": false
+        },
+        {
+          "word": "dumps",
+          "start": 53.857,
+          "end": 54.145,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 54.145,
+          "end": 54.268,
+          "bold": false
+        },
+        {
+          "word": "big",
+          "start": 54.268,
+          "end": 54.474,
+          "bold": false
+        },
+        {
+          "word": "store",
+          "start": 54.474,
+          "end": 54.762,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 54.762,
+          "end": 54.927,
+          "bold": false
+        },
+        {
+          "word": "high-pressure",
+          "start": 54.927,
+          "end": 55.503,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 55.503,
+          "end": 55.709,
+          "bold": false
+        },
+        {
+          "word": "into",
+          "start": 55.709,
+          "end": 55.956,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 55.956,
+          "end": 56.161,
+          "bold": false
+        },
+        {
+          "word": "tanks",
+          "start": 56.161,
+          "end": 56.449,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 56.449,
+          "end": 56.655,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 56.655,
+          "end": 56.82,
+          "bold": false
+        },
+        {
+          "word": "once,",
+          "start": 56.82,
+          "end": 57.231,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 57.231,
+          "end": 57.396,
+          "bold": false
+        },
+        {
+          "word": "throw",
+          "start": 57.396,
+          "end": 57.684,
+          "bold": false
+        },
+        {
+          "word": "out",
+          "start": 57.684,
+          "end": 57.889,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 57.889,
+          "end": 58.095,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 58.095,
+          "end": 58.383,
+          "bold": false
+        },
+        {
+          "word": "as",
+          "start": 58.383,
+          "end": 58.548,
+          "bold": false
+        },
+        {
+          "word": "fast",
+          "start": 58.548,
+          "end": 58.795,
+          "bold": false
+        },
+        {
+          "word": "as",
+          "start": 58.795,
+          "end": 58.959,
+          "bold": false
+        },
+        {
+          "word": "possible.",
+          "start": 58.959,
+          "end": 59.371,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S07_simple",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "So the plan really does look simple. Something goes wrong deep down, you hit the emergency blow, and you rise. To see why it can fail, we need to look at the water itself.",
+      "emphasis": [
+        "simple",
+        "fail"
+      ],
+      "visual": "Checklist card: 'Problem deep? -> Emergency blow -> Rise' with a tick mark that then wobbles.",
+      "camera": "Static card, then a slow zoom out into the ocean.",
+      "overlays": [],
+      "sfx": [],
+      "start": 59.671,
+      "duration": 9.241,
+      "end": 68.912,
+      "word_count": 34,
+      "captions": [
+        {
+          "word": "So",
+          "start": 59.671,
+          "end": 59.857,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 59.857,
+          "end": 60.09,
+          "bold": false
+        },
+        {
+          "word": "plan",
+          "start": 60.09,
+          "end": 60.369,
+          "bold": false
+        },
+        {
+          "word": "really",
+          "start": 60.369,
+          "end": 60.742,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 60.742,
+          "end": 61.021,
+          "bold": false
+        },
+        {
+          "word": "look",
+          "start": 61.021,
+          "end": 61.301,
+          "bold": false
+        },
+        {
+          "word": "simple.",
+          "start": 61.301,
+          "end": 61.674,
+          "bold": true
+        },
+        {
+          "word": "Something",
+          "start": 61.874,
+          "end": 62.313,
+          "bold": false
+        },
+        {
+          "word": "goes",
+          "start": 62.313,
+          "end": 62.553,
+          "bold": false
+        },
+        {
+          "word": "wrong",
+          "start": 62.553,
+          "end": 62.832,
+          "bold": false
+        },
+        {
+          "word": "deep",
+          "start": 62.832,
+          "end": 63.072,
+          "bold": false
+        },
+        {
+          "word": "down,",
+          "start": 63.072,
+          "end": 63.471,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 63.471,
+          "end": 63.671,
+          "bold": false
+        },
+        {
+          "word": "hit",
+          "start": 63.671,
+          "end": 63.871,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 63.871,
+          "end": 64.07,
+          "bold": false
+        },
+        {
+          "word": "emergency",
+          "start": 64.07,
+          "end": 64.51,
+          "bold": false
+        },
+        {
+          "word": "blow,",
+          "start": 64.51,
+          "end": 64.909,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 64.909,
+          "end": 65.109,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 65.109,
+          "end": 65.309,
+          "bold": false
+        },
+        {
+          "word": "rise.",
+          "start": 65.309,
+          "end": 65.548,
+          "bold": false
+        },
+        {
+          "word": "To",
+          "start": 65.748,
+          "end": 65.897,
+          "bold": false
+        },
+        {
+          "word": "see",
+          "start": 65.897,
+          "end": 66.083,
+          "bold": false
+        },
+        {
+          "word": "why",
+          "start": 66.083,
+          "end": 66.269,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 66.269,
+          "end": 66.418,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 66.418,
+          "end": 66.604,
+          "bold": false
+        },
+        {
+          "word": "fail,",
+          "start": 66.604,
+          "end": 66.976,
+          "bold": true
+        },
+        {
+          "word": "we",
+          "start": 66.976,
+          "end": 67.124,
+          "bold": false
+        },
+        {
+          "word": "need",
+          "start": 67.124,
+          "end": 67.347,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 67.347,
+          "end": 67.496,
+          "bold": false
+        },
+        {
+          "word": "look",
+          "start": 67.496,
+          "end": 67.719,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 67.719,
+          "end": 67.868,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 67.868,
+          "end": 68.054,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 68.054,
+          "end": 68.314,
+          "bold": false
+        },
+        {
+          "word": "itself.",
+          "start": 68.314,
+          "end": 68.612,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S08_atm",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Right now, the air above you presses on every part of your body. Scientists call that one atmosphere. You do not feel it, because the air inside you pushes back just as hard.",
+      "emphasis": [
+        "one atmosphere",
+        "pushes back"
+      ],
+      "visual": "Simple figure-free scene: a small cube at the beach; a tall column of air above it labelled '1 atm'; arrows press in and out equally.",
+      "camera": "Tilt up the air column, then back down.",
+      "overlays": [
+        "1 ATMOSPHERE"
+      ],
+      "sfx": [],
+      "start": 68.912,
+      "duration": 9.529,
+      "end": 78.441,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "Right",
+          "start": 68.912,
+          "end": 69.185,
+          "bold": false
+        },
+        {
+          "word": "now,",
+          "start": 69.185,
+          "end": 69.537,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 69.537,
+          "end": 69.732,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 69.732,
+          "end": 69.927,
+          "bold": false
+        },
+        {
+          "word": "above",
+          "start": 69.927,
+          "end": 70.2,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 70.2,
+          "end": 70.396,
+          "bold": false
+        },
+        {
+          "word": "presses",
+          "start": 70.396,
+          "end": 70.747,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 70.747,
+          "end": 70.903,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 70.903,
+          "end": 71.176,
+          "bold": false
+        },
+        {
+          "word": "part",
+          "start": 71.176,
+          "end": 71.411,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 71.411,
+          "end": 71.567,
+          "bold": false
+        },
+        {
+          "word": "your",
+          "start": 71.567,
+          "end": 71.801,
+          "bold": false
+        },
+        {
+          "word": "body.",
+          "start": 71.801,
+          "end": 72.035,
+          "bold": false
+        },
+        {
+          "word": "Scientists",
+          "start": 72.236,
+          "end": 72.836,
+          "bold": false
+        },
+        {
+          "word": "call",
+          "start": 72.836,
+          "end": 73.137,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 73.137,
+          "end": 73.437,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 73.437,
+          "end": 73.688,
+          "bold": false
+        },
+        {
+          "word": "atmosphere.",
+          "start": 73.688,
+          "end": 74.289,
+          "bold": false
+        },
+        {
+          "word": "You",
+          "start": 74.489,
+          "end": 74.692,
+          "bold": false
+        },
+        {
+          "word": "do",
+          "start": 74.692,
+          "end": 74.854,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 74.854,
+          "end": 75.057,
+          "bold": false
+        },
+        {
+          "word": "feel",
+          "start": 75.057,
+          "end": 75.3,
+          "bold": false
+        },
+        {
+          "word": "it,",
+          "start": 75.3,
+          "end": 75.625,
+          "bold": false
+        },
+        {
+          "word": "because",
+          "start": 75.625,
+          "end": 75.99,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 75.99,
+          "end": 76.193,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 76.193,
+          "end": 76.396,
+          "bold": false
+        },
+        {
+          "word": "inside",
+          "start": 76.396,
+          "end": 76.721,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 76.721,
+          "end": 76.924,
+          "bold": false
+        },
+        {
+          "word": "pushes",
+          "start": 76.924,
+          "end": 77.248,
+          "bold": false
+        },
+        {
+          "word": "back",
+          "start": 77.248,
+          "end": 77.492,
+          "bold": false
+        },
+        {
+          "word": "just",
+          "start": 77.492,
+          "end": 77.735,
+          "bold": false
+        },
+        {
+          "word": "as",
+          "start": 77.735,
+          "end": 77.898,
+          "bold": false
+        },
+        {
+          "word": "hard.",
+          "start": 77.898,
+          "end": 78.141,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S09_ten",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Water is far heavier than air. Every ten metres you go down, the sea adds about one more atmosphere. That is like stacking a whole extra sky on top of you, again and again.",
+      "emphasis": [
+        "ten metres",
+        "one more",
+        "extra sky"
+      ],
+      "visual": "Depth ruler on the left; the cube sinks; at each 10 m tick a translucent 'sky slab' stacks on the cube; counter 1, 2, 3, 4 atm.",
+      "camera": "Camera follows the cube down the ruler.",
+      "overlays": [
+        "+1 atm every 10 m"
+      ],
+      "sfx": [],
+      "start": 78.441,
+      "duration": 9.984,
+      "end": 88.425,
+      "word_count": 34,
+      "captions": [
+        {
+          "word": "Water",
+          "start": 78.441,
+          "end": 78.818,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 78.818,
+          "end": 79.034,
+          "bold": false
+        },
+        {
+          "word": "far",
+          "start": 79.034,
+          "end": 79.303,
+          "bold": false
+        },
+        {
+          "word": "heavier",
+          "start": 79.303,
+          "end": 79.788,
+          "bold": false
+        },
+        {
+          "word": "than",
+          "start": 79.788,
+          "end": 80.111,
+          "bold": false
+        },
+        {
+          "word": "air.",
+          "start": 80.111,
+          "end": 80.381,
+          "bold": false
+        },
+        {
+          "word": "Every",
+          "start": 80.581,
+          "end": 80.879,
+          "bold": false
+        },
+        {
+          "word": "ten",
+          "start": 80.879,
+          "end": 81.092,
+          "bold": false
+        },
+        {
+          "word": "metres",
+          "start": 81.092,
+          "end": 81.433,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 81.433,
+          "end": 81.645,
+          "bold": false
+        },
+        {
+          "word": "go",
+          "start": 81.645,
+          "end": 81.816,
+          "bold": false
+        },
+        {
+          "word": "down,",
+          "start": 81.816,
+          "end": 82.242,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 82.242,
+          "end": 82.455,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 82.455,
+          "end": 82.668,
+          "bold": false
+        },
+        {
+          "word": "adds",
+          "start": 82.668,
+          "end": 82.923,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 82.923,
+          "end": 83.221,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 83.221,
+          "end": 83.434,
+          "bold": false
+        },
+        {
+          "word": "more",
+          "start": 83.434,
+          "end": 83.69,
+          "bold": false
+        },
+        {
+          "word": "atmosphere.",
+          "start": 83.69,
+          "end": 84.201,
+          "bold": false
+        },
+        {
+          "word": "That",
+          "start": 84.401,
+          "end": 84.652,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 84.652,
+          "end": 84.819,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 84.819,
+          "end": 85.07,
+          "bold": false
+        },
+        {
+          "word": "stacking",
+          "start": 85.07,
+          "end": 85.489,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 85.489,
+          "end": 85.614,
+          "bold": false
+        },
+        {
+          "word": "whole",
+          "start": 85.614,
+          "end": 85.907,
+          "bold": false
+        },
+        {
+          "word": "extra",
+          "start": 85.907,
+          "end": 86.2,
+          "bold": false
+        },
+        {
+          "word": "sky",
+          "start": 86.2,
+          "end": 86.409,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 86.409,
+          "end": 86.577,
+          "bold": false
+        },
+        {
+          "word": "top",
+          "start": 86.577,
+          "end": 86.786,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 86.786,
+          "end": 86.953,
+          "bold": false
+        },
+        {
+          "word": "you,",
+          "start": 86.953,
+          "end": 87.33,
+          "bold": false
+        },
+        {
+          "word": "again",
+          "start": 87.33,
+          "end": 87.623,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 87.623,
+          "end": 87.832,
+          "bold": false
+        },
+        {
+          "word": "again.",
+          "start": 87.832,
+          "end": 88.125,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S10_300",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Take a submarine three hundred metres down. The water outside is pushing about thirty times harder than the air inside. That difference is what the hull has to hold back, every second.",
+      "emphasis": [
+        "three hundred",
+        "thirty times"
+      ],
+      "visual": "Depth gauge sweeps to 300 m; inside the hull a small '1 atm' badge, outside a big '31 atm' badge; arrows press inward on the hull.",
+      "camera": "Push-in on the hull wall.",
+      "overlays": [
+        "300 m",
+        "about 31 atm outside",
+        "about 1 atm inside"
+      ],
+      "sfx": [],
+      "start": 88.425,
+      "duration": 9.941,
+      "end": 98.366,
+      "word_count": 32,
+      "captions": [
+        {
+          "word": "Take",
+          "start": 88.425,
+          "end": 88.714,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 88.714,
+          "end": 88.859,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 88.859,
+          "end": 89.388,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 89.388,
+          "end": 89.725,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 89.725,
+          "end": 90.159,
+          "bold": false
+        },
+        {
+          "word": "metres",
+          "start": 90.159,
+          "end": 90.544,
+          "bold": false
+        },
+        {
+          "word": "down.",
+          "start": 90.544,
+          "end": 90.833,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 91.033,
+          "end": 91.247,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 91.247,
+          "end": 91.546,
+          "bold": false
+        },
+        {
+          "word": "outside",
+          "start": 91.546,
+          "end": 91.931,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 91.931,
+          "end": 92.102,
+          "bold": false
+        },
+        {
+          "word": "pushing",
+          "start": 92.102,
+          "end": 92.487,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 92.487,
+          "end": 92.787,
+          "bold": false
+        },
+        {
+          "word": "thirty",
+          "start": 92.787,
+          "end": 93.129,
+          "bold": false
+        },
+        {
+          "word": "times",
+          "start": 93.129,
+          "end": 93.428,
+          "bold": false
+        },
+        {
+          "word": "harder",
+          "start": 93.428,
+          "end": 93.77,
+          "bold": false
+        },
+        {
+          "word": "than",
+          "start": 93.77,
+          "end": 94.027,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 94.027,
+          "end": 94.241,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 94.241,
+          "end": 94.455,
+          "bold": false
+        },
+        {
+          "word": "inside.",
+          "start": 94.455,
+          "end": 94.797,
+          "bold": false
+        },
+        {
+          "word": "That",
+          "start": 94.997,
+          "end": 95.23,
+          "bold": false
+        },
+        {
+          "word": "difference",
+          "start": 95.23,
+          "end": 95.696,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 95.696,
+          "end": 95.852,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 95.852,
+          "end": 96.085,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 96.085,
+          "end": 96.279,
+          "bold": false
+        },
+        {
+          "word": "hull",
+          "start": 96.279,
+          "end": 96.512,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 96.512,
+          "end": 96.706,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 96.706,
+          "end": 96.862,
+          "bold": false
+        },
+        {
+          "word": "hold",
+          "start": 96.862,
+          "end": 97.095,
+          "bold": false
+        },
+        {
+          "word": "back,",
+          "start": 97.095,
+          "end": 97.483,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 97.483,
+          "end": 97.755,
+          "bold": false
+        },
+        {
+          "word": "second.",
+          "start": 97.755,
+          "end": 98.066,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S11_cars",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Here is what that feels like. Draw a postcard on the side of the hull. At that depth, the sea is pressing on that one postcard with about the weight of three cars.",
+      "emphasis": [
+        "postcard",
+        "three cars"
+      ],
+      "visual": "Amber postcard rectangle drawn on the hull skin; three flat cartoon cars drop and stack on it, one per beat.",
+      "camera": "Close-up on the postcard; each car lands with a small camera bump.",
+      "overlays": [
+        "about 4.6 tonnes"
+      ],
+      "sfx": [],
+      "start": 98.366,
+      "duration": 8.851,
+      "end": 107.217,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "Here",
+          "start": 98.366,
+          "end": 98.661,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 98.661,
+          "end": 98.857,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 98.857,
+          "end": 99.152,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 99.152,
+          "end": 99.447,
+          "bold": false
+        },
+        {
+          "word": "feels",
+          "start": 99.447,
+          "end": 99.791,
+          "bold": false
+        },
+        {
+          "word": "like.",
+          "start": 99.791,
+          "end": 100.086,
+          "bold": false
+        },
+        {
+          "word": "Draw",
+          "start": 100.286,
+          "end": 100.545,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 100.545,
+          "end": 100.675,
+          "bold": false
+        },
+        {
+          "word": "postcard",
+          "start": 100.675,
+          "end": 101.107,
+          "bold": true
+        },
+        {
+          "word": "on",
+          "start": 101.107,
+          "end": 101.279,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 101.279,
+          "end": 101.495,
+          "bold": false
+        },
+        {
+          "word": "side",
+          "start": 101.495,
+          "end": 101.755,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 101.755,
+          "end": 101.927,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 101.927,
+          "end": 102.143,
+          "bold": false
+        },
+        {
+          "word": "hull.",
+          "start": 102.143,
+          "end": 102.403,
+          "bold": false
+        },
+        {
+          "word": "At",
+          "start": 102.603,
+          "end": 102.755,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 102.755,
+          "end": 102.984,
+          "bold": false
+        },
+        {
+          "word": "depth,",
+          "start": 102.984,
+          "end": 103.404,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 103.404,
+          "end": 103.595,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 103.595,
+          "end": 103.786,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 103.786,
+          "end": 103.939,
+          "bold": false
+        },
+        {
+          "word": "pressing",
+          "start": 103.939,
+          "end": 104.32,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 104.32,
+          "end": 104.473,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 104.473,
+          "end": 104.702,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 104.702,
+          "end": 104.893,
+          "bold": false
+        },
+        {
+          "word": "postcard",
+          "start": 104.893,
+          "end": 105.275,
+          "bold": true
+        },
+        {
+          "word": "with",
+          "start": 105.275,
+          "end": 105.504,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 105.504,
+          "end": 105.771,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 105.771,
+          "end": 105.962,
+          "bold": false
+        },
+        {
+          "word": "weight",
+          "start": 105.962,
+          "end": 106.267,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 106.267,
+          "end": 106.42,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 106.42,
+          "end": 106.687,
+          "bold": false
+        },
+        {
+          "word": "cars.",
+          "start": 106.687,
+          "end": 106.916,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S12_whole",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Now cover the whole submarine in postcards. Thousands of them, each one carrying three cars, all squeezing inward at once. That is the job of the hull.",
+      "emphasis": [
+        "whole submarine",
+        "squeezing inward"
+      ],
+      "visual": "Grid of postcards spreads over the entire hull; inward arrows multiply all around.",
+      "camera": "Slow pull-out to show the whole boat.",
+      "overlays": [],
+      "sfx": [],
+      "start": 107.217,
+      "duration": 9.021,
+      "end": 116.237,
+      "word_count": 27,
+      "captions": [
+        {
+          "word": "Now",
+          "start": 107.217,
+          "end": 107.471,
+          "bold": false
+        },
+        {
+          "word": "cover",
+          "start": 107.471,
+          "end": 107.826,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 107.826,
+          "end": 108.08,
+          "bold": false
+        },
+        {
+          "word": "whole",
+          "start": 108.08,
+          "end": 108.436,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 108.436,
+          "end": 108.995,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 108.995,
+          "end": 109.198,
+          "bold": false
+        },
+        {
+          "word": "postcards.",
+          "start": 109.198,
+          "end": 109.757,
+          "bold": false
+        },
+        {
+          "word": "Thousands",
+          "start": 109.957,
+          "end": 110.419,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 110.419,
+          "end": 110.587,
+          "bold": false
+        },
+        {
+          "word": "them,",
+          "start": 110.587,
+          "end": 111.007,
+          "bold": false
+        },
+        {
+          "word": "each",
+          "start": 111.007,
+          "end": 111.259,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 111.259,
+          "end": 111.469,
+          "bold": false
+        },
+        {
+          "word": "carrying",
+          "start": 111.469,
+          "end": 111.889,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 111.889,
+          "end": 112.183,
+          "bold": false
+        },
+        {
+          "word": "cars,",
+          "start": 112.183,
+          "end": 112.603,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 112.603,
+          "end": 112.813,
+          "bold": false
+        },
+        {
+          "word": "squeezing",
+          "start": 112.813,
+          "end": 113.275,
+          "bold": false
+        },
+        {
+          "word": "inward",
+          "start": 113.275,
+          "end": 113.612,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 113.612,
+          "end": 113.78,
+          "bold": false
+        },
+        {
+          "word": "once.",
+          "start": 113.78,
+          "end": 114.032,
+          "bold": false
+        },
+        {
+          "word": "That",
+          "start": 114.232,
+          "end": 114.524,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 114.524,
+          "end": 114.719,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 114.719,
+          "end": 114.962,
+          "bold": false
+        },
+        {
+          "word": "job",
+          "start": 114.962,
+          "end": 115.206,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 115.206,
+          "end": 115.401,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 115.401,
+          "end": 115.645,
+          "bold": false
+        },
+        {
+          "word": "hull.",
+          "start": 115.645,
+          "end": 115.937,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S13_rings",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "A pressure hull is basically a long steel tube, stiffened on the inside by rings, like the hoops of a barrel. The rings have one main job. They keep the tube perfectly round.",
+      "emphasis": [
+        "steel tube",
+        "rings",
+        "round"
+      ],
+      "visual": "Cutaway slices away to show the hull as a tube with evenly spaced ring frames inside (generic).",
+      "camera": "Camera flies along the inside of the tube past the rings.",
+      "overlays": [
+        "RING FRAMES",
+        "generic"
+      ],
+      "sfx": [],
+      "start": 116.237,
+      "duration": 10.173,
+      "end": 126.41,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "A",
+          "start": 116.237,
+          "end": 116.361,
+          "bold": false
+        },
+        {
+          "word": "pressure",
+          "start": 116.361,
+          "end": 116.775,
+          "bold": false
+        },
+        {
+          "word": "hull",
+          "start": 116.775,
+          "end": 117.023,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 117.023,
+          "end": 117.188,
+          "bold": false
+        },
+        {
+          "word": "basically",
+          "start": 117.188,
+          "end": 117.643,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 117.643,
+          "end": 117.767,
+          "bold": false
+        },
+        {
+          "word": "long",
+          "start": 117.767,
+          "end": 118.015,
+          "bold": false
+        },
+        {
+          "word": "steel",
+          "start": 118.015,
+          "end": 118.305,
+          "bold": false
+        },
+        {
+          "word": "tube,",
+          "start": 118.305,
+          "end": 118.719,
+          "bold": false
+        },
+        {
+          "word": "stiffened",
+          "start": 118.719,
+          "end": 119.174,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 119.174,
+          "end": 119.339,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 119.339,
+          "end": 119.546,
+          "bold": false
+        },
+        {
+          "word": "inside",
+          "start": 119.546,
+          "end": 119.877,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 119.877,
+          "end": 120.042,
+          "bold": false
+        },
+        {
+          "word": "rings,",
+          "start": 120.042,
+          "end": 120.497,
+          "bold": true
+        },
+        {
+          "word": "like",
+          "start": 120.497,
+          "end": 120.745,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 120.745,
+          "end": 120.952,
+          "bold": false
+        },
+        {
+          "word": "hoops",
+          "start": 120.952,
+          "end": 121.242,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 121.242,
+          "end": 121.407,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 121.407,
+          "end": 121.531,
+          "bold": false
+        },
+        {
+          "word": "barrel.",
+          "start": 121.531,
+          "end": 121.862,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 122.062,
+          "end": 122.339,
+          "bold": false
+        },
+        {
+          "word": "rings",
+          "start": 122.339,
+          "end": 122.728,
+          "bold": true
+        },
+        {
+          "word": "have",
+          "start": 122.728,
+          "end": 123.061,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 123.061,
+          "end": 123.338,
+          "bold": false
+        },
+        {
+          "word": "main",
+          "start": 123.338,
+          "end": 123.671,
+          "bold": false
+        },
+        {
+          "word": "job.",
+          "start": 123.671,
+          "end": 123.949,
+          "bold": false
+        },
+        {
+          "word": "They",
+          "start": 124.149,
+          "end": 124.436,
+          "bold": false
+        },
+        {
+          "word": "keep",
+          "start": 124.436,
+          "end": 124.723,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 124.723,
+          "end": 124.962,
+          "bold": false
+        },
+        {
+          "word": "tube",
+          "start": 124.962,
+          "end": 125.249,
+          "bold": false
+        },
+        {
+          "word": "perfectly",
+          "start": 125.249,
+          "end": 125.775,
+          "bold": false
+        },
+        {
+          "word": "round.",
+          "start": 125.775,
+          "end": 126.11,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S14_round",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "Round matters because a perfect circle shares the squeeze evenly all the way around. If one spot gets a little flatter, the pressure starts pushing that spot in even harder.",
+      "emphasis": [
+        "perfect circle",
+        "flatter",
+        "harder"
+      ],
+      "visual": "Cross-section ring with even arrows; then one side flattens slightly and its arrows grow longer and redder.",
+      "camera": "Static cross-section, slow push on the flat spot.",
+      "overlays": [],
+      "sfx": [],
+      "start": 126.41,
+      "duration": 9.07,
+      "end": 135.479,
+      "word_count": 30,
+      "captions": [
+        {
+          "word": "Round",
+          "start": 126.41,
+          "end": 126.704,
+          "bold": false
+        },
+        {
+          "word": "matters",
+          "start": 126.704,
+          "end": 127.083,
+          "bold": false
+        },
+        {
+          "word": "because",
+          "start": 127.083,
+          "end": 127.462,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 127.462,
+          "end": 127.588,
+          "bold": false
+        },
+        {
+          "word": "perfect",
+          "start": 127.588,
+          "end": 127.967,
+          "bold": false
+        },
+        {
+          "word": "circle",
+          "start": 127.967,
+          "end": 128.304,
+          "bold": false
+        },
+        {
+          "word": "shares",
+          "start": 128.304,
+          "end": 128.641,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 128.641,
+          "end": 128.851,
+          "bold": false
+        },
+        {
+          "word": "squeeze",
+          "start": 128.851,
+          "end": 129.23,
+          "bold": false
+        },
+        {
+          "word": "evenly",
+          "start": 129.23,
+          "end": 129.566,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 129.566,
+          "end": 129.777,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 129.777,
+          "end": 129.987,
+          "bold": false
+        },
+        {
+          "word": "way",
+          "start": 129.987,
+          "end": 130.198,
+          "bold": false
+        },
+        {
+          "word": "around.",
+          "start": 130.198,
+          "end": 130.535,
+          "bold": false
+        },
+        {
+          "word": "If",
+          "start": 130.735,
+          "end": 130.901,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 130.901,
+          "end": 131.108,
+          "bold": false
+        },
+        {
+          "word": "spot",
+          "start": 131.108,
+          "end": 131.358,
+          "bold": false
+        },
+        {
+          "word": "gets",
+          "start": 131.358,
+          "end": 131.607,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 131.607,
+          "end": 131.731,
+          "bold": false
+        },
+        {
+          "word": "little",
+          "start": 131.731,
+          "end": 132.064,
+          "bold": false
+        },
+        {
+          "word": "flatter,",
+          "start": 132.064,
+          "end": 132.604,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 132.604,
+          "end": 132.812,
+          "bold": false
+        },
+        {
+          "word": "pressure",
+          "start": 132.812,
+          "end": 133.227,
+          "bold": false
+        },
+        {
+          "word": "starts",
+          "start": 133.227,
+          "end": 133.559,
+          "bold": false
+        },
+        {
+          "word": "pushing",
+          "start": 133.559,
+          "end": 133.933,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 133.933,
+          "end": 134.182,
+          "bold": false
+        },
+        {
+          "word": "spot",
+          "start": 134.182,
+          "end": 134.432,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 134.432,
+          "end": 134.598,
+          "bold": false
+        },
+        {
+          "word": "even",
+          "start": 134.598,
+          "end": 134.847,
+          "bold": false
+        },
+        {
+          "word": "harder.",
+          "start": 134.847,
+          "end": 135.179,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S15_depths",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "So engineers give every submarine a test depth, the deepest it is proven to go. Below that, they leave a safety margin. Below the margin is collapse depth, where the hull is expected to fail.",
+      "emphasis": [
+        "test depth",
+        "safety margin",
+        "collapse depth"
+      ],
+      "visual": "Depth scale: TEST DEPTH line (amber), hatched SAFETY MARGIN band, COLLAPSE DEPTH line (red). No numbers.",
+      "camera": "Pan down the scale line by line.",
+      "overlays": [
+        "TEST DEPTH",
+        "SAFETY MARGIN",
+        "COLLAPSE DEPTH"
+      ],
+      "sfx": [],
+      "start": 135.479,
+      "duration": 11.352,
+      "end": 146.832,
+      "word_count": 35,
+      "captions": [
+        {
+          "word": "So",
+          "start": 135.479,
+          "end": 135.669,
+          "bold": false
+        },
+        {
+          "word": "engineers",
+          "start": 135.669,
+          "end": 136.19,
+          "bold": false
+        },
+        {
+          "word": "give",
+          "start": 136.19,
+          "end": 136.474,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 136.474,
+          "end": 136.806,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 136.806,
+          "end": 137.327,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 137.327,
+          "end": 137.469,
+          "bold": false
+        },
+        {
+          "word": "test",
+          "start": 137.469,
+          "end": 137.753,
+          "bold": false
+        },
+        {
+          "word": "depth,",
+          "start": 137.753,
+          "end": 138.275,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 138.275,
+          "end": 138.511,
+          "bold": false
+        },
+        {
+          "word": "deepest",
+          "start": 138.511,
+          "end": 138.938,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 138.938,
+          "end": 139.127,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 139.127,
+          "end": 139.317,
+          "bold": false
+        },
+        {
+          "word": "proven",
+          "start": 139.317,
+          "end": 139.696,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 139.696,
+          "end": 139.885,
+          "bold": false
+        },
+        {
+          "word": "go.",
+          "start": 139.885,
+          "end": 140.075,
+          "bold": false
+        },
+        {
+          "word": "Below",
+          "start": 140.275,
+          "end": 140.588,
+          "bold": false
+        },
+        {
+          "word": "that,",
+          "start": 140.588,
+          "end": 141.035,
+          "bold": false
+        },
+        {
+          "word": "they",
+          "start": 141.035,
+          "end": 141.304,
+          "bold": false
+        },
+        {
+          "word": "leave",
+          "start": 141.304,
+          "end": 141.617,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 141.617,
+          "end": 141.751,
+          "bold": false
+        },
+        {
+          "word": "safety",
+          "start": 141.751,
+          "end": 142.109,
+          "bold": false
+        },
+        {
+          "word": "margin.",
+          "start": 142.109,
+          "end": 142.467,
+          "bold": false
+        },
+        {
+          "word": "Below",
+          "start": 142.667,
+          "end": 142.978,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 142.978,
+          "end": 143.2,
+          "bold": false
+        },
+        {
+          "word": "margin",
+          "start": 143.2,
+          "end": 143.555,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 143.555,
+          "end": 143.733,
+          "bold": false
+        },
+        {
+          "word": "collapse",
+          "start": 143.733,
+          "end": 144.177,
+          "bold": false
+        },
+        {
+          "word": "depth,",
+          "start": 144.177,
+          "end": 144.666,
+          "bold": false
+        },
+        {
+          "word": "where",
+          "start": 144.666,
+          "end": 144.977,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 144.977,
+          "end": 145.199,
+          "bold": false
+        },
+        {
+          "word": "hull",
+          "start": 145.199,
+          "end": 145.465,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 145.465,
+          "end": 145.643,
+          "bold": false
+        },
+        {
+          "word": "expected",
+          "start": 145.643,
+          "end": 146.087,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 146.087,
+          "end": 146.265,
+          "bold": false
+        },
+        {
+          "word": "fail.",
+          "start": 146.265,
+          "end": 146.531,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S16_secret",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "The real numbers for military submarines are kept secret, so you will not see them here. What matters is the shape of the danger, and it is not what most people expect.",
+      "emphasis": [
+        "secret",
+        "not what most people expect"
+      ],
+      "visual": "The depth scale numbers are blacked out with a 'CLASSIFIED' stamp.",
+      "camera": "Small zoom on the stamp.",
+      "overlays": [
+        "CLASSIFIED"
+      ],
+      "sfx": [],
+      "start": 146.832,
+      "duration": 9.232,
+      "end": 156.063,
+      "word_count": 32,
+      "captions": [
+        {
+          "word": "The",
+          "start": 146.832,
+          "end": 147.043,
+          "bold": false
+        },
+        {
+          "word": "real",
+          "start": 147.043,
+          "end": 147.296,
+          "bold": false
+        },
+        {
+          "word": "numbers",
+          "start": 147.296,
+          "end": 147.676,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 147.676,
+          "end": 147.887,
+          "bold": false
+        },
+        {
+          "word": "military",
+          "start": 147.887,
+          "end": 148.309,
+          "bold": false
+        },
+        {
+          "word": "submarines",
+          "start": 148.309,
+          "end": 148.816,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 148.816,
+          "end": 149.027,
+          "bold": false
+        },
+        {
+          "word": "kept",
+          "start": 149.027,
+          "end": 149.28,
+          "bold": false
+        },
+        {
+          "word": "secret,",
+          "start": 149.28,
+          "end": 149.786,
+          "bold": true
+        },
+        {
+          "word": "so",
+          "start": 149.786,
+          "end": 149.955,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 149.955,
+          "end": 150.166,
+          "bold": false
+        },
+        {
+          "word": "will",
+          "start": 150.166,
+          "end": 150.42,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 150.42,
+          "end": 150.631,
+          "bold": false
+        },
+        {
+          "word": "see",
+          "start": 150.631,
+          "end": 150.842,
+          "bold": false
+        },
+        {
+          "word": "them",
+          "start": 150.842,
+          "end": 151.095,
+          "bold": false
+        },
+        {
+          "word": "here.",
+          "start": 151.095,
+          "end": 151.348,
+          "bold": false
+        },
+        {
+          "word": "What",
+          "start": 151.548,
+          "end": 151.806,
+          "bold": false
+        },
+        {
+          "word": "matters",
+          "start": 151.806,
+          "end": 152.193,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 152.193,
+          "end": 152.366,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 152.366,
+          "end": 152.581,
+          "bold": false
+        },
+        {
+          "word": "shape",
+          "start": 152.581,
+          "end": 152.882,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 152.882,
+          "end": 153.054,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 153.054,
+          "end": 153.269,
+          "bold": false
+        },
+        {
+          "word": "danger,",
+          "start": 153.269,
+          "end": 153.785,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 153.785,
+          "end": 154.0,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 154.0,
+          "end": 154.172,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 154.172,
+          "end": 154.344,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 154.344,
+          "end": 154.559,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 154.559,
+          "end": 154.817,
+          "bold": false
+        },
+        {
+          "word": "most",
+          "start": 154.817,
+          "end": 155.075,
+          "bold": false
+        },
+        {
+          "word": "people",
+          "start": 155.075,
+          "end": 155.419,
+          "bold": false
+        },
+        {
+          "word": "expect.",
+          "start": 155.419,
+          "end": 155.763,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S17_allatonce",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "A hull past its limit does not dent slowly like a can in your hand. It holds, and holds, and then the rings lose their round shape and the whole section gives way in a fraction of a second.",
+      "emphasis": [
+        "holds",
+        "fraction of a second"
+      ],
+      "visual": "Cross-section ring under growing arrows: perfectly still for a beat... then snaps into a buckled shape in a few frames (generic).",
+      "camera": "Hold steady, then a sharp short camera shake on the snap.",
+      "overlays": [
+        "generic"
+      ],
+      "sfx": [],
+      "start": 156.063,
+      "duration": 9.974,
+      "end": 166.037,
+      "word_count": 39,
+      "captions": [
+        {
+          "word": "A",
+          "start": 156.063,
+          "end": 156.19,
+          "bold": false
+        },
+        {
+          "word": "hull",
+          "start": 156.19,
+          "end": 156.442,
+          "bold": false
+        },
+        {
+          "word": "past",
+          "start": 156.442,
+          "end": 156.695,
+          "bold": false
+        },
+        {
+          "word": "its",
+          "start": 156.695,
+          "end": 156.906,
+          "bold": false
+        },
+        {
+          "word": "limit",
+          "start": 156.906,
+          "end": 157.201,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 157.201,
+          "end": 157.454,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 157.454,
+          "end": 157.664,
+          "bold": false
+        },
+        {
+          "word": "dent",
+          "start": 157.664,
+          "end": 157.917,
+          "bold": false
+        },
+        {
+          "word": "slowly",
+          "start": 157.917,
+          "end": 158.254,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 158.254,
+          "end": 158.507,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 158.507,
+          "end": 158.633,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 158.633,
+          "end": 158.844,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 158.844,
+          "end": 159.013,
+          "bold": false
+        },
+        {
+          "word": "your",
+          "start": 159.013,
+          "end": 159.265,
+          "bold": false
+        },
+        {
+          "word": "hand.",
+          "start": 159.265,
+          "end": 159.518,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 159.718,
+          "end": 159.878,
+          "bold": false
+        },
+        {
+          "word": "holds,",
+          "start": 159.878,
+          "end": 160.316,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 160.316,
+          "end": 160.515,
+          "bold": false
+        },
+        {
+          "word": "holds,",
+          "start": 160.515,
+          "end": 160.954,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 160.954,
+          "end": 161.153,
+          "bold": false
+        },
+        {
+          "word": "then",
+          "start": 161.153,
+          "end": 161.392,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 161.392,
+          "end": 161.592,
+          "bold": false
+        },
+        {
+          "word": "rings",
+          "start": 161.592,
+          "end": 161.871,
+          "bold": false
+        },
+        {
+          "word": "lose",
+          "start": 161.871,
+          "end": 162.11,
+          "bold": false
+        },
+        {
+          "word": "their",
+          "start": 162.11,
+          "end": 162.389,
+          "bold": false
+        },
+        {
+          "word": "round",
+          "start": 162.389,
+          "end": 162.668,
+          "bold": false
+        },
+        {
+          "word": "shape",
+          "start": 162.668,
+          "end": 162.947,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 162.947,
+          "end": 163.146,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 163.146,
+          "end": 163.346,
+          "bold": false
+        },
+        {
+          "word": "whole",
+          "start": 163.346,
+          "end": 163.625,
+          "bold": false
+        },
+        {
+          "word": "section",
+          "start": 163.625,
+          "end": 163.983,
+          "bold": false
+        },
+        {
+          "word": "gives",
+          "start": 163.983,
+          "end": 164.262,
+          "bold": false
+        },
+        {
+          "word": "way",
+          "start": 164.262,
+          "end": 164.462,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 164.462,
+          "end": 164.621,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 164.621,
+          "end": 164.741,
+          "bold": false
+        },
+        {
+          "word": "fraction",
+          "start": 164.741,
+          "end": 165.139,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 165.139,
+          "end": 165.299,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 165.299,
+          "end": 165.418,
+          "bold": false
+        },
+        {
+          "word": "second.",
+          "start": 165.418,
+          "end": 165.737,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S18_noslow",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "That is why there is no slow warning to wait for. The only safe plan is to never get that deep, and if something goes wrong, to get back up long before the line.",
+      "emphasis": [
+        "no slow warning",
+        "never get that deep"
+      ],
+      "visual": "Back to the depth scale; sub icon well above the hatched band; an upward arrow from the sub.",
+      "camera": "Pull back to the full scale.",
+      "overlays": [],
+      "sfx": [],
+      "start": 166.037,
+      "duration": 8.877,
+      "end": 174.914,
+      "word_count": 34,
+      "captions": [
+        {
+          "word": "That",
+          "start": 166.037,
+          "end": 166.291,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 166.291,
+          "end": 166.461,
+          "bold": false
+        },
+        {
+          "word": "why",
+          "start": 166.461,
+          "end": 166.672,
+          "bold": false
+        },
+        {
+          "word": "there",
+          "start": 166.672,
+          "end": 166.969,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 166.969,
+          "end": 167.138,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 167.138,
+          "end": 167.308,
+          "bold": false
+        },
+        {
+          "word": "slow",
+          "start": 167.308,
+          "end": 167.562,
+          "bold": false
+        },
+        {
+          "word": "warning",
+          "start": 167.562,
+          "end": 167.943,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 167.943,
+          "end": 168.112,
+          "bold": false
+        },
+        {
+          "word": "wait",
+          "start": 168.112,
+          "end": 168.366,
+          "bold": false
+        },
+        {
+          "word": "for.",
+          "start": 168.366,
+          "end": 168.578,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 168.778,
+          "end": 168.987,
+          "bold": false
+        },
+        {
+          "word": "only",
+          "start": 168.987,
+          "end": 169.237,
+          "bold": false
+        },
+        {
+          "word": "safe",
+          "start": 169.237,
+          "end": 169.487,
+          "bold": false
+        },
+        {
+          "word": "plan",
+          "start": 169.487,
+          "end": 169.737,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 169.737,
+          "end": 169.904,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 169.904,
+          "end": 170.07,
+          "bold": false
+        },
+        {
+          "word": "never",
+          "start": 170.07,
+          "end": 170.362,
+          "bold": false
+        },
+        {
+          "word": "get",
+          "start": 170.362,
+          "end": 170.571,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 170.571,
+          "end": 170.821,
+          "bold": false
+        },
+        {
+          "word": "deep,",
+          "start": 170.821,
+          "end": 171.238,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 171.238,
+          "end": 171.446,
+          "bold": false
+        },
+        {
+          "word": "if",
+          "start": 171.446,
+          "end": 171.613,
+          "bold": false
+        },
+        {
+          "word": "something",
+          "start": 171.613,
+          "end": 172.071,
+          "bold": false
+        },
+        {
+          "word": "goes",
+          "start": 172.071,
+          "end": 172.321,
+          "bold": false
+        },
+        {
+          "word": "wrong,",
+          "start": 172.321,
+          "end": 172.78,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 172.78,
+          "end": 172.947,
+          "bold": false
+        },
+        {
+          "word": "get",
+          "start": 172.947,
+          "end": 173.155,
+          "bold": false
+        },
+        {
+          "word": "back",
+          "start": 173.155,
+          "end": 173.405,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 173.405,
+          "end": 173.572,
+          "bold": false
+        },
+        {
+          "word": "long",
+          "start": 173.572,
+          "end": 173.822,
+          "bold": false
+        },
+        {
+          "word": "before",
+          "start": 173.822,
+          "end": 174.156,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 174.156,
+          "end": 174.364,
+          "bold": false
+        },
+        {
+          "word": "line.",
+          "start": 174.364,
+          "end": 174.614,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S19_thresher",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "On the tenth of April, nineteen sixty-three, the American nuclear submarine Thresher was on deep test dives in the Atlantic off New England, with a support ship waiting on the surface.",
+      "emphasis": [
+        "Thresher",
+        "test dives"
+      ],
+      "visual": "Paper-style map of the North Atlantic coast; generic attack-sub silhouette (no hull number) below, support ship silhouette above.",
+      "camera": "Slow zoom from the map onto the dive spot.",
+      "overlays": [
+        "USS THRESHER",
+        "10 APRIL 1963"
+      ],
+      "sfx": [],
+      "start": 174.914,
+      "duration": 9.962,
+      "end": 184.876,
+      "word_count": 31,
+      "captions": [
+        {
+          "word": "On",
+          "start": 174.914,
+          "end": 175.087,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 175.087,
+          "end": 175.304,
+          "bold": false
+        },
+        {
+          "word": "tenth",
+          "start": 175.304,
+          "end": 175.607,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 175.607,
+          "end": 175.781,
+          "bold": false
+        },
+        {
+          "word": "April,",
+          "start": 175.781,
+          "end": 176.257,
+          "bold": false
+        },
+        {
+          "word": "nineteen",
+          "start": 176.257,
+          "end": 176.69,
+          "bold": false
+        },
+        {
+          "word": "sixty-three,",
+          "start": 176.69,
+          "end": 177.384,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 177.384,
+          "end": 177.6,
+          "bold": false
+        },
+        {
+          "word": "American",
+          "start": 177.6,
+          "end": 178.034,
+          "bold": false
+        },
+        {
+          "word": "nuclear",
+          "start": 178.034,
+          "end": 178.424,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 178.424,
+          "end": 178.9,
+          "bold": false
+        },
+        {
+          "word": "Thresher",
+          "start": 178.9,
+          "end": 179.333,
+          "bold": true
+        },
+        {
+          "word": "was",
+          "start": 179.333,
+          "end": 179.55,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 179.55,
+          "end": 179.723,
+          "bold": false
+        },
+        {
+          "word": "deep",
+          "start": 179.723,
+          "end": 179.983,
+          "bold": false
+        },
+        {
+          "word": "test",
+          "start": 179.983,
+          "end": 180.243,
+          "bold": false
+        },
+        {
+          "word": "dives",
+          "start": 180.243,
+          "end": 180.547,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 180.547,
+          "end": 180.72,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 180.72,
+          "end": 180.937,
+          "bold": false
+        },
+        {
+          "word": "Atlantic",
+          "start": 180.937,
+          "end": 181.37,
+          "bold": false
+        },
+        {
+          "word": "off",
+          "start": 181.37,
+          "end": 181.586,
+          "bold": false
+        },
+        {
+          "word": "New",
+          "start": 181.586,
+          "end": 181.803,
+          "bold": false
+        },
+        {
+          "word": "England,",
+          "start": 181.803,
+          "end": 182.366,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 182.366,
+          "end": 182.626,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 182.626,
+          "end": 182.756,
+          "bold": false
+        },
+        {
+          "word": "support",
+          "start": 182.756,
+          "end": 183.146,
+          "bold": false
+        },
+        {
+          "word": "ship",
+          "start": 183.146,
+          "end": 183.406,
+          "bold": false
+        },
+        {
+          "word": "waiting",
+          "start": 183.406,
+          "end": 183.796,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 183.796,
+          "end": 183.969,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 183.969,
+          "end": 184.186,
+          "bold": false
+        },
+        {
+          "word": "surface.",
+          "start": 184.186,
+          "end": 184.576,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S20_new",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "Thresher was one of the most advanced submarines of her time, built to dive deeper than the boats before her. On board were one hundred and twenty nine people, sailors and civilian technicians.",
+      "emphasis": [
+        "most advanced",
+        "deeper"
+      ],
+      "visual": "Side cutaway of a generic sleek submarine; small dots fill the compartments to suggest crew, no faces.",
+      "camera": "Slow pan along the hull.",
+      "overlays": [
+        "129 aboard"
+      ],
+      "sfx": [],
+      "start": 184.876,
+      "duration": 10.408,
+      "end": 195.284,
+      "word_count": 33,
+      "captions": [
+        {
+          "word": "Thresher",
+          "start": 184.876,
+          "end": 185.287,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 185.287,
+          "end": 185.493,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 185.493,
+          "end": 185.699,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 185.699,
+          "end": 185.863,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 185.863,
+          "end": 186.069,
+          "bold": false
+        },
+        {
+          "word": "most",
+          "start": 186.069,
+          "end": 186.315,
+          "bold": false
+        },
+        {
+          "word": "advanced",
+          "start": 186.315,
+          "end": 186.727,
+          "bold": false
+        },
+        {
+          "word": "submarines",
+          "start": 186.727,
+          "end": 187.22,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 187.22,
+          "end": 187.385,
+          "bold": false
+        },
+        {
+          "word": "her",
+          "start": 187.385,
+          "end": 187.59,
+          "bold": false
+        },
+        {
+          "word": "time,",
+          "start": 187.59,
+          "end": 188.002,
+          "bold": false
+        },
+        {
+          "word": "built",
+          "start": 188.002,
+          "end": 188.29,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 188.29,
+          "end": 188.454,
+          "bold": false
+        },
+        {
+          "word": "dive",
+          "start": 188.454,
+          "end": 188.701,
+          "bold": false
+        },
+        {
+          "word": "deeper",
+          "start": 188.701,
+          "end": 189.03,
+          "bold": true
+        },
+        {
+          "word": "than",
+          "start": 189.03,
+          "end": 189.277,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 189.277,
+          "end": 189.482,
+          "bold": false
+        },
+        {
+          "word": "boats",
+          "start": 189.482,
+          "end": 189.77,
+          "bold": false
+        },
+        {
+          "word": "before",
+          "start": 189.77,
+          "end": 190.099,
+          "bold": false
+        },
+        {
+          "word": "her.",
+          "start": 190.099,
+          "end": 190.305,
+          "bold": false
+        },
+        {
+          "word": "On",
+          "start": 190.505,
+          "end": 190.686,
+          "bold": false
+        },
+        {
+          "word": "board",
+          "start": 190.686,
+          "end": 191.002,
+          "bold": false
+        },
+        {
+          "word": "were",
+          "start": 191.002,
+          "end": 191.274,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 191.274,
+          "end": 191.5,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 191.5,
+          "end": 191.907,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 191.907,
+          "end": 192.134,
+          "bold": false
+        },
+        {
+          "word": "twenty",
+          "start": 192.134,
+          "end": 192.495,
+          "bold": false
+        },
+        {
+          "word": "nine",
+          "start": 192.495,
+          "end": 192.767,
+          "bold": false
+        },
+        {
+          "word": "people,",
+          "start": 192.767,
+          "end": 193.31,
+          "bold": false
+        },
+        {
+          "word": "sailors",
+          "start": 193.31,
+          "end": 193.717,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 193.717,
+          "end": 193.943,
+          "bold": false
+        },
+        {
+          "word": "civilian",
+          "start": 193.943,
+          "end": 194.396,
+          "bold": false
+        },
+        {
+          "word": "technicians.",
+          "start": 194.396,
+          "end": 194.984,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S21_leak",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "Near her test depth, investigators believed a joint in a seawater pipe gave way. Seawater sprayed in, and soon she lost the power she needed to drive herself upward.",
+      "emphasis": [
+        "pipe joint",
+        "lost the power"
+      ],
+      "visual": "Cutaway close-up: a brazed joint in a pipe cracks and sprays; warning lights; the propeller slows and stops.",
+      "camera": "Quick push into the joint, then pull back to the stopped propeller.",
+      "overlays": [
+        "PIPE JOINT",
+        "investigators believed"
+      ],
+      "sfx": [],
+      "start": 195.284,
+      "duration": 9.234,
+      "end": 204.518,
+      "word_count": 29,
+      "captions": [
+        {
+          "word": "Near",
+          "start": 195.284,
+          "end": 195.561,
+          "bold": false
+        },
+        {
+          "word": "her",
+          "start": 195.561,
+          "end": 195.792,
+          "bold": false
+        },
+        {
+          "word": "test",
+          "start": 195.792,
+          "end": 196.069,
+          "bold": false
+        },
+        {
+          "word": "depth,",
+          "start": 196.069,
+          "end": 196.577,
+          "bold": false
+        },
+        {
+          "word": "investigators",
+          "start": 196.577,
+          "end": 197.27,
+          "bold": false
+        },
+        {
+          "word": "believed",
+          "start": 197.27,
+          "end": 197.732,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 197.732,
+          "end": 197.871,
+          "bold": false
+        },
+        {
+          "word": "joint",
+          "start": 197.871,
+          "end": 198.194,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 198.194,
+          "end": 198.379,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 198.379,
+          "end": 198.517,
+          "bold": false
+        },
+        {
+          "word": "seawater",
+          "start": 198.517,
+          "end": 198.979,
+          "bold": false
+        },
+        {
+          "word": "pipe",
+          "start": 198.979,
+          "end": 199.256,
+          "bold": false
+        },
+        {
+          "word": "gave",
+          "start": 199.256,
+          "end": 199.534,
+          "bold": false
+        },
+        {
+          "word": "way.",
+          "start": 199.534,
+          "end": 199.764,
+          "bold": false
+        },
+        {
+          "word": "Seawater",
+          "start": 199.965,
+          "end": 200.381,
+          "bold": false
+        },
+        {
+          "word": "sprayed",
+          "start": 200.381,
+          "end": 200.757,
+          "bold": false
+        },
+        {
+          "word": "in,",
+          "start": 200.757,
+          "end": 201.09,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 201.09,
+          "end": 201.299,
+          "bold": false
+        },
+        {
+          "word": "soon",
+          "start": 201.299,
+          "end": 201.549,
+          "bold": false
+        },
+        {
+          "word": "she",
+          "start": 201.549,
+          "end": 201.758,
+          "bold": false
+        },
+        {
+          "word": "lost",
+          "start": 201.758,
+          "end": 202.008,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 202.008,
+          "end": 202.216,
+          "bold": false
+        },
+        {
+          "word": "power",
+          "start": 202.216,
+          "end": 202.508,
+          "bold": false
+        },
+        {
+          "word": "she",
+          "start": 202.508,
+          "end": 202.717,
+          "bold": false
+        },
+        {
+          "word": "needed",
+          "start": 202.717,
+          "end": 203.05,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 203.05,
+          "end": 203.217,
+          "bold": false
+        },
+        {
+          "word": "drive",
+          "start": 203.217,
+          "end": 203.509,
+          "bold": false
+        },
+        {
+          "word": "herself",
+          "start": 203.509,
+          "end": 203.884,
+          "bold": false
+        },
+        {
+          "word": "upward.",
+          "start": 203.884,
+          "end": 204.218,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S22_blow",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "So the crew did the obvious thing. They hit the emergency blow, and high-pressure air rushed toward the ballast tanks. It should have been enough.",
+      "emphasis": [
+        "obvious thing",
+        "emergency blow"
+      ],
+      "visual": "The red EMERGENCY BLOW handle from scene 6 is pulled; air arrows race along the pipes toward the tanks.",
+      "camera": "Follow the air along the pipe.",
+      "overlays": [
+        "EMERGENCY BLOW"
+      ],
+      "sfx": [],
+      "start": 204.518,
+      "duration": 8.052,
+      "end": 212.57,
+      "word_count": 25,
+      "captions": [
+        {
+          "word": "So",
+          "start": 204.518,
+          "end": 204.702,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 204.702,
+          "end": 204.932,
+          "bold": false
+        },
+        {
+          "word": "crew",
+          "start": 204.932,
+          "end": 205.208,
+          "bold": false
+        },
+        {
+          "word": "did",
+          "start": 205.208,
+          "end": 205.439,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 205.439,
+          "end": 205.669,
+          "bold": false
+        },
+        {
+          "word": "obvious",
+          "start": 205.669,
+          "end": 206.083,
+          "bold": false
+        },
+        {
+          "word": "thing.",
+          "start": 206.083,
+          "end": 206.405,
+          "bold": false
+        },
+        {
+          "word": "They",
+          "start": 206.605,
+          "end": 206.862,
+          "bold": false
+        },
+        {
+          "word": "hit",
+          "start": 206.862,
+          "end": 207.077,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 207.077,
+          "end": 207.291,
+          "bold": false
+        },
+        {
+          "word": "emergency",
+          "start": 207.291,
+          "end": 207.762,
+          "bold": false
+        },
+        {
+          "word": "blow,",
+          "start": 207.762,
+          "end": 208.191,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 208.191,
+          "end": 208.405,
+          "bold": false
+        },
+        {
+          "word": "high-pressure",
+          "start": 208.405,
+          "end": 209.005,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 209.005,
+          "end": 209.219,
+          "bold": false
+        },
+        {
+          "word": "rushed",
+          "start": 209.219,
+          "end": 209.562,
+          "bold": false
+        },
+        {
+          "word": "toward",
+          "start": 209.562,
+          "end": 209.905,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 209.905,
+          "end": 210.119,
+          "bold": false
+        },
+        {
+          "word": "ballast",
+          "start": 210.119,
+          "end": 210.505,
+          "bold": false
+        },
+        {
+          "word": "tanks.",
+          "start": 210.505,
+          "end": 210.805,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 211.005,
+          "end": 211.163,
+          "bold": false
+        },
+        {
+          "word": "should",
+          "start": 211.163,
+          "end": 211.48,
+          "bold": false
+        },
+        {
+          "word": "have",
+          "start": 211.48,
+          "end": 211.717,
+          "bold": false
+        },
+        {
+          "word": "been",
+          "start": 211.717,
+          "end": 211.954,
+          "bold": false
+        },
+        {
+          "word": "enough.",
+          "start": 211.954,
+          "end": 212.27,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S23_cold",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "Watch the air lines. When air bursts out of a high-pressure bottle and expands, it gets very cold, very fast. It is the same reason a spray can feels icy when you use it.",
+      "emphasis": [
+        "air lines",
+        "very cold",
+        "spray can"
+      ],
+      "visual": "Zoom into one pipe: air particles speed up and turn from white to pale blue; a thermometer icon drops; small inset of a spray can frosting.",
+      "camera": "Zoom from cutaway into the pipe.",
+      "overlays": [
+        "EXPANDING AIR = COLD"
+      ],
+      "sfx": [],
+      "start": 212.57,
+      "duration": 10.114,
+      "end": 222.684,
+      "word_count": 34,
+      "captions": [
+        {
+          "word": "Watch",
+          "start": 212.57,
+          "end": 212.984,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 212.984,
+          "end": 213.28,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 213.28,
+          "end": 213.575,
+          "bold": false
+        },
+        {
+          "word": "lines.",
+          "start": 213.575,
+          "end": 213.989,
+          "bold": false
+        },
+        {
+          "word": "When",
+          "start": 214.189,
+          "end": 214.451,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 214.451,
+          "end": 214.67,
+          "bold": false
+        },
+        {
+          "word": "bursts",
+          "start": 214.67,
+          "end": 215.02,
+          "bold": false
+        },
+        {
+          "word": "out",
+          "start": 215.02,
+          "end": 215.239,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 215.239,
+          "end": 215.413,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 215.413,
+          "end": 215.545,
+          "bold": false
+        },
+        {
+          "word": "high-pressure",
+          "start": 215.545,
+          "end": 216.157,
+          "bold": false
+        },
+        {
+          "word": "bottle",
+          "start": 216.157,
+          "end": 216.507,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 216.507,
+          "end": 216.726,
+          "bold": false
+        },
+        {
+          "word": "expands,",
+          "start": 216.726,
+          "end": 217.294,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 217.294,
+          "end": 217.469,
+          "bold": false
+        },
+        {
+          "word": "gets",
+          "start": 217.469,
+          "end": 217.732,
+          "bold": false
+        },
+        {
+          "word": "very",
+          "start": 217.732,
+          "end": 217.994,
+          "bold": false
+        },
+        {
+          "word": "cold,",
+          "start": 217.994,
+          "end": 218.431,
+          "bold": false
+        },
+        {
+          "word": "very",
+          "start": 218.431,
+          "end": 218.694,
+          "bold": false
+        },
+        {
+          "word": "fast.",
+          "start": 218.694,
+          "end": 218.956,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 219.156,
+          "end": 219.331,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 219.331,
+          "end": 219.505,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 219.505,
+          "end": 219.723,
+          "bold": false
+        },
+        {
+          "word": "same",
+          "start": 219.723,
+          "end": 219.985,
+          "bold": false
+        },
+        {
+          "word": "reason",
+          "start": 219.985,
+          "end": 220.334,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 220.334,
+          "end": 220.465,
+          "bold": false
+        },
+        {
+          "word": "spray",
+          "start": 220.465,
+          "end": 220.77,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 220.77,
+          "end": 220.988,
+          "bold": false
+        },
+        {
+          "word": "feels",
+          "start": 220.988,
+          "end": 221.293,
+          "bold": false
+        },
+        {
+          "word": "icy",
+          "start": 221.293,
+          "end": 221.512,
+          "bold": false
+        },
+        {
+          "word": "when",
+          "start": 221.512,
+          "end": 221.773,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 221.773,
+          "end": 221.991,
+          "bold": false
+        },
+        {
+          "word": "use",
+          "start": 221.991,
+          "end": 222.209,
+          "bold": false
+        },
+        {
+          "word": "it.",
+          "start": 222.209,
+          "end": 222.384,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S24_strainer",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "Inside the pipes sat small mesh filters called strainers, there to catch dirt. The air carried a little moisture. Investigators believe that moisture froze on the strainers and turned them into plugs of ice.",
+      "emphasis": [
+        "strainers",
+        "moisture",
+        "ice"
+      ],
+      "visual": "Mesh strainer inside the pipe; frost crystals grow across the mesh until it is white.",
+      "camera": "Macro hold on the strainer as frost grows.",
+      "overlays": [
+        "STRAINER",
+        "ICE",
+        "simplified"
+      ],
+      "sfx": [],
+      "start": 222.684,
+      "duration": 11.654,
+      "end": 234.337,
+      "word_count": 34,
+      "captions": [
+        {
+          "word": "Inside",
+          "start": 222.684,
+          "end": 223.038,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 223.038,
+          "end": 223.26,
+          "bold": false
+        },
+        {
+          "word": "pipes",
+          "start": 223.26,
+          "end": 223.57,
+          "bold": false
+        },
+        {
+          "word": "sat",
+          "start": 223.57,
+          "end": 223.791,
+          "bold": false
+        },
+        {
+          "word": "small",
+          "start": 223.791,
+          "end": 224.102,
+          "bold": false
+        },
+        {
+          "word": "mesh",
+          "start": 224.102,
+          "end": 224.367,
+          "bold": false
+        },
+        {
+          "word": "filters",
+          "start": 224.367,
+          "end": 224.766,
+          "bold": false
+        },
+        {
+          "word": "called",
+          "start": 224.766,
+          "end": 225.121,
+          "bold": false
+        },
+        {
+          "word": "strainers,",
+          "start": 225.121,
+          "end": 225.785,
+          "bold": true
+        },
+        {
+          "word": "there",
+          "start": 225.785,
+          "end": 226.095,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 226.095,
+          "end": 226.273,
+          "bold": false
+        },
+        {
+          "word": "catch",
+          "start": 226.273,
+          "end": 226.583,
+          "bold": false
+        },
+        {
+          "word": "dirt.",
+          "start": 226.583,
+          "end": 226.849,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 227.049,
+          "end": 227.272,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 227.272,
+          "end": 227.495,
+          "bold": false
+        },
+        {
+          "word": "carried",
+          "start": 227.495,
+          "end": 227.897,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 227.897,
+          "end": 228.031,
+          "bold": false
+        },
+        {
+          "word": "little",
+          "start": 228.031,
+          "end": 228.389,
+          "bold": false
+        },
+        {
+          "word": "moisture.",
+          "start": 228.389,
+          "end": 228.835,
+          "bold": true
+        },
+        {
+          "word": "Investigators",
+          "start": 229.035,
+          "end": 229.73,
+          "bold": false
+        },
+        {
+          "word": "believe",
+          "start": 229.73,
+          "end": 230.147,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 230.147,
+          "end": 230.425,
+          "bold": false
+        },
+        {
+          "word": "moisture",
+          "start": 230.425,
+          "end": 230.888,
+          "bold": true
+        },
+        {
+          "word": "froze",
+          "start": 230.888,
+          "end": 231.212,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 231.212,
+          "end": 231.397,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 231.397,
+          "end": 231.629,
+          "bold": false
+        },
+        {
+          "word": "strainers",
+          "start": 231.629,
+          "end": 232.138,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 232.138,
+          "end": 232.37,
+          "bold": false
+        },
+        {
+          "word": "turned",
+          "start": 232.37,
+          "end": 232.74,
+          "bold": false
+        },
+        {
+          "word": "them",
+          "start": 232.74,
+          "end": 233.018,
+          "bold": false
+        },
+        {
+          "word": "into",
+          "start": 233.018,
+          "end": 233.296,
+          "bold": false
+        },
+        {
+          "word": "plugs",
+          "start": 233.296,
+          "end": 233.62,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 233.62,
+          "end": 233.806,
+          "bold": false
+        },
+        {
+          "word": "ice.",
+          "start": 233.806,
+          "end": 234.037,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S25_deep",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "And there is a second problem. To push water out of a tank, the air has to beat the pressure of the sea at the tank's openings. The deeper you are, the harder the air has to push.",
+      "emphasis": [
+        "second problem",
+        "beat the pressure",
+        "harder"
+      ],
+      "visual": "Tank close-up: air pushing down, sea pushing up through the flood opening; the sea arrow grows bigger as the depth counter rises.",
+      "camera": "Split frame: tank on top, depth counter below.",
+      "overlays": [
+        "AIR vs SEA"
+      ],
+      "sfx": [],
+      "start": 234.337,
+      "duration": 9.559,
+      "end": 243.896,
+      "word_count": 38,
+      "captions": [
+        {
+          "word": "And",
+          "start": 234.337,
+          "end": 234.584,
+          "bold": false
+        },
+        {
+          "word": "there",
+          "start": 234.584,
+          "end": 234.929,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 234.929,
+          "end": 235.126,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 235.126,
+          "end": 235.274,
+          "bold": false
+        },
+        {
+          "word": "second",
+          "start": 235.274,
+          "end": 235.668,
+          "bold": false
+        },
+        {
+          "word": "problem.",
+          "start": 235.668,
+          "end": 236.111,
+          "bold": false
+        },
+        {
+          "word": "To",
+          "start": 236.311,
+          "end": 236.466,
+          "bold": false
+        },
+        {
+          "word": "push",
+          "start": 236.466,
+          "end": 236.699,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 236.699,
+          "end": 236.97,
+          "bold": false
+        },
+        {
+          "word": "out",
+          "start": 236.97,
+          "end": 237.164,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 237.164,
+          "end": 237.319,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 237.319,
+          "end": 237.436,
+          "bold": false
+        },
+        {
+          "word": "tank,",
+          "start": 237.436,
+          "end": 237.824,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 237.824,
+          "end": 238.017,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 238.017,
+          "end": 238.211,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 238.211,
+          "end": 238.405,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 238.405,
+          "end": 238.56,
+          "bold": false
+        },
+        {
+          "word": "beat",
+          "start": 238.56,
+          "end": 238.793,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 238.793,
+          "end": 238.987,
+          "bold": false
+        },
+        {
+          "word": "pressure",
+          "start": 238.987,
+          "end": 239.375,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 239.375,
+          "end": 239.53,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 239.53,
+          "end": 239.724,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 239.724,
+          "end": 239.918,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 239.918,
+          "end": 240.073,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 240.073,
+          "end": 240.267,
+          "bold": false
+        },
+        {
+          "word": "tank's",
+          "start": 240.267,
+          "end": 240.538,
+          "bold": false
+        },
+        {
+          "word": "openings.",
+          "start": 240.538,
+          "end": 240.926,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 241.126,
+          "end": 241.316,
+          "bold": false
+        },
+        {
+          "word": "deeper",
+          "start": 241.316,
+          "end": 241.62,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 241.62,
+          "end": 241.81,
+          "bold": false
+        },
+        {
+          "word": "are,",
+          "start": 241.81,
+          "end": 242.152,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 242.152,
+          "end": 242.342,
+          "bold": false
+        },
+        {
+          "word": "harder",
+          "start": 242.342,
+          "end": 242.646,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 242.646,
+          "end": 242.836,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 242.836,
+          "end": 243.026,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 243.026,
+          "end": 243.216,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 243.216,
+          "end": 243.368,
+          "bold": false
+        },
+        {
+          "word": "push.",
+          "start": 243.368,
+          "end": 243.596,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S26_choke",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "With the strainers choking the flow, only a trickle reached the tanks, and they barely emptied. Instead of rising, Thresher kept sinking, past her test depth and into the margin.",
+      "emphasis": [
+        "trickle",
+        "kept sinking"
+      ],
+      "visual": "Air particles slow to a trickle behind the iced strainer; cut to the depth scale: sub icon slides past TEST DEPTH into the hatched band.",
+      "camera": "Cut, then slow follow downward.",
+      "overlays": [
+        "TEST DEPTH"
+      ],
+      "sfx": [],
+      "start": 243.896,
+      "duration": 9.273,
+      "end": 253.169,
+      "word_count": 30,
+      "captions": [
+        {
+          "word": "With",
+          "start": 243.896,
+          "end": 244.135,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 244.135,
+          "end": 244.334,
+          "bold": false
+        },
+        {
+          "word": "strainers",
+          "start": 244.334,
+          "end": 244.772,
+          "bold": false
+        },
+        {
+          "word": "choking",
+          "start": 244.772,
+          "end": 245.131,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 245.131,
+          "end": 245.33,
+          "bold": false
+        },
+        {
+          "word": "flow,",
+          "start": 245.33,
+          "end": 245.728,
+          "bold": false
+        },
+        {
+          "word": "only",
+          "start": 245.728,
+          "end": 245.967,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 245.967,
+          "end": 246.087,
+          "bold": false
+        },
+        {
+          "word": "trickle",
+          "start": 246.087,
+          "end": 246.445,
+          "bold": true
+        },
+        {
+          "word": "reached",
+          "start": 246.445,
+          "end": 246.803,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 246.803,
+          "end": 247.003,
+          "bold": false
+        },
+        {
+          "word": "tanks,",
+          "start": 247.003,
+          "end": 247.441,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 247.441,
+          "end": 247.64,
+          "bold": false
+        },
+        {
+          "word": "they",
+          "start": 247.64,
+          "end": 247.879,
+          "bold": false
+        },
+        {
+          "word": "barely",
+          "start": 247.879,
+          "end": 248.197,
+          "bold": false
+        },
+        {
+          "word": "emptied.",
+          "start": 248.197,
+          "end": 248.556,
+          "bold": false
+        },
+        {
+          "word": "Instead",
+          "start": 248.756,
+          "end": 249.119,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 249.119,
+          "end": 249.28,
+          "bold": false
+        },
+        {
+          "word": "rising,",
+          "start": 249.28,
+          "end": 249.764,
+          "bold": false
+        },
+        {
+          "word": "Thresher",
+          "start": 249.764,
+          "end": 250.167,
+          "bold": false
+        },
+        {
+          "word": "kept",
+          "start": 250.167,
+          "end": 250.409,
+          "bold": false
+        },
+        {
+          "word": "sinking,",
+          "start": 250.409,
+          "end": 250.933,
+          "bold": false
+        },
+        {
+          "word": "past",
+          "start": 250.933,
+          "end": 251.175,
+          "bold": false
+        },
+        {
+          "word": "her",
+          "start": 251.175,
+          "end": 251.377,
+          "bold": false
+        },
+        {
+          "word": "test",
+          "start": 251.377,
+          "end": 251.619,
+          "bold": false
+        },
+        {
+          "word": "depth",
+          "start": 251.619,
+          "end": 251.901,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 251.901,
+          "end": 252.103,
+          "bold": false
+        },
+        {
+          "word": "into",
+          "start": 252.103,
+          "end": 252.345,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 252.345,
+          "end": 252.546,
+          "bold": false
+        },
+        {
+          "word": "margin.",
+          "start": 252.546,
+          "end": 252.869,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S27_loss",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "The ship on the surface heard a report of minor difficulties and an attempt to blow, then garbled messages, and then nothing. Thresher was lost with all one hundred and twenty nine people aboard.",
+      "emphasis": [
+        "all",
+        "lost"
+      ],
+      "visual": "Quiet and respectful: the surface ship alone on a grey sea; the depth scale fades to dark; 129 small dots in a calm grid, no faces.",
+      "camera": "Very slow fade; no shake.",
+      "overlays": [
+        "129"
+      ],
+      "sfx": [],
+      "start": 253.169,
+      "duration": 10.302,
+      "end": 263.471,
+      "word_count": 34,
+      "captions": [
+        {
+          "word": "The",
+          "start": 253.169,
+          "end": 253.374,
+          "bold": false
+        },
+        {
+          "word": "ship",
+          "start": 253.374,
+          "end": 253.62,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 253.62,
+          "end": 253.784,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 253.784,
+          "end": 253.989,
+          "bold": false
+        },
+        {
+          "word": "surface",
+          "start": 253.989,
+          "end": 254.358,
+          "bold": false
+        },
+        {
+          "word": "heard",
+          "start": 254.358,
+          "end": 254.645,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 254.645,
+          "end": 254.768,
+          "bold": false
+        },
+        {
+          "word": "report",
+          "start": 254.768,
+          "end": 255.096,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 255.096,
+          "end": 255.26,
+          "bold": false
+        },
+        {
+          "word": "minor",
+          "start": 255.26,
+          "end": 255.547,
+          "bold": false
+        },
+        {
+          "word": "difficulties",
+          "start": 255.547,
+          "end": 256.12,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 256.12,
+          "end": 256.325,
+          "bold": false
+        },
+        {
+          "word": "an",
+          "start": 256.325,
+          "end": 256.489,
+          "bold": false
+        },
+        {
+          "word": "attempt",
+          "start": 256.489,
+          "end": 256.858,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 256.858,
+          "end": 257.022,
+          "bold": false
+        },
+        {
+          "word": "blow,",
+          "start": 257.022,
+          "end": 257.432,
+          "bold": false
+        },
+        {
+          "word": "then",
+          "start": 257.432,
+          "end": 257.678,
+          "bold": false
+        },
+        {
+          "word": "garbled",
+          "start": 257.678,
+          "end": 258.047,
+          "bold": false
+        },
+        {
+          "word": "messages,",
+          "start": 258.047,
+          "end": 258.621,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 258.621,
+          "end": 258.826,
+          "bold": false
+        },
+        {
+          "word": "then",
+          "start": 258.826,
+          "end": 259.072,
+          "bold": false
+        },
+        {
+          "word": "nothing.",
+          "start": 259.072,
+          "end": 259.441,
+          "bold": false
+        },
+        {
+          "word": "Thresher",
+          "start": 259.641,
+          "end": 260.076,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 260.076,
+          "end": 260.294,
+          "bold": false
+        },
+        {
+          "word": "lost",
+          "start": 260.294,
+          "end": 260.556,
+          "bold": true
+        },
+        {
+          "word": "with",
+          "start": 260.556,
+          "end": 260.817,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 260.817,
+          "end": 261.035,
+          "bold": true
+        },
+        {
+          "word": "one",
+          "start": 261.035,
+          "end": 261.253,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 261.253,
+          "end": 261.645,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 261.645,
+          "end": 261.863,
+          "bold": false
+        },
+        {
+          "word": "twenty",
+          "start": 261.863,
+          "end": 262.212,
+          "bold": false
+        },
+        {
+          "word": "nine",
+          "start": 262.212,
+          "end": 262.473,
+          "bold": false
+        },
+        {
+          "word": "people",
+          "start": 262.473,
+          "end": 262.822,
+          "bold": false
+        },
+        {
+          "word": "aboard.",
+          "start": 262.822,
+          "end": 263.171,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S28_tinosa",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "Later, the Navy tried a full emergency blow at the dock on a sister submarine. The same thing happened. The air flow choked. A system everyone trusted had never been tested at full power the way it would be used.",
+      "emphasis": [
+        "sister submarine",
+        "never been tested"
+      ],
+      "visual": "Dockside generic sister-sub silhouette; a gauge needle stalls; a stamp 'FULL BLOW TEST: FAILED'.",
+      "camera": "Static, stamp slams in.",
+      "overlays": [
+        "FULL BLOW TEST: FAILED"
+      ],
+      "sfx": [],
+      "start": 263.471,
+      "duration": 12.565,
+      "end": 276.035,
+      "word_count": 40,
+      "captions": [
+        {
+          "word": "Later,",
+          "start": 263.471,
+          "end": 263.937,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 263.937,
+          "end": 264.15,
+          "bold": false
+        },
+        {
+          "word": "Navy",
+          "start": 264.15,
+          "end": 264.404,
+          "bold": false
+        },
+        {
+          "word": "tried",
+          "start": 264.404,
+          "end": 264.701,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 264.701,
+          "end": 264.828,
+          "bold": false
+        },
+        {
+          "word": "full",
+          "start": 264.828,
+          "end": 265.083,
+          "bold": false
+        },
+        {
+          "word": "emergency",
+          "start": 265.083,
+          "end": 265.55,
+          "bold": false
+        },
+        {
+          "word": "blow",
+          "start": 265.55,
+          "end": 265.804,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 265.804,
+          "end": 265.974,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 265.974,
+          "end": 266.186,
+          "bold": false
+        },
+        {
+          "word": "dock",
+          "start": 266.186,
+          "end": 266.441,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 266.441,
+          "end": 266.61,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 266.61,
+          "end": 266.738,
+          "bold": false
+        },
+        {
+          "word": "sister",
+          "start": 266.738,
+          "end": 267.077,
+          "bold": false
+        },
+        {
+          "word": "submarine.",
+          "start": 267.077,
+          "end": 267.544,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 267.744,
+          "end": 268.008,
+          "bold": false
+        },
+        {
+          "word": "same",
+          "start": 268.008,
+          "end": 268.326,
+          "bold": false
+        },
+        {
+          "word": "thing",
+          "start": 268.326,
+          "end": 268.696,
+          "bold": false
+        },
+        {
+          "word": "happened.",
+          "start": 268.696,
+          "end": 269.225,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 269.425,
+          "end": 269.722,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 269.722,
+          "end": 270.018,
+          "bold": false
+        },
+        {
+          "word": "flow",
+          "start": 270.018,
+          "end": 270.373,
+          "bold": false
+        },
+        {
+          "word": "choked.",
+          "start": 270.373,
+          "end": 270.847,
+          "bold": false
+        },
+        {
+          "word": "A",
+          "start": 271.047,
+          "end": 271.182,
+          "bold": false
+        },
+        {
+          "word": "system",
+          "start": 271.182,
+          "end": 271.543,
+          "bold": false
+        },
+        {
+          "word": "everyone",
+          "start": 271.543,
+          "end": 271.994,
+          "bold": false
+        },
+        {
+          "word": "trusted",
+          "start": 271.994,
+          "end": 272.399,
+          "bold": false
+        },
+        {
+          "word": "had",
+          "start": 272.399,
+          "end": 272.625,
+          "bold": false
+        },
+        {
+          "word": "never",
+          "start": 272.625,
+          "end": 272.94,
+          "bold": false
+        },
+        {
+          "word": "been",
+          "start": 272.94,
+          "end": 273.211,
+          "bold": false
+        },
+        {
+          "word": "tested",
+          "start": 273.211,
+          "end": 273.572,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 273.572,
+          "end": 273.752,
+          "bold": false
+        },
+        {
+          "word": "full",
+          "start": 273.752,
+          "end": 274.022,
+          "bold": false
+        },
+        {
+          "word": "power",
+          "start": 274.022,
+          "end": 274.338,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 274.338,
+          "end": 274.563,
+          "bold": false
+        },
+        {
+          "word": "way",
+          "start": 274.563,
+          "end": 274.789,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 274.789,
+          "end": 274.969,
+          "bold": false
+        },
+        {
+          "word": "would",
+          "start": 274.969,
+          "end": 275.284,
+          "bold": false
+        },
+        {
+          "word": "be",
+          "start": 275.284,
+          "end": 275.465,
+          "bold": false
+        },
+        {
+          "word": "used.",
+          "start": 275.465,
+          "end": 275.735,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S29_strengthened",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "Reviews afterward found a deeper pattern. Many of Thresher's systems were older designs that had been strengthened for more pressure, not designed for it from the start. And many pipe joints had never been properly checked.",
+      "emphasis": [
+        "strengthened",
+        "designed",
+        "never been properly checked"
+      ],
+      "visual": "Two blueprints side by side: an old pipe with extra patches labelled STRENGTHENED FOR, and a clean new pipe labelled DESIGNED FOR.",
+      "camera": "Pan from left blueprint to right.",
+      "overlays": [
+        "STRENGTHENED FOR",
+        "DESIGNED FOR"
+      ],
+      "sfx": [],
+      "start": 276.035,
+      "duration": 11.865,
+      "end": 287.901,
+      "word_count": 36,
+      "captions": [
+        {
+          "word": "Reviews",
+          "start": 276.035,
+          "end": 276.459,
+          "bold": false
+        },
+        {
+          "word": "afterward",
+          "start": 276.459,
+          "end": 276.976,
+          "bold": false
+        },
+        {
+          "word": "found",
+          "start": 276.976,
+          "end": 277.305,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 277.305,
+          "end": 277.447,
+          "bold": false
+        },
+        {
+          "word": "deeper",
+          "start": 277.447,
+          "end": 277.823,
+          "bold": false
+        },
+        {
+          "word": "pattern.",
+          "start": 277.823,
+          "end": 278.246,
+          "bold": false
+        },
+        {
+          "word": "Many",
+          "start": 278.446,
+          "end": 278.698,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 278.698,
+          "end": 278.865,
+          "bold": false
+        },
+        {
+          "word": "Thresher's",
+          "start": 278.865,
+          "end": 279.326,
+          "bold": false
+        },
+        {
+          "word": "systems",
+          "start": 279.326,
+          "end": 279.704,
+          "bold": false
+        },
+        {
+          "word": "were",
+          "start": 279.704,
+          "end": 279.955,
+          "bold": false
+        },
+        {
+          "word": "older",
+          "start": 279.955,
+          "end": 280.248,
+          "bold": false
+        },
+        {
+          "word": "designs",
+          "start": 280.248,
+          "end": 280.625,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 280.625,
+          "end": 280.877,
+          "bold": false
+        },
+        {
+          "word": "had",
+          "start": 280.877,
+          "end": 281.086,
+          "bold": false
+        },
+        {
+          "word": "been",
+          "start": 281.086,
+          "end": 281.338,
+          "bold": false
+        },
+        {
+          "word": "strengthened",
+          "start": 281.338,
+          "end": 281.924,
+          "bold": true
+        },
+        {
+          "word": "for",
+          "start": 281.924,
+          "end": 282.134,
+          "bold": false
+        },
+        {
+          "word": "more",
+          "start": 282.134,
+          "end": 282.385,
+          "bold": false
+        },
+        {
+          "word": "pressure,",
+          "start": 282.385,
+          "end": 282.972,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 282.972,
+          "end": 283.182,
+          "bold": false
+        },
+        {
+          "word": "designed",
+          "start": 283.182,
+          "end": 283.601,
+          "bold": true
+        },
+        {
+          "word": "for",
+          "start": 283.601,
+          "end": 283.81,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 283.81,
+          "end": 283.978,
+          "bold": false
+        },
+        {
+          "word": "from",
+          "start": 283.978,
+          "end": 284.229,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 284.229,
+          "end": 284.439,
+          "bold": false
+        },
+        {
+          "word": "start.",
+          "start": 284.439,
+          "end": 284.732,
+          "bold": false
+        },
+        {
+          "word": "And",
+          "start": 284.932,
+          "end": 285.147,
+          "bold": false
+        },
+        {
+          "word": "many",
+          "start": 285.147,
+          "end": 285.405,
+          "bold": false
+        },
+        {
+          "word": "pipe",
+          "start": 285.405,
+          "end": 285.664,
+          "bold": false
+        },
+        {
+          "word": "joints",
+          "start": 285.664,
+          "end": 286.008,
+          "bold": false
+        },
+        {
+          "word": "had",
+          "start": 286.008,
+          "end": 286.223,
+          "bold": false
+        },
+        {
+          "word": "never",
+          "start": 286.223,
+          "end": 286.525,
+          "bold": false
+        },
+        {
+          "word": "been",
+          "start": 286.525,
+          "end": 286.783,
+          "bold": false
+        },
+        {
+          "word": "properly",
+          "start": 286.783,
+          "end": 287.213,
+          "bold": false
+        },
+        {
+          "word": "checked.",
+          "start": 287.213,
+          "end": 287.601,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S30_subsafe",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "So the Navy created a program called SUBSAFE. The air now has to be dried before it is stored. The emergency blow must work at every depth the submarine can go. And critical joints are welded and inspected.",
+      "emphasis": [
+        "SUBSAFE",
+        "dried",
+        "every depth",
+        "welded"
+      ],
+      "visual": "Blueprint checklist ticks on each spoken item: DRY AIR, BLOW WORKS AT EVERY DEPTH, WELDED + INSPECTED JOINTS. The pipe from scene 24 reappears, frost-free, with a dryer box.",
+      "camera": "Static checklist; each tick lands on its word.",
+      "overlays": [
+        "SUBSAFE",
+        "DRY AIR",
+        "EVERY DEPTH",
+        "WELDED JOINTS"
+      ],
+      "sfx": [],
+      "start": 287.901,
+      "duration": 12.142,
+      "end": 300.043,
+      "word_count": 38,
+      "captions": [
+        {
+          "word": "So",
+          "start": 287.901,
+          "end": 288.098,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 288.098,
+          "end": 288.346,
+          "bold": false
+        },
+        {
+          "word": "Navy",
+          "start": 288.346,
+          "end": 288.643,
+          "bold": false
+        },
+        {
+          "word": "created",
+          "start": 288.643,
+          "end": 289.088,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 289.088,
+          "end": 289.236,
+          "bold": false
+        },
+        {
+          "word": "program",
+          "start": 289.236,
+          "end": 289.682,
+          "bold": false
+        },
+        {
+          "word": "called",
+          "start": 289.682,
+          "end": 290.077,
+          "bold": false
+        },
+        {
+          "word": "SUBSAFE.",
+          "start": 290.077,
+          "end": 290.523,
+          "bold": true
+        },
+        {
+          "word": "The",
+          "start": 290.723,
+          "end": 290.942,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 290.942,
+          "end": 291.161,
+          "bold": false
+        },
+        {
+          "word": "now",
+          "start": 291.161,
+          "end": 291.38,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 291.38,
+          "end": 291.599,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 291.599,
+          "end": 291.774,
+          "bold": false
+        },
+        {
+          "word": "be",
+          "start": 291.774,
+          "end": 291.949,
+          "bold": false
+        },
+        {
+          "word": "dried",
+          "start": 291.949,
+          "end": 292.256,
+          "bold": true
+        },
+        {
+          "word": "before",
+          "start": 292.256,
+          "end": 292.606,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 292.606,
+          "end": 292.782,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 292.782,
+          "end": 292.957,
+          "bold": false
+        },
+        {
+          "word": "stored.",
+          "start": 292.957,
+          "end": 293.307,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 293.507,
+          "end": 293.735,
+          "bold": false
+        },
+        {
+          "word": "emergency",
+          "start": 293.735,
+          "end": 294.237,
+          "bold": false
+        },
+        {
+          "word": "blow",
+          "start": 294.237,
+          "end": 294.51,
+          "bold": false
+        },
+        {
+          "word": "must",
+          "start": 294.51,
+          "end": 294.784,
+          "bold": false
+        },
+        {
+          "word": "work",
+          "start": 294.784,
+          "end": 295.057,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 295.057,
+          "end": 295.24,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 295.24,
+          "end": 295.559,
+          "bold": false
+        },
+        {
+          "word": "depth",
+          "start": 295.559,
+          "end": 295.878,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 295.878,
+          "end": 296.106,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 296.106,
+          "end": 296.607,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 296.607,
+          "end": 296.835,
+          "bold": false
+        },
+        {
+          "word": "go.",
+          "start": 296.835,
+          "end": 297.018,
+          "bold": false
+        },
+        {
+          "word": "And",
+          "start": 297.218,
+          "end": 297.46,
+          "bold": false
+        },
+        {
+          "word": "critical",
+          "start": 297.46,
+          "end": 297.946,
+          "bold": false
+        },
+        {
+          "word": "joints",
+          "start": 297.946,
+          "end": 298.334,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 298.334,
+          "end": 298.577,
+          "bold": false
+        },
+        {
+          "word": "welded",
+          "start": 298.577,
+          "end": 298.966,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 298.966,
+          "end": 299.208,
+          "bold": false
+        },
+        {
+          "word": "inspected.",
+          "start": 299.208,
+          "end": 299.743,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S31_proof",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "The big change was not a thicker hull. It was proof, on paper and in testing. Every part that keeps the sea out, or helps the boat recover from flooding, has to be certified, documented, and checked again and again.",
+      "emphasis": [
+        "not a thicker hull",
+        "proof",
+        "certified"
+      ],
+      "visual": "A thick hull icon gets crossed out; a stack of stamped certificates and a magnifying glass appear over a pipe joint.",
+      "camera": "Push-in on the certificate stack.",
+      "overlays": [
+        "CERTIFIED",
+        "AUDITED"
+      ],
+      "sfx": [],
+      "start": 300.043,
+      "duration": 11.965,
+      "end": 312.008,
+      "word_count": 40,
+      "captions": [
+        {
+          "word": "The",
+          "start": 300.043,
+          "end": 300.277,
+          "bold": false
+        },
+        {
+          "word": "big",
+          "start": 300.277,
+          "end": 300.512,
+          "bold": false
+        },
+        {
+          "word": "change",
+          "start": 300.512,
+          "end": 300.888,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 300.888,
+          "end": 301.123,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 301.123,
+          "end": 301.358,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 301.358,
+          "end": 301.499,
+          "bold": false
+        },
+        {
+          "word": "thicker",
+          "start": 301.499,
+          "end": 301.921,
+          "bold": false
+        },
+        {
+          "word": "hull.",
+          "start": 301.921,
+          "end": 302.203,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 302.403,
+          "end": 302.579,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 302.579,
+          "end": 302.798,
+          "bold": false
+        },
+        {
+          "word": "proof,",
+          "start": 302.798,
+          "end": 303.28,
+          "bold": true
+        },
+        {
+          "word": "on",
+          "start": 303.28,
+          "end": 303.456,
+          "bold": false
+        },
+        {
+          "word": "paper",
+          "start": 303.456,
+          "end": 303.763,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 303.763,
+          "end": 303.982,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 303.982,
+          "end": 304.158,
+          "bold": false
+        },
+        {
+          "word": "testing.",
+          "start": 304.158,
+          "end": 304.553,
+          "bold": false
+        },
+        {
+          "word": "Every",
+          "start": 304.753,
+          "end": 305.034,
+          "bold": false
+        },
+        {
+          "word": "part",
+          "start": 305.034,
+          "end": 305.275,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 305.275,
+          "end": 305.516,
+          "bold": false
+        },
+        {
+          "word": "keeps",
+          "start": 305.516,
+          "end": 305.798,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 305.798,
+          "end": 305.999,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 305.999,
+          "end": 306.2,
+          "bold": false
+        },
+        {
+          "word": "out,",
+          "start": 306.2,
+          "end": 306.562,
+          "bold": false
+        },
+        {
+          "word": "or",
+          "start": 306.562,
+          "end": 306.722,
+          "bold": false
+        },
+        {
+          "word": "helps",
+          "start": 306.722,
+          "end": 307.004,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 307.004,
+          "end": 307.205,
+          "bold": false
+        },
+        {
+          "word": "boat",
+          "start": 307.205,
+          "end": 307.446,
+          "bold": false
+        },
+        {
+          "word": "recover",
+          "start": 307.446,
+          "end": 307.808,
+          "bold": false
+        },
+        {
+          "word": "from",
+          "start": 307.808,
+          "end": 308.049,
+          "bold": false
+        },
+        {
+          "word": "flooding,",
+          "start": 308.049,
+          "end": 308.612,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 308.612,
+          "end": 308.813,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 308.813,
+          "end": 308.974,
+          "bold": false
+        },
+        {
+          "word": "be",
+          "start": 308.974,
+          "end": 309.135,
+          "bold": false
+        },
+        {
+          "word": "certified,",
+          "start": 309.135,
+          "end": 309.738,
+          "bold": true
+        },
+        {
+          "word": "documented,",
+          "start": 309.738,
+          "end": 310.381,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 310.381,
+          "end": 310.582,
+          "bold": false
+        },
+        {
+          "word": "checked",
+          "start": 310.582,
+          "end": 310.944,
+          "bold": false
+        },
+        {
+          "word": "again",
+          "start": 310.944,
+          "end": 311.225,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 311.225,
+          "end": 311.426,
+          "bold": false
+        },
+        {
+          "word": "again.",
+          "start": 311.426,
+          "end": 311.708,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S32_record",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "The Navy says that since SUBSAFE began, no submarine certified under the program has been lost at sea.",
+      "emphasis": [
+        "no submarine",
+        "lost"
+      ],
+      "visual": "The cutaway sub rises smoothly through the water toward light; depth gauge needle climbs back up.",
+      "camera": "Follow-shot upward with the sub.",
+      "overlays": [],
+      "sfx": [],
+      "start": 312.008,
+      "duration": 5.897,
+      "end": 317.905,
+      "word_count": 18,
+      "captions": [
+        {
+          "word": "The",
+          "start": 312.008,
+          "end": 312.235,
+          "bold": false
+        },
+        {
+          "word": "Navy",
+          "start": 312.235,
+          "end": 312.508,
+          "bold": false
+        },
+        {
+          "word": "says",
+          "start": 312.508,
+          "end": 312.781,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 312.781,
+          "end": 313.054,
+          "bold": false
+        },
+        {
+          "word": "since",
+          "start": 313.054,
+          "end": 313.373,
+          "bold": false
+        },
+        {
+          "word": "SUBSAFE",
+          "start": 313.373,
+          "end": 313.782,
+          "bold": false
+        },
+        {
+          "word": "began,",
+          "start": 313.782,
+          "end": 314.283,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 314.283,
+          "end": 314.465,
+          "bold": false
+        },
+        {
+          "word": "submarine",
+          "start": 314.465,
+          "end": 314.966,
+          "bold": false
+        },
+        {
+          "word": "certified",
+          "start": 314.966,
+          "end": 315.466,
+          "bold": false
+        },
+        {
+          "word": "under",
+          "start": 315.466,
+          "end": 315.785,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 315.785,
+          "end": 316.012,
+          "bold": false
+        },
+        {
+          "word": "program",
+          "start": 316.012,
+          "end": 316.422,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 316.422,
+          "end": 316.649,
+          "bold": false
+        },
+        {
+          "word": "been",
+          "start": 316.649,
+          "end": 316.922,
+          "bold": false
+        },
+        {
+          "word": "lost",
+          "start": 316.922,
+          "end": 317.195,
+          "bold": true
+        },
+        {
+          "word": "at",
+          "start": 317.195,
+          "end": 317.378,
+          "bold": false
+        },
+        {
+          "word": "sea.",
+          "start": 317.378,
+          "end": 317.605,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S33_ending",
+      "chapter": "Ending",
+      "beat": "Ending",
+      "narration": "So the scariest part of the deep is not the crushing water. Engineers can plan for that. The scary part is trusting a rescue plan that nobody has tried under real pressure.",
+      "emphasis": [
+        "not the crushing water",
+        "nobody has tried"
+      ],
+      "visual": "Sub breaks the surface; frame splits: left the frozen strainer, right the dry one; hold on the dry strainer.",
+      "camera": "Gentle pull-out.",
+      "overlays": [],
+      "sfx": [],
+      "start": 317.905,
+      "duration": 9.953,
+      "end": 327.858,
+      "word_count": 32,
+      "captions": [
+        {
+          "word": "So",
+          "start": 317.905,
+          "end": 318.077,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 318.077,
+          "end": 318.292,
+          "bold": false
+        },
+        {
+          "word": "scariest",
+          "start": 318.292,
+          "end": 318.722,
+          "bold": false
+        },
+        {
+          "word": "part",
+          "start": 318.722,
+          "end": 318.98,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 318.98,
+          "end": 319.152,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 319.152,
+          "end": 319.367,
+          "bold": false
+        },
+        {
+          "word": "deep",
+          "start": 319.367,
+          "end": 319.625,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 319.625,
+          "end": 319.796,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 319.796,
+          "end": 320.011,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 320.011,
+          "end": 320.226,
+          "bold": false
+        },
+        {
+          "word": "crushing",
+          "start": 320.226,
+          "end": 320.656,
+          "bold": false
+        },
+        {
+          "word": "water.",
+          "start": 320.656,
+          "end": 320.957,
+          "bold": false
+        },
+        {
+          "word": "Engineers",
+          "start": 321.157,
+          "end": 321.744,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 321.744,
+          "end": 322.011,
+          "bold": false
+        },
+        {
+          "word": "plan",
+          "start": 322.011,
+          "end": 322.331,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 322.331,
+          "end": 322.598,
+          "bold": false
+        },
+        {
+          "word": "that.",
+          "start": 322.598,
+          "end": 322.918,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 323.118,
+          "end": 323.345,
+          "bold": false
+        },
+        {
+          "word": "scary",
+          "start": 323.345,
+          "end": 323.662,
+          "bold": false
+        },
+        {
+          "word": "part",
+          "start": 323.662,
+          "end": 323.934,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 323.934,
+          "end": 324.115,
+          "bold": false
+        },
+        {
+          "word": "trusting",
+          "start": 324.115,
+          "end": 324.568,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 324.568,
+          "end": 324.704,
+          "bold": false
+        },
+        {
+          "word": "rescue",
+          "start": 324.704,
+          "end": 325.066,
+          "bold": false
+        },
+        {
+          "word": "plan",
+          "start": 325.066,
+          "end": 325.338,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 325.338,
+          "end": 325.61,
+          "bold": false
+        },
+        {
+          "word": "nobody",
+          "start": 325.61,
+          "end": 325.972,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 325.972,
+          "end": 326.199,
+          "bold": false
+        },
+        {
+          "word": "tried",
+          "start": 326.199,
+          "end": 326.516,
+          "bold": false
+        },
+        {
+          "word": "under",
+          "start": 326.516,
+          "end": 326.833,
+          "bold": false
+        },
+        {
+          "word": "real",
+          "start": 326.833,
+          "end": 327.105,
+          "bold": false
+        },
+        {
+          "word": "pressure.",
+          "start": 327.105,
+          "end": 327.558,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S34_cta",
+      "chapter": "Ending",
+      "beat": "Ending",
+      "narration": "Which safety system in your own life have you trusted without ever seeing it tested? Tell us in the comments, and subscribe for more of how things really work.",
+      "emphasis": [
+        "trusted",
+        "tested"
+      ],
+      "visual": "Calm surface at sunset in the navy and amber palette; channel name small in the corner; end-screen space on the right.",
+      "camera": "Static, slow drift.",
+      "overlays": [],
+      "sfx": [],
+      "start": 327.858,
+      "duration": 8.252,
+      "end": 336.109,
+      "word_count": 29,
+      "captions": [
+        {
+          "word": "Which",
+          "start": 327.858,
+          "end": 328.141,
+          "bold": false
+        },
+        {
+          "word": "safety",
+          "start": 328.141,
+          "end": 328.464,
+          "bold": false
+        },
+        {
+          "word": "system",
+          "start": 328.464,
+          "end": 328.788,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 328.788,
+          "end": 328.949,
+          "bold": false
+        },
+        {
+          "word": "your",
+          "start": 328.949,
+          "end": 329.192,
+          "bold": false
+        },
+        {
+          "word": "own",
+          "start": 329.192,
+          "end": 329.394,
+          "bold": false
+        },
+        {
+          "word": "life",
+          "start": 329.394,
+          "end": 329.637,
+          "bold": false
+        },
+        {
+          "word": "have",
+          "start": 329.637,
+          "end": 329.879,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 329.879,
+          "end": 330.081,
+          "bold": false
+        },
+        {
+          "word": "trusted",
+          "start": 330.081,
+          "end": 330.445,
+          "bold": true
+        },
+        {
+          "word": "without",
+          "start": 330.445,
+          "end": 330.809,
+          "bold": false
+        },
+        {
+          "word": "ever",
+          "start": 330.809,
+          "end": 331.052,
+          "bold": false
+        },
+        {
+          "word": "seeing",
+          "start": 331.052,
+          "end": 331.375,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 331.375,
+          "end": 331.537,
+          "bold": false
+        },
+        {
+          "word": "tested?",
+          "start": 331.537,
+          "end": 331.86,
+          "bold": true
+        },
+        {
+          "word": "Tell",
+          "start": 332.06,
+          "end": 332.308,
+          "bold": false
+        },
+        {
+          "word": "us",
+          "start": 332.308,
+          "end": 332.472,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 332.472,
+          "end": 332.637,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 332.637,
+          "end": 332.843,
+          "bold": false
+        },
+        {
+          "word": "comments,",
+          "start": 332.843,
+          "end": 333.42,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 333.42,
+          "end": 333.626,
+          "bold": false
+        },
+        {
+          "word": "subscribe",
+          "start": 333.626,
+          "end": 334.079,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 334.079,
+          "end": 334.285,
+          "bold": false
+        },
+        {
+          "word": "more",
+          "start": 334.285,
+          "end": 334.532,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 334.532,
+          "end": 334.697,
+          "bold": false
+        },
+        {
+          "word": "how",
+          "start": 334.697,
+          "end": 334.903,
+          "bold": false
+        },
+        {
+          "word": "things",
+          "start": 334.903,
+          "end": 335.233,
+          "bold": false
+        },
+        {
+          "word": "really",
+          "start": 335.233,
+          "end": 335.562,
+          "bold": false
+        },
+        {
+          "word": "work.",
+          "start": 335.562,
+          "end": 335.809,
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "sources_checked": "see research_notes.md and ../002-submarine-too-deep/research_notes.md",
+  "unverified": [
+    "Emergency blow works without power: softened, not spoken",
+    "Loss of power after the flooding: Court finding per secondary sources; wording kept general"
+  ],
+  "sync_note": "Timings come from the generated voiceover. Sentence timings exact; word times estimated by word length."
+}
