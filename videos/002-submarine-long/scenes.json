@@ -1,0 +1,598 @@
+{
+  "project": "002-submarine-long",
+  "status": "gate3_draft_2026-12-03",
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "style": {
+    "structure": "naive fix on an extreme case",
+    "look": "Cartoon cutaway house look (as 001) with real camera moves; NEW submarine drawings.",
+    "palette": "deep navy water darkening with depth, amber for key parts, red only for danger lines, frost white for ice",
+    "captions": {
+      "position": "lower part (16:9 starter)",
+      "mode": "word-by-word",
+      "emphasis": "amber on listed key words"
+    },
+    "audio": {
+      "music": "tense, low bed, continuous",
+      "loudness": "-16 LUFS"
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "Picture a submarine drifting down past the deepest point it was ever meant to reach. The fix sounds easy. Blow the water out of the tanks, and float back up to the surface.",
+      "emphasis": [
+        "deepest",
+        "easy",
+        "float"
+      ],
+      "visual": "Navy water, one cutaway submarine sinking slowly; amber depth gauge on the right edge, needle creeping down past a dashed line.",
+      "camera": "Slow follow-shot downward with the sub; slight push-in.",
+      "overlays": [
+        "depth gauge"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S02_hook2",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "In nineteen sixty-three, one crew tried exactly that, and it did not work. By the end of this video, you will know why the obvious fix failed, and what the Navy changed so it would never fail that way again.",
+      "emphasis": [
+        "1963",
+        "did not work",
+        "never"
+      ],
+      "visual": "A '1963' date card slides in; the sub fades to a dark silhouette; title card 'WHY COULDN'T IT FLOAT BACK UP?'.",
+      "camera": "Pan down past the silhouette into darker water.",
+      "overlays": [
+        "1963"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S03_float",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "First, how does a submarine go up and down at all? It is not the propeller doing the work. It is weight, and the trick is changing that weight while you are underwater.",
+      "emphasis": [
+        "up and down",
+        "weight"
+      ],
+      "visual": "Cutaway submarine at the surface; a big 'WEIGHT?' question tag hangs off it; propeller spins but an X appears over it.",
+      "camera": "Push-in from wide shot to the hull.",
+      "overlays": [
+        "NOT THE PROPELLER"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S04_tanks",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "Wrapped around the hull are ballast tanks. Open the vents at the top and seawater pours in through openings at the bottom. The submarine gets heavier than the water it pushes aside, so it sinks.",
+      "emphasis": [
+        "ballast tanks",
+        "heavier",
+        "sinks"
+      ],
+      "visual": "Cutaway: outer tanks highlighted amber; vents open at top (air puffs out), water fills from bottom flood openings; sub dips.",
+      "camera": "Hold, then slow tilt down as the sub sinks.",
+      "overlays": [
+        "BALLAST TANKS",
+        "VENTS",
+        "FLOOD OPENINGS"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S05_air",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "To come back up, the crew opens bottles of compressed air into the same tanks. The air shoves the water back out of the bottom, the submarine gets lighter, and up it goes.",
+      "emphasis": [
+        "compressed air",
+        "lighter"
+      ],
+      "visual": "Air bottles (flasks) inside the hull glow; arrows run through pipes to the tanks; blue water pushed out the bottom; sub rises.",
+      "camera": "Follow the air along the pipe, then pull back to see the whole boat rise.",
+      "overlays": [
+        "AIR FLASKS"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S06_emergency",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "Normally this is done gently, a little at a time. But there is also an emergency version. It dumps a big store of high-pressure air into the tanks all at once, to throw out the water as fast as possible.",
+      "emphasis": [
+        "gently",
+        "emergency",
+        "all at once"
+      ],
+      "visual": "Split frame: left, a slow trickle of bubbles labelled NORMAL; right, a red EMERGENCY BLOW handle pulled and a burst of air.",
+      "camera": "Side-by-side, quick push onto the emergency side.",
+      "overlays": [
+        "NORMAL",
+        "EMERGENCY BLOW"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S07_simple",
+      "chapter": "How a submarine floats and sinks",
+      "beat": "How a submarine floats and sinks",
+      "narration": "So the plan really does look simple. Something goes wrong deep down, you hit the emergency blow, and you rise. To see why it can fail, we need to look at the water itself.",
+      "emphasis": [
+        "simple",
+        "fail"
+      ],
+      "visual": "Checklist card: 'Problem deep? -> Emergency blow -> Rise' with a tick mark that then wobbles.",
+      "camera": "Static card, then a slow zoom out into the ocean.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S08_atm",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Right now, the air above you presses on every part of your body. Scientists call that one atmosphere. You do not feel it, because the air inside you pushes back just as hard.",
+      "emphasis": [
+        "one atmosphere",
+        "pushes back"
+      ],
+      "visual": "Simple figure-free scene: a small cube at the beach; a tall column of air above it labelled '1 atm'; arrows press in and out equally.",
+      "camera": "Tilt up the air column, then back down.",
+      "overlays": [
+        "1 ATMOSPHERE"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S09_ten",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Water is far heavier than air. Every ten metres you go down, the sea adds about one more atmosphere. That is like stacking a whole extra sky on top of you, again and again.",
+      "emphasis": [
+        "ten metres",
+        "one more",
+        "extra sky"
+      ],
+      "visual": "Depth ruler on the left; the cube sinks; at each 10 m tick a translucent 'sky slab' stacks on the cube; counter 1, 2, 3, 4 atm.",
+      "camera": "Camera follows the cube down the ruler.",
+      "overlays": [
+        "+1 atm every 10 m"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S10_300",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Take a submarine three hundred metres down. The water outside is pushing about thirty times harder than the air inside. That difference is what the hull has to hold back, every second.",
+      "emphasis": [
+        "three hundred",
+        "thirty times"
+      ],
+      "visual": "Depth gauge sweeps to 300 m; inside the hull a small '1 atm' badge, outside a big '31 atm' badge; arrows press inward on the hull.",
+      "camera": "Push-in on the hull wall.",
+      "overlays": [
+        "300 m",
+        "about 31 atm outside",
+        "about 1 atm inside"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S11_cars",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Here is what that feels like. Draw a postcard on the side of the hull. At that depth, the sea is pressing on that one postcard with about the weight of three cars.",
+      "emphasis": [
+        "postcard",
+        "three cars"
+      ],
+      "visual": "Amber postcard rectangle drawn on the hull skin; three flat cartoon cars drop and stack on it, one per beat.",
+      "camera": "Close-up on the postcard; each car lands with a small camera bump.",
+      "overlays": [
+        "about 4.6 tonnes"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S12_whole",
+      "chapter": "The weight of the ocean",
+      "beat": "The weight of the ocean",
+      "narration": "Now cover the whole submarine in postcards. Thousands of them, each one carrying three cars, all squeezing inward at once. That is the job of the hull.",
+      "emphasis": [
+        "whole submarine",
+        "squeezing inward"
+      ],
+      "visual": "Grid of postcards spreads over the entire hull; inward arrows multiply all around.",
+      "camera": "Slow pull-out to show the whole boat.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S13_rings",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "A pressure hull is basically a long steel tube, stiffened on the inside by rings, like the hoops of a barrel. The rings have one main job. They keep the tube perfectly round.",
+      "emphasis": [
+        "steel tube",
+        "rings",
+        "round"
+      ],
+      "visual": "Cutaway slices away to show the hull as a tube with evenly spaced ring frames inside (generic).",
+      "camera": "Camera flies along the inside of the tube past the rings.",
+      "overlays": [
+        "RING FRAMES",
+        "generic"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S14_round",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "Round matters because a perfect circle shares the squeeze evenly all the way around. If one spot gets a little flatter, the pressure starts pushing that spot in even harder.",
+      "emphasis": [
+        "perfect circle",
+        "flatter",
+        "harder"
+      ],
+      "visual": "Cross-section ring with even arrows; then one side flattens slightly and its arrows grow longer and redder.",
+      "camera": "Static cross-section, slow push on the flat spot.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S15_depths",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "So engineers give every submarine a test depth, the deepest it is proven to go. Below that, they leave a safety margin. Below the margin is collapse depth, where the hull is expected to fail.",
+      "emphasis": [
+        "test depth",
+        "safety margin",
+        "collapse depth"
+      ],
+      "visual": "Depth scale: TEST DEPTH line (amber), hatched SAFETY MARGIN band, COLLAPSE DEPTH line (red). No numbers.",
+      "camera": "Pan down the scale line by line.",
+      "overlays": [
+        "TEST DEPTH",
+        "SAFETY MARGIN",
+        "COLLAPSE DEPTH"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S16_secret",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "The real numbers for military submarines are kept secret, so you will not see them here. What matters is the shape of the danger, and it is not what most people expect.",
+      "emphasis": [
+        "secret",
+        "not what most people expect"
+      ],
+      "visual": "The depth scale numbers are blacked out with a 'CLASSIFIED' stamp.",
+      "camera": "Small zoom on the stamp.",
+      "overlays": [
+        "CLASSIFIED"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S17_allatonce",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "A hull past its limit does not dent slowly like a can in your hand. It holds, and holds, and then the rings lose their round shape and the whole section gives way in a fraction of a second.",
+      "emphasis": [
+        "holds",
+        "fraction of a second"
+      ],
+      "visual": "Cross-section ring under growing arrows: perfectly still for a beat... then snaps into a buckled shape in a few frames (generic).",
+      "camera": "Hold steady, then a sharp short camera shake on the snap.",
+      "overlays": [
+        "generic"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S18_noslow",
+      "chapter": "When the hull gives way",
+      "beat": "When the hull gives way",
+      "narration": "That is why there is no slow warning to wait for. The only safe plan is to never get that deep, and if something goes wrong, to get back up long before the line.",
+      "emphasis": [
+        "no slow warning",
+        "never get that deep"
+      ],
+      "visual": "Back to the depth scale; sub icon well above the hatched band; an upward arrow from the sub.",
+      "camera": "Pull back to the full scale.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S19_thresher",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "On the tenth of April, nineteen sixty-three, the American nuclear submarine Thresher was on deep test dives in the Atlantic off New England, with a support ship waiting on the surface.",
+      "emphasis": [
+        "Thresher",
+        "test dives"
+      ],
+      "visual": "Paper-style map of the North Atlantic coast; generic attack-sub silhouette (no hull number) below, support ship silhouette above.",
+      "camera": "Slow zoom from the map onto the dive spot.",
+      "overlays": [
+        "USS THRESHER",
+        "10 APRIL 1963"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S20_new",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "Thresher was one of the most advanced submarines of her time, built to dive deeper than the boats before her. On board were one hundred and twenty nine people, sailors and civilian technicians.",
+      "emphasis": [
+        "most advanced",
+        "deeper"
+      ],
+      "visual": "Side cutaway of a generic sleek submarine; small dots fill the compartments to suggest crew, no faces.",
+      "camera": "Slow pan along the hull.",
+      "overlays": [
+        "129 aboard"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S21_leak",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "Near her test depth, investigators believed a joint in a seawater pipe gave way. Seawater sprayed in, and soon she lost the power she needed to drive herself upward.",
+      "emphasis": [
+        "pipe joint",
+        "lost the power"
+      ],
+      "visual": "Cutaway close-up: a brazed joint in a pipe cracks and sprays; warning lights; the propeller slows and stops.",
+      "camera": "Quick push into the joint, then pull back to the stopped propeller.",
+      "overlays": [
+        "PIPE JOINT",
+        "investigators believed"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S22_blow",
+      "chapter": "USS Thresher, 1963",
+      "beat": "USS Thresher, 1963",
+      "narration": "So the crew did the obvious thing. They hit the emergency blow, and high-pressure air rushed toward the ballast tanks. It should have been enough.",
+      "emphasis": [
+        "obvious thing",
+        "emergency blow"
+      ],
+      "visual": "The red EMERGENCY BLOW handle from scene 6 is pulled; air arrows race along the pipes toward the tanks.",
+      "camera": "Follow the air along the pipe.",
+      "overlays": [
+        "EMERGENCY BLOW"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S23_cold",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "Watch the air lines. When air bursts out of a high-pressure bottle and expands, it gets very cold, very fast. It is the same reason a spray can feels icy when you use it.",
+      "emphasis": [
+        "air lines",
+        "very cold",
+        "spray can"
+      ],
+      "visual": "Zoom into one pipe: air particles speed up and turn from white to pale blue; a thermometer icon drops; small inset of a spray can frosting.",
+      "camera": "Zoom from cutaway into the pipe.",
+      "overlays": [
+        "EXPANDING AIR = COLD"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S24_strainer",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "Inside the pipes sat small mesh filters called strainers, there to catch dirt. The air carried a little moisture. Investigators believe that moisture froze on the strainers and turned them into plugs of ice.",
+      "emphasis": [
+        "strainers",
+        "moisture",
+        "ice"
+      ],
+      "visual": "Mesh strainer inside the pipe; frost crystals grow across the mesh until it is white.",
+      "camera": "Macro hold on the strainer as frost grows.",
+      "overlays": [
+        "STRAINER",
+        "ICE",
+        "simplified"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S25_deep",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "And there is a second problem. To push water out of a tank, the air has to beat the pressure of the sea at the tank's openings. The deeper you are, the harder the air has to push.",
+      "emphasis": [
+        "second problem",
+        "beat the pressure",
+        "harder"
+      ],
+      "visual": "Tank close-up: air pushing down, sea pushing up through the flood opening; the sea arrow grows bigger as the depth counter rises.",
+      "camera": "Split frame: tank on top, depth counter below.",
+      "overlays": [
+        "AIR vs SEA"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S26_choke",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "With the strainers choking the flow, only a trickle reached the tanks, and they barely emptied. Instead of rising, Thresher kept sinking, past her test depth and into the margin.",
+      "emphasis": [
+        "trickle",
+        "kept sinking"
+      ],
+      "visual": "Air particles slow to a trickle behind the iced strainer; cut to the depth scale: sub icon slides past TEST DEPTH into the hatched band.",
+      "camera": "Cut, then slow follow downward.",
+      "overlays": [
+        "TEST DEPTH"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S27_loss",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "The ship on the surface heard a report of minor difficulties and an attempt to blow, then garbled messages, and then nothing. Thresher was lost with all one hundred and twenty nine people aboard.",
+      "emphasis": [
+        "all",
+        "lost"
+      ],
+      "visual": "Quiet and respectful: the surface ship alone on a grey sea; the depth scale fades to dark; 129 small dots in a calm grid, no faces.",
+      "camera": "Very slow fade; no shake.",
+      "overlays": [
+        "129"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S28_tinosa",
+      "chapter": "Why the fix froze",
+      "beat": "Why the fix froze",
+      "narration": "Later, the Navy tried a full emergency blow at the dock on a sister submarine. The same thing happened. The air flow choked. A system everyone trusted had never been tested at full power the way it would be used.",
+      "emphasis": [
+        "sister submarine",
+        "never been tested"
+      ],
+      "visual": "Dockside generic sister-sub silhouette; a gauge needle stalls; a stamp 'FULL BLOW TEST: FAILED'.",
+      "camera": "Static, stamp slams in.",
+      "overlays": [
+        "FULL BLOW TEST: FAILED"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S29_strengthened",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "Reviews afterward found a deeper pattern. Many of Thresher's systems were older designs that had been strengthened for more pressure, not designed for it from the start. And many pipe joints had never been properly checked.",
+      "emphasis": [
+        "strengthened",
+        "designed",
+        "never been properly checked"
+      ],
+      "visual": "Two blueprints side by side: an old pipe with extra patches labelled STRENGTHENED FOR, and a clean new pipe labelled DESIGNED FOR.",
+      "camera": "Pan from left blueprint to right.",
+      "overlays": [
+        "STRENGTHENED FOR",
+        "DESIGNED FOR"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S30_subsafe",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "So the Navy created a program called SUBSAFE. The air now has to be dried before it is stored. The emergency blow must work at every depth the submarine can go. And critical joints are welded and inspected.",
+      "emphasis": [
+        "SUBSAFE",
+        "dried",
+        "every depth",
+        "welded"
+      ],
+      "visual": "Blueprint checklist ticks on each spoken item: DRY AIR, BLOW WORKS AT EVERY DEPTH, WELDED + INSPECTED JOINTS. The pipe from scene 24 reappears, frost-free, with a dryer box.",
+      "camera": "Static checklist; each tick lands on its word.",
+      "overlays": [
+        "SUBSAFE",
+        "DRY AIR",
+        "EVERY DEPTH",
+        "WELDED JOINTS"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S31_proof",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "The big change was not a thicker hull. It was proof, on paper and in testing. Every part that keeps the sea out, or helps the boat recover from flooding, has to be certified, documented, and checked again and again.",
+      "emphasis": [
+        "not a thicker hull",
+        "proof",
+        "certified"
+      ],
+      "visual": "A thick hull icon gets crossed out; a stack of stamped certificates and a magnifying glass appear over a pipe joint.",
+      "camera": "Push-in on the certificate stack.",
+      "overlays": [
+        "CERTIFIED",
+        "AUDITED"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S32_record",
+      "chapter": "What changed: SUBSAFE",
+      "beat": "What changed: SUBSAFE",
+      "narration": "The Navy says that since SUBSAFE began, no submarine certified under the program has been lost at sea.",
+      "emphasis": [
+        "no submarine",
+        "lost"
+      ],
+      "visual": "The cutaway sub rises smoothly through the water toward light; depth gauge needle climbs back up.",
+      "camera": "Follow-shot upward with the sub.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S33_ending",
+      "chapter": "Ending",
+      "beat": "Ending",
+      "narration": "So the scariest part of the deep is not the crushing water. Engineers can plan for that. The scary part is trusting a rescue plan that nobody has tried under real pressure.",
+      "emphasis": [
+        "not the crushing water",
+        "nobody has tried"
+      ],
+      "visual": "Sub breaks the surface; frame splits: left the frozen strainer, right the dry one; hold on the dry strainer.",
+      "camera": "Gentle pull-out.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S34_cta",
+      "chapter": "Ending",
+      "beat": "Ending",
+      "narration": "Which safety system in your own life have you trusted without ever seeing it tested? Tell us in the comments, and subscribe for more of how things really work.",
+      "emphasis": [
+        "trusted",
+        "tested"
+      ],
+      "visual": "Calm surface at sunset in the navy and amber palette; channel name small in the corner; end-screen space on the right.",
+      "camera": "Static, slow drift.",
+      "overlays": [],
+      "sfx": []
+    }
+  ],
+  "sources_checked": "see research_notes.md and ../002-submarine-too-deep/research_notes.md",
+  "unverified": [
+    "Emergency blow works without power: softened, not spoken",
+    "Loss of power after the flooding: Court finding per secondary sources; wording kept general"
+  ]
+}

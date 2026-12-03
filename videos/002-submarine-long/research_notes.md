@@ -48,3 +48,15 @@ The obvious fix (blow the tanks) can itself fail. On Thresher, investigators bel
 
 ## Competitor check (Gate 3)
 Look at the top long-form results for "USS Thresher" and "submarine crush depth" for learning only. Expected difference: we centre on the failed fix and on "strengthened for vs designed for".
+
+## Gate 3 additions (2026-12-03)
+| # | Source | URL | Supports | Primary? |
+|---|--------|-----|----------|----------|
+| 18 | USS Thresher, Navy history article (NHHC blog) | https://usnhistory.navylive.dodlive.mil/Recent/Article/2687020 | Message "experiencing minor difficulties, have positive up-angle, attempting to blow"; later garbled messages | Yes (official) |
+| 19 | "Unraveling Thresher's Story", USNI Proceedings (2017) | https://www.usni.org/magazines/proceedings/2017-10/unraveling-threshers-story | Court finding: piping failure, then loss of power, then could not blow tanks fast enough | No |
+
+| Claim | Source # | Verified? | Notes |
+|---|---|---|---|
+| Support ship on the surface received "minor difficulties ... attempting to blow", then garbled messages | 18 | yes | Exact wording of later messages disputed; script says only "garbled" |
+| After the flooding she lost propulsion power | 1, 19 | softened | Script: "soon she lost the power she needed"; no "reactor scram" claim |
+| Lost in the Atlantic off New England | 2 | yes | No exact distance spoken |
