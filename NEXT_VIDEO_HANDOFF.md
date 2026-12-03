@@ -9,3 +9,4 @@ Start: "Read CHANNEL_RULES.md (esp. A3 and H), workflow/00_CHECKLIST.md, this fi
 - Voice am_liam; owner listens before render; owner renders and uploads.
 - Python: Pillow installed into the default `python` on 2026-12-03 (needed for make_cover/make_thumbnail).
 - Cloud: GitHub repo azizkutubali/justsciencetv-kit (private). See OFFICE_SETUP.md. Always git pull at start, commit and push at the end.
+- Final audio: Remotion raises loudness (-13.3 LUFS). After rendering, swap in audio/final_mix.mp3: ffmpeg -i remotion/out/video.mp4 -i audio/final_mix.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest video_final_1920x1080.mp4 (gives -16.3 LUFS).
