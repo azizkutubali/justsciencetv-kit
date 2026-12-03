@@ -49,4 +49,5 @@ Result (2026-12-03): **VARIETY CHECK PASSED** (compared with 001-elevator-cable-
 - 2026-12-03: Gate 4 approved (owner listened). Gate 5 draft approved by owner; music added (Heaven and Hell, -16.3 LUFS).
 - 2026-12-03: Voiceover generated (5:36). Owner decision: keep 5:36, below the 6 min target in rule H, because retention matters more than length.
 - 2026-12-03: Gate 6 done: captions.srt (205 blocks), thumbnails a/b, youtube_package.md with chapters; variety check re-run PASSED.
+- 2026-12-03: Thumbnail chosen: "THE FIX FROZE" (thumbnail.png).
 - Waiting: owner final approval and publishing (Gate 7). Publish the 002 Short afterwards, linked to this video.

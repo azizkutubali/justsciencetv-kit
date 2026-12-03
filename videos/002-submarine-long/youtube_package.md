@@ -4,7 +4,7 @@ Channel: @justsciencetv | Video ID: 002-submarine-long | Format: long-form, 16:9
 Files:
 - video: `video_final_1920x1080.mp4` (1920x1080, 30 fps, -16.3 LUFS, music mixed in)
 - captions: `captions.srt` (205 blocks, starts at 0:00.2; no cover card in long-form)
-- thumbnail: `thumbnail_b.png` "THE FIX FROZE" (recommended) or `thumbnail_a.png` "WHY NO RISE?", 1280x720
+- thumbnail: `thumbnail.png` "THE FIX FROZE" (owner choice 2026-12-03), 1280x720
 
 ## 1. Title (under 100 characters, delivered by the video)
 Recommended: **Why Couldn't This Submarine Just Float Back Up?**
