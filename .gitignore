@@ -10,3 +10,4 @@ tools/voices.bin
 __pycache__/
 .venv/
 *.png.tmp
+videos/*/remotion/out/
