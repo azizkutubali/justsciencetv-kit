@@ -56,3 +56,4 @@ Note: "--sources 3" is the target; Gate 2 must actually find 3+ sources (1+ prim
 - 2026-12-03: Gate 6 done: captions.srt (62 blocks), cover.png (THE FIX FROZE), youtube_package.md; variety check re-run PASSED. Waiting for owner final approval (Gate 7).
 - 2026-12-03: Rule D6 added; 0.5 s cover card added at start, SRT shifted +0.5 s, re-rendered (106.5 s, -16.3 LUFS).
 - 2026-12-03: Owner gave FINAL APPROVAL; owner is publishing. Log row to add once the URL is shared.
+- 2026-12-04: Cover redone in the long-form thumbnail look (Arial Bold, white + amber, black outline, one word per line) on a new cover-art frame; cover card re-rendered.
