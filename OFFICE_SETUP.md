@@ -17,7 +17,8 @@ Git asks you to sign in to GitHub the first time.
 
 ## 3. Recreate what the repo leaves out
 ```powershell
-python -m pip install pillow kokoro-onnx soundfile numpy pocketsphinx
+git commit -am "OFFICE_SETUP: use py -3.12"
+git push
 ```
 Voice model files (only needed to make voiceovers), into `tools/`:
 download `kokoro-v1.0.int8.onnx` (save as `tools/kokoro.onnx`) and `voices-v1.0.bin` (save as `tools/voices.bin`) from
