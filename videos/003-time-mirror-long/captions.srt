@@ -1,0 +1,1023 @@
+1
+00:00:00,200 --> 00:00:02,014
+A beam of infrared light is racing
+
+2
+00:00:02,034 --> 00:00:04,136
+through a very thin film of material.
+
+3
+00:00:04,156 --> 00:00:05,877
+Nothing is in its way.
+
+4
+00:00:05,897 --> 00:00:07,660
+There is no wall, no glass and
+
+5
+00:00:07,680 --> 00:00:08,382
+no mirror.
+
+6
+00:00:08,402 --> 00:00:09,937
+And yet, a small part of that
+
+7
+00:00:09,957 --> 00:00:11,608
+light suddenly turns around and runs
+
+8
+00:00:11,628 --> 00:00:12,919
+back the way it came.
+
+9
+00:00:12,939 --> 00:00:15,119
+This month, physicists in Israel reported
+
+10
+00:00:15,139 --> 00:00:17,059
+doing exactly that with light for the
+
+11
+00:00:17,079 --> 00:00:17,820
+first time.
+
+12
+00:00:17,840 --> 00:00:19,560
+The headlines say they bounced light
+
+13
+00:00:19,580 --> 00:00:20,812
+off a moment in time.
+
+14
+00:00:20,832 --> 00:00:23,028
+So here is our question for today.
+
+15
+00:00:23,048 --> 00:00:24,827
+What does it actually mean to reflect
+
+16
+00:00:24,847 --> 00:00:26,047
+light off a moment?
+
+17
+00:00:26,067 --> 00:00:28,109
+There are three answers you will hear.
+
+18
+00:00:28,129 --> 00:00:29,597
+Two of them are wrong or only
+
+19
+00:00:29,617 --> 00:00:30,320
+half right.
+
+20
+00:00:30,340 --> 00:00:31,672
+By the end of this video you
+
+21
+00:00:31,692 --> 00:00:33,286
+will know which one is real, and
+
+22
+00:00:33,306 --> 00:00:35,351
+the single clue that proves it happened.
+
+23
+00:00:35,371 --> 00:00:37,098
+The first answer is the one the
+
+24
+00:00:37,118 --> 00:00:38,239
+headlines lean on.
+
+25
+00:00:38,259 --> 00:00:40,142
+Light went backward in time.
+
+26
+00:00:40,162 --> 00:00:41,977
+It sounds amazing, so let's take it
+
+27
+00:00:41,997 --> 00:00:43,378
+seriously for a moment.
+
+28
+00:00:43,398 --> 00:00:45,358
+If light truly travelled back in time,
+
+29
+00:00:45,378 --> 00:00:47,053
+it would arrive before it left.
+
+30
+00:00:47,073 --> 00:00:48,928
+The detector would click before the
+
+31
+00:00:48,948 --> 00:00:49,753
+laser fired.
+
+32
+00:00:49,773 --> 00:00:51,488
+Nothing like that happened in this
+
+33
+00:00:51,508 --> 00:00:53,349
+experiment, and the researchers say
+
+34
+00:00:53,369 --> 00:00:54,199
+so plainly.
+
+35
+00:00:54,219 --> 00:00:55,976
+Watch the clock in the corner while
+
+36
+00:00:55,996 --> 00:00:57,251
+the wave turns around.
+
+37
+00:00:57,271 --> 00:00:58,978
+The clock keeps ticking forward the
+
+38
+00:00:58,998 --> 00:00:59,712
+whole time.
+
+39
+00:00:59,732 --> 00:01:01,970
+The reflected light lives in our future,
+
+40
+00:01:01,990 --> 00:01:03,498
+just like everything else.
+
+41
+00:01:03,518 --> 00:01:06,031
+What reversed is its direction in space.
+
+42
+00:01:06,051 --> 00:01:07,849
+It retraces its path, like a car
+
+43
+00:01:07,869 --> 00:01:09,751
+reversing down the same road, while
+
+44
+00:01:09,771 --> 00:01:11,822
+the clock on the dashboard keeps counting
+
+45
+00:01:11,842 --> 00:01:12,291
+up.
+
+46
+00:01:12,311 --> 00:01:14,154
+So time travel is out.
+
+47
+00:01:14,174 --> 00:01:15,878
+Which brings us to the answer that
+
+48
+00:01:15,898 --> 00:01:17,369
+sounds far more sensible.
+
+49
+00:01:17,389 --> 00:01:19,280
+The second answer says this is simply
+
+50
+00:01:19,300 --> 00:01:21,222
+a mirror that appears very quickly.
+
+51
+00:01:21,242 --> 00:01:23,024
+Flash a laser at the material, it
+
+52
+00:01:23,044 --> 00:01:24,989
+becomes shiny for an instant, and the
+
+53
+00:01:25,009 --> 00:01:26,709
+light bounces off it like it would
+
+54
+00:01:26,729 --> 00:01:28,033
+off any other mirror.
+
+55
+00:01:28,053 --> 00:01:29,778
+That is closer, but it misses what
+
+56
+00:01:29,798 --> 00:01:30,832
+makes this strange.
+
+57
+00:01:30,852 --> 00:01:32,743
+To see why, let's look carefully at
+
+58
+00:01:32,763 --> 00:01:34,484
+what an ordinary mirror does to a
+
+59
+00:01:34,504 --> 00:01:35,039
+wave.
+
+60
+00:01:35,059 --> 00:01:36,461
+Here is a wave of red light
+
+61
+00:01:36,481 --> 00:01:38,204
+heading toward a bathroom mirror.
+
+62
+00:01:38,224 --> 00:01:40,160
+Count the crests as it travels.
+
+63
+00:01:40,180 --> 00:01:42,192
+When it bounces, it flips direction,
+
+64
+00:01:42,212 --> 00:01:44,216
+but it stays exactly the same colour.
+
+65
+00:01:44,236 --> 00:01:46,401
+Red goes in, and red comes out.
+
+66
+00:01:46,421 --> 00:01:48,204
+The mirror is a wall in space,
+
+67
+00:01:48,224 --> 00:01:50,006
+and a wall in space cannot change
+
+68
+00:01:50,026 --> 00:01:52,109
+how fast the wave wiggles in time.
+
+69
+00:01:52,129 --> 00:01:54,336
+Now picture a different kind of boundary.
+
+70
+00:01:54,356 --> 00:01:55,952
+Not a wall at one place, but
+
+71
+00:01:55,972 --> 00:01:57,609
+an instant that happens everywhere
+
+72
+00:01:57,629 --> 00:01:58,223
+at once.
+
+73
+00:01:58,243 --> 00:02:00,174
+The whole material changes at the same
+
+74
+00:02:00,194 --> 00:02:02,383
+moment, from one edge to the other.
+
+75
+00:02:02,403 --> 00:02:04,448
+Freeze the frame at that instant.
+
+76
+00:02:04,468 --> 00:02:06,006
+The crests of the wave are spread
+
+77
+00:02:06,026 --> 00:02:07,755
+out across the material, and at the
+
+78
+00:02:07,775 --> 00:02:09,580
+moment of the switch, nothing has had
+
+79
+00:02:09,600 --> 00:02:10,616
+time to move them.
+
+80
+00:02:10,636 --> 00:02:12,514
+So the spacing between crests stays
+
+81
+00:02:12,534 --> 00:02:13,211
+the same.
+
+82
+00:02:13,231 --> 00:02:14,909
+What has to change instead is how
+
+83
+00:02:14,929 --> 00:02:16,897
+fast the wave wiggles, and that means
+
+84
+00:02:16,917 --> 00:02:17,735
+its colour.
+
+85
+00:02:17,755 --> 00:02:19,762
+This is the part most explanations
+
+86
+00:02:19,782 --> 00:02:20,259
+skip.
+
+87
+00:02:20,279 --> 00:02:22,041
+A mirror in space keeps the colour
+
+88
+00:02:22,061 --> 00:02:23,514
+and changes the direction.
+
+89
+00:02:23,534 --> 00:02:25,276
+A mirror in time keeps the spacing
+
+90
+00:02:25,296 --> 00:02:26,608
+and changes the colour.
+
+91
+00:02:26,628 --> 00:02:28,703
+They are mirror images of each other,
+
+92
+00:02:28,723 --> 00:02:30,443
+with space and time swapped.
+
+93
+00:02:30,463 --> 00:02:32,328
+So answer two is half right.
+
+94
+00:02:32,348 --> 00:02:34,360
+Yes, the light really does bounce.
+
+95
+00:02:34,380 --> 00:02:35,710
+But it is not a surface that
+
+96
+00:02:35,730 --> 00:02:37,360
+does it, and the light that comes
+
+97
+00:02:37,380 --> 00:02:38,861
+back is not the same colour that
+
+98
+00:02:38,881 --> 00:02:39,536
+went in.
+
+99
+00:02:39,556 --> 00:02:41,486
+Here is the real answer, and the
+
+100
+00:02:41,506 --> 00:02:43,662
+scientists' own description is surprisingly
+
+101
+00:02:43,682 --> 00:02:44,225
+simple.
+
+102
+00:02:44,245 --> 00:02:46,293
+A wave is travelling through a material
+
+103
+00:02:46,313 --> 00:02:48,096
+when that material changes suddenly
+
+104
+00:02:48,116 --> 00:02:48,956
+and strongly.
+
+105
+00:02:48,976 --> 00:02:50,819
+At that moment the wave splits in
+
+106
+00:02:50,839 --> 00:02:51,346
+two.
+
+107
+00:02:51,366 --> 00:02:53,138
+One part keeps going forward, the way
+
+108
+00:02:53,158 --> 00:02:54,010
+it was heading.
+
+109
+00:02:54,030 --> 00:02:56,060
+The other part runs backward through
+
+110
+00:02:56,080 --> 00:02:56,593
+space.
+
+111
+00:02:56,613 --> 00:02:58,454
+Both come out a different colour, and
+
+112
+00:02:58,474 --> 00:03:00,391
+the backward one comes out upside down,
+
+113
+00:03:00,411 --> 00:03:02,319
+with its crests and troughs swapped.
+
+114
+00:03:02,339 --> 00:03:04,062
+Here is a way to picture it.
+
+115
+00:03:04,082 --> 00:03:06,122
+Imagine a long line of people doing
+
+116
+00:03:06,142 --> 00:03:07,184
+a stadium wave.
+
+117
+00:03:07,204 --> 00:03:09,079
+Each person stands up just after the
+
+118
+00:03:09,099 --> 00:03:10,312
+person next to them.
+
+119
+00:03:10,332 --> 00:03:12,377
+Now a whistle blows, and everyone in
+
+120
+00:03:12,397 --> 00:03:14,265
+the stadium changes how quickly they
+
+121
+00:03:14,285 --> 00:03:16,222
+react, all at the same instant.
+
+122
+00:03:16,242 --> 00:03:18,071
+The wave does not hit anything, but
+
+123
+00:03:18,091 --> 00:03:19,799
+the sudden change sends a ripple of
+
+124
+00:03:19,819 --> 00:03:21,506
+the wave back along the line.
+
+125
+00:03:21,526 --> 00:03:23,340
+Physicists have actually done this
+
+126
+00:03:23,360 --> 00:03:24,136
+with water.
+
+127
+00:03:24,156 --> 00:03:26,111
+In twenty sixteen, a team in Paris
+
+128
+00:03:26,131 --> 00:03:27,998
+made ripples in a tray of water,
+
+129
+00:03:28,018 --> 00:03:29,841
+then gave the whole tray one sharp
+
+130
+00:03:29,861 --> 00:03:30,655
+jolt upward.
+
+131
+00:03:30,675 --> 00:03:32,723
+For a split second, the water behaved
+
+132
+00:03:32,743 --> 00:03:34,948
+as if gravity had suddenly got stronger.
+
+133
+00:03:34,968 --> 00:03:36,490
+And the ripples gathered themselves
+
+134
+00:03:36,510 --> 00:03:37,957
+back up and ran back toward the
+
+135
+00:03:37,977 --> 00:03:39,612
+spot where they started, where you
+
+136
+00:03:39,632 --> 00:03:41,454
+could see them with your own eyes.
+
+137
+00:03:41,474 --> 00:03:43,802
+The idea itself is much older.
+
+138
+00:03:43,822 --> 00:03:45,424
+It was worked out on paper back
+
+139
+00:03:45,444 --> 00:03:46,705
+in nineteen fifty-eight.
+
+140
+00:03:46,725 --> 00:03:48,385
+So why did it take nearly seventy
+
+141
+00:03:48,405 --> 00:03:49,996
+years to do it with light?
+
+142
+00:03:50,016 --> 00:03:51,552
+The catch is speed.
+
+143
+00:03:51,572 --> 00:03:53,268
+For the trick to work, the change
+
+144
+00:03:53,288 --> 00:03:54,749
+has to be over before the wave
+
+145
+00:03:54,769 --> 00:03:56,430
+has time to notice it happening.
+
+146
+00:03:56,450 --> 00:03:58,435
+The material has to switch faster than
+
+147
+00:03:58,455 --> 00:04:00,304
+one single wiggle of the wave.
+
+148
+00:04:00,324 --> 00:04:02,170
+With water ripples, one wiggle takes
+
+149
+00:04:02,190 --> 00:04:03,507
+a fraction of a second.
+
+150
+00:04:03,527 --> 00:04:05,488
+With radio waves and microwaves, it
+
+151
+00:04:05,508 --> 00:04:07,625
+is far quicker, but still possible.
+
+152
+00:04:07,645 --> 00:04:09,755
+In twenty twenty-three, a team at the
+
+153
+00:04:09,775 --> 00:04:11,658
+City University of New York finally
+
+154
+00:04:11,678 --> 00:04:13,834
+showed time reflection with microwaves,
+
+155
+00:04:13,854 --> 00:04:16,009
+using a strip of circuitry that switched
+
+156
+00:04:16,029 --> 00:04:16,988
+all at once.
+
+157
+00:04:17,008 --> 00:04:18,741
+Light is a different story.
+
+158
+00:04:18,761 --> 00:04:20,741
+Light waves wiggle many trillions of
+
+159
+00:04:20,761 --> 00:04:21,965
+times every second.
+
+160
+00:04:21,985 --> 00:04:23,932
+To reflect light off a moment, you
+
+161
+00:04:23,952 --> 00:04:25,811
+have to change a material completely
+
+162
+00:04:25,831 --> 00:04:27,253
+in a tiny slice of one of
+
+163
+00:04:27,273 --> 00:04:28,153
+those wiggles.
+
+164
+00:04:28,173 --> 00:04:30,125
+And the change cannot be small.
+
+165
+00:04:30,145 --> 00:04:31,516
+It has to be big enough to
+
+166
+00:04:31,536 --> 00:04:33,234
+really alter how the material bends
+
+167
+00:04:33,254 --> 00:04:33,820
+light.
+
+168
+00:04:33,840 --> 00:04:35,906
+For decades, that combination was out
+
+169
+00:04:35,926 --> 00:04:36,594
+of reach.
+
+170
+00:04:36,614 --> 00:04:38,811
+Materials that change fast enough change
+
+171
+00:04:38,831 --> 00:04:39,955
+only a tiny bit.
+
+172
+00:04:39,975 --> 00:04:41,923
+Materials that change a lot do it
+
+173
+00:04:41,943 --> 00:04:43,087
+far too slowly.
+
+174
+00:04:43,107 --> 00:04:44,975
+The team at the Technion in Haifa,
+
+175
+00:04:44,995 --> 00:04:46,821
+working with colleagues at Penn State
+
+176
+00:04:46,841 --> 00:04:48,793
+and Argonne National Laboratory, found
+
+177
+00:04:48,813 --> 00:04:50,504
+a material that could do both.
+
+178
+00:04:50,524 --> 00:04:52,015
+It is a very thin film of
+
+179
+00:04:52,035 --> 00:04:54,029
+cadmium oxide, with a small amount
+
+180
+00:04:54,049 --> 00:04:55,382
+of indium mixed in.
+
+181
+00:04:55,402 --> 00:04:56,915
+Here is the setup.
+
+182
+00:04:56,935 --> 00:04:58,862
+First, a pulse of infrared light is
+
+183
+00:04:58,882 --> 00:05:00,036
+sent into the film.
+
+184
+00:05:00,056 --> 00:05:01,760
+That is our test wave.
+
+185
+00:05:01,780 --> 00:05:03,506
+Then a second laser hits the film
+
+186
+00:05:03,526 --> 00:05:05,296
+with an extremely short flash.
+
+187
+00:05:05,316 --> 00:05:07,137
+How short was that flash?
+
+188
+00:05:07,157 --> 00:05:09,483
+It lasted about eight femtoseconds.
+
+189
+00:05:09,503 --> 00:05:11,654
+A femtosecond is to one second what
+
+190
+00:05:11,674 --> 00:05:14,077
+one second is to about thirty-two million
+
+191
+00:05:14,097 --> 00:05:14,631
+years.
+
+192
+00:05:14,651 --> 00:05:16,361
+Eight of those, and the flash is
+
+193
+00:05:16,381 --> 00:05:17,264
+already over.
+
+194
+00:05:17,284 --> 00:05:19,151
+That flash frees up electrons inside
+
+195
+00:05:19,171 --> 00:05:21,082
+the film, and in that instant the
+
+196
+00:05:21,102 --> 00:05:22,881
+whole film changes how strongly it
+
+197
+00:05:22,901 --> 00:05:24,222
+slows and bends light.
+
+198
+00:05:24,242 --> 00:05:26,289
+The scientists describe it as a very
+
+199
+00:05:26,309 --> 00:05:28,414
+large change, not a small nudge.
+
+200
+00:05:28,434 --> 00:05:30,452
+And it happens faster than one cycle
+
+201
+00:05:30,472 --> 00:05:31,910
+of the infrared wave.
+
+202
+00:05:31,930 --> 00:05:34,120
+Watch the film when the flash lands.
+
+203
+00:05:34,140 --> 00:05:35,925
+Most of the infrared light carries
+
+204
+00:05:35,945 --> 00:05:38,105
+on forward, with its colour shifted.
+
+205
+00:05:38,125 --> 00:05:40,003
+But a small fraction turns around and
+
+206
+00:05:40,023 --> 00:05:41,816
+travels back along the path it came
+
+207
+00:05:41,836 --> 00:05:42,453
+in on.
+
+208
+00:05:42,473 --> 00:05:44,338
+Now the sceptic's question.
+
+209
+00:05:44,358 --> 00:05:46,244
+Light reflects off the surface of the
+
+210
+00:05:46,264 --> 00:05:48,392
+film all the time, the ordinary way.
+
+211
+00:05:48,412 --> 00:05:50,053
+How do you know this backward light
+
+212
+00:05:50,073 --> 00:05:51,713
+came from a moment, and not just
+
+213
+00:05:51,733 --> 00:05:52,785
+from the surface?
+
+214
+00:05:52,805 --> 00:05:55,026
+Remember the difference we found earlier.
+
+215
+00:05:55,046 --> 00:05:57,533
+An ordinary reflection keeps its colour.
+
+216
+00:05:57,553 --> 00:05:59,640
+A time reflection changes it.
+
+217
+00:05:59,660 --> 00:06:01,511
+So the researchers looked for backward
+
+218
+00:06:01,531 --> 00:06:03,507
+light with a shifted colour, and with
+
+219
+00:06:03,527 --> 00:06:05,253
+the other telltale signs the theory
+
+220
+00:06:05,273 --> 00:06:07,241
+predicts, like the upside-down wave.
+
+221
+00:06:07,261 --> 00:06:09,763
+Ordinary reflection cannot fake that.
+
+222
+00:06:09,783 --> 00:06:11,936
+That is the real headline hiding inside
+
+223
+00:06:11,956 --> 00:06:12,969
+this experiment.
+
+224
+00:06:12,989 --> 00:06:15,137
+The bounce itself is not the proof.
+
+225
+00:06:15,157 --> 00:06:17,118
+The change in colour is.
+
+226
+00:06:17,138 --> 00:06:18,856
+So is this just a party trick
+
+227
+00:06:18,876 --> 00:06:19,714
+with lasers?
+
+228
+00:06:19,734 --> 00:06:21,156
+The team sees it as a first
+
+229
+00:06:21,176 --> 00:06:23,133
+step toward something bigger, something
+
+230
+00:06:23,153 --> 00:06:24,822
+scientists call a time crystal for
+
+231
+00:06:24,842 --> 00:06:25,410
+light.
+
+232
+00:06:25,430 --> 00:06:27,236
+Instead of switching the material once,
+
+233
+00:06:27,256 --> 00:06:28,653
+you switch it on and off again
+
+234
+00:06:28,673 --> 00:06:30,306
+and again, in a steady rhythm.
+
+235
+00:06:30,326 --> 00:06:32,169
+Each switch is another time mirror,
+
+236
+00:06:32,189 --> 00:06:33,949
+and the reflections can pile on top
+
+237
+00:06:33,969 --> 00:06:34,953
+of each other.
+
+238
+00:06:34,973 --> 00:06:36,709
+Researchers hope that could give new
+
+239
+00:06:36,729 --> 00:06:38,425
+ways to change the colour of light
+
+240
+00:06:38,445 --> 00:06:40,222
+on demand, and to study how light
+
+241
+00:06:40,242 --> 00:06:42,060
+and matter behave when the rules keep
+
+242
+00:06:42,080 --> 00:06:43,403
+changing underneath them.
+
+243
+00:06:43,423 --> 00:06:45,514
+Those uses are still ideas for the
+
+244
+00:06:45,534 --> 00:06:47,874
+future, not devices you can buy.
+
+245
+00:06:47,894 --> 00:06:49,655
+So, back to our question.
+
+246
+00:06:49,675 --> 00:06:51,605
+Reflecting light off a moment is not
+
+247
+00:06:51,625 --> 00:06:53,333
+time travel, and it is not a
+
+248
+00:06:53,353 --> 00:06:55,084
+mirror that appears very fast.
+
+249
+00:06:55,104 --> 00:06:56,719
+It is what happens when the whole
+
+250
+00:06:56,739 --> 00:06:58,354
+world a wave is travelling through
+
+251
+00:06:58,374 --> 00:06:59,312
+changes at once.
+
+252
+00:06:59,332 --> 00:07:01,027
+Part of the wave turns around, and
+
+253
+00:07:01,047 --> 00:07:02,585
+comes back in a new colour.
+
+254
+00:07:02,605 --> 00:07:04,124
+Which of the three answers did you
+
+255
+00:07:04,144 --> 00:07:05,129
+pick at the start?
+
+256
+00:07:05,149 --> 00:07:06,871
+Tell me in the comments.
