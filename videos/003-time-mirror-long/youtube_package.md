@@ -5,7 +5,7 @@ Files:
 - video: `video_final_1920x1080.mp4` (1920x1080, 30 fps, -16.4 LUFS, music mixed in)
 - captions: `captions.srt` (256 blocks)
 - thumbnail: `thumbnail.png` (1280x720, 3 words max), see options below
-- music: "Mist" by Odonis Odonis, mixed about 18 dB under the voice, 2 s fade in, 5 s fade out (licence: owner to confirm, e.g. YouTube Audio Library)
+- music: "Mist" by Odonis Odonis, mixed about 18 dB under the voice, 2 s fade in, 5 s fade out (YouTube Audio Library, confirmed by owner 2026-12-06)
 
 ## 1. Title (under 100 characters, delivered by the video)
 Recommended: **Scientists Bounced Light Off a Moment in Time. What Does That Mean?**
@@ -40,7 +40,7 @@ Sources:
 - Moussa et al., Nature Physics 19, 863 (2023): time reflection of microwaves
 - Bacot et al., Nature Physics 12, 972 (2016): instantaneous time mirror with water waves
 Diagrams are simplified illustrations; colours stand in for frequency (real infrared is invisible).
-Music: Mist - Odonis Odonis [licence]
+Music: Mist - Odonis Odonis (YouTube Audio Library)
 
 #physics #light #science
 ----------
