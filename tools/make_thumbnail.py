@@ -13,6 +13,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("frame"); ap.add_argument("title"); ap.add_argument("out")
 ap.add_argument("--font", default=None)
 ap.add_argument("--colors", default="#ffffff,#ffb000")
+ap.add_argument("--maxw", type=float, default=0.55, help="max text width as a fraction of 1280 (lower = smaller text)")
 a = ap.parse_args()
 
 words = a.title.split()
@@ -30,7 +31,7 @@ W, H = 1280, 720
 im = Image.open(a.frame).convert("RGB").resize((W, H))
 d = ImageDraw.Draw(im)
 cols = a.colors.split(",")
-maxw = int(W * 0.55)
+maxw = int(W * a.maxw)
 sizes = []
 for t in words:
     size = 200
