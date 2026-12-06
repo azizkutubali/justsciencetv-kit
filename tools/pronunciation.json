@@ -10,7 +10,7 @@
   },
   "_known_traps": [
     "Years are read as quantities (1852 becomes one thousand eight hundred fifty-two): write the spoken form here.",
-    "Heteronyms: wind (verb vs noun), read, lead, live, close, tear, bass, wound.",
+    "Heteronyms: wind (verb vs noun), read, lead, live, lives, close, tear, bass, wound. Best fix: reword the line.",
     "Very short stand-alone sentences come out unclear: avoid them (voice_gen.py merges them automatically).",
     "Numbers with units: spell out if unclear, e.g. 900 ft = nine hundred feet."
   ]

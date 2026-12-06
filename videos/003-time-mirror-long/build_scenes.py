@@ -43,7 +43,7 @@ SCENES = [
  "Simple bench: laser box left, detector box right. A silly version plays: detector lights up FIRST, then the laser fires. Big red buzzer X stamps it.",
  "Static wide; quick shake on the X.", ["NOPE"]),
 ("S06_clock", "Answer one: is it time travel?",
- "Watch the clock in the corner while the wave turns around. The clock keeps ticking forward the whole time. The reflected light lives in our future, just like everything else. What reversed is its direction in space. It retraces its path, like a car reversing down the same road, while the clock on the dashboard keeps counting up.",
+ "Watch the clock in the corner while the wave turns around. The clock keeps ticking forward the whole time. The reflected light still belongs to our future, just like everything else. What reversed is its direction in space. It retraces its path, like a car reversing down the same road, while the clock on the dashboard keeps counting up.",
  ["clock", "direction in space", "reversing"],
  "Clock icon top-right ticking forward. Wave turns around in the slab. Then: cartoon car reverses down a straight road; its dashboard clock zoomed in keeps counting up.",
  "Hold on the wave, then cut to side-scrolling shot of the car; push-in on the dashboard clock.", ["TIME: FORWARD", "DIRECTION: BACK"]),
