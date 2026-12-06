@@ -84,7 +84,7 @@ const S03_three: React.FC<P> = ({ f, dur }) => {
   const hop = Math.floor((f / 22) % 3);
   return (
     <>
-      <Cam x={keys(f, [[0, 760], [dur, 1160]])} z={1.0}>
+      <Cam x={keys(f, [[0, 920], [dur, 1000]])} y={480} z={1.0}>
         <Doors f={f} marks={["", "", ""]} focus={-1} />
         <Label x={560 + hop * 400} y={110 - Math.abs(Math.sin(f * 0.14)) * 40} text="?" size={110} color={C.lime} />
       </Cam>
@@ -164,7 +164,7 @@ const S06_clock: React.FC<P> = ({ f }) => {
 };
 
 const S07_out: React.FC<P> = ({ f }) => (
-  <Cam x={keys(f, [[0, 560], [40, 960]])} z={keys(f, [[0, 1.4], [40, 1.6]])}>
+  <Cam x={keys(f, [[0, 900], [40, 960]])} z={keys(f, [[0, 1.08], [40, 1.0]])}>
     <Doors f={f} marks={[f > 6 ? "x" : "", "", ""]} focus={1} glow={ramp(f, 20, 15)} />
   </Cam>
 );
@@ -299,7 +299,7 @@ const S13_swap: React.FC<P> = ({ f }) => {
 };
 
 const S14_half: React.FC<P> = ({ f }) => (
-  <Cam x={keys(f, [[0, 960], [40, 960], [80, 1360]])} z={keys(f, [[0, 1.6], [80, 1.6]])}>
+  <Cam x={keys(f, [[0, 960], [40, 960], [80, 1010]])} z={keys(f, [[0, 1.0], [80, 1.08]])}>
     <Doors f={f} marks={["x", f > 10 ? "half" : "", ""]} focus={2} glow={ramp(f, 60, 15)} />
   </Cam>
 );
@@ -775,7 +775,7 @@ const S35_answer: React.FC<P> = ({ f }) => {
 
 const S36_comments: React.FC<P> = ({ f }) => (
   <>
-    <Doors f={f} marks={["", "", ""]} focus={-1} />
+    <Cam y={450}><Doors f={f} marks={["", "", ""]} focus={-1} /></Cam>
     <g transform="translate(960 120)" opacity={ramp(f, W("S36_comments", "comments"), 10)}>
       <rect x={-330} y={-60} width={660} height={120} rx={40} fill={C.paper} stroke={C.ink} strokeWidth={SW} />
       <path d="M -40 60 L -80 110 L 20 60 Z" fill={C.paper} stroke={C.ink} strokeWidth={SW} />
