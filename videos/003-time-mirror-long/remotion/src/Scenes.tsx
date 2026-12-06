@@ -279,7 +279,7 @@ const S13_swap: React.FC<P> = ({ f }) => {
       <g>
         <Label x={x} y={160} text={title} size={52} color={k ? C.lime : C.paper} />
         {k === 0 ? <Mirror x={x + 230} y={430} h={320} /> : <Film x={x - 380} y={300} w={760} h={260} on={local > b ? 1 : 0} />}
-        {local > 0 && <Packet cx={Math.min(cx, x + 130)} y={430} w={90} len={k && local > b ? 80 : 110} color={local > b ? outC : inC} phase={local < b ? ph(f) : -ph(f)} />}
+        {local > 0 && cx > x - 280 && <Packet cx={Math.min(cx, x + 130)} y={430} w={90} len={k && local > b ? 80 : 110} color={local > b ? outC : inC} phase={local < b ? ph(f) : -ph(f)} />}
         <Tag x={x - 180} y={660} text="IN" bg={inC} fg={C.ink} size={36} alpha={ramp(f, a, 10)} />
         <Tag x={x + 180} y={660} text="OUT" bg={outC} fg={C.ink} size={36} alpha={ramp(f, a + b, 10)} />
       </g>
