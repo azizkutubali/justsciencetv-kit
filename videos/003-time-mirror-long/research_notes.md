@@ -50,3 +50,18 @@ Space mirror vs time mirror as a role swap (keeps colour vs keeps spacing); the 
 ## Owner's idea source
 - Owner found the topic via an Inshorts short link (https://shrts.in/32y64cnu6b), which links to the Science paper. Not readable here (shrts.in blocked); Inshorts is a news summary, so it is not cited as a source.
 - Watch out: the ScienceAlert headline says "backward in time", which is the myth our Answer 1 corrects.
+
+## Added 2026-12-06 (script draft)
+| # | Source | URL | Supports | Primary? |
+|---|---|---|---|---|
+| 9 | Bacot, Labousse, Eddi, Fink, Fort, "Time reversal and holography with spacetime transformations", Nature Physics 12, 972-977 (2016) | https://www.nature.com/articles/nphys3810 | Paris (ESPCI) water-wave instantaneous time mirror: sudden change of effective gravity (jolt) makes ripples refocus at the source, visible by eye | yes |
+| 10 | Physics Today, "Reversing time with a jolt" | https://physicstoday.aip.org/news/reversing-time-with-a-jolt | plain-language description of source 9 | no |
+| 11 | Inshorts card (owner screenshot, 05 Dec 2026) | https://shrts.in/32y64cnu6b | idea source; cadmium oxide film with indium, infrared probe, 8 fs flash, "a small fraction" reflected, "not time travel" | no (news summary) |
+
+Script decisions (no paywalled full text available, owner confirmed 2026-12-06):
+- Used only: abstract facts (src 1) + facts agreed by 2+ secondary sources (cadmium oxide with indium, infrared, ~8 fs flash, small fraction, not time travel).
+- CUT: film thickness, exact index change (0.6/0.65), exact frequency shift, stretched-pump control, polarization detail. Index change described only as "a very large change" (abstract: order-unity).
+- "space mirror keeps colour, time mirror keeps spacing (wavelength) and changes frequency": standard physics of a spatially uniform temporal boundary (momentum conserved); consistent with src 1 ("both experience frequency shift").
+- Femtosecond comparison: 1 s / 1 fs = 1e15 s ≈ 31.7 million years -> "about thirty-two million years". Checked by arithmetic.
+- Stadium-wave analogy is GENERIC (our own teaching picture, not a literal model).
+- "Light waves wiggle many trillions of times every second": infrared/visible frequencies are ~10^13-10^15 Hz.

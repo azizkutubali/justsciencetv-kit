@@ -1,0 +1,53 @@
+## Hook
+[1] A beam of infrared light is racing through a very thin film of material. Nothing is in its way. There is no wall, no glass and no mirror. And yet, a small part of that light suddenly turns around and runs back the way it came.
+[2] This month, physicists in Israel reported doing exactly that with light for the first time. The headlines say they bounced light off a moment in time. So here is our question for today. What does it actually mean to reflect light off a moment?
+[3] There are three answers you will hear. Two of them are wrong or only half right. By the end of this video you will know which one is real, and the single clue that proves it happened.
+
+## Answer one: is it time travel?
+[4] The first answer is the one the headlines lean on. Light went backward in time. It sounds amazing, so let's take it seriously for a moment.
+[5] If light truly travelled back in time, it would arrive before it left. The detector would click before the laser fired. Nothing like that happened in this experiment, and the researchers say so plainly.
+[6] Watch the clock in the corner while the wave turns around. The clock keeps ticking forward the whole time. The reflected light lives in our future, just like everything else. What reversed is its direction in space. It retraces its path, like a car reversing down the same road, while the clock on the dashboard keeps counting up.
+[7] So time travel is out. Which brings us to the answer that sounds far more sensible.
+
+## Answer two: just a very fast mirror?
+[8] The second answer says this is simply a mirror that appears very quickly. Flash a laser at the material, it becomes shiny for an instant, and the light bounces off it like it would off any other mirror.
+[9] That is closer, but it misses what makes this strange. To see why, let's look carefully at what an ordinary mirror does to a wave.
+[10] Here is a wave of red light heading toward a bathroom mirror. Count the crests as it travels. When it bounces, it flips direction, but it stays exactly the same colour. Red goes in, and red comes out. The mirror is a wall in space, and a wall in space cannot change how fast the wave wiggles in time.
+[11] Now picture a different kind of boundary. Not a wall at one place, but an instant that happens everywhere at once. The whole material changes at the same moment, from one edge to the other.
+[12] Freeze the frame at that instant. The crests of the wave are spread out across the material, and at the moment of the switch, nothing has had time to move them. So the spacing between crests stays the same. What has to change instead is how fast the wave wiggles, and that means its colour.
+[13] This is the part most explanations skip. A mirror in space keeps the colour and changes the direction. A mirror in time keeps the spacing and changes the colour. They are mirror images of each other, with space and time swapped.
+[14] So answer two is half right. Yes, the light really does bounce. But it is not a surface that does it, and the light that comes back is not the same colour that went in.
+
+## Answer three: changing the whole room at once
+[15] Here is the real answer, and the scientists' own description is surprisingly simple. A wave is travelling through a material when that material changes suddenly and strongly. At that moment the wave splits in two.
+[16] One part keeps going forward. They call that the time refracted wave. The other part runs backward through space. That is the time reflected wave. Both come out with a new frequency, and the backward one also has its phase flipped, so its crests and troughs are swapped.
+[17] Here is a way to picture it. Imagine a long line of people doing a stadium wave. Each person stands up just after the person next to them. Now a whistle blows, and everyone in the stadium changes how quickly they react, all at the same instant. The wave does not hit anything, but the sudden change sends a ripple of the wave back along the line.
+[18] Physicists have actually done this with water. In twenty sixteen, a team in Paris made ripples in a tray of water, then gave the whole tray one sharp jolt upward. For a split second, the water behaved as if gravity had suddenly got stronger. And the ripples gathered themselves back up and ran back toward the spot where they started, where you could see them with your own eyes.
+[19] The idea itself is much older. It was worked out on paper back in nineteen fifty-eight. So why did it take nearly seventy years to do it with light?
+
+## Why light is so hard
+[20] The catch is speed. For the trick to work, the change has to be over before the wave has time to notice it happening. The material has to switch faster than one single wiggle of the wave.
+[21] With water ripples, one wiggle takes a fraction of a second. With radio waves and microwaves, it is far quicker, but still possible. In twenty twenty-three, a team at the City University of New York finally showed time reflection with microwaves, using a strip of circuitry that switched all at once.
+[22] Light is a different story. Light waves wiggle many trillions of times every second. To reflect light off a moment, you have to change a material completely in a tiny slice of one of those wiggles. And the change cannot be small. It has to be big enough to really alter how the material bends light.
+[23] For decades, that combination was out of reach. Materials that change fast enough change only a tiny bit. Materials that change a lot do it far too slowly.
+
+## How they did it
+[24] The team at the Technion in Haifa, working with colleagues at Penn State and Argonne National Laboratory, found a material that could do both. It is a very thin film of cadmium oxide, with a small amount of indium mixed in.
+[25] Here is the setup. First, a pulse of infrared light is sent into the film. That is our test wave. Then a second laser hits the film with an extremely short flash.
+[26] How short was that flash? It lasted about eight femtoseconds. A femtosecond is to one second what one second is to about thirty-two million years. Eight of those, and the flash is already over.
+[27] That flash frees up electrons inside the film, and in that instant the whole film changes how strongly it slows and bends light. The scientists describe it as a very large change, not a small nudge. And it happens faster than one cycle of the infrared wave.
+[28] Watch the film when the flash lands. Most of the infrared light carries on forward, with its colour shifted. But a small fraction turns around and travels back along the path it came in on.
+
+## The clue that proves it
+[29] Now the sceptic's question. Light reflects off the surface of the film all the time, the ordinary way. How do you know this backward light came from a moment, and not just from the surface?
+[30] Remember the difference we found earlier. An ordinary reflection keeps its colour. A time reflection changes it. So the researchers looked for backward light with a shifted frequency, and with the other fingerprints the theory predicts, like the flipped phase. Ordinary reflection cannot fake that.
+[31] That is the real headline hiding inside this experiment. The bounce itself is not the proof. The change in colour is.
+
+## Why it matters
+[32] So is this just a party trick with lasers? The team sees it as a first step toward something bigger, called a photonic time crystal.
+[33] Instead of switching the material once, you switch it on and off again and again, in a steady rhythm. Each switch is another time mirror, and the reflections can pile on top of each other.
+[34] Researchers hope that could give new ways to change the colour of light on demand, and to study how light and matter behave when the rules keep changing underneath them. Those uses are still ideas for the future, not devices you can buy.
+
+## The answer in one sentence
+[35] So, back to our question. Reflecting light off a moment is not time travel, and it is not a mirror that appears very fast. It is what happens when the whole world a wave is travelling through changes at once. Part of the wave turns around, and comes back in a new colour.
+[36] Which of the three answers did you pick at the start? Tell me in the comments.
