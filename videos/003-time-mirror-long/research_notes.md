@@ -17,6 +17,8 @@ Space mirror vs time mirror as a role swap (keeps colour vs keeps spacing); the 
 | 3 | Physics World, first measurement of time reflection in microwaves | https://physicsworld.com/a/physicists-perform-first-ever-measurement-of-time-reflection-in-microwaves/ | context for 2023 result | no |
 | 4 | Morgenthaler, "Velocity Modulation of Electromagnetic Waves", IRE Trans. MTT (1958) | (cited in reviews) | prediction dates to 1958 | yes (not read directly) |
 | 5 | Segev group opinion, Optical Materials Express 14(3) 592 (2024) | https://phsites.technion.ac.il/msegev/wp-content/uploads/sites/34/2024/08/ome-14-3-592-compressed.pdf | why optical time reflection needs a strong change within ~one cycle | yes (to read) |
+| 7 | ScienceAlert, "For the first time, physicists have observed light reflecting backward in time" (Dec 2026) | https://sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time | cadmium oxide film; >0.6 index change in ~7 fs; researchers stress nothing travels back in time; applications (lasers, quantum light, terahertz) | no (search summary only) |
+| 8 | arXiv preprint 2605.15632 of the Science paper (full text, NOT yet read: arxiv.org blocked) | https://arxiv.org/abs/2605.15632 | all experiment numbers once read | yes |
 | 6 | News: Gadget Review / phys.org / martincid (Dec 2026) | https://www.gadgetreview.com/physicists-observe-light-reflecting-backward-at-optical-frequencies | film material, thickness, pulse length (UNVERIFIED) | no |
 
 ## Claims and checks
@@ -25,7 +27,7 @@ Space mirror vs time mirror as a role swap (keeps colour vs keeps spacing); the 
 | Wave splits into time-refracted (forward) and time-reflected (backward) waves, both frequency-shifted, reflected one phase-reversed | 1 | yes | abstract |
 | Order-unity refractive-index change, faster than one optical cycle | 1 | yes | abstract |
 | First observation at optical frequencies | 1 | yes | abstract |
-| Index change ~0.6-0.65 | 6 | UNVERIFIED | two summaries disagree (">0.6", "about 0.65"): say "more than half" or check paper |
+| Index change ~0.6-0.65 | 6,7 | UNVERIFIED (two news sources agree on >0.6) | two summaries disagree (">0.6", "about 0.65"): say "more than half" or check paper |
 | Film is indium-doped cadmium oxide, ~3 micrometres, from Penn State | 6 | UNVERIFIED | Penn State coauthors confirmed (src 1 affiliations) |
 | Switch pulse ~8 fs, change within ~7 fs; mid-infrared probe | 6 | UNVERIFIED | |
 | Proof: polarization + frequency shift; signal fades when switch pulse is stretched | 6 | UNVERIFIED | |
@@ -44,3 +46,7 @@ Space mirror vs time mirror as a role swap (keeps colour vs keeps spacing); the 
 
 ## Music
 - TBD (YouTube Audio Library; licence to log).
+
+## Owner's idea source
+- Owner found the topic via an Inshorts short link (https://shrts.in/32y64cnu6b), which links to the Science paper. Not readable here (shrts.in blocked); Inshorts is a news summary, so it is not cited as a source.
+- Watch out: the ScienceAlert headline says "backward in time", which is the myth our Answer 1 corrects.
