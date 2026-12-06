@@ -1,0 +1,46 @@
+# Research notes: Light bounced off a moment in time (DRAFT, Gate 2 in progress)
+
+Video ID: 003-time-mirror-long
+Date started: 2026-12-06
+
+## Topic and question
+What does it mean to reflect light off a moment in time, and what did the Technion team actually observe?
+
+## Our original angle (required)
+Space mirror vs time mirror as a role swap (keeps colour vs keeps spacing); the colour shift is the fingerprint that proves it; it is not time travel.
+
+## Sources
+| # | Source | URL | Supports | Primary? |
+|---|---|---|---|---|
+| 1 | Segal et al., Science 2026, "About time: Observation of time reflection at optical frequencies" (abstract via PubMed 43131314) | https://www.science.org/doi/10.1126/science.aek6411 | definition, time-refracted + time-reflected waves, reversed phase, frequency shift, order-unity index change, sub-cycle duration, photonic time crystals | yes (abstract only read) |
+| 2 | Moussa et al., Nature Physics 19, 863-868 (2023) | https://par.nsf.gov/servlets/purl/10432278 | first EM time reflection (microwaves, switched transmission-line metamaterial); temporal Fabry-Perot | yes |
+| 3 | Physics World, first measurement of time reflection in microwaves | https://physicsworld.com/a/physicists-perform-first-ever-measurement-of-time-reflection-in-microwaves/ | context for 2023 result | no |
+| 4 | Morgenthaler, "Velocity Modulation of Electromagnetic Waves", IRE Trans. MTT (1958) | (cited in reviews) | prediction dates to 1958 | yes (not read directly) |
+| 5 | Segev group opinion, Optical Materials Express 14(3) 592 (2024) | https://phsites.technion.ac.il/msegev/wp-content/uploads/sites/34/2024/08/ome-14-3-592-compressed.pdf | why optical time reflection needs a strong change within ~one cycle | yes (to read) |
+| 6 | News: Gadget Review / phys.org / martincid (Dec 2026) | https://www.gadgetreview.com/physicists-observe-light-reflecting-backward-at-optical-frequencies | film material, thickness, pulse length (UNVERIFIED) | no |
+
+## Claims and checks
+| Claim | Src | Status | Notes |
+|---|---|---|---|
+| Wave splits into time-refracted (forward) and time-reflected (backward) waves, both frequency-shifted, reflected one phase-reversed | 1 | yes | abstract |
+| Order-unity refractive-index change, faster than one optical cycle | 1 | yes | abstract |
+| First observation at optical frequencies | 1 | yes | abstract |
+| Index change ~0.6-0.65 | 6 | UNVERIFIED | two summaries disagree (">0.6", "about 0.65"): say "more than half" or check paper |
+| Film is indium-doped cadmium oxide, ~3 micrometres, from Penn State | 6 | UNVERIFIED | Penn State coauthors confirmed (src 1 affiliations) |
+| Switch pulse ~8 fs, change within ~7 fs; mid-infrared probe | 6 | UNVERIFIED | |
+| Proof: polarization + frequency shift; signal fades when switch pulse is stretched | 6 | UNVERIFIED | |
+| Predicted 1958 (Morgenthaler) | 4 | yes (via review) | "nearly 70 years" |
+| 2023 microwave observation, CUNY / Alù | 2,3 | yes | |
+
+## Simplifications
+- Waves drawn as clean sine strips; film drawn as a slab; real experiment geometry is GENERIC until the paper is read.
+
+## Numbers turned into pictures (draft)
+- femtosecond: 1 fs is to 1 second what 1 second is to ~32 million years.
+- a 3 micrometre film: about 1/25 the width of a human hair (if 3 µm is confirmed).
+
+## Pronunciation
+- Technion → "tek-NEE-on"; Segev → "SEH-gev"; femtosecond → "FEM-toe-second"; Morgenthaler; Alù → "ah-LOO"; "1958" → "nineteen fifty-eight"; "2023" → "twenty twenty-three".
+
+## Music
+- TBD (YouTube Audio Library; licence to log).
