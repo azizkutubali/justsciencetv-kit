@@ -1,13 +1,14 @@
-# Handoff: after video 002
-Start: "Read CHANNEL_RULES.md (esp. A3 and H), workflow/00_CHECKLIST.md, this file and videos/002-submarine-long/gate1_plan.md, then start Gate 1 for video 003."
+# Handoff: video 003 in progress (time mirror)
+Start: "Read CHANNEL_RULES.md, workflow/00_CHECKLIST.md, this file and videos/003-time-mirror-long/gate1_plan.md, then continue 003."
 
-- Status (2026-12-04): 002 long-form (https://www.youtube.com/watch?v=A570yFi9cMk) and Short (https://www.youtube.com/shorts/4nL-WIJanP8) are SCHEDULED by the owner and logged in log/video_log.csv. Do NOT re-render 002. After they have been public 7 days: add views and retention to the log, and post + pin the comment from youtube_package.md once live.
-- Next: video 003 Gate 1. Topic area must NOT be ocean and pressure (so not the pressure cooker yet). Candidates: dam (failure autopsy), bicycle balance (myth bust). Gadget/affiliate playlist and rules postponed by owner until these videos show results.
-- Playlists (suggested, owner deciding): add FAILURE: When Engineering Goes Wrong (002); 001 in BUILD.
-- FORMAT: long-form 16:9, 6-10 min, chapters; then cut 1-2 Shorts. Goal is YPP (1,000 subs + 4,000 watch hours).
-- LOOK: video 001 cartoon cutaway with REAL camera movement; new drawings; palette deep navy + amber. No 3D, no stick figure.
-- Long-form kit: `remotion-starter-16x9/`, `tools/make_thumbnail.py` (1280x720), `templates/youtube_package_longform_template.md`.
-- Voice am_liam; owner listens before render; owner renders and uploads.
-- Python: Pillow installed into the default `python` on 2026-12-03 (needed for make_cover/make_thumbnail).
-- Cloud: GitHub repo azizkutubali/justsciencetv-kit (private). See OFFICE_SETUP.md. Always git pull at start, commit and push at the end.
-- Final audio: Remotion raises loudness (-13.3 LUFS). After rendering, swap in audio/final_mix.mp3: ffmpeg -i remotion/out/video.mp4 -i audio/final_mix.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest video_final_1920x1080.mp4 (gives -16.3 LUFS).
+- 002 long + Short are scheduled and logged. After 7 days public: add views/retention to log/video_log.csv and pin the comment.
+- 003 (long-form, light and waves, "one question, three answers", charcoal + violet + lime): Gate 1-3 done, script APPROVED 2026-12-06 (owner: keep visuals simple, not technical).
+  - Source: Segal...Segev, Science 2026, doi 10.1126/science.aek6411 (paywalled; only the abstract + news used; unverifiable numbers cut). Idea came from an Inshorts card.
+  - Scenes: videos/003-time-mirror-long/build_scenes.py -> scenes.json (36 scenes, ~1,420 words).
+  - Remotion drawings BUILT in videos/003-time-mirror-long/remotion/src (Parts.tsx, Scenes.tsx) against PLACEHOLDER timings (make_placeholder_timing.py, 2.5 words/s).
+- NEXT (owner, at home): Gate 4 voice
+    python tools/voice_gen.py videos/003-time-mirror-long/scenes.json --out videos/003-time-mirror-long/audio
+  Listen for: Technion, cadmium, indium, femtoseconds, sceptic, nineteen fifty-eight, twenty sixteen, twenty twenty-three.
+  Then copy audio/scenes_timed.json -> remotion/src/scenes.json and audio voiceover.mp3 -> remotion/public/, re-render stills (node stills.mjs), check, render, swap in final_mix.mp3 (see 002 notes for the ffmpeg line).
+- Still to do: music pick + licence, thumbnail (tools/make_thumbnail.py), youtube_package.md with chapters, 1-2 Shorts, variety check again before publish.
+- In the cloud the Remotion Chrome download is blocked: pass --browser-executable=/opt/pw-browsers/chromium-1243/real/chrome-linux64/chrome (stills.mjs reads REMOTION_BROWSER).
