@@ -1,0 +1,621 @@
+{
+  "project": "003-time-mirror-long",
+  "status": "gate3_script_approved_2026-12-06",
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "style": {
+    "structure": "one question, three answers",
+    "look": "Cartoon house look (as 001) with real camera moves; NEW drawings: glowing wave squiggle, glass film, three doors, stadium, water tray. Simple, not technical.",
+    "palette": "charcoal background, electric violet = incoming light, lime = colour-changed light, red only for wrong answers",
+    "captions": {
+      "position": "lower part (16:9 starter)",
+      "mode": "word-by-word",
+      "emphasis": "lime on listed key words"
+    },
+    "audio": {
+      "music": "curious, light, continuous",
+      "loudness": "-16 LUFS"
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01_beam",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "A beam of infrared light is racing through a very thin film of material. Nothing is in its way. There is no wall, no glass and no mirror. And yet, a small part of that light suddenly turns around and runs back the way it came.",
+      "emphasis": [
+        "no mirror",
+        "turns around"
+      ],
+      "visual": "Charcoal space; a violet squiggle zips left to right through a glassy slab. Three crossed-out icons pop in (wall, glass, mirror). Then a small lime squiggle peels off and runs back left.",
+      "camera": "Tracking shot alongside the wave; whip back left with the small returning wave.",
+      "overlays": [
+        "NO MIRROR"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S02_question",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "This month, physicists in Israel reported doing exactly that with light for the first time. The headlines say they bounced light off a moment in time. So here is our question for today. What does it actually mean to reflect light off a moment?",
+      "emphasis": [
+        "first time",
+        "moment in time"
+      ],
+      "visual": "Cartoon newspaper headline 'LIGHT BOUNCES OFF TIME!' flutters in; zoom into a stopwatch; title card: 'BOUNCE OFF A MOMENT?'",
+      "camera": "Push-in on the headline, then on the stopwatch face.",
+      "overlays": [
+        "BOUNCE OFF A MOMENT?"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S03_three",
+      "chapter": "Hook",
+      "beat": "Hook",
+      "narration": "There are three answers you will hear. Two of them are wrong or only half right. By the end of this video you will know which one is real, and the single clue that proves it happened.",
+      "emphasis": [
+        "three answers",
+        "one clue"
+      ],
+      "visual": "Three closed doors labelled 1, 2, 3. A small question mark hops between them. A magnifying glass icon floats over a locked 'CLUE' box.",
+      "camera": "Slow pan across the three doors.",
+      "overlays": [
+        "1",
+        "2",
+        "3"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S04_timetravel",
+      "chapter": "Answer one: is it time travel?",
+      "beat": "Answer one: is it time travel?",
+      "narration": "The first answer is the one the headlines lean on. Light went backward in time. It sounds amazing, so let's take it seriously for a moment.",
+      "emphasis": [
+        "backward in time"
+      ],
+      "visual": "Door 1 swings open: a cartoon swirl 'time machine' portal with the violet wave diving into it.",
+      "camera": "Push through door 1 into the swirl.",
+      "overlays": [
+        "ANSWER 1: TIME TRAVEL?"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S05_before",
+      "chapter": "Answer one: is it time travel?",
+      "beat": "Answer one: is it time travel?",
+      "narration": "If light truly travelled back in time, it would arrive before it left. The detector would click before the laser fired. Nothing like that happened in this experiment, and the researchers say so plainly.",
+      "emphasis": [
+        "before it left",
+        "nothing like that"
+      ],
+      "visual": "Simple bench: laser box left, detector box right. A silly version plays: detector lights up FIRST, then the laser fires. Big red buzzer X stamps it.",
+      "camera": "Static wide; quick shake on the X.",
+      "overlays": [
+        "NOPE"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S06_clock",
+      "chapter": "Answer one: is it time travel?",
+      "beat": "Answer one: is it time travel?",
+      "narration": "Watch the clock in the corner while the wave turns around. The clock keeps ticking forward the whole time. The reflected light lives in our future, just like everything else. What reversed is its direction in space. It retraces its path, like a car reversing down the same road, while the clock on the dashboard keeps counting up.",
+      "emphasis": [
+        "clock",
+        "direction in space",
+        "reversing"
+      ],
+      "visual": "Clock icon top-right ticking forward. Wave turns around in the slab. Then: cartoon car reverses down a straight road; its dashboard clock zoomed in keeps counting up.",
+      "camera": "Hold on the wave, then cut to side-scrolling shot of the car; push-in on the dashboard clock.",
+      "overlays": [
+        "TIME: FORWARD",
+        "DIRECTION: BACK"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S07_out",
+      "chapter": "Answer one: is it time travel?",
+      "beat": "Answer one: is it time travel?",
+      "narration": "So time travel is out. Which brings us to the answer that sounds far more sensible.",
+      "emphasis": [
+        "out"
+      ],
+      "visual": "Door 1 closes with a red X; door 2 glows.",
+      "camera": "Pan to door 2.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S08_fastmirror",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "The second answer says this is simply a mirror that appears very quickly. Flash a laser at the material, it becomes shiny for an instant, and the light bounces off it like it would off any other mirror.",
+      "emphasis": [
+        "mirror",
+        "very quickly"
+      ],
+      "visual": "Door 2 opens: the slab flashes white and turns into a shiny mirror; the violet wave bounces off it.",
+      "camera": "Push into door 2; quick flash-cut.",
+      "overlays": [
+        "ANSWER 2: A FAST MIRROR?"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S09_closer",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "That is closer, but it misses what makes this strange. To see why, let's look carefully at what an ordinary mirror does to a wave.",
+      "emphasis": [
+        "closer",
+        "ordinary mirror"
+      ],
+      "visual": "A cartoon bathroom mirror slides in on the right; the wave lines up in front of it.",
+      "camera": "Slow dolly toward the mirror.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S10_space_mirror",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "Here is a wave of red light heading toward a bathroom mirror. Count the crests as it travels. When it bounces, it flips direction, but it stays exactly the same colour. Red goes in, and red comes out. The mirror is a wall in space, and a wall in space cannot change how fast the wave wiggles in time.",
+      "emphasis": [
+        "same colour",
+        "wall in space"
+      ],
+      "visual": "Red wave with numbered crests 1-2-3 walks into the mirror and walks back out, still red, crests same spacing. Colour swatches: IN red = OUT red.",
+      "camera": "Side-on tracking; small zoom on the matching swatches.",
+      "overlays": [
+        "IN: RED",
+        "OUT: RED"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S11_instant",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "Now picture a different kind of boundary. Not a wall at one place, but an instant that happens everywhere at once. The whole material changes at the same moment, from one edge to the other.",
+      "emphasis": [
+        "everywhere at once",
+        "same moment"
+      ],
+      "visual": "The mirror vanishes. The whole background slab switches colour in one frame, edge to edge, like flicking on every light in a building at once.",
+      "camera": "Wide shot so the whole slab is visible when it flips.",
+      "overlays": [
+        "EVERYWHERE, AT ONCE"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S12_freeze",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "Freeze the frame at that instant. The crests of the wave are spread out across the material, and at the moment of the switch, nothing has had time to move them. So the spacing between crests stays the same. What has to change instead is how fast the wave wiggles, and that means its colour.",
+      "emphasis": [
+        "freeze",
+        "spacing",
+        "colour"
+      ],
+      "visual": "Freeze-frame effect (film-strip border, everything stops). Ruler snaps under the crests: spacing marked. Unfreeze: crests keep spacing but the wave turns violet -> lime and wiggles faster.",
+      "camera": "Hard freeze, slow push-in on the ruler, then release.",
+      "overlays": [
+        "SAME SPACING",
+        "NEW COLOUR"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S13_swap",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "This is the part most explanations skip. A mirror in space keeps the colour and changes the direction. A mirror in time keeps the spacing and changes the colour. They are mirror images of each other, with space and time swapped.",
+      "emphasis": [
+        "keeps the colour",
+        "keeps the spacing",
+        "swapped"
+      ],
+      "visual": "Split screen. Left 'MIRROR IN SPACE': red in, red out, arrow flips. Right 'MIRROR IN TIME': violet in, lime out, ruler unchanged. The two halves swap places with a little flip.",
+      "camera": "Locked split screen; the dividing line wipes across on 'swapped'.",
+      "overlays": [
+        "SPACE MIRROR",
+        "TIME MIRROR"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S14_half",
+      "chapter": "Answer two: just a very fast mirror?",
+      "beat": "Answer two: just a very fast mirror?",
+      "narration": "So answer two is half right. Yes, the light really does bounce. But it is not a surface that does it, and the light that comes back is not the same colour that went in.",
+      "emphasis": [
+        "half right",
+        "not the same colour"
+      ],
+      "visual": "Door 2 gets a half tick, half cross. Door 3 glows.",
+      "camera": "Pan to door 3.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S15_split",
+      "chapter": "Answer three: changing the whole room at once",
+      "beat": "Answer three: changing the whole room at once",
+      "narration": "Here is the real answer, and the scientists' own description is surprisingly simple. A wave is travelling through a material when that material changes suddenly and strongly. At that moment the wave splits in two.",
+      "emphasis": [
+        "suddenly",
+        "splits in two"
+      ],
+      "visual": "Door 3 opens. Violet wave inside the slab; slab flips colour; the wave pops into two copies.",
+      "camera": "Push through door 3; small zoom on the split.",
+      "overlays": [
+        "ANSWER 3"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S16_two_waves",
+      "chapter": "Answer three: changing the whole room at once",
+      "beat": "Answer three: changing the whole room at once",
+      "narration": "One part keeps going forward, the way it was heading. The other part runs backward through space. Both come out a different colour, and the backward one comes out upside down, with its crests and troughs swapped.",
+      "emphasis": [
+        "forward",
+        "backward",
+        "upside down"
+      ],
+      "visual": "Big lime wave continues right; small lime wave runs left. The left one is drawn flipped (crest where the trough was) with a little 'flip' arrow.",
+      "camera": "Camera splits: follow the big one briefly, whip back to follow the small one.",
+      "overlays": [
+        "FORWARD",
+        "BACK"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S17_stadium",
+      "chapter": "Answer three: changing the whole room at once",
+      "beat": "Answer three: changing the whole room at once",
+      "narration": "Here is a way to picture it. Imagine a long line of people doing a stadium wave. Each person stands up just after the person next to them. Now a whistle blows, and everyone in the stadium changes how quickly they react, all at the same instant. The wave does not hit anything, but the sudden change sends a ripple of the wave back along the line.",
+      "emphasis": [
+        "stadium wave",
+        "same instant",
+        "back along the line"
+      ],
+      "visual": "Row of simple round-headed fans in stands doing a wave left to right. A whistle icon blows; all fans flash at once; a smaller wave starts travelling right to left. (GENERIC teaching picture.)",
+      "camera": "Long lateral pan along the stands following the wave; quick push-in on the whistle.",
+      "overlays": [
+        "WHISTLE!"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S18_water",
+      "chapter": "Answer three: changing the whole room at once",
+      "beat": "Answer three: changing the whole room at once",
+      "narration": "Physicists have actually done this with water. In twenty sixteen, a team in Paris made ripples in a tray of water, then gave the whole tray one sharp jolt upward. For a split second, the water behaved as if gravity had suddenly got stronger. And the ripples gathered themselves back up and ran back toward the spot where they started, where you could see them with your own eyes.",
+      "emphasis": [
+        "water",
+        "jolt",
+        "back toward the spot"
+      ],
+      "visual": "Top-down view of a square tray: a drop makes rings spreading out. The tray jumps (motion lines, 'JOLT'). Rings shrink back inward to the centre point.",
+      "camera": "Top-down, slight rotate; bump the camera on the jolt.",
+      "overlays": [
+        "PARIS, 2016"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S19_1958",
+      "chapter": "Answer three: changing the whole room at once",
+      "beat": "Answer three: changing the whole room at once",
+      "narration": "The idea itself is much older. It was worked out on paper back in nineteen fifty-eight. So why did it take nearly seventy years to do it with light?",
+      "emphasis": [
+        "nineteen fifty-eight",
+        "seventy years"
+      ],
+      "visual": "Old paper notebook page with a wave doodle and '1958'; a timeline arrow runs from 1958 to 2026.",
+      "camera": "Pan along the timeline.",
+      "overlays": [
+        "1958",
+        "2026"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S20_speed",
+      "chapter": "Why light is so hard",
+      "beat": "Why light is so hard",
+      "narration": "The catch is speed. For the trick to work, the change has to be over before the wave has time to notice it happening. The material has to switch faster than one single wiggle of the wave.",
+      "emphasis": [
+        "speed",
+        "one single wiggle"
+      ],
+      "visual": "One wiggle of the wave highlighted with a bracket; a switch flips inside the bracket before the wiggle finishes.",
+      "camera": "Zoom into a single wiggle.",
+      "overlays": [
+        "FASTER THAN ONE WIGGLE"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S21_ladder",
+      "chapter": "Why light is so hard",
+      "beat": "Why light is so hard",
+      "narration": "With water ripples, one wiggle takes a fraction of a second. With radio waves and microwaves, it is far quicker, but still possible. In twenty twenty-three, a team at the City University of New York finally showed time reflection with microwaves, using a strip of circuitry that switched all at once.",
+      "emphasis": [
+        "water",
+        "microwaves",
+        "twenty twenty-three"
+      ],
+      "visual": "A ladder of waves, slow to fast: lazy water ripple, quicker microwave squiggle with a little circuit strip below it (switches all click at once), tag 'NEW YORK, 2023'.",
+      "camera": "Tilt up the ladder rung by rung.",
+      "overlays": [
+        "WATER",
+        "MICROWAVES 2023"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S22_light",
+      "chapter": "Why light is so hard",
+      "beat": "Why light is so hard",
+      "narration": "Light is a different story. Light waves wiggle many trillions of times every second. To reflect light off a moment, you have to change a material completely in a tiny slice of one of those wiggles. And the change cannot be small. It has to be big enough to really alter how the material bends light.",
+      "emphasis": [
+        "trillions",
+        "tiny slice",
+        "big enough"
+      ],
+      "visual": "Top rung: the light wave is a blur of tight wiggles. A counter spins up into the trillions. A pizza-slice cut of one wiggle.",
+      "camera": "Continue tilting to the top rung; fast zoom into the blur.",
+      "overlays": [
+        "LIGHT: TRILLIONS PER SECOND"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S23_tradeoff",
+      "chapter": "Why light is so hard",
+      "beat": "Why light is so hard",
+      "narration": "For decades, that combination was out of reach. Materials that change fast enough change only a tiny bit. Materials that change a lot do it far too slowly.",
+      "emphasis": [
+        "out of reach",
+        "too slowly"
+      ],
+      "visual": "Two cartoon material blocks on a seesaw: 'FAST' block barely changes colour; 'BIG' block changes slowly with a snail on it.",
+      "camera": "Static, gentle seesaw motion.",
+      "overlays": [
+        "FAST",
+        "BIG"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S24_team",
+      "chapter": "How they did it",
+      "beat": "How they did it",
+      "narration": "The team at the Technion in Haifa, working with colleagues at Penn State and Argonne National Laboratory, found a material that could do both. It is a very thin film of cadmium oxide, with a small amount of indium mixed in.",
+      "emphasis": [
+        "Technion",
+        "both",
+        "cadmium oxide"
+      ],
+      "visual": "Simple map pins (Haifa, Pennsylvania, Illinois) connect with dotted lines, then one glassy film slides in with a sprinkle of dots (indium).",
+      "camera": "Map pan, then push onto the film.",
+      "overlays": [
+        "CADMIUM OXIDE + A LITTLE INDIUM"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S25_setup",
+      "chapter": "How they did it",
+      "beat": "How they did it",
+      "narration": "Here is the setup. First, a pulse of infrared light is sent into the film. That is our test wave. Then a second laser hits the film with an extremely short flash.",
+      "emphasis": [
+        "test wave",
+        "short flash"
+      ],
+      "visual": "Simple bench: violet wave enters the film from the left; a second laser above aims down at the film.",
+      "camera": "Wide bench shot; slow push-in.",
+      "overlays": [
+        "1 TEST WAVE",
+        "2 FLASH"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S26_femto",
+      "chapter": "How they did it",
+      "beat": "How they did it",
+      "narration": "How short was that flash? It lasted about eight femtoseconds. A femtosecond is to one second what one second is to about thirty-two million years. Eight of those, and the flash is already over.",
+      "emphasis": [
+        "eight femtoseconds",
+        "thirty-two million years"
+      ],
+      "visual": "Balance picture: one tick vs one second on the left; one second vs a tall stack of calendars labelled '32 million years' on the right.",
+      "camera": "Tilt up the stack of calendars.",
+      "overlays": [
+        "8 FEMTOSECONDS"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S27_switch",
+      "chapter": "How they did it",
+      "beat": "How they did it",
+      "narration": "That flash frees up electrons inside the film, and in that instant the whole film changes how strongly it slows and bends light. The scientists describe it as a very large change, not a small nudge. And it happens faster than one cycle of the infrared wave.",
+      "emphasis": [
+        "frees up electrons",
+        "very large change"
+      ],
+      "visual": "Flash lands: tiny dots (electrons) jiggle loose all over the film at once; the film colour flips edge to edge.",
+      "camera": "Macro push-in into the film.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S28_result",
+      "chapter": "How they did it",
+      "beat": "How they did it",
+      "narration": "Watch the film when the flash lands. Most of the infrared light carries on forward, with its colour shifted. But a small fraction turns around and travels back along the path it came in on.",
+      "emphasis": [
+        "most",
+        "small fraction",
+        "back"
+      ],
+      "visual": "Big lime wave exits right; small lime wave exits left along the same line (honest size difference).",
+      "camera": "Slow motion replay of the flash moment.",
+      "overlays": [
+        "MOST: FORWARD",
+        "A LITTLE: BACK"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S29_sceptic",
+      "chapter": "The clue that proves it",
+      "beat": "The clue that proves it",
+      "narration": "Now the sceptic's question. Light reflects off the surface of the film all the time, the ordinary way. How do you know this backward light came from a moment, and not just from the surface?",
+      "emphasis": [
+        "sceptic",
+        "surface"
+      ],
+      "visual": "A cartoon detective magnifying glass hovers over the film; a faint violet ordinary reflection bounces off the front surface.",
+      "camera": "Push-in following the magnifying glass.",
+      "overlays": [
+        "MOMENT OR SURFACE?"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S30_fingerprint",
+      "chapter": "The clue that proves it",
+      "beat": "The clue that proves it",
+      "narration": "Remember the difference we found earlier. An ordinary reflection keeps its colour. A time reflection changes it. So the researchers looked for backward light with a shifted colour, and with the other telltale signs the theory predicts, like the upside-down wave. Ordinary reflection cannot fake that.",
+      "emphasis": [
+        "keeps its colour",
+        "changes it",
+        "cannot fake"
+      ],
+      "visual": "Two returning waves side by side: violet (surface) and lime (time). The magnifying glass lands on the lime one; the 'CLUE' box from the hook unlocks.",
+      "camera": "Close-up on the two colour swatches.",
+      "overlays": [
+        "SURFACE: SAME COLOUR",
+        "MOMENT: NEW COLOUR"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S31_headline",
+      "chapter": "The clue that proves it",
+      "beat": "The clue that proves it",
+      "narration": "That is the real headline hiding inside this experiment. The bounce itself is not the proof. The change in colour is.",
+      "emphasis": [
+        "not the proof",
+        "change in colour"
+      ],
+      "visual": "The fake newspaper from S02 gets a new headline stamped over it: 'THE COLOUR CHANGED'.",
+      "camera": "Push-in on the headline.",
+      "overlays": [
+        "THE COLOUR CHANGED"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S32_party",
+      "chapter": "Why it matters",
+      "beat": "Why it matters",
+      "narration": "So is this just a party trick with lasers? The team sees it as a first step toward something bigger, something scientists call a time crystal for light.",
+      "emphasis": [
+        "first step",
+        "time crystal"
+      ],
+      "visual": "Party hat on the laser, then it comes off; a crystal shape made of repeating flashes glows.",
+      "camera": "Pull back to a wide shot.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S33_repeat",
+      "chapter": "Why it matters",
+      "beat": "Why it matters",
+      "narration": "Instead of switching the material once, you switch it on and off again and again, in a steady rhythm. Each switch is another time mirror, and the reflections can pile on top of each other.",
+      "emphasis": [
+        "again and again",
+        "pile on top"
+      ],
+      "visual": "The film blinks in a steady rhythm; each blink spawns a small reflection; the reflections stack and grow.",
+      "camera": "Rhythmic gentle zoom pulsing on each blink.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S34_future",
+      "chapter": "Why it matters",
+      "beat": "Why it matters",
+      "narration": "Researchers hope that could give new ways to change the colour of light on demand, and to study how light and matter behave when the rules keep changing underneath them. Those uses are still ideas for the future, not devices you can buy.",
+      "emphasis": [
+        "colour of light on demand",
+        "future"
+      ],
+      "visual": "A colour dial turning a wave violet -> lime -> blue; a 'FUTURE IDEA' sticky note (not a product box).",
+      "camera": "Static, slow drift.",
+      "overlays": [
+        "FUTURE IDEA"
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S35_answer",
+      "chapter": "The answer in one sentence",
+      "beat": "The answer in one sentence",
+      "narration": "So, back to our question. Reflecting light off a moment is not time travel, and it is not a mirror that appears very fast. It is what happens when the whole world a wave is travelling through changes at once. Part of the wave turns around, and comes back in a new colour.",
+      "emphasis": [
+        "not time travel",
+        "changes at once",
+        "new colour"
+      ],
+      "visual": "The three doors again: 1 red X, 2 half tick, 3 big lime tick. The violet wave travels, the world flips, a lime wave comes back to camera.",
+      "camera": "Pull back to show all three doors, then push into door 3.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S36_comments",
+      "chapter": "The answer in one sentence",
+      "beat": "The answer in one sentence",
+      "narration": "Which of the three answers did you pick at the start? Tell me in the comments.",
+      "emphasis": [
+        "three answers",
+        "comments"
+      ],
+      "visual": "Doors with vote counters 1 / 2 / 3 and a comment bubble.",
+      "camera": "Static end card.",
+      "overlays": [
+        "1? 2? 3?"
+      ],
+      "sfx": []
+    }
+  ],
+  "sources_checked": "see research_notes.md",
+  "unverified": [
+    "Film thickness, exact index change and exact colour shift: CUT (full paper paywalled)",
+    "Wave colours are a generic stand-in; real infrared is invisible"
+  ]
+}
