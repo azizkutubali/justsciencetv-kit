@@ -1,0 +1,883 @@
+[
+ {
+  "scene": "S12_freeze",
+  "sentence": "Freeze the frame at that instant.",
+  "score": 0.0,
+  "unheard": [
+   "freeze",
+   "frame",
+   "that",
+   "instant"
+  ]
+ },
+ {
+  "scene": "S20_speed",
+  "sentence": "The catch is speed.",
+  "score": 0.0,
+  "unheard": [
+   "catch",
+   "speed"
+  ]
+ },
+ {
+  "scene": "S02_question",
+  "sentence": "What does it actually mean to reflect light off a moment?",
+  "score": 0.43,
+  "unheard": [
+   "mean",
+   "reflect",
+   "light",
+   "moment"
+  ]
+ },
+ {
+  "scene": "S14_half",
+  "sentence": "Yes, the light really does bounce.",
+  "score": 0.5,
+  "unheard": [
+   "light",
+   "bounce"
+  ]
+ },
+ {
+  "scene": "S25_setup",
+  "sentence": "Here is the setup.",
+  "score": 0.5,
+  "unheard": [
+   "setup"
+  ]
+ },
+ {
+  "scene": "S26_femto",
+  "sentence": "It lasted about eight femtoseconds.",
+  "score": 0.5,
+  "unheard": [
+   "eight",
+   "femtoseconds"
+  ]
+ },
+ {
+  "scene": "S29_sceptic",
+  "sentence": "Now the sceptic's question.",
+  "score": 0.5,
+  "unheard": [
+   "sceptic's"
+  ]
+ },
+ {
+  "scene": "S31_headline",
+  "sentence": "The change in colour is.",
+  "score": 0.5,
+  "unheard": [
+   "colour"
+  ]
+ },
+ {
+  "scene": "S16_two_waves",
+  "sentence": "Both come out a different colour, and the backward one comes out upside down, with its crests and troughs swapped.",
+  "score": 0.58,
+  "unheard": [
+   "colour",
+   "backward",
+   "down",
+   "crests",
+   "swapped"
+  ]
+ },
+ {
+  "scene": "S15_split",
+  "sentence": "A wave is travelling through a material when that material changes suddenly and strongly.",
+  "score": 0.6,
+  "unheard": [
+   "wave",
+   "travelling",
+   "when",
+   "changes"
+  ]
+ },
+ {
+  "scene": "S30_fingerprint",
+  "sentence": "Ordinary reflection cannot fake that.",
+  "score": 0.6,
+  "unheard": [
+   "fake",
+   "that"
+  ]
+ },
+ {
+  "scene": "S14_half",
+  "sentence": "But it is not a surface that does it, and the light that comes back is not the same colour that went in.",
+  "score": 0.64,
+  "unheard": [
+   "surface",
+   "light",
+   "colour",
+   "went"
+  ]
+ },
+ {
+  "scene": "S05_before",
+  "sentence": "If light truly travelled back in time, it would arrive before it left.",
+  "score": 0.67,
+  "unheard": [
+   "light",
+   "travelled",
+   "arrive"
+  ]
+ },
+ {
+  "scene": "S06_clock",
+  "sentence": "It retraces its path, like a car reversing down the same road, while the clock on the dashboard keeps counting up.",
+  "score": 0.67,
+  "unheard": [
+   "retraces",
+   "like",
+   "down",
+   "while"
+  ]
+ },
+ {
+  "scene": "S12_freeze",
+  "sentence": "What has to change instead is how fast the wave wiggles, and that means its colour.",
+  "score": 0.67,
+  "unheard": [
+   "wave",
+   "wiggles",
+   "colour"
+  ]
+ },
+ {
+  "scene": "S16_two_waves",
+  "sentence": "The other part runs backward through space.",
+  "score": 0.67,
+  "unheard": [
+   "part",
+   "backward"
+  ]
+ },
+ {
+  "scene": "S25_setup",
+  "sentence": "That is our test wave.",
+  "score": 0.67,
+  "unheard": [
+   "wave"
+  ]
+ },
+ {
+  "scene": "S29_sceptic",
+  "sentence": "Light reflects off the surface of the film all the time, the ordinary way.",
+  "score": 0.67,
+  "unheard": [
+   "light",
+   "reflects"
+  ]
+ },
+ {
+  "scene": "S31_headline",
+  "sentence": "The bounce itself is not the proof.",
+  "score": 0.67,
+  "unheard": [
+   "bounce"
+  ]
+ },
+ {
+  "scene": "S18_water",
+  "sentence": "Physicists have actually done this with water.",
+  "score": 0.71,
+  "unheard": [
+   "physicists",
+   "have"
+  ]
+ },
+ {
+  "scene": "S01_beam",
+  "sentence": "There is no wall, no glass and no mirror.",
+  "score": 0.75,
+  "unheard": [
+   "wall"
+  ]
+ },
+ {
+  "scene": "S04_timetravel",
+  "sentence": "Light went backward in time.",
+  "score": 0.75,
+  "unheard": [
+   "time"
+  ]
+ },
+ {
+  "scene": "S06_clock",
+  "sentence": "What reversed is its direction in space.",
+  "score": 0.75,
+  "unheard": [
+   "reversed"
+  ]
+ },
+ {
+  "scene": "S10_space_mirror",
+  "sentence": "When it bounces, it flips direction, but it stays exactly the same colour.",
+  "score": 0.75,
+  "unheard": [
+   "when",
+   "colour"
+  ]
+ },
+ {
+  "scene": "S15_split",
+  "sentence": "At that moment the wave splits in two.",
+  "score": 0.75,
+  "unheard": [
+   "wave"
+  ]
+ },
+ {
+  "scene": "S22_light",
+  "sentence": "Light waves wiggle many trillions of times every second.",
+  "score": 0.75,
+  "unheard": [
+   "light",
+   "wiggle"
+  ]
+ },
+ {
+  "scene": "S26_femto",
+  "sentence": "A femtosecond is to one second what one second is to about thirty-two million years.",
+  "score": 0.75,
+  "unheard": [
+   "femtosecond",
+   "what"
+  ]
+ },
+ {
+  "scene": "S30_fingerprint",
+  "sentence": "An ordinary reflection keeps its colour.",
+  "score": 0.75,
+  "unheard": [
+   "colour"
+  ]
+ },
+ {
+  "scene": "S12_freeze",
+  "sentence": "So the spacing between crests stays the same.",
+  "score": 0.8,
+  "unheard": [
+   "crests"
+  ]
+ },
+ {
+  "scene": "S13_swap",
+  "sentence": "This is the part most explanations skip.",
+  "score": 0.8,
+  "unheard": [
+   "skip"
+  ]
+ },
+ {
+  "scene": "S28_result",
+  "sentence": "Watch the film when the flash lands.",
+  "score": 0.8,
+  "unheard": [
+   "lands"
+  ]
+ },
+ {
+  "scene": "S34_future",
+  "sentence": "Researchers hope that could give new ways to change the colour of light on demand, and to study how light and matter behave when the rules keep changing underneath them.",
+  "score": 0.8,
+  "unheard": [
+   "colour",
+   "light",
+   "light",
+   "when"
+  ]
+ },
+ {
+  "scene": "S35_answer",
+  "sentence": "It is what happens when the whole world a wave is travelling through changes at once.",
+  "score": 0.8,
+  "unheard": [
+   "wave",
+   "travelling"
+  ]
+ },
+ {
+  "scene": "S18_water",
+  "sentence": "And the ripples gathered themselves back up and ran back toward the spot where they started, where you could see them with your own eyes.",
+  "score": 0.81,
+  "unheard": [
+   "gathered",
+   "where",
+   "where"
+  ]
+ },
+ {
+  "scene": "S10_space_mirror",
+  "sentence": "The mirror is a wall in space, and a wall in space cannot change how fast the wave wiggles in time.",
+  "score": 0.82,
+  "unheard": [
+   "wave",
+   "wiggles"
+  ]
+ },
+ {
+  "scene": "S12_freeze",
+  "sentence": "The crests of the wave are spread out across the material, and at the moment of the switch, nothing has had time to move them.",
+  "score": 0.82,
+  "unheard": [
+   "crests",
+   "wave"
+  ]
+ },
+ {
+  "scene": "S17_stadium",
+  "sentence": "The wave does not hit anything, but the sudden change sends a ripple of the wave back along the line.",
+  "score": 0.82,
+  "unheard": [
+   "sends",
+   "ripple"
+  ]
+ },
+ {
+  "scene": "S02_question",
+  "sentence": "This month, physicists in Israel reported doing exactly that with light for the first time.",
+  "score": 0.83,
+  "unheard": [
+   "with",
+   "light"
+  ]
+ },
+ {
+  "scene": "S02_question",
+  "sentence": "The headlines say they bounced light off a moment in time.",
+  "score": 0.83,
+  "unheard": [
+   "light"
+  ]
+ },
+ {
+  "scene": "S06_clock",
+  "sentence": "The clock keeps ticking forward the whole time.",
+  "score": 0.83,
+  "unheard": [
+   "forward"
+  ]
+ },
+ {
+  "scene": "S13_swap",
+  "sentence": "A mirror in space keeps the colour and changes the direction.",
+  "score": 0.83,
+  "unheard": [
+   "colour"
+  ]
+ },
+ {
+  "scene": "S13_swap",
+  "sentence": "A mirror in time keeps the spacing and changes the colour.",
+  "score": 0.83,
+  "unheard": [
+   "colour"
+  ]
+ },
+ {
+  "scene": "S27_switch",
+  "sentence": "And it happens faster than one cycle of the infrared wave.",
+  "score": 0.83,
+  "unheard": [
+   "wave"
+  ]
+ },
+ {
+  "scene": "S34_future",
+  "sentence": "Those uses are still ideas for the future, not devices you can buy.",
+  "score": 0.83,
+  "unheard": [
+   "devices"
+  ]
+ },
+ {
+  "scene": "S32_party",
+  "sentence": "The team sees it as a first step toward something bigger, something scientists call a time crystal for light.",
+  "score": 0.85,
+  "unheard": [
+   "toward",
+   "light"
+  ]
+ },
+ {
+  "scene": "S15_split",
+  "sentence": "Here is the real answer, and the scientists' own description is surprisingly simple.",
+  "score": 0.86,
+  "unheard": [
+   "scientists'"
+  ]
+ },
+ {
+  "scene": "S17_stadium",
+  "sentence": "Imagine a long line of people doing a stadium wave.",
+  "score": 0.86,
+  "unheard": [
+   "wave"
+  ]
+ },
+ {
+  "scene": "S27_switch",
+  "sentence": "The scientists describe it as a very large change, not a small nudge.",
+  "score": 0.86,
+  "unheard": [
+   "nudge"
+  ]
+ },
+ {
+  "scene": "S35_answer",
+  "sentence": "Part of the wave turns around, and comes back in a new colour.",
+  "score": 0.86,
+  "unheard": [
+   "colour"
+  ]
+ },
+ {
+  "scene": "S18_water",
+  "sentence": "In twenty sixteen, a team in Paris made ripples in a tray of water, then gave the whole tray one sharp jolt upward.",
+  "score": 0.87,
+  "unheard": [
+   "ripples",
+   "then"
+  ]
+ },
+ {
+  "scene": "S09_closer",
+  "sentence": "To see why, let's look carefully at what an ordinary mirror does to a wave.",
+  "score": 0.88,
+  "unheard": [
+   "let's"
+  ]
+ },
+ {
+  "scene": "S11_instant",
+  "sentence": "The whole material changes at the same moment, from one edge to the other.",
+  "score": 0.88,
+  "unheard": [
+   "edge"
+  ]
+ },
+ {
+  "scene": "S24_team",
+  "sentence": "The team at the Technion in Haifa, working with colleagues at Penn State and Argonne National Laboratory, found a material that could do both.",
+  "score": 0.88,
+  "unheard": [
+   "technion",
+   "haifa"
+  ]
+ },
+ {
+  "scene": "S30_fingerprint",
+  "sentence": "So the researchers looked for backward light with a shifted colour, and with the other telltale signs the theory predicts, like the upside-down wave.",
+  "score": 0.88,
+  "unheard": [
+   "light",
+   "colour"
+  ]
+ },
+ {
+  "scene": "S01_beam",
+  "sentence": "A beam of infrared light is racing through a very thin film of material.",
+  "score": 0.89,
+  "unheard": [
+   "beam"
+  ]
+ },
+ {
+  "scene": "S25_setup",
+  "sentence": "Then a second laser hits the film with an extremely short flash.",
+  "score": 0.89,
+  "unheard": [
+   "then"
+  ]
+ },
+ {
+  "scene": "S33_repeat",
+  "sentence": "Instead of switching the material once, you switch it on and off again and again, in a steady rhythm.",
+  "score": 0.89,
+  "unheard": [
+   "once"
+  ]
+ },
+ {
+  "scene": "S33_repeat",
+  "sentence": "Each switch is another time mirror, and the reflections can pile on top of each other.",
+  "score": 0.89,
+  "unheard": [
+   "mirror"
+  ]
+ },
+ {
+  "scene": "S01_beam",
+  "sentence": "And yet, a small part of that light suddenly turns around and runs back the way it came.",
+  "score": 0.9,
+  "unheard": [
+   "light"
+  ]
+ },
+ {
+  "scene": "S24_team",
+  "sentence": "It is a very thin film of cadmium oxide, with a small amount of indium mixed in.",
+  "score": 0.9,
+  "unheard": [
+   "indium"
+  ]
+ },
+ {
+  "scene": "S29_sceptic",
+  "sentence": "How do you know this backward light came from a moment, and not just from the surface?",
+  "score": 0.9,
+  "unheard": [
+   "light"
+  ]
+ },
+ {
+  "scene": "S22_light",
+  "sentence": "To reflect light off a moment, you have to change a material completely in a tiny slice of one of those wiggles.",
+  "score": 0.91,
+  "unheard": [
+   "wiggles"
+  ]
+ },
+ {
+  "scene": "S27_switch",
+  "sentence": "That flash frees up electrons inside the film, and in that instant the whole film changes how strongly it slows and bends light.",
+  "score": 0.93,
+  "unheard": [
+   "frees"
+  ]
+ },
+ {
+  "scene": "S01_beam",
+  "sentence": "Nothing is in its way.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_question",
+  "sentence": "So here is our question for today.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_three",
+  "sentence": "There are three answers you will hear.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_three",
+  "sentence": "Two of them are wrong or only half right.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_three",
+  "sentence": "By the end of this video you will know which one is real, and the single clue that proves it happened.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S04_timetravel",
+  "sentence": "The first answer is the one the headlines lean on.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S04_timetravel",
+  "sentence": "It sounds amazing, so let's take it seriously for a moment.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_before",
+  "sentence": "The detector would click before the laser fired.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_before",
+  "sentence": "Nothing like that happened in this experiment, and the researchers say so plainly.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S06_clock",
+  "sentence": "Watch the clock in the corner while the wave turns around.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S06_clock",
+  "sentence": "The reflected light lives in our future, just like everything else.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S07_out",
+  "sentence": "So time travel is out.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S07_out",
+  "sentence": "Which brings us to the answer that sounds far more sensible.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S08_fastmirror",
+  "sentence": "The second answer says this is simply a mirror that appears very quickly.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S08_fastmirror",
+  "sentence": "Flash a laser at the material, it becomes shiny for an instant, and the light bounces off it like it would off any other mirror.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S09_closer",
+  "sentence": "That is closer, but it misses what makes this strange.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_space_mirror",
+  "sentence": "Here is a wave of red light heading toward a bathroom mirror.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_space_mirror",
+  "sentence": "Count the crests as it travels.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_space_mirror",
+  "sentence": "Red goes in, and red comes out.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S11_instant",
+  "sentence": "Now picture a different kind of boundary.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S11_instant",
+  "sentence": "Not a wall at one place, but an instant that happens everywhere at once.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S13_swap",
+  "sentence": "They are mirror images of each other, with space and time swapped.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S14_half",
+  "sentence": "So answer two is half right.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S16_two_waves",
+  "sentence": "One part keeps going forward, the way it was heading.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S17_stadium",
+  "sentence": "Here is a way to picture it.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S17_stadium",
+  "sentence": "Each person stands up just after the person next to them.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S17_stadium",
+  "sentence": "Now a whistle blows, and everyone in the stadium changes how quickly they react, all at the same instant.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S18_water",
+  "sentence": "For a split second, the water behaved as if gravity had suddenly got stronger.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S19_1958",
+  "sentence": "The idea itself is much older.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S19_1958",
+  "sentence": "It was worked out on paper back in nineteen fifty-eight.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S19_1958",
+  "sentence": "So why did it take nearly seventy years to do it with light?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S20_speed",
+  "sentence": "For the trick to work, the change has to be over before the wave has time to notice it happening.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S20_speed",
+  "sentence": "The material has to switch faster than one single wiggle of the wave.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S21_ladder",
+  "sentence": "With water ripples, one wiggle takes a fraction of a second.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S21_ladder",
+  "sentence": "With radio waves and microwaves, it is far quicker, but still possible.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S21_ladder",
+  "sentence": "In twenty twenty-three, a team at the City University of New York finally showed time reflection with microwaves, using a strip of circuitry that switched all at once.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S22_light",
+  "sentence": "Light is a different story.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S22_light",
+  "sentence": "And the change cannot be small.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S22_light",
+  "sentence": "It has to be big enough to really alter how the material bends light.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S23_tradeoff",
+  "sentence": "For decades, that combination was out of reach.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S23_tradeoff",
+  "sentence": "Materials that change fast enough change only a tiny bit.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S23_tradeoff",
+  "sentence": "Materials that change a lot do it far too slowly.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S25_setup",
+  "sentence": "First, a pulse of infrared light is sent into the film.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S26_femto",
+  "sentence": "How short was that flash?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S26_femto",
+  "sentence": "Eight of those, and the flash is already over.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S28_result",
+  "sentence": "Most of the infrared light carries on forward, with its colour shifted.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S28_result",
+  "sentence": "But a small fraction turns around and travels back along the path it came in on.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S30_fingerprint",
+  "sentence": "Remember the difference we found earlier.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S30_fingerprint",
+  "sentence": "A time reflection changes it.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S31_headline",
+  "sentence": "That is the real headline hiding inside this experiment.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S32_party",
+  "sentence": "So is this just a party trick with lasers?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S35_answer",
+  "sentence": "So, back to our question.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S35_answer",
+  "sentence": "Reflecting light off a moment is not time travel, and it is not a mirror that appears very fast.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S36_comments",
+  "sentence": "Which of the three answers did you pick at the start?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S36_comments",
+  "sentence": "Tell me in the comments.",
+  "score": 1.0,
+  "unheard": []
+ }
+]
