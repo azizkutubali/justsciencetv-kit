@@ -1,6 +1,6 @@
 Everyone thinks a black box survives a plane crash because the whole box is indestructible. It isn't, and it isn't even black.
 
-Picture the myth: a solid block of steel, so tough that nothing can touch it, so a falling jet just bounces off it. Sounds right, but real recorders don't work like that at all.
+Picture the myth: a solid block of steel, so tough that no crash could ever dent it. Sounds right, but real recorders don't work like that at all.
 
 Most of a flight recorder is ordinary electronics: circuit boards, connectors and a power supply. In a violent crash, almost all of that is allowed to break.
 
