@@ -1,19 +1,35 @@
 Everyone thinks a black box survives a plane crash because the whole box is indestructible. It isn't, and it isn't even black.
 
-Picture the myth: a solid block of steel, so tough that no crash could ever dent it. Sounds right, but real recorders don't work like that at all.
+Picture the myth: a solid block of steel, so tough that no crash could ever dent it. It sounds right, but real recorders don't work like that at all.
 
-Most of a flight recorder is ordinary electronics: circuit boards, connectors and a power supply. In a violent crash, almost all of that is allowed to break.
+Most airliners carry two of them. One records the voices and sounds in the cockpit. The other records hundreds of measurements every second, like speed, height and engine power.
 
-Now watch the small cylinder bolted on top. That's the crash survivable memory unit, the only part designed to make it out. Inside is a steel or titanium shell, then a thick layer of heat-blocking insulation, and at the centre, a tiny stack of memory chips.
+Now open one up. Most of the inside is ordinary electronics: circuit boards, connectors and a power supply. In a violent crash, almost all of that is allowed to break.
 
-To be approved, that module is slammed with a shock of about three thousand four hundred g's. A ten gram chip suddenly feels as heavy as a thirty-four kilo suitcase.
+Now watch the small cylinder bolted on top. That's the crash survivable memory unit, and it's the only part designed to make it out.
 
-Then it sits in a fire at eleven hundred degrees Celsius for a full hour. That's hot enough to melt the aluminium the plane is made of.
+Think of it like an onion. The outside is a shell of stainless steel or titanium. Under that is a thick layer of insulation that soaks up heat. And at the very centre sits a tiny stack of memory chips, smaller than a deck of cards.
 
-Then it's squeezed by water pressure from twenty thousand feet down, deeper than most of the ocean floor.
+Older recorders used magnetic tape, which could stretch, burn or snap. Today's recorders store everything on solid state memory, with no moving parts to shake loose.
 
-If it lands in the sea, a beacon pings once every second. Older rules asked for thirty days of pinging; newer beacons keep going for ninety.
+But how do engineers know it will survive? They try to destroy it on purpose. Before a design is approved, it has to pass a set of brutal tests.
 
-And the colour? Bright orange with reflective stripes, so searchers can spot it in the wreckage.
+First comes the impact, and it is violent. The module is hit with a shock of about three thousand four hundred g's. At that moment, a ten gram chip feels as heavy as a thirty-four kilo suitcase.
 
-So next time you hear about a black box, picture the tiny orange heart inside. The whole aircraft can be lost, and that one module still keeps the last minutes of the story.
+Next, a heavy steel pin is dropped onto it, to copy a sharp piece of wreckage stabbing the case. Then it's squeezed with about five thousand pounds of force, roughly the weight of a big SUV parked on it, from one side after another.
+
+Then comes the fire. The module sits in flames at eleven hundred degrees Celsius for a full hour. That's hot enough to melt the aluminium most of the plane is made of.
+
+After that, it bakes in a smaller fire for ten hours, because wreckage can smoulder for a long time after the flames die down.
+
+Finally comes the water test. It has to survive pressure like the sea twenty thousand feet down, which is deeper than most of the ocean floor.
+
+Where it sits helps too. Recorders are often mounted near the tail, which tends to hit last and take less of the force than the nose.
+
+If it lands in the sea, a small beacon on the front starts pinging once every second. Older rules asked for thirty days of pinging, and newer beacons keep going for ninety.
+
+And what about the colour? It's bright orange with reflective stripes, so searchers can spot it among blackened wreckage. Nobody is completely sure where the name black box came from, but it was never about the paint.
+
+Once it's found, investigators carefully open the module in a lab, connect the chips to a reader, and play back the last minutes of the flight.
+
+So next time you hear about a black box, picture the tiny orange heart inside. The rest of the aircraft can be lost, but that one module is built to keep the story safe, so the next flight can be safer.

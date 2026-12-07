@@ -1,0 +1,267 @@
+{
+  "project": "003-black-box",
+  "status": "draft_v2_180s_owner_said_proceed_2026-12-07",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "style": {
+    "structure": "myth bust",
+    "look": "2D cartoon cutaway, house look, new drawings, constant camera moves",
+    "palette": "charcoal + safety orange"
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "Everyone thinks a black box survives a plane crash because the whole box is indestructible. It isn't, and it isn't even black.",
+      "emphasis": [
+        "indestructible",
+        "black"
+      ],
+      "visual": "Charcoal box slams onto the screen, then flips to reveal it is bright orange.",
+      "camera": "Fast push-in, whip on the flip.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S02_myth",
+      "beat": "myth on screen",
+      "narration": "Picture the myth: a solid block of steel, so tough that no crash could ever dent it. It sounds right, but real recorders don't work like that at all.",
+      "emphasis": [
+        "myth",
+        "solid block"
+      ],
+      "visual": "Grey steel brick with a 'MYTH' stamp; a cartoon hammer bounces off it, then a red X crosses it out.",
+      "camera": "Slow orbit-style pan around the brick.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S03_what",
+      "beat": "setup",
+      "narration": "Most airliners carry two of them. One records the voices and sounds in the cockpit. The other records hundreds of measurements every second, like speed, height and engine power.",
+      "emphasis": [
+        "two",
+        "voices",
+        "measurements"
+      ],
+      "visual": "Two orange boxes side by side: one with a microphone/sound-wave icon (CVR), one with scrolling number lines (FDR).",
+      "camera": "Pan left to right between the two.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S04_break",
+      "beat": "where the myth breaks",
+      "narration": "Now open one up. Most of the inside is ordinary electronics: circuit boards, connectors and a power supply. In a violent crash, almost all of that is allowed to break.",
+      "emphasis": [
+        "ordinary electronics",
+        "allowed to break"
+      ],
+      "visual": "Cutaway: the box lid slides off showing green boards, cables, a power block; they crack apart in a shake.",
+      "camera": "Push-in to the open chassis, shake on the break.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S05_module",
+      "beat": "real mechanism",
+      "narration": "Now watch the small cylinder bolted on top. That's the crash survivable memory unit, and it's the only part designed to make it out.",
+      "emphasis": [
+        "small cylinder",
+        "only part"
+      ],
+      "visual": "Highlight ring around the cylinder on top of the chassis; everything else dims.",
+      "camera": "Zoom onto the cylinder.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S06_layers",
+      "beat": "real mechanism",
+      "narration": "Think of it like an onion. The outside is a shell of stainless steel or titanium. Under that is a thick layer of insulation that soaks up heat. And at the very centre sits a tiny stack of memory chips, smaller than a deck of cards.",
+      "emphasis": [
+        "onion",
+        "titanium",
+        "insulation",
+        "memory chips"
+      ],
+      "visual": "Cross-section of the cylinder: shell, insulation, chip board appear layer by layer with labels (generic).",
+      "camera": "Push through each layer in turn.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S07_chips",
+      "beat": "why chips",
+      "narration": "Older recorders used magnetic tape, which could stretch, burn or snap. Today's recorders store everything on solid state memory, with no moving parts to shake loose.",
+      "emphasis": [
+        "magnetic tape",
+        "no moving parts"
+      ],
+      "visual": "Left: tape reel that tangles and smokes. Right: chip that stays calm.",
+      "camera": "Pan from tape to chip.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S08_test_intro",
+      "beat": "how we know",
+      "narration": "But how do engineers know it will survive? They try to destroy it on purpose. Before a design is approved, it has to pass a set of brutal tests.",
+      "emphasis": [
+        "destroy it",
+        "brutal tests"
+      ],
+      "visual": "Test lab: the orange module on a stand, warning lights, a checklist with four empty boxes.",
+      "camera": "Slow pan across the lab.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S09_impact",
+      "beat": "test 1",
+      "narration": "First comes the impact, and it is violent. The module is hit with a shock of about three thousand four hundred g's. At that moment, a ten gram chip feels as heavy as a thirty-four kilo suitcase.",
+      "emphasis": [
+        "impact",
+        "three thousand four hundred",
+        "suitcase"
+      ],
+      "visual": "Air cannon fires module into a target; freeze frame; a chip on a scale with a suitcase icon and '10 g -> 34 kg'.",
+      "camera": "Follow the module, hard shake on impact.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S10_crush",
+      "beat": "test 2",
+      "narration": "Next, a heavy steel pin is dropped onto it, to copy a sharp piece of wreckage stabbing the case. Then it's squeezed with about five thousand pounds of force, roughly the weight of a big SUV parked on it, from one side after another.",
+      "emphasis": [
+        "steel pin",
+        "squeezed"
+      ],
+      "visual": "A pointed weight drops onto the module, then two plates press in from the sides; module holds.",
+      "camera": "Tilt down with the falling pin.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S11_fire",
+      "beat": "test 3",
+      "narration": "Then comes the fire. The module sits in flames at eleven hundred degrees Celsius for a full hour. That's hot enough to melt the aluminium most of the plane is made of.",
+      "emphasis": [
+        "fire",
+        "eleven hundred",
+        "full hour",
+        "melt"
+      ],
+      "visual": "Module engulfed in flames; a thermometer climbs to 1100 C; a slab of aluminium beside it droops and melts.",
+      "camera": "Slow push-in through the flames.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S12_slowburn",
+      "beat": "test 3b",
+      "narration": "After that, it bakes in a smaller fire for ten hours, because wreckage can smoulder for a long time after the flames die down.",
+      "emphasis": [
+        "ten hours",
+        "smoulder"
+      ],
+      "visual": "Clock spins through 10 hours while embers glow under the module.",
+      "camera": "Gentle drift right.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S13_water",
+      "beat": "test 4",
+      "narration": "Finally comes the water test. It has to survive pressure like the sea twenty thousand feet down, which is deeper than most of the ocean floor.",
+      "emphasis": [
+        "water",
+        "twenty thousand feet"
+      ],
+      "visual": "Module sinks past a depth ruler; a seabed line passes above it.",
+      "camera": "Follow the module down.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S14_tail",
+      "beat": "placement",
+      "narration": "Where it sits helps too. Recorders are often mounted near the tail, which tends to hit last and take less of the force than the nose.",
+      "emphasis": [
+        "tail",
+        "hit last"
+      ],
+      "visual": "Side view of a generic airliner; camera tracks from nose to tail where the orange boxes glow.",
+      "camera": "Long pan along the fuselage.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S15_beacon",
+      "beat": "finding it",
+      "narration": "If it lands in the sea, a small beacon on the front starts pinging once every second. Older rules asked for thirty days of pinging, and newer beacons keep going for ninety.",
+      "emphasis": [
+        "beacon",
+        "once every second",
+        "ninety"
+      ],
+      "visual": "Module on the seabed; sonar rings pulse out; a counter goes 30 days -> 90 days.",
+      "camera": "Slow pull-out as rings spread.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S16_orange",
+      "beat": "colour",
+      "narration": "And what about the colour? It's bright orange with reflective stripes, so searchers can spot it among blackened wreckage. Nobody is completely sure where the name black box came from, but it was never about the paint.",
+      "emphasis": [
+        "bright orange",
+        "reflective stripes"
+      ],
+      "visual": "Search light sweeps dark wreckage and catches the orange box shining.",
+      "camera": "Pan with the search beam.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S17_lab",
+      "beat": "afterwards",
+      "narration": "Once it's found, investigators carefully open the module in a lab, connect the chips to a reader, and play back the last minutes of the flight.",
+      "emphasis": [
+        "investigators",
+        "last minutes"
+      ],
+      "visual": "Lab bench: module opened, chip wired to a laptop showing a waveform and graph lines.",
+      "camera": "Push-in to the screen.",
+      "overlays": [],
+      "sfx": []
+    },
+    {
+      "id": "S18_ending",
+      "beat": "callback",
+      "narration": "So next time you hear about a black box, picture the tiny orange heart inside. The rest of the aircraft can be lost, but that one module is built to keep the story safe, so the next flight can be safer.",
+      "emphasis": [
+        "tiny orange heart",
+        "next flight"
+      ],
+      "visual": "Pull back from the glowing core through the layers to the whole aircraft flying at sunset.",
+      "camera": "Long pull-out.",
+      "overlays": [],
+      "sfx": []
+    }
+  ],
+  "sources_checked": [
+    "see research_notes.md"
+  ],
+  "unverified": []
+}
