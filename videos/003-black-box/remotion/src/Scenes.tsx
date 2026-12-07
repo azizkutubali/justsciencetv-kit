@@ -146,7 +146,7 @@ export const S03: React.FC<{ dur: number }> = ({ dur }) => {
   const vAt = wordF("S03_what", "voices");
   const mAt = wordF("S03_what", "measurements");
   return (
-    <Camera dur={dur} a={{ s: 1.5, x: 260, y: 0 }} b={{ s: 1.5, x: -260, y: 0 }}>
+    <Camera dur={dur} a={{ s: 1.2, x: 120, y: 0 }} b={{ s: 1.2, x: -120, y: 0 }}>
       <Backdrop />
       <g opacity={appear(f, 0)}>
         <Recorder x={300} y={1200} s={0.55} />
@@ -239,7 +239,7 @@ export const S07: React.FC<{ dur: number }> = ({ dur }) => {
   const chipAt = wordF("S07_chips", "today's") || Math.round(dur / 2);
   const smoke = appear(f, 20, 30);
   return (
-    <Camera dur={dur} a={{ s: 1.6, x: 270, y: 0 }} b={{ s: 1.6, x: -270, y: 0 }}>
+    <Camera dur={dur} a={{ s: 1.15, x: 90, y: 0 }} b={{ s: 1.15, x: -90, y: 0 }}>
       <Backdrop />
       <g transform="translate(270 1100)">
         {[-90, 90].map((cx) => (
@@ -267,13 +267,13 @@ export const S08: React.FC<{ dur: number }> = ({ dur }) => {
   const f = useCurrentFrame();
   const blink = Math.floor(f / 10) % 2;
   return (
-    <Camera dur={dur} a={{ s: 1.3, x: -200, y: 40 }} b={{ s: 1.1, x: 150, y: 0 }}>
+    <Camera dur={dur} a={{ s: 0.95, x: 60, y: 40 }} b={{ s: 1.1, x: -40, y: 0 }}>
       <Backdrop tint="#20242a" />
       <rect x={-200} y={1380} width={1500} height={40} fill={C.steelDark} />
       <rect x={480} y={1200} width={120} height={180} fill={C.steel} />
       <Recorder x={540} y={1100} s={0.35} />
       {[180, 900].map((x) => <circle key={x} cx={x} cy={760} r={36} fill={blink ? C.red : "#4a1612"} />)}
-      <g transform="translate(-60 820)">
+      <g transform="translate(120 820)">
         <rect width={300} height={380} rx={18} fill={C.white} />
         {["IMPACT", "PIN", "CRUSH", "FIRE", "WATER"].map((t, i) => (
           <g key={t}>
