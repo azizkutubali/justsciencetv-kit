@@ -11,3 +11,11 @@ Start: "Read CHANNEL_RULES.md (esp. A3 and H), workflow/00_CHECKLIST.md, this fi
 - Python: Pillow installed into the default `python` on 2026-12-03 (needed for make_cover/make_thumbnail).
 - Cloud: GitHub repo azizkutubali/justsciencetv-kit (private). See OFFICE_SETUP.md. Always git pull at start, commit and push at the end.
 - Final audio: Remotion raises loudness (-13.3 LUFS). After rendering, swap in audio/final_mix.mp3: ffmpeg -i remotion/out/video.mp4 -i audio/final_mix.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest video_final_1920x1080.mp4 (gives -16.3 LUFS).
+
+# Handoff: video 003 in progress (2026-12-07)
+Branch: claude/charming-pascal-ztx0wu. Folder: videos/003-black-box/.
+- Owner asked: Short only, about 180 s (stay under 3:00 incl. 0.5 s cover card), same format as the reference (pace, strong hook, cartoon cutaway, constant camera moves) but our own script. Owner said proceed without waiting for approval.
+- Done: Gate 1 (variety check passed), research_notes.md, 560-word script (build_scenes.py -> scenes.json), 18 new scenes in remotion/src/Scenes.tsx, stills checked.
+- remotion/src/scenes.json holds PLACEHOLDER timings: replace with audio/scenes_timed.json after voice.
+- Next: voice (tools/voice_gen.py; pocketsphinx optional, use Python 3.12 not 3.15 on Windows), copy scenes_timed.json into remotion/src/scenes.json, re-render stills (S03/S07/S08 framing fixed, unchecked), music + final_mix.mp3 at -16 LUFS, cover.png, render, SRT, youtube_package.md, variety check again.
+- Render tip: npx remotion still/render with --browser-executable if Chrome is not found.
