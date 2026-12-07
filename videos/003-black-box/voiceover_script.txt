@@ -1,0 +1,19 @@
+Everyone thinks a black box survives a plane crash because the whole box is indestructible. It isn't, and it isn't even black.
+
+Picture the myth: a solid block of steel, so tough that nothing can touch it, so a falling jet just bounces off it. Sounds right, but real recorders don't work like that at all.
+
+Most of a flight recorder is ordinary electronics: circuit boards, connectors and a power supply. In a violent crash, almost all of that is allowed to break.
+
+Now watch the small cylinder bolted on top. That's the crash survivable memory unit, the only part designed to make it out. Inside is a steel or titanium shell, then a thick layer of heat-blocking insulation, and at the centre, a tiny stack of memory chips.
+
+To be approved, that module is slammed with a shock of about three thousand four hundred g's. A ten gram chip suddenly feels as heavy as a thirty-four kilo suitcase.
+
+Then it sits in a fire at eleven hundred degrees Celsius for a full hour. That's hot enough to melt the aluminium the plane is made of.
+
+Then it's squeezed by water pressure from twenty thousand feet down, deeper than most of the ocean floor.
+
+If it lands in the sea, a beacon pings once every second. Older rules asked for thirty days of pinging; newer beacons keep going for ninety.
+
+And the colour? Bright orange with reflective stripes, so searchers can spot it in the wreckage.
+
+So next time you hear about a black box, picture the tiny orange heart inside. The whole aircraft can be lost, and that one module still keeps the last minutes of the story.
