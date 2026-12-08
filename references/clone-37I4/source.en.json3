@@ -1,0 +1,894 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 66699,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 100,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "10 "
+    }, {
+      "utf8": "people ",
+      "tOffsetMs": 276
+    }, {
+      "utf8": "were ",
+      "tOffsetMs": 552
+    }, {
+      "utf8": "hanging ",
+      "tOffsetMs": 828
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 1104
+    }, {
+      "utf8": "a ",
+      "tOffsetMs": 1380
+    }, {
+      "utf8": "broken ",
+      "tOffsetMs": 1656
+    }, {
+      "utf8": "cable ",
+      "tOffsetMs": 1932
+    }, {
+      "utf8": "car ",
+      "tOffsetMs": 2208
+    }, {
+      "utf8": "1300 ",
+      "tOffsetMs": 2484
+    }, {
+      "utf8": "feet ",
+      "tOffsetMs": 2760
+    }, {
+      "utf8": "above.  ",
+      "tOffsetMs": 3036
+    }, {
+      "utf8": "If ",
+      "tOffsetMs": 3312
+    }, {
+      "utf8": "the",
+      "tOffsetMs": 3588
+    } ]
+  }, {
+    "tStartMs": 3690,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3700,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "helicopter "
+    }, {
+      "utf8": "had ",
+      "tOffsetMs": 314
+    }, {
+      "utf8": "come ",
+      "tOffsetMs": 628
+    }, {
+      "utf8": "closer, ",
+      "tOffsetMs": 942
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1256
+    }, {
+      "utf8": "blades ",
+      "tOffsetMs": 1570
+    }, {
+      "utf8": "could ",
+      "tOffsetMs": 1884
+    }, {
+      "utf8": "have",
+      "tOffsetMs": 2198
+    } ]
+  }, {
+    "tStartMs": 6290,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6300,
+    "dDurationMs": 6600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "hit "
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 287
+    }, {
+      "utf8": "cable.  ",
+      "tOffsetMs": 574
+    }, {
+      "utf8": "So ",
+      "tOffsetMs": 861
+    }, {
+      "utf8": "how ",
+      "tOffsetMs": 1148
+    }, {
+      "utf8": "did ",
+      "tOffsetMs": 1435
+    }, {
+      "utf8": "you ",
+      "tOffsetMs": 1722
+    }, {
+      "utf8": "save ",
+      "tOffsetMs": 2009
+    }, {
+      "utf8": "them",
+      "tOffsetMs": 2296
+    } ]
+  }, {
+    "tStartMs": 9090,
+    "dDurationMs": 3810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9100,
+    "dDurationMs": 6600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "?  "
+    }, {
+      "utf8": "1992 ",
+      "tOffsetMs": 825
+    }, {
+      "utf8": "Parwanoo ",
+      "tOffsetMs": 1650
+    }, {
+      "utf8": "of ",
+      "tOffsetMs": 2475
+    }, {
+      "utf8": "Himachal.",
+      "tOffsetMs": 3300
+    } ]
+  }, {
+    "tStartMs": 12890,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12900,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Just "
+    }, {
+      "utf8": "before ",
+      "tOffsetMs": 250
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "top ",
+      "tOffsetMs": 750
+    }, {
+      "utf8": "station, ",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1250
+    }, {
+      "utf8": "cable ",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": "pulling ",
+      "tOffsetMs": 1750
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": "car ",
+      "tOffsetMs": 2250
+    }, {
+      "utf8": "broke",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 15690,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15700,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and "
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 171
+    }, {
+      "utf8": "car ",
+      "tOffsetMs": 342
+    }, {
+      "utf8": "slid ",
+      "tOffsetMs": 513
+    }, {
+      "utf8": "backward ",
+      "tOffsetMs": 684
+    }, {
+      "utf8": "and ",
+      "tOffsetMs": 855
+    }, {
+      "utf8": "got ",
+      "tOffsetMs": 1026
+    }, {
+      "utf8": "stuck ",
+      "tOffsetMs": 1197
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 1368
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1539
+    }, {
+      "utf8": "middle ",
+      "tOffsetMs": 1710
+    }, {
+      "utf8": "of ",
+      "tOffsetMs": 1881
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 2052
+    }, {
+      "utf8": "valley.  ",
+      "tOffsetMs": 2223
+    }, {
+      "utf8": "The",
+      "tOffsetMs": 2394
+    } ]
+  }, {
+    "tStartMs": 18290,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18300,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "radio "
+    }, {
+      "utf8": "had ",
+      "tOffsetMs": 900
+    }, {
+      "utf8": "fallen.  ",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": "10",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 21290,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 21300,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "people "
+    }, {
+      "utf8": "spent ",
+      "tOffsetMs": 360
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 720
+    }, {
+      "utf8": "night ",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": "darkness.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 23490,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23500,
+    "dDurationMs": 6800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Helicopters "
+    }, {
+      "utf8": "came ",
+      "tOffsetMs": 186
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 372
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 558
+    }, {
+      "utf8": "morning ",
+      "tOffsetMs": 744
+    }, {
+      "utf8": "but ",
+      "tOffsetMs": 930
+    }, {
+      "utf8": "there ",
+      "tOffsetMs": 1116
+    }, {
+      "utf8": "was ",
+      "tOffsetMs": 1302
+    }, {
+      "utf8": "another ",
+      "tOffsetMs": 1488
+    }, {
+      "utf8": "cable ",
+      "tOffsetMs": 1674
+    }, {
+      "utf8": "about ",
+      "tOffsetMs": 1860
+    }, {
+      "utf8": "25 ",
+      "tOffsetMs": 2046
+    }, {
+      "utf8": "metres ",
+      "tOffsetMs": 2232
+    }, {
+      "utf8": "above ",
+      "tOffsetMs": 2418
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 2604
+    }, {
+      "utf8": "car",
+      "tOffsetMs": 2790
+    } ]
+  }, {
+    "tStartMs": 26590,
+    "dDurationMs": 3710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 26600,
+    "dDurationMs": 6500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and "
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 516
+    }, {
+      "utf8": "MI-17's ",
+      "tOffsetMs": 1032
+    }, {
+      "utf8": "winch ",
+      "tOffsetMs": 1548
+    }, {
+      "utf8": "was ",
+      "tOffsetMs": 2064
+    }, {
+      "utf8": "only ",
+      "tOffsetMs": 2580
+    }, {
+      "utf8": "45",
+      "tOffsetMs": 3096
+    } ]
+  }, {
+    "tStartMs": 30290,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 30300,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "metres "
+    }, {
+      "utf8": "long.  ",
+      "tOffsetMs": 209
+    }, {
+      "utf8": "If ",
+      "tOffsetMs": 418
+    }, {
+      "utf8": "its ",
+      "tOffsetMs": 627
+    }, {
+      "utf8": "thin ",
+      "tOffsetMs": 836
+    }, {
+      "utf8": "wire ",
+      "tOffsetMs": 1045
+    }, {
+      "utf8": "touched ",
+      "tOffsetMs": 1254
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1463
+    }, {
+      "utf8": "cable, ",
+      "tOffsetMs": 1672
+    }, {
+      "utf8": "it ",
+      "tOffsetMs": 1881
+    }, {
+      "utf8": "would ",
+      "tOffsetMs": 2090
+    }, {
+      "utf8": "get",
+      "tOffsetMs": 2299
+    } ]
+  }, {
+    "tStartMs": 33090,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33100,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cut "
+    }, {
+      "utf8": "like ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "a ",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": "kite ",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": "string.  ",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": "Nevertheless,",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 35890,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 35900,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Major "
+    }, {
+      "utf8": "Ivan ",
+      "tOffsetMs": 337
+    }, {
+      "utf8": "Crasto ",
+      "tOffsetMs": 674
+    }, {
+      "utf8": "descended ",
+      "tOffsetMs": 1011
+    }, {
+      "utf8": "from ",
+      "tOffsetMs": 1348
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1685
+    }, {
+      "utf8": "same ",
+      "tOffsetMs": 2022
+    }, {
+      "utf8": "wire ",
+      "tOffsetMs": 2359
+    }, {
+      "utf8": "and",
+      "tOffsetMs": 2696
+    } ]
+  }, {
+    "tStartMs": 38790,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 38800,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "after "
+    }, {
+      "utf8": "several ",
+      "tOffsetMs": 325
+    }, {
+      "utf8": "attempts ",
+      "tOffsetMs": 650
+    }, {
+      "utf8": "landed ",
+      "tOffsetMs": 975
+    }, {
+      "utf8": "on ",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1625
+    }, {
+      "utf8": "swinging ",
+      "tOffsetMs": 1950
+    }, {
+      "utf8": "smooth ",
+      "tOffsetMs": 2275
+    }, {
+      "utf8": "roof.",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 41690,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 41700,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Opening "
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 266
+    }, {
+      "utf8": "hatch, ",
+      "tOffsetMs": 532
+    }, {
+      "utf8": "they ",
+      "tOffsetMs": 798
+    }, {
+      "utf8": "winched ",
+      "tOffsetMs": 1064
+    }, {
+      "utf8": "up ",
+      "tOffsetMs": 1330
+    }, {
+      "utf8": "passengers ",
+      "tOffsetMs": 1596
+    }, {
+      "utf8": "one ",
+      "tOffsetMs": 1862
+    }, {
+      "utf8": "by ",
+      "tOffsetMs": 2128
+    }, {
+      "utf8": "one,",
+      "tOffsetMs": 2394
+    } ]
+  }, {
+    "tStartMs": 44590,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 44600,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "but "
+    }, {
+      "utf8": "it ",
+      "tOffsetMs": 260
+    }, {
+      "utf8": "became ",
+      "tOffsetMs": 520
+    }, {
+      "utf8": "dark ",
+      "tOffsetMs": 780
+    }, {
+      "utf8": "as ",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": "soon ",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": "as ",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": "four ",
+      "tOffsetMs": 1820
+    }, {
+      "utf8": "people ",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": "got ",
+      "tOffsetMs": 2340
+    }, {
+      "utf8": "out.",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 47390,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 47400,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Crasto"
+    } ]
+  }, {
+    "tStartMs": 49290,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 49300,
+    "dDurationMs": 5900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "returned "
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 866
+    }, {
+      "utf8": "helicopter ",
+      "tOffsetMs": 1732
+    }, {
+      "utf8": "and",
+      "tOffsetMs": 2598
+    } ]
+  }, {
+    "tStartMs": 52090,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 52100,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "stayed "
+    }, {
+      "utf8": "overnight ",
+      "tOffsetMs": 270
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 540
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 810
+    }, {
+      "utf8": "same ",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": "car ",
+      "tOffsetMs": 1350
+    }, {
+      "utf8": "with ",
+      "tOffsetMs": 1620
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1890
+    }, {
+      "utf8": "other ",
+      "tOffsetMs": 2160
+    }, {
+      "utf8": "six ",
+      "tOffsetMs": 2430
+    }, {
+      "utf8": "men.",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 55190,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 55200,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Encouraged "
+    }, {
+      "utf8": "them ",
+      "tOffsetMs": 357
+    }, {
+      "utf8": "by ",
+      "tOffsetMs": 714
+    }, {
+      "utf8": "singing ",
+      "tOffsetMs": 1071
+    }, {
+      "utf8": "songs.  ",
+      "tOffsetMs": 1428
+    }, {
+      "utf8": "In ",
+      "tOffsetMs": 1785
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 2142
+    }, {
+      "utf8": "morning",
+      "tOffsetMs": 2499
+    } ]
+  }, {
+    "tStartMs": 57790,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 57800,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "everyone "
+    }, {
+      "utf8": "came ",
+      "tOffsetMs": 208
+    }, {
+      "utf8": "up ",
+      "tOffsetMs": 416
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 624
+    }, {
+      "utf8": "front ",
+      "tOffsetMs": 832
+    }, {
+      "utf8": "of ",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": "thousands ",
+      "tOffsetMs": 1248
+    }, {
+      "utf8": "of ",
+      "tOffsetMs": 1456
+    }, {
+      "utf8": "people.  ",
+      "tOffsetMs": 1664
+    }, {
+      "utf8": "Crasto ",
+      "tOffsetMs": 1872
+    }, {
+      "utf8": "at ",
+      "tOffsetMs": 2080
+    }, {
+      "utf8": "last.   ",
+      "tOffsetMs": 2288
+    }, {
+      "utf8": "All",
+      "tOffsetMs": 2496
+    } ]
+  }, {
+    "tStartMs": 60990,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 61000,
+    "dDurationMs": 5699,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ten "
+    }, {
+      "utf8": "passengers ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "survived ",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": "and ",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": "Crasto ",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": "was",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 63590,
+    "dDurationMs": 3109,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 63600,
+    "dDurationMs": 3099,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "awarded "
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 266
+    }, {
+      "utf8": "Kirti ",
+      "tOffsetMs": 532
+    }, {
+      "utf8": "Chakra.",
+      "tOffsetMs": 798
+    } ]
+  } ]
+}

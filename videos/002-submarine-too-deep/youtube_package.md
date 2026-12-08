@@ -1,4 +1,4 @@
-# YouTube Package: "Why Couldn't This Submarine Just Float Back Up?"
+# YouTube Package: "Why Couldn't This Sub Float Back Up?"
 Channel: @justsciencetv | Video ID: 002-submarine-too-deep | Format: Short, 9:16, 1:46 (opens with a 0.5 s cover card, rule D6) | Voice: am_liam
 
 Files:
@@ -6,12 +6,13 @@ Files:
 - captions: `captions.srt`
 - cover: `cover.png` ("THE FIX FROZE", 3 words)
 
-## 1. Title (under 100 characters)
-Recommended: **Why Couldn't This Submarine Just Float Back Up?**
+## 1. Title (Shorts: 40 characters max, rule E1)
+Recommended: **Why Couldn't This Sub Float Back Up?** (36)
 Alternatives:
-- What Happens When a Submarine Goes Too Deep?
-- The Submarine Rescue System That Froze
-- Why "Just Blow the Tanks" Failed 1,300 Feet Down → DO NOT USE (depth number not officially confirmed)
+- Why This Submarine Couldn't Float Up (36)
+- What Happens When a Sub Goes Too Deep? (38)
+- The Submarine Rescue That Froze (31)
+Note: the long-form video keeps "Why Couldn't This Submarine Just Float Back Up?" (47, long-form limit is 100).
 
 ## 2. Description
 ----------

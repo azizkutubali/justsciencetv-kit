@@ -1,0 +1,6 @@
+<?svml using="@hypit/markup/run@1"?>
+
+<svrun version="1">
+  <author source="./reel-template.svml"/>
+  <target output="final.video"/>
+</svrun>

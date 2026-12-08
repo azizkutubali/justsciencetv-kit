@@ -1,0 +1,20 @@
+[
+ {
+  "scene": "S01_hook",
+  "sentence": "Two hundred thousand miles from Earth, three astronauts heard a bang.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_question",
+  "sentence": "An oxygen tank exploded and their air was running out.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_question",
+  "sentence": "So how did they get home?",
+  "score": 1.0,
+  "unheard": []
+ }
+]

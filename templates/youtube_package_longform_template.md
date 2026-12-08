@@ -42,9 +42,8 @@ Music: [track, artist, licence]
 - End screen (last 20 s): subscribe + one related video
 - Card: [ ] at [M:SS]
 
-## 6. Shorts cut from this video
-- Short 1: [M:SS to M:SS], hook: [ ]; links to this video (related video)
-- Short 2: [ ]
+## 6. Shorts
+None: long-form videos are standalone; Shorts are made from their own how-things-work topics (rule H5).
 
 ## 7. Upload checklist
 - [ ] Visibility / schedule

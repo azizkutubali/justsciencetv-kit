@@ -10,7 +10,7 @@ For EVERY video:
 
 1. **Vary the topic.** No two videos in a row from the same subject area (e.g. not two transport videos back to back).
 2. **Vary the script structure.** Pick a structure from `templates/script_structures.md` that differs from the last 3 videos. "Build it up from nothing, fix by fix" is only ONE option.
-3. **House look, new drawings.** The channel's visual style is the 2D cartoon cutaway with real camera movement (push-ins, pans, zooms, follow-the-action) that the owner approved in video 001. It may repeat. What must change every video: build NEW scene drawings for the topic (never reuse a previous video's Stage/scene code with only the labels changed), use a different colour palette from the last 3 videos, and vary the camera moves and overlays. Other styles in `templates/visual_styles.md` stay optional. Do not use 3D unless the owner asks.
+3. **House look, new drawings.** The channel's visual style is the 2D cartoon cutaway with real camera movement (push-ins, pans, zooms, follow-the-action) that the owner approved in video 001. It may repeat. What must change every video: build NEW scene drawings for the topic (never reuse a previous video's Stage/scene code with only the labels changed), use a different colour palette from the last 3 videos, and vary the camera moves and overlays. Other styles in `templates/visual_styles.md` stay optional. **3D house look (added 2026-12-09):** the flat-toon Three.js look from `videos/test-3d-capsule/` (style 2 in `templates/visual_styles.md`) is approved as the channel's 3D option; build new models and sets per video, same as the drawings.
 4. **Keep adding our own research and writing.**
    - At least 3 independent sources, at least 1 primary or technical source (standard, manufacturer, paper, museum or engineering page).
    - Write our own analogies, examples and numbers-turned-into-pictures. Do not paraphrase a competitor's script, and never copy another channel's wording, structure line-by-line or visuals. The reference Shorts were for learning what works, not for copying.
@@ -33,15 +33,15 @@ For EVERY video:
    - Look out for heteronyms (wind, read, lead, live, close, tear, bass).
    - Avoid very short stand-alone sentences (3 words or fewer) in the narration; tools merge them with the next sentence.
    - Add every fix to `tools/pronunciation.json` so it stays fixed.
-3. Loudness: -16 LUFS, mono or stereo, same level across all videos. Continuous music bed at low volume under the voice (royalty-free, licence noted in the log).
+3. Loudness: -16 LUFS, mono or stereo, same level across all videos. Continuous music bed at low volume under the voice (royalty-free, licence noted in the log). Shorts also get SFX: whoosh on whips, ding on reveals (rule I5).
 4. The owner listens to the full voiceover before final render. Claude cannot hear audio, so flagged words must be confirmed by ear.
 
 ## D. Visual and caption rules
 
 1. 9:16 vertical, 1080x1920, final render at 30 or 60 fps.
-2. Captions: upper third of frame, word-by-word, big and bold, key word emphasised. Keep clear of the bottom 25% (YouTube controls) and the right 15% (buttons).
-3. One idea per scene; a visible change on screen at least every 8 seconds.
-4. Real people: no photos of real private persons; historical figures are cartoon silhouettes. No logos or trademarks of brands unless clearly needed and allowed.
+2. Captions: upper third of frame, big and bold, key word emphasised; Shorts show 2–4 words at a time (rule I3; was word-by-word in up-to-7-word pages). Keep clear of the bottom 25% (YouTube controls) and the right 15% (buttons).
+3. One idea per scene; a visible change on screen at least every 8 seconds. Shorts: a new shot every 1.5–2.5 s (rule I2).
+4. Real people: no photos of real private persons; historical figures are cartoon silhouettes. In the 3D look, all people are stick figures (added 2026-12-09). No logos or trademarks of brands unless clearly needed and allowed.
 5. Cover image: **3 words maximum**, very large, text in the top part, subject below. Do not cover the subject.
 6. **Cover card (Shorts, added 2026-12-03).** Every Short starts with a 0.5 second cover card (the cover image itself) before the narration, so it can be picked as the Shorts thumbnail. Audio, captions and the SRT start 0.5 s later to match.
 7. Section D describes Shorts (9:16). Long-form videos follow section H.
@@ -49,6 +49,7 @@ For EVERY video:
 ## E. Packaging rules
 
 1. Title: curiosity question or clear promise, under 100 characters, delivered by the video.
+   **Shorts (added 2026-12-05):** a Short's title is 40 characters maximum, counting spaces and punctuation (hashtags not counted). Long-form titles keep the 100-character limit.
 2. Description: first line is the hook; 3 hashtags at the end; no keyword stuffing.
 3. Upload checklist: audience, category, subtitles (SRT), playlist, altered/synthetic-content question (answer honestly; narration is synthetic voice).
 4. Pinned comment with a question.
@@ -69,7 +70,29 @@ Add new rules at the bottom with a date. Do not delete a rule; mark it "retired"
 
 ## H. Long-form first (owner goal: YouTube Partner Program and full-time income)
 
-1. Main product: one 16:9 (1920x1080) explainer of 6 to 10 minutes, about 1,000 to 1,600 spoken words, with chapters in the description (first at 0:00, at least 3, each 10 s or longer). Shorts watch hours do not count toward the 4,000-hour requirement; Shorts are cut from the long video and point to it.
+1. Main product: one 16:9 (1920x1080) explainer of 6 to 10 minutes, about 1,000 to 1,600 spoken words, with chapters in the description (first at 0:00, at least 3, each 10 s or longer). Shorts watch hours do not count toward the 4,000-hour requirement. ~~Shorts are cut from the long video and point to it.~~ (Retired 2026-12-09: replaced by rule H5.)
 2. Retention over length: no padding; every 30 to 45 seconds a new visual idea, a camera move, or a question answered.
 3. A custom thumbnail (1280x720) replaces the 3-word Short cover. Keep it to 3 words or fewer.
 4. Everything in sections A to G still applies (own research, sources, voice am_liam, owner approval).
+5. **The topic decides the format (added 2026-12-09).** Every video is its own complete story in ONE format:
+   - **Long-form (16:9):** real stories and incidents: accidents, rescues, disasters, failures, historical events.
+   - **Shorts (9:16):** how things work: one machine, mechanism, material or everyday "why" explained.
+   - Never cut Shorts from a long video, and never build a long video out of a Short. No teasers or "watch the full video" calls to action between them.
+   - When a topic could go either way, decide at Gate 1 and write the reason in the plan.
+- 2026-12-05: Rule E1 extended: Shorts titles 40 characters max. Approved by owner.
+- 2026-12-09: Rule I2 changed: a new shot every 1.5–2.5 s (was 0.7–1 s, too fast to follow); reveals may appear inside a shot. Rule A3 extended: the flat-toon Three.js look is the approved 3D house look. Approved by owner.
+- 2026-12-09: Rule H5 added: the topic decides the format (real stories and incidents = long-form; how things work = Shorts); each video is standalone. H1's "Shorts are cut from the long video" retired. Approved by owner.
+- 2026-12-09: Rule I5 locked: dings only on key reveals (max one per scene, 3 s apart, none on a question), placed by tools/place_sfx.py. Section I is locked as it stands until the next format study. Approved by owner.
+- 2026-12-09: Rule D4 extended: people in the 3D look are stick figures. Approved by owner.
+- 2026-12-08: Section I added (Shorts format: hook timing, fast cuts, 2–4 word captions, layout zones, US English with SFX). D2, D3 and C3 extended to match. Approved by owner.
+
+## I. Shorts format (added 2026-12-08)
+
+Full detail and examples: `templates/shorts_format.md`. Learned from a format study; we use its timing and structure, never its look, words or story (A4).
+
+1. **Hook.** The first 2 s of narration show and say the hook. By 9 s the danger is added and the question the video answers is asked ("So how did they...?").
+2. **Cuts.** A new shot every 1.5–2.5 s on average (never under 1 s or over 3 s), each starting on the spoken noun it shows, with the camera moving inside the shot. Reveals (labels, lines, gauges) appear inside a shot without a cut. Whip-pans with motion blur join shots on fast beats. (Changed 2026-12-09: was 0.7–1 s, too fast to follow.)
+3. **Captions.** 2–4 words at a time, upper third.
+4. **Layout.** Top 0–20%: captions and details in our style. Middle 20–75%: full-bleed picture. Bottom 25%: picture only; nothing in the Shorts UI area.
+5. **Sound.** US English only (am_liam), written for a fast, dramatic read. Music bed plus SFX: a whoosh on every whip, a ding only on key reveals (at most one per scene, 3 s apart, never on a question). Locked 2026-12-09.
+6. **Check.** `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json` places the whooshes and dings automatically; then `python tools/check_format.py videos/NNN/audio/scenes_timed.json` must pass before the Gate 5 render.

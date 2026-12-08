@@ -1,0 +1,103 @@
+<?svml using="@hypit/markup@1"?>
+<!--
+  JUST SCIENCE reel template (format cloned from Short 37I4XIqCV1k, see references/clone-37I4/FORMAT_SHEET.md).
+  Per reel, change only: the Timeline end and Instants (WHEN), and the reel:* items (WHAT).
+  Rules: a Shot lasts until the next Shot; Measure/Mark belong to the Shot they follow;
+  Caption, Tag, Count and Title last until the next of their kind (an item with no text clears); End runs to the end.
+  HOST: a Shot with look="host" leaves its dashed window transparent. The host clip (host-file) plays
+  underneath during t.host-window. Swap its src, keep host-window matching the host Shot, and drop the
+  Shot's slot="" note once real footage is in.
+-->
+<svml>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="spatial" from="@hypit/spatial@1"/>
+  <import as="media" from="@hypit/media@1"/>
+  <import as="fonts" from="@hypit/fontsource@1"/>
+  <import as="reel" from="@jstv/reel-format@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="style" source="./reel-template.svs"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+
+  <!-- WHEN: every appearance time is an input here. -->
+  <time:Clock id="clock" frame-rate="30"/>
+  <time:Timeline id="t" clock={clock} end="24s">
+    <time:Instant id="hook" at="0s"/>
+    <time:Instant id="hook-2" at="0.9s"/>
+    <time:Instant id="distance" at="1.6s"/>
+    <time:Instant id="question" at="3.2s"/>
+    <time:Instant id="host" at="4.6s"/>
+    <time:Instant id="setup" at="6.4s"/>
+    <time:Window id="host-window" from="host" until="setup"/>
+    <time:Instant id="setup-2" at="7.6s"/>
+    <time:Instant id="crew-1" at="8.6s"/>
+    <time:Instant id="crew-2" at="9.4s"/>
+    <time:Instant id="stakes" at="10.6s"/>
+    <time:Instant id="stakes-mark" at="11.4s"/>
+    <time:Instant id="compare" at="12.8s"/>
+    <time:Instant id="danger" at="14.2s"/>
+    <time:Instant id="fix" at="15.6s"/>
+    <time:Instant id="crew-3" at="17s"/>
+    <time:Instant id="payoff" at="18.4s"/>
+    <time:Instant id="title" at="19.4s"/>
+    <time:Instant id="outro" at="21.6s"/>
+  </time:Timeline>
+
+  <spatial:Canvas id="canvas" width="1080" height="1920"/>
+  <fonts:Face id="font-face" package="@fontsource-variable/inter" weight="800" style="normal"/>
+  <media:FontStack id="font" primary={font-face}/>
+
+  <!-- HOST: swap src for your own picture-led clip. It fills the dashed window, cropped to cover. -->
+  <media:Video id="host-file" src="./assets/host-test.mp4"/>
+  <mediaop:Normalize id="host-media" source={host-file} clock={clock}
+    video="primary-moving" audio="none" span-authority="video"/>
+  <spatial:Frame id="host-frame" within={canvas.bounds} left="50px" top="330px" right="1030px" bottom="1370px"/>
+  <visual:Track id="host-picture" timeline={t.timeline}>
+    <visual:Clip id="host-clip" media={host-media.media} during={t.host-window} frame={host-frame} z="0" fit="cover"/>
+  </visual:Track>
+
+  <!-- WHAT: every line of text and every entry is an input here. -->
+  <reel:Reel id="reel" timeline={t.timeline} within={canvas.bounds} font={font} during={t.window}>
+    <reel:Shot look="statement" tone="ink" heading="200,000 mi" sub="from home" at={t.hook}/>
+    <reel:Caption text="200,000 miles out," at={t.hook}/>
+    <reel:Tag badge="TRUE STORY" text="APOLLO 13 · APRIL 1970" at={t.hook}/>
+    <reel:Caption text="three astronauts" at={t.hook-2}/>
+    <reel:Shot look="diagram" tone="paper" heading="CABIN AIR" sub="CO2 rising" at={t.distance}/>
+    <reel:Measure label="CO2 ↑" x="80" from="22" to="46" at={t.distance}/>
+    <reel:Caption text="breathed their own poison." at={t.distance}/>
+    <reel:Shot look="statement" tone="yellow" heading="HOW?" sub="duct tape saved them" at={t.question}/>
+    <reel:Caption text="So how did NASA fix it?" at={t.question}/>
+    <reel:Shot look="host" tone="blue" heading="Just Science" slot="Supply: host picture or clip" at={t.host}/>
+    <reel:Caption text="Let's find out." at={t.host}/>
+    <reel:Shot look="statement" tone="blue" heading="BANG" sub="an oxygen tank exploded" at={t.setup}/>
+    <reel:Caption text="An oxygen tank exploded." at={t.setup}/>
+    <reel:Tag at={t.setup}/>
+    <reel:Shot look="diagram" tone="mint" heading="LUNAR MODULE" sub="built for 2 people" at={t.setup-2}/>
+    <reel:Count value="2" of="3" label="CREW ABOARD" at={t.crew-1}/>
+    <reel:Caption text="Built for two..." at={t.setup-2}/>
+    <reel:Count value="3" of="3" label="CREW ABOARD" at={t.crew-2}/>
+    <reel:Caption text="now carrying three." at={t.crew-2}/>
+    <reel:Shot look="diagram" tone="paper" heading="CO2 FILTER" sub="full" at={t.stakes}/>
+    <reel:Caption text="The filters were full." at={t.stakes}/>
+    <reel:Mark x="50" y="40" size="520" label="SATURATED" at={t.stakes-mark}/>
+    <reel:Shot look="split" tone="paper" heading="spare vs socket" left="SQUARE" right="ROUND" sub="the spares didn't fit" at={t.compare}/>
+    <reel:Caption text="Square spares. Round socket." at={t.compare}/>
+    <reel:Mark style="danger" x="50" y="50" size="260" at={t.danger}/>
+    <reel:Caption text="They didn't fit." at={t.danger}/>
+    <reel:Shot look="diagram" tone="yellow" heading="BAGS + CARDBOARD + TAPE" sub="the mailbox" at={t.fix}/>
+    <reel:Caption text="So they built an adapter." at={t.fix}/>
+    <reel:Count value="0" of="3" label="IN DANGER" at={t.crew-3}/>
+    <reel:Caption text="CO2 started falling." at={t.crew-3}/>
+    <reel:Shot look="statement" tone="mint" heading="3 / 3" sub="came home" at={t.payoff}/>
+    <reel:Caption text="All three came home." at={t.payoff}/>
+    <reel:Title text="The Mailbox" at={t.title}/>
+    <reel:End text="Just Science" handle="Follow for more" at={t.outro}/>
+  </reel:Reel>
+
+  <film:Film id="main" canvas={canvas.canvas} timeline={t.timeline} appearance={style.film.main}>
+    <film:Track source={host-picture.visual}/>
+    <film:Track source={reel.visual}/>
+  </film:Film>
+  <html:Video id="final" composition={main.composition} timeline={t.timeline}/>
+</svml>

@@ -3,7 +3,7 @@ Channel: @justsciencetv | Video ID: [NNN-short-name] | Format: Short, 9:16, [M:S
 
 Files: video (1080x1920 final), captions.srt, cover.png (3 words max)
 
-## 1. Title (under 100 characters)
+## 1. Title (Shorts: 40 characters max, rule E1)
 Recommended: [ ]
 Alternatives:
 - [ ]

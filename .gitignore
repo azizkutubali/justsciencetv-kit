@@ -11,3 +11,6 @@ __pycache__/
 .venv/
 *.png.tmp
 videos/*/remotion/out/
+
+# Reference frame grids (rebuildable from the downloaded source)
+references/*/grid_*.png

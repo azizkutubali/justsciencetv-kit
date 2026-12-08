@@ -1,0 +1,30 @@
+{
+  "name": "justsciencetv-kit",
+  "version": "1.0.0",
+  "description": "Put this folder's contents in your project folder (E:\\Claude Just Science TV). Everything for the channel lives there.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azizkutubali/justsciencetv-kit.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/azizkutubali/justsciencetv-kit/issues"
+  },
+  "homepage": "https://github.com/azizkutubali/justsciencetv-kit#readme",
+  "devDependencies": {
+    "@example/chat-scene": "file:packages/chat-scene",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@hypit/fontsource": "^0.2.0",
+    "@hypit/hypit": "^0.3.8",
+    "@jstv/reel-format": "file:packages/reel-format"
+  },
+  "hypit": {
+    "project": true
+  },
+  "private": true
+}

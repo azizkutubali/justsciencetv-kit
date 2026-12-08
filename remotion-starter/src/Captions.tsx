@@ -22,7 +22,7 @@ const buildPages = (): Page[] => {
   for (const w of all) {
     cur.push(w);
     chars += w.word.length + 1;
-    const stop = /[.?!]$/.test(w.word) || cur.length >= 7 || chars > 34;
+    const stop = /[.?!]$/.test(w.word) || cur.length >= 4 || chars > 26;
     if (stop) flush();
   }
   flush();

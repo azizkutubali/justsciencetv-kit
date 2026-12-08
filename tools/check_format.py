@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""
+Shorts format check (CHANNEL_RULES section I, templates/shorts_format.md).
+
+Usage:
+  python tools/check_format.py videos/NNN/audio/scenes_timed.json
+
+Reads the timed scenes (after voice_gen.py) and FAILS (exit code 1) if:
+  - the narration does not start within 0.5 s, or no question ending in "?" is finished by 9 s
+  - a scene has no shots, or a shot's trigger word ("on") is not found in that scene's words
+  - a shot is shorter than 1.0 s or longer than 3.0 s, or the average shot is outside 1.5-2.5 s
+    (shots with "cut": false are reveals inside the current shot and do not count as cuts)
+  - shots are marked but tools/place_sfx.py has not been run (no sfx_cues)
+  - the voice is not a US English Kokoro voice (am_* / af_*)
+Warnings (not failures): scenes with no reveal marked.
+Times are narration times; the 0.5 s cover card (D6) is not counted.
+"""
+import json, re, sys
+
+HOOK_START, QUESTION_BY = 0.5, 9.0
+MIN_SHOT, MAX_SHOT, AVG_MIN, AVG_MAX = 1.0, 3.0, 1.5, 2.5
+
+
+def clean(w):
+    return re.sub(r"[^\w']", "", w.lower())
+
+
+def main():
+    if len(sys.argv) != 2:
+        print(__doc__)
+        return 2
+    spec = json.load(open(sys.argv[1], encoding="utf-8"))
+    scenes = spec["scenes"]
+    problems, warnings, cuts = [], [], []
+
+    voice = spec.get("voice", {}).get("voice", "am_liam")
+    if not re.match(r"a[mf]_", voice):
+        problems.append(f"voice '{voice}' is not US English (use am_liam)")
+
+    words = [w for s in scenes for w in s.get("captions", [])]
+    if not words:
+        problems.append("no word timings; run tools/voice_gen.py first")
+    else:
+        if words[0]["start"] > HOOK_START:
+            problems.append(f"narration starts at {words[0]['start']:.2f} s; the hook must start within {HOOK_START} s")
+        q = next((w for w in words if w["word"].rstrip('"\'').endswith("?")), None)
+        if q is None or q["end"] > QUESTION_BY:
+            where = "none found" if q is None else f"first one ends at {q['end']:.2f} s"
+            problems.append(f"hook question must be spoken by {QUESTION_BY} s ({where})")
+
+    for s in scenes:
+        caps = s.get("captions", [])
+        shots = s.get("shots", [])
+        if not shots:
+            problems.append(f"{s['id']}: no shots listed")
+            continue
+        sfx = [x for x in s.get("sfx", []) if isinstance(x, dict)]
+        i = 0
+        for shot in shots:
+            target = clean(shot.get("on", ""))
+            while i < len(caps) and clean(caps[i]["word"]) != target:
+                i += 1
+            if i == len(caps):
+                problems.append(f"{s['id']}: shot trigger '{shot.get('on')}' not found (in order) in the narration")
+                break
+            if shot.get("cut", True):
+                cuts.append((caps[i]["start"], s["id"], shot.get("on")))
+        if not any(sh.get("reveal") for sh in shots) and not any(x.get("sound") == "ding" for x in sfx):
+            warnings.append(f"{s['id']}: no reveal marked (shot \"reveal\": true gets a ding)")
+
+    if words and cuts:
+        end = words[-1]["end"]
+        times = sorted({round(t, 3) for t, _, _ in cuts} | {round(words[0]["start"], 3)})
+        times.append(end)
+        gaps = [(b - a, a) for a, b in zip(times, times[1:])]
+        for g, at in gaps:
+            if g > MAX_SHOT:
+                problems.append(f"shot from {at:.2f} s lasts {g:.2f} s (max {MAX_SHOT} s)")
+            elif g < MIN_SHOT:
+                problems.append(f"shot from {at:.2f} s lasts only {g:.2f} s (min {MIN_SHOT} s); merge it or make it a reveal (cut: false)")
+        avg = (end - times[0]) / (len(times) - 1)
+        if not AVG_MIN <= avg <= AVG_MAX:
+            problems.append(f"average shot {avg:.2f} s; aim for {AVG_MIN}-{AVG_MAX} s")
+        print(f"{len(times) - 1} pictures over {end - times[0]:.1f} s, average {avg:.2f} s")
+
+    if cuts and "sfx_cues" not in spec:
+        problems.append("no sfx_cues: run python tools/place_sfx.py on this file")
+
+    for w in warnings:
+        print("warning:", w)
+    if problems:
+        print("FORMAT CHECK FAILED:")
+        for p in problems:
+            print(" -", p)
+        return 1
+    print("FORMAT CHECK PASSED.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

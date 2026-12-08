@@ -7,7 +7,7 @@ Each style says what it is good for and how to make it with Remotion (React) in 
 | # | Style | Good for | How |
 |---|-------|----------|-----|
 | 1 | Cartoon cutaway (ink outlines, flat colours) | Machines, buildings, plumbing, mechanisms inside a box | SVG in React; one object gains parts each step. Used in 001 elevator. |
-| 2 | Low-poly 3D | Vehicles, landscapes, big structures, camera moves | Three.js via `@remotion/three` |
+| 2 | 3D house look: flat-toon Three.js (approved 2026-12-09) | Vehicles, spacecraft, machines, big structures, camera moves | Three.js via `@remotion/three`, see `videos/test-3d-capsule/remotion/src/Space.tsx`: `meshToonMaterial`, ink background, our palette, stars; one moving camera per shot (from/to, ease in-out), shots tied to trigger words; people as thick stick figures (round head, two dot eyes, paper-coloured limbs; `StickFigure` in `Space.tsx`), which is the house choice for people in 3D (D4). Install `@remotion/three three @react-three/fiber` in the video's Remotion project. |
 | 3 | Whiteboard / hand-drawn | Physics ideas, chemistry, anything abstract | SVG path draw-on animation, marker-style font |
 | 4 | Blueprint | Engineering, bridges, aircraft | White lines on blue grid, dimension lines, labels |
 | 5 | Isometric diorama | Cities, factories, supply chains | Isometric SVG grid, moving pieces |

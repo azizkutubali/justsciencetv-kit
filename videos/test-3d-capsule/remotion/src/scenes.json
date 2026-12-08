@@ -1,0 +1,341 @@
+{
+  "project": "test-3d-capsule",
+  "status": "test: Three.js look test (not a real video)",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_length_sec": 9.0
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "Two hundred thousand miles from Earth, three astronauts heard a bang.",
+      "emphasis": [
+        "thousand",
+        "bang"
+      ],
+      "visual": "Apollo-style capsule and service module in deep space, Earth far away.",
+      "camera": "Cuts between wide, distance line, Earth, windows, side angle; whip to the service module.",
+      "overlays": [
+        "200,000 MI distance line"
+      ],
+      "shots": [
+        {
+          "on": "Two",
+          "picture": "capsule and Earth, slow push in",
+          "join": "cut"
+        },
+        {
+          "on": "miles",
+          "picture": "dashed distance line + 200,000 MI appear",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "three",
+          "picture": "slow orbit close on the capsule windows",
+          "join": "cut",
+          "reveal": true
+        },
+        {
+          "on": "bang",
+          "picture": "push onto the service module panel; it glows",
+          "join": "whip"
+        }
+      ],
+      "sfx": [],
+      "start": 0.2,
+      "duration": 3.759,
+      "end": 3.959,
+      "word_count": 11,
+      "captions": [
+        {
+          "word": "Two",
+          "start": 0.2,
+          "end": 0.408,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 0.408,
+          "end": 0.784,
+          "bold": false
+        },
+        {
+          "word": "thousand",
+          "start": 0.784,
+          "end": 1.2,
+          "bold": true
+        },
+        {
+          "word": "miles",
+          "start": 1.2,
+          "end": 1.492,
+          "bold": false
+        },
+        {
+          "word": "from",
+          "start": 1.492,
+          "end": 1.742,
+          "bold": false
+        },
+        {
+          "word": "Earth,",
+          "start": 1.742,
+          "end": 2.201,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 2.201,
+          "end": 2.492,
+          "bold": false
+        },
+        {
+          "word": "astronauts",
+          "start": 2.492,
+          "end": 2.993,
+          "bold": false
+        },
+        {
+          "word": "heard",
+          "start": 2.993,
+          "end": 3.284,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 3.284,
+          "end": 3.409,
+          "bold": false
+        },
+        {
+          "word": "bang.",
+          "start": 3.409,
+          "end": 3.659,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S02_question",
+      "beat": "question",
+      "narration": "An oxygen tank exploded and their air was running out. So how did they get home?",
+      "emphasis": [
+        "exploded",
+        "home"
+      ],
+      "visual": "Explosion on the service module, debris, then the capsule tiny against Earth.",
+      "camera": "Flash, shake, wide; air gauge; pull back far for the question.",
+      "overlays": [
+        "O2 gauge dropping",
+        "question"
+      ],
+      "shots": [
+        {
+          "on": "exploded",
+          "picture": "explosion, debris, craft tumbles; wide",
+          "join": "whip"
+        },
+        {
+          "on": "air",
+          "picture": "O2 gauge drops",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "So",
+          "picture": "pull back: capsule tiny against Earth",
+          "join": "whip"
+        },
+        {
+          "on": "home",
+          "picture": "",
+          "cut": false,
+          "reveal": true
+        }
+      ],
+      "sfx": [],
+      "start": 3.959,
+      "duration": 5.08,
+      "end": 9.04,
+      "word_count": 16,
+      "captions": [
+        {
+          "word": "An",
+          "start": 3.959,
+          "end": 4.15,
+          "bold": false
+        },
+        {
+          "word": "oxygen",
+          "start": 4.15,
+          "end": 4.53,
+          "bold": false
+        },
+        {
+          "word": "tank",
+          "start": 4.53,
+          "end": 4.816,
+          "bold": false
+        },
+        {
+          "word": "exploded",
+          "start": 4.816,
+          "end": 5.292,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 5.292,
+          "end": 5.53,
+          "bold": false
+        },
+        {
+          "word": "their",
+          "start": 5.53,
+          "end": 5.863,
+          "bold": false
+        },
+        {
+          "word": "air",
+          "start": 5.863,
+          "end": 6.101,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 6.101,
+          "end": 6.338,
+          "bold": false
+        },
+        {
+          "word": "running",
+          "start": 6.338,
+          "end": 6.767,
+          "bold": false
+        },
+        {
+          "word": "out.",
+          "start": 6.767,
+          "end": 7.005,
+          "bold": false
+        },
+        {
+          "word": "So",
+          "start": 7.205,
+          "end": 7.403,
+          "bold": false
+        },
+        {
+          "word": "how",
+          "start": 7.403,
+          "end": 7.65,
+          "bold": false
+        },
+        {
+          "word": "did",
+          "start": 7.65,
+          "end": 7.898,
+          "bold": false
+        },
+        {
+          "word": "they",
+          "start": 7.898,
+          "end": 8.195,
+          "bold": false
+        },
+        {
+          "word": "get",
+          "start": 8.195,
+          "end": 8.443,
+          "bold": false
+        },
+        {
+          "word": "home?",
+          "start": 8.443,
+          "end": 8.74,
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "",
+    "description": "",
+    "tags": []
+  },
+  "sources_checked": [],
+  "unverified": [],
+  "sync_note": "Timings come from the generated voiceover. Sentence timings exact; word times estimated by word length.",
+  "sfx_cues": [
+    {
+      "at": 1.1,
+      "hit": 1.2,
+      "sound": "ding",
+      "from": 0.0,
+      "duration": 1.1,
+      "volume": 0.25,
+      "label": "S01_hook reveal 'miles'",
+      "frame": 33,
+      "from_frame": 0,
+      "frames": 33
+    },
+    {
+      "at": 2.559,
+      "hit": 3.409,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S01_hook whip on 'bang'",
+      "frame": 77,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 3.966,
+      "hit": 4.816,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_question whip on 'exploded'",
+      "frame": 119,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 5.763,
+      "hit": 5.863,
+      "sound": "ding",
+      "from": 0.0,
+      "duration": 1.1,
+      "volume": 0.25,
+      "label": "S02_question reveal 'air'",
+      "frame": 173,
+      "from_frame": 0,
+      "frames": 33
+    },
+    {
+      "at": 6.355,
+      "hit": 7.205,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_question whip on 'So'",
+      "frame": 191,
+      "from_frame": 0,
+      "frames": 42
+    }
+  ]
+}
