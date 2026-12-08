@@ -39,7 +39,7 @@ The memory module has to survive a full hour at 1,100 °C. Would you have guesse
 - [ ] Playlist: suggest a new "AVIATION" or "HOW IT SURVIVES" playlist
 - [ ] Altered/synthetic content: narration is a synthetic voice (answer honestly)
 - [ ] Cover set: pick the first frame (0.5 s cover card)
-- [ ] Music: original ambient pad generated with ffmpeg for this video (no licence needed)
+- [ ] Music and SFX: original, generated for this video (ffmpeg pad + build_sfx.py), no licence needed
 
 ## 6. Cross-posting captions
 Instagram / Facebook Reels: The black box isn't black, and most of it is allowed to break. Here's the one part that survives. #aviation #blackbox #engineering

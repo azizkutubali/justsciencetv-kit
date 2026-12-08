@@ -13,6 +13,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("frame"); ap.add_argument("title"); ap.add_argument("out")
 ap.add_argument("--font", default=None)
 ap.add_argument("--top", type=int, default=70)
+ap.add_argument("--max-width", type=int, default=980, help="widest a title line may be; lower = smaller text")
 ap.add_argument("--colors", default="#12263a,#d62828")
 ap.add_argument("--stack", action="store_true", help="one word per line, all the same size (long-form thumbnail look)")
 ap.add_argument("--stroke", default="white", help="outline colour, e.g. black")
@@ -33,7 +34,7 @@ cols = a.colors.split(",")
 y = a.top
 def fit(t, start=230 if not a.stack else 300):
     size = start
-    while size > 40 and d.textlength(t, font=ImageFont.truetype(font, size)) > 980:
+    while size > 40 and d.textlength(t, font=ImageFont.truetype(font, size)) > a.max_width:
         size -= 4
     return size
 same = min(fit(t) for t in lines) if a.stack else None
