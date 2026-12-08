@@ -1,14 +1,21 @@
-# YouTube Package: "How Do Black Boxes Survive Plane Crashes and Fire?"
+# YouTube Package: "How Black Boxes Survive Plane Crashes"
 Channel: @justsciencetv | Video ID: 003-black-box | Format: Short, 9:16, 2:54 (incl. 0.5 s cover card) | Voice: am_liam
 
 Files: video_final_1080x1920.mp4 (1080x1920, 30 fps, -16.4 LUFS), captions.srt, cover.png ("NOT EVEN BLACK")
 
-## 1. Title (under 100 characters)
-Recommended: How Do Black Boxes Survive Plane Crashes and Fire?
+## 1. Title (Short: 40 characters max, scored with vidIQ 2026-12-08)
+Recommended: How Black Boxes Survive Plane Crashes (37 chars, score 93)
 Alternatives:
-- The Black Box Isn't Indestructible (And It Isn't Black)
-- What's Actually Inside an Airplane Black Box?
-- How a Black Box Survives 3,400 g and 1,100 °C
+- What Happens to a Black Box in a Crash? (39 chars, score 94)
+- This Tiny Box Survives 1,100°C Fire (35 chars, score 92)
+
+## 1b. SEO search queries (vidIQ keyword research, 2026-12-08)
+Use in the description and tags.
+1. airplane black box (about 10.4K searches/month, competition 49)
+2. how does a black box work (low volume, competition 46)
+3. flight recorder (about 53K/month, competition 41)
+4. cockpit voice recorder (about 30K/month, competition 59, demand down 60%)
+5. what is a black box (low volume, competition 42)
 
 ## 2. Description
 ----------
@@ -26,7 +33,7 @@ Follow @justsciencetv for more how-things-work explainers.
 ----------
 
 ## 3. Tags (comma separated)
-black box, flight recorder, flight data recorder, cockpit voice recorder, crash survivable memory unit, how black boxes work, plane crash investigation, aviation safety, underwater locator beacon, engineering explained, science shorts
+airplane black box, how does a black box work, what is a black box, black box, flight recorder, flight data recorder, cockpit voice recorder, crash survivable memory unit, how black boxes work, plane crash investigation, aviation safety, underwater locator beacon, engineering explained, science shorts
 
 ## 4. Pinned comment
 The memory module has to survive a full hour at 1,100 °C. Would you have guessed the fire test or the impact test is harder to pass?
