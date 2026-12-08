@@ -1,0 +1,411 @@
+1
+00:00:00,700 --> 00:00:02,670
+Everyone thinks a black box survives
+
+2
+00:00:02,690 --> 00:00:04,661
+a plane crash because the whole box
+
+3
+00:00:04,681 --> 00:00:05,787
+is indestructible.
+
+4
+00:00:05,807 --> 00:00:07,999
+It isn't, and it isn't even black.
+
+5
+00:00:08,019 --> 00:00:09,674
+Picture the myth: a solid block of
+
+6
+00:00:09,694 --> 00:00:11,553
+steel, so tough that no crash could
+
+7
+00:00:11,573 --> 00:00:12,407
+ever dent it.
+
+8
+00:00:12,427 --> 00:00:14,203
+It sounds right, but real recorders
+
+9
+00:00:14,223 --> 00:00:15,819
+don't work like that at all.
+
+10
+00:00:15,839 --> 00:00:17,866
+Most airliners carry two of them.
+
+11
+00:00:17,886 --> 00:00:19,905
+One records the voices and sounds in
+
+12
+00:00:19,925 --> 00:00:20,754
+the cockpit.
+
+13
+00:00:20,774 --> 00:00:22,877
+The other records hundreds of measurements
+
+14
+00:00:22,897 --> 00:00:24,999
+every second, like speed, height and
+
+15
+00:00:25,019 --> 00:00:25,949
+engine power.
+
+16
+00:00:25,969 --> 00:00:27,641
+Now open one up.
+
+17
+00:00:27,661 --> 00:00:30,084
+Most of the inside is ordinary electronics:
+
+18
+00:00:30,104 --> 00:00:32,430
+circuit boards, connectors and a power
+
+19
+00:00:32,450 --> 00:00:33,021
+supply.
+
+20
+00:00:33,041 --> 00:00:34,794
+In a violent crash, almost all of
+
+21
+00:00:34,814 --> 00:00:36,303
+that is allowed to break.
+
+22
+00:00:36,323 --> 00:00:38,457
+Now watch the small cylinder bolted
+
+23
+00:00:38,477 --> 00:00:39,119
+on top.
+
+24
+00:00:39,139 --> 00:00:40,876
+That's the crash survivable memory
+
+25
+00:00:40,896 --> 00:00:42,994
+unit, and it's the only part designed
+
+26
+00:00:43,014 --> 00:00:44,150
+to make it out.
+
+27
+00:00:44,170 --> 00:00:45,880
+Think of it like an onion.
+
+28
+00:00:45,900 --> 00:00:47,812
+The outside is a shell of stainless
+
+29
+00:00:47,832 --> 00:00:48,956
+steel or titanium.
+
+30
+00:00:48,976 --> 00:00:50,576
+Under that is a thick layer of
+
+31
+00:00:50,596 --> 00:00:52,268
+insulation that soaks up heat.
+
+32
+00:00:52,288 --> 00:00:53,814
+And at the very centre sits a
+
+33
+00:00:53,834 --> 00:00:55,695
+tiny stack of memory chips, smaller
+
+34
+00:00:55,715 --> 00:00:57,082
+than a deck of cards.
+
+35
+00:00:57,102 --> 00:00:59,070
+Older recorders used magnetic tape,
+
+36
+00:00:59,090 --> 00:01:01,213
+which could stretch, burn or snap.
+
+37
+00:01:01,233 --> 00:01:03,058
+Today's recorders store everything
+
+38
+00:01:03,078 --> 00:01:05,390
+on solid state memory, with no moving
+
+39
+00:01:05,410 --> 00:01:06,904
+parts to shake loose.
+
+40
+00:01:06,924 --> 00:01:08,720
+But how do engineers know it will
+
+41
+00:01:08,740 --> 00:01:09,318
+survive?
+
+42
+00:01:09,338 --> 00:01:11,499
+They try to destroy it on purpose.
+
+43
+00:01:11,519 --> 00:01:13,533
+Before a design is approved, it has
+
+44
+00:01:13,553 --> 00:01:15,469
+to pass a set of brutal tests.
+
+45
+00:01:15,489 --> 00:01:17,395
+First comes the impact, and it is
+
+46
+00:01:17,415 --> 00:01:17,989
+violent.
+
+47
+00:01:18,009 --> 00:01:19,616
+The module is hit with a shock
+
+48
+00:01:19,636 --> 00:01:21,457
+of about three thousand four hundred
+
+49
+00:01:21,477 --> 00:01:21,828
+g's.
+
+50
+00:01:21,848 --> 00:01:23,725
+At that moment, a ten gram chip
+
+51
+00:01:23,745 --> 00:01:25,668
+feels as heavy as a thirty-four kilo
+
+52
+00:01:25,688 --> 00:01:26,419
+suitcase.
+
+53
+00:01:26,439 --> 00:01:28,262
+Next, a heavy steel pin is dropped
+
+54
+00:01:28,282 --> 00:01:29,942
+onto it, to copy a sharp piece
+
+55
+00:01:29,962 --> 00:01:31,575
+of wreckage stabbing the case.
+
+56
+00:01:31,595 --> 00:01:33,345
+Then it's squeezed with about five
+
+57
+00:01:33,365 --> 00:01:35,425
+thousand pounds of force, roughly the
+
+58
+00:01:35,445 --> 00:01:37,063
+weight of a big SUV parked on
+
+59
+00:01:37,083 --> 00:01:39,177
+it, from one side after another.
+
+60
+00:01:39,197 --> 00:01:40,809
+Then comes the fire.
+
+61
+00:01:40,829 --> 00:01:42,752
+The module sits in flames at eleven
+
+62
+00:01:42,772 --> 00:01:44,605
+hundred degrees Celsius for a full
+
+63
+00:01:44,625 --> 00:01:45,076
+hour.
+
+64
+00:01:45,096 --> 00:01:47,003
+That's hot enough to melt the aluminium
+
+65
+00:01:47,023 --> 00:01:48,811
+most of the plane is made of.
+
+66
+00:01:48,831 --> 00:01:50,751
+After that, it bakes in a smaller
+
+67
+00:01:50,771 --> 00:01:52,779
+fire for ten hours, because wreckage
+
+68
+00:01:52,799 --> 00:01:54,631
+can smoulder for a long time after
+
+69
+00:01:54,651 --> 00:01:55,989
+the flames die down.
+
+70
+00:01:56,009 --> 00:01:58,003
+Finally comes the water test.
+
+71
+00:01:58,023 --> 00:01:59,825
+It has to survive pressure like the
+
+72
+00:01:59,845 --> 00:02:01,774
+sea twenty thousand feet down, which
+
+73
+00:02:01,794 --> 00:02:03,469
+is deeper than most of the ocean
+
+74
+00:02:03,489 --> 00:02:04,066
+floor.
+
+75
+00:02:04,086 --> 00:02:05,802
+Where it sits helps too.
+
+76
+00:02:05,822 --> 00:02:07,623
+Recorders are often mounted near the
+
+77
+00:02:07,643 --> 00:02:09,486
+tail, which tends to hit last and
+
+78
+00:02:09,506 --> 00:02:11,137
+take less of the force than the
+
+79
+00:02:11,157 --> 00:02:11,692
+nose.
+
+80
+00:02:11,712 --> 00:02:13,171
+If it lands in the sea, a
+
+81
+00:02:13,191 --> 00:02:15,143
+small beacon on the front starts pinging
+
+82
+00:02:15,163 --> 00:02:16,205
+once every second.
+
+83
+00:02:16,225 --> 00:02:18,151
+Older rules asked for thirty days of
+
+84
+00:02:18,171 --> 00:02:20,230
+pinging, and newer beacons keep going
+
+85
+00:02:20,250 --> 00:02:21,105
+for ninety.
+
+86
+00:02:21,125 --> 00:02:22,644
+And what about the colour?
+
+87
+00:02:22,664 --> 00:02:24,391
+It's bright orange with reflective
+
+88
+00:02:24,411 --> 00:02:26,632
+stripes, so searchers can spot it among
+
+89
+00:02:26,652 --> 00:02:27,773
+blackened wreckage.
+
+90
+00:02:27,793 --> 00:02:29,559
+Nobody is completely sure where the
+
+91
+00:02:29,579 --> 00:02:31,389
+name black box came from, but it
+
+92
+00:02:31,409 --> 00:02:33,007
+was never about the paint.
+
+93
+00:02:33,027 --> 00:02:35,011
+Once it's found, investigators carefully
+
+94
+00:02:35,031 --> 00:02:36,848
+open the module in a lab, connect
+
+95
+00:02:36,868 --> 00:02:38,602
+the chips to a reader, and play
+
+96
+00:02:38,622 --> 00:02:40,697
+back the last minutes of the flight.
+
+97
+00:02:40,717 --> 00:02:42,423
+So next time you hear about a
+
+98
+00:02:42,443 --> 00:02:44,474
+black box, picture the tiny orange
+
+99
+00:02:44,494 --> 00:02:45,374
+heart inside.
+
+100
+00:02:45,394 --> 00:02:46,977
+The rest of the aircraft can be
+
+101
+00:02:46,997 --> 00:02:48,827
+lost, but that one module is built
+
+102
+00:02:48,847 --> 00:02:50,512
+to keep the story safe, so the
+
+103
+00:02:50,532 --> 00:02:52,146
+next flight can be safer.

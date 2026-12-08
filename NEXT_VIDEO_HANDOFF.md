@@ -19,3 +19,5 @@ Branch: claude/charming-pascal-ztx0wu. Folder: videos/003-black-box/.
 - remotion/src/scenes.json holds PLACEHOLDER timings: replace with audio/scenes_timed.json after voice.
 - Next: voice (tools/voice_gen.py; pocketsphinx optional, use Python 3.12 not 3.15 on Windows), copy scenes_timed.json into remotion/src/scenes.json, re-render stills (S03/S07/S08 framing fixed, unchecked), music + final_mix.mp3 at -16 LUFS, cover.png, render, SRT, youtube_package.md, variety check again.
 - Render tip: npx remotion still/render with --browser-executable if Chrome is not found.
+
+- 2026-12-08: voice, music (original ffmpeg pad), render, cover, SRT and youtube_package.md DONE. Final: videos/003-black-box/video_final_1080x1920.mp4 (2:54, -16.4 LUFS; mp4/mp3 are gitignored, sent to owner directly). Waiting: owner listens, approves, uploads; then log row in log/video_log.csv.

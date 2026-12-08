@@ -1,0 +1,636 @@
+[
+ {
+  "scene": "S01_hook",
+  "sentence": "Everyone thinks a black box survives a plane crash because the whole box is indestructible.",
+  "score": 0.0,
+  "unheard": [
+   "everyone",
+   "thinks",
+   "black",
+   "survives",
+   "plane",
+   "crash",
+   "because",
+   "whole",
+   "indestructible"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "It isn't, and it isn't even black.",
+  "score": 0.0,
+  "unheard": [
+   "isn't",
+   "isn't",
+   "even",
+   "black"
+  ]
+ },
+ {
+  "scene": "S02_myth",
+  "sentence": "Picture the myth: a solid block of steel, so tough that no crash could ever dent it.",
+  "score": 0.0,
+  "unheard": [
+   "picture",
+   "myth",
+   "solid",
+   "block",
+   "steel",
+   "tough",
+   "that",
+   "crash",
+   "could",
+   "ever",
+   "dent"
+  ]
+ },
+ {
+  "scene": "S02_myth",
+  "sentence": "It sounds right, but real recorders don't work like that at all.",
+  "score": 0.0,
+  "unheard": [
+   "sounds",
+   "right",
+   "real",
+   "recorders",
+   "don't",
+   "work",
+   "like",
+   "that"
+  ]
+ },
+ {
+  "scene": "S03_what",
+  "sentence": "Most airliners carry two of them.",
+  "score": 0.0,
+  "unheard": [
+   "most",
+   "airliners",
+   "carry",
+   "them"
+  ]
+ },
+ {
+  "scene": "S03_what",
+  "sentence": "One records the voices and sounds in the cockpit.",
+  "score": 0.0,
+  "unheard": [
+   "records",
+   "voices",
+   "sounds",
+   "cockpit"
+  ]
+ },
+ {
+  "scene": "S03_what",
+  "sentence": "The other records hundreds of measurements every second, like speed, height and engine power.",
+  "score": 0.0,
+  "unheard": [
+   "other",
+   "records",
+   "hundreds",
+   "measurements",
+   "every",
+   "second",
+   "like",
+   "speed",
+   "height",
+   "engine",
+   "power"
+  ]
+ },
+ {
+  "scene": "S04_break",
+  "sentence": "Now open one up.",
+  "score": 0.0,
+  "unheard": [
+   "open"
+  ]
+ },
+ {
+  "scene": "S04_break",
+  "sentence": "Most of the inside is ordinary electronics: circuit boards, connectors and a power supply.",
+  "score": 0.0,
+  "unheard": [
+   "most",
+   "inside",
+   "ordinary",
+   "electronics",
+   "circuit",
+   "boards",
+   "connectors",
+   "power",
+   "supply"
+  ]
+ },
+ {
+  "scene": "S04_break",
+  "sentence": "In a violent crash, almost all of that is allowed to break.",
+  "score": 0.0,
+  "unheard": [
+   "violent",
+   "crash",
+   "almost",
+   "that",
+   "allowed",
+   "break"
+  ]
+ },
+ {
+  "scene": "S05_module",
+  "sentence": "Now watch the small cylinder bolted on top.",
+  "score": 0.0,
+  "unheard": [
+   "watch",
+   "small",
+   "cylinder",
+   "bolted"
+  ]
+ },
+ {
+  "scene": "S05_module",
+  "sentence": "That's the crash survivable memory unit, and it's the only part designed to make it out.",
+  "score": 0.0,
+  "unheard": [
+   "that's",
+   "crash",
+   "survivable",
+   "memory",
+   "unit",
+   "it's",
+   "only",
+   "part",
+   "designed",
+   "make"
+  ]
+ },
+ {
+  "scene": "S06_layers",
+  "sentence": "Think of it like an onion.",
+  "score": 0.0,
+  "unheard": [
+   "think",
+   "like",
+   "onion"
+  ]
+ },
+ {
+  "scene": "S06_layers",
+  "sentence": "The outside is a shell of stainless steel or titanium.",
+  "score": 0.0,
+  "unheard": [
+   "outside",
+   "shell",
+   "stainless",
+   "steel",
+   "titanium"
+  ]
+ },
+ {
+  "scene": "S06_layers",
+  "sentence": "Under that is a thick layer of insulation that soaks up heat.",
+  "score": 0.0,
+  "unheard": [
+   "under",
+   "that",
+   "thick",
+   "layer",
+   "insulation",
+   "that",
+   "soaks",
+   "heat"
+  ]
+ },
+ {
+  "scene": "S06_layers",
+  "sentence": "And at the very centre sits a tiny stack of memory chips, smaller than a deck of cards.",
+  "score": 0.0,
+  "unheard": [
+   "very",
+   "centre",
+   "sits",
+   "tiny",
+   "stack",
+   "memory",
+   "chips",
+   "smaller",
+   "than",
+   "deck",
+   "cards"
+  ]
+ },
+ {
+  "scene": "S07_chips",
+  "sentence": "Older recorders used magnetic tape, which could stretch, burn or snap.",
+  "score": 0.0,
+  "unheard": [
+   "older",
+   "recorders",
+   "used",
+   "magnetic",
+   "tape",
+   "which",
+   "could",
+   "stretch",
+   "burn",
+   "snap"
+  ]
+ },
+ {
+  "scene": "S07_chips",
+  "sentence": "Today's recorders store everything on solid state memory, with no moving parts to shake loose.",
+  "score": 0.0,
+  "unheard": [
+   "today's",
+   "recorders",
+   "store",
+   "everything",
+   "solid",
+   "state",
+   "memory",
+   "with",
+   "moving",
+   "parts",
+   "shake",
+   "loose"
+  ]
+ },
+ {
+  "scene": "S08_test_intro",
+  "sentence": "But how do engineers know it will survive?",
+  "score": 0.0,
+  "unheard": [
+   "engineers",
+   "know",
+   "will",
+   "survive"
+  ]
+ },
+ {
+  "scene": "S08_test_intro",
+  "sentence": "They try to destroy it on purpose.",
+  "score": 0.0,
+  "unheard": [
+   "they",
+   "destroy",
+   "purpose"
+  ]
+ },
+ {
+  "scene": "S08_test_intro",
+  "sentence": "Before a design is approved, it has to pass a set of brutal tests.",
+  "score": 0.0,
+  "unheard": [
+   "before",
+   "design",
+   "approved",
+   "pass",
+   "brutal",
+   "tests"
+  ]
+ },
+ {
+  "scene": "S09_impact",
+  "sentence": "First comes the impact, and it is violent.",
+  "score": 0.0,
+  "unheard": [
+   "first",
+   "comes",
+   "impact",
+   "violent"
+  ]
+ },
+ {
+  "scene": "S09_impact",
+  "sentence": "The module is hit with a shock of about three thousand four hundred g's.",
+  "score": 0.0,
+  "unheard": [
+   "module",
+   "with",
+   "shock",
+   "about",
+   "three",
+   "thousand",
+   "four",
+   "hundred"
+  ]
+ },
+ {
+  "scene": "S09_impact",
+  "sentence": "At that moment, a ten gram chip feels as heavy as a thirty-four kilo suitcase.",
+  "score": 0.0,
+  "unheard": [
+   "that",
+   "moment",
+   "gram",
+   "chip",
+   "feels",
+   "heavy",
+   "thirty",
+   "four",
+   "kilo",
+   "suitcase"
+  ]
+ },
+ {
+  "scene": "S10_crush",
+  "sentence": "Next, a heavy steel pin is dropped onto it, to copy a sharp piece of wreckage stabbing the case.",
+  "score": 0.0,
+  "unheard": [
+   "next",
+   "heavy",
+   "steel",
+   "dropped",
+   "onto",
+   "copy",
+   "sharp",
+   "piece",
+   "wreckage",
+   "stabbing",
+   "case"
+  ]
+ },
+ {
+  "scene": "S10_crush",
+  "sentence": "Then it's squeezed with about five thousand pounds of force, roughly the weight of a big SUV parked on it, from one side after another.",
+  "score": 0.0,
+  "unheard": [
+   "then",
+   "it's",
+   "squeezed",
+   "with",
+   "about",
+   "five",
+   "thousand",
+   "pounds",
+   "force",
+   "roughly",
+   "weight",
+   "parked",
+   "from",
+   "side",
+   "after",
+   "another"
+  ]
+ },
+ {
+  "scene": "S11_fire",
+  "sentence": "Then comes the fire.",
+  "score": 0.0,
+  "unheard": [
+   "then",
+   "comes",
+   "fire"
+  ]
+ },
+ {
+  "scene": "S11_fire",
+  "sentence": "The module sits in flames at eleven hundred degrees Celsius for a full hour.",
+  "score": 0.0,
+  "unheard": [
+   "module",
+   "sits",
+   "flames",
+   "eleven",
+   "hundred",
+   "degrees",
+   "celsius",
+   "full",
+   "hour"
+  ]
+ },
+ {
+  "scene": "S11_fire",
+  "sentence": "That's hot enough to melt the aluminium most of the plane is made of.",
+  "score": 0.0,
+  "unheard": [
+   "that's",
+   "enough",
+   "melt",
+   "aluminium",
+   "most",
+   "plane",
+   "made"
+  ]
+ },
+ {
+  "scene": "S12_slowburn",
+  "sentence": "After that, it bakes in a smaller fire for ten hours, because wreckage can smoulder for a long time after the flames die down.",
+  "score": 0.0,
+  "unheard": [
+   "after",
+   "that",
+   "bakes",
+   "smaller",
+   "fire",
+   "hours",
+   "because",
+   "wreckage",
+   "smoulder",
+   "long",
+   "time",
+   "after",
+   "flames",
+   "down"
+  ]
+ },
+ {
+  "scene": "S13_water",
+  "sentence": "Finally comes the water test.",
+  "score": 0.0,
+  "unheard": [
+   "finally",
+   "comes",
+   "water",
+   "test"
+  ]
+ },
+ {
+  "scene": "S13_water",
+  "sentence": "It has to survive pressure like the sea twenty thousand feet down, which is deeper than most of the ocean floor.",
+  "score": 0.0,
+  "unheard": [
+   "survive",
+   "pressure",
+   "like",
+   "twenty",
+   "thousand",
+   "feet",
+   "down",
+   "which",
+   "deeper",
+   "than",
+   "most",
+   "ocean",
+   "floor"
+  ]
+ },
+ {
+  "scene": "S14_tail",
+  "sentence": "Where it sits helps too.",
+  "score": 0.0,
+  "unheard": [
+   "where",
+   "sits",
+   "helps"
+  ]
+ },
+ {
+  "scene": "S14_tail",
+  "sentence": "Recorders are often mounted near the tail, which tends to hit last and take less of the force than the nose.",
+  "score": 0.0,
+  "unheard": [
+   "recorders",
+   "often",
+   "mounted",
+   "near",
+   "tail",
+   "which",
+   "tends",
+   "last",
+   "take",
+   "less",
+   "force",
+   "than",
+   "nose"
+  ]
+ },
+ {
+  "scene": "S15_beacon",
+  "sentence": "If it lands in the sea, a small beacon on the front starts pinging once every second.",
+  "score": 0.0,
+  "unheard": [
+   "lands",
+   "small",
+   "beacon",
+   "front",
+   "starts",
+   "pinging",
+   "once",
+   "every",
+   "second"
+  ]
+ },
+ {
+  "scene": "S15_beacon",
+  "sentence": "Older rules asked for thirty days of pinging, and newer beacons keep going for ninety.",
+  "score": 0.0,
+  "unheard": [
+   "older",
+   "rules",
+   "asked",
+   "thirty",
+   "days",
+   "pinging",
+   "newer",
+   "beacons",
+   "keep",
+   "going",
+   "ninety"
+  ]
+ },
+ {
+  "scene": "S16_orange",
+  "sentence": "And what about the colour?",
+  "score": 0.0,
+  "unheard": [
+   "what",
+   "about",
+   "colour"
+  ]
+ },
+ {
+  "scene": "S16_orange",
+  "sentence": "It's bright orange with reflective stripes, so searchers can spot it among blackened wreckage.",
+  "score": 0.0,
+  "unheard": [
+   "it's",
+   "bright",
+   "orange",
+   "with",
+   "reflective",
+   "stripes",
+   "searchers",
+   "spot",
+   "among",
+   "blackened",
+   "wreckage"
+  ]
+ },
+ {
+  "scene": "S16_orange",
+  "sentence": "Nobody is completely sure where the name black box came from, but it was never about the paint.",
+  "score": 0.0,
+  "unheard": [
+   "nobody",
+   "completely",
+   "sure",
+   "where",
+   "name",
+   "black",
+   "came",
+   "from",
+   "never",
+   "about",
+   "paint"
+  ]
+ },
+ {
+  "scene": "S17_lab",
+  "sentence": "Once it's found, investigators carefully open the module in a lab, connect the chips to a reader, and play back the last minutes of the flight.",
+  "score": 0.0,
+  "unheard": [
+   "once",
+   "it's",
+   "found",
+   "investigators",
+   "carefully",
+   "open",
+   "module",
+   "connect",
+   "chips",
+   "reader",
+   "play",
+   "back",
+   "last",
+   "minutes",
+   "flight"
+  ]
+ },
+ {
+  "scene": "S18_ending",
+  "sentence": "So next time you hear about a black box, picture the tiny orange heart inside.",
+  "score": 0.0,
+  "unheard": [
+   "next",
+   "time",
+   "hear",
+   "about",
+   "black",
+   "picture",
+   "tiny",
+   "orange",
+   "heart",
+   "inside"
+  ]
+ },
+ {
+  "scene": "S18_ending",
+  "sentence": "The rest of the aircraft can be lost, but that one module is built to keep the story safe, so the next flight can be safer.",
+  "score": 0.0,
+  "unheard": [
+   "rest",
+   "aircraft",
+   "lost",
+   "that",
+   "module",
+   "built",
+   "keep",
+   "story",
+   "safe",
+   "next",
+   "flight",
+   "safer"
+  ]
+ }
+]

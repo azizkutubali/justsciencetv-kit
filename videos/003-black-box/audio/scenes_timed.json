@@ -1,0 +1,3737 @@
+{
+  "project": "003-black-box",
+  "status": "draft_v2_180s_owner_said_proceed_2026-12-07",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_length_sec": 171.6
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "style": {
+    "structure": "myth bust",
+    "look": "2D cartoon cutaway, house look, new drawings, constant camera moves",
+    "palette": "charcoal + safety orange"
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "Everyone thinks a black box survives a plane crash because the whole box is indestructible. It isn't, and it isn't even black.",
+      "emphasis": [
+        "indestructible",
+        "black"
+      ],
+      "visual": "Charcoal box slams onto the screen, then flips to reveal it is bright orange.",
+      "camera": "Fast push-in, whip on the flip.",
+      "overlays": [],
+      "sfx": [],
+      "start": 0.2,
+      "duration": 7.319,
+      "end": 7.519,
+      "word_count": 22,
+      "captions": [
+        {
+          "word": "Everyone",
+          "start": 0.2,
+          "end": 0.663,
+          "bold": false
+        },
+        {
+          "word": "thinks",
+          "start": 0.663,
+          "end": 1.033,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 1.033,
+          "end": 1.172,
+          "bold": false
+        },
+        {
+          "word": "black",
+          "start": 1.172,
+          "end": 1.496,
+          "bold": true
+        },
+        {
+          "word": "box",
+          "start": 1.496,
+          "end": 1.728,
+          "bold": false
+        },
+        {
+          "word": "survives",
+          "start": 1.728,
+          "end": 2.19,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 2.19,
+          "end": 2.329,
+          "bold": false
+        },
+        {
+          "word": "plane",
+          "start": 2.329,
+          "end": 2.653,
+          "bold": false
+        },
+        {
+          "word": "crash",
+          "start": 2.653,
+          "end": 2.977,
+          "bold": false
+        },
+        {
+          "word": "because",
+          "start": 2.977,
+          "end": 3.394,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 3.394,
+          "end": 3.625,
+          "bold": false
+        },
+        {
+          "word": "whole",
+          "start": 3.625,
+          "end": 3.949,
+          "bold": false
+        },
+        {
+          "word": "box",
+          "start": 3.949,
+          "end": 4.181,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 4.181,
+          "end": 4.366,
+          "bold": false
+        },
+        {
+          "word": "indestructible.",
+          "start": 4.366,
+          "end": 5.107,
+          "bold": true
+        },
+        {
+          "word": "It",
+          "start": 5.307,
+          "end": 5.489,
+          "bold": false
+        },
+        {
+          "word": "isn't,",
+          "start": 5.489,
+          "end": 5.944,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 5.944,
+          "end": 6.172,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 6.172,
+          "end": 6.354,
+          "bold": false
+        },
+        {
+          "word": "isn't",
+          "start": 6.354,
+          "end": 6.627,
+          "bold": false
+        },
+        {
+          "word": "even",
+          "start": 6.627,
+          "end": 6.9,
+          "bold": false
+        },
+        {
+          "word": "black.",
+          "start": 6.9,
+          "end": 7.219,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S02_myth",
+      "beat": "myth on screen",
+      "narration": "Picture the myth: a solid block of steel, so tough that no crash could ever dent it. It sounds right, but real recorders don't work like that at all.",
+      "emphasis": [
+        "myth",
+        "solid block"
+      ],
+      "visual": "Grey steel brick with a 'MYTH' stamp; a cartoon hammer bounces off it, then a red X crosses it out.",
+      "camera": "Slow orbit-style pan around the brick.",
+      "overlays": [],
+      "sfx": [],
+      "start": 7.519,
+      "duration": 7.82,
+      "end": 15.339,
+      "word_count": 29,
+      "captions": [
+        {
+          "word": "Picture",
+          "start": 7.519,
+          "end": 7.887,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 7.887,
+          "end": 8.091,
+          "bold": false
+        },
+        {
+          "word": "myth:",
+          "start": 8.091,
+          "end": 8.336,
+          "bold": true
+        },
+        {
+          "word": "a",
+          "start": 8.336,
+          "end": 8.459,
+          "bold": false
+        },
+        {
+          "word": "solid",
+          "start": 8.459,
+          "end": 8.745,
+          "bold": false
+        },
+        {
+          "word": "block",
+          "start": 8.745,
+          "end": 9.031,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 9.031,
+          "end": 9.194,
+          "bold": false
+        },
+        {
+          "word": "steel,",
+          "start": 9.194,
+          "end": 9.643,
+          "bold": false
+        },
+        {
+          "word": "so",
+          "start": 9.643,
+          "end": 9.807,
+          "bold": false
+        },
+        {
+          "word": "tough",
+          "start": 9.807,
+          "end": 10.093,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 10.093,
+          "end": 10.338,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 10.338,
+          "end": 10.501,
+          "bold": false
+        },
+        {
+          "word": "crash",
+          "start": 10.501,
+          "end": 10.787,
+          "bold": false
+        },
+        {
+          "word": "could",
+          "start": 10.787,
+          "end": 11.073,
+          "bold": false
+        },
+        {
+          "word": "ever",
+          "start": 11.073,
+          "end": 11.318,
+          "bold": false
+        },
+        {
+          "word": "dent",
+          "start": 11.318,
+          "end": 11.564,
+          "bold": false
+        },
+        {
+          "word": "it.",
+          "start": 11.564,
+          "end": 11.727,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 11.927,
+          "end": 12.087,
+          "bold": false
+        },
+        {
+          "word": "sounds",
+          "start": 12.087,
+          "end": 12.406,
+          "bold": false
+        },
+        {
+          "word": "right,",
+          "start": 12.406,
+          "end": 12.845,
+          "bold": false
+        },
+        {
+          "word": "but",
+          "start": 12.845,
+          "end": 13.044,
+          "bold": false
+        },
+        {
+          "word": "real",
+          "start": 13.044,
+          "end": 13.284,
+          "bold": false
+        },
+        {
+          "word": "recorders",
+          "start": 13.284,
+          "end": 13.723,
+          "bold": false
+        },
+        {
+          "word": "don't",
+          "start": 13.723,
+          "end": 13.962,
+          "bold": false
+        },
+        {
+          "word": "work",
+          "start": 13.962,
+          "end": 14.201,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 14.201,
+          "end": 14.441,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 14.441,
+          "end": 14.68,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 14.68,
+          "end": 14.84,
+          "bold": false
+        },
+        {
+          "word": "all.",
+          "start": 14.84,
+          "end": 15.039,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S03_what",
+      "beat": "setup",
+      "narration": "Most airliners carry two of them. One records the voices and sounds in the cockpit. The other records hundreds of measurements every second, like speed, height and engine power.",
+      "emphasis": [
+        "two",
+        "voices",
+        "measurements"
+      ],
+      "visual": "Two orange boxes side by side: one with a microphone/sound-wave icon (CVR), one with scrolling number lines (FDR).",
+      "camera": "Pan left to right between the two.",
+      "overlays": [],
+      "sfx": [],
+      "start": 15.339,
+      "duration": 10.129,
+      "end": 25.469,
+      "word_count": 29,
+      "captions": [
+        {
+          "word": "Most",
+          "start": 15.339,
+          "end": 15.623,
+          "bold": false
+        },
+        {
+          "word": "airliners",
+          "start": 15.623,
+          "end": 16.144,
+          "bold": false
+        },
+        {
+          "word": "carry",
+          "start": 16.144,
+          "end": 16.475,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 16.475,
+          "end": 16.712,
+          "bold": true
+        },
+        {
+          "word": "of",
+          "start": 16.712,
+          "end": 16.901,
+          "bold": false
+        },
+        {
+          "word": "them.",
+          "start": 16.901,
+          "end": 17.186,
+          "bold": false
+        },
+        {
+          "word": "One",
+          "start": 17.386,
+          "end": 17.617,
+          "bold": false
+        },
+        {
+          "word": "records",
+          "start": 17.617,
+          "end": 18.035,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 18.035,
+          "end": 18.266,
+          "bold": false
+        },
+        {
+          "word": "voices",
+          "start": 18.266,
+          "end": 18.637,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 18.637,
+          "end": 18.869,
+          "bold": false
+        },
+        {
+          "word": "sounds",
+          "start": 18.869,
+          "end": 19.24,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 19.24,
+          "end": 19.425,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 19.425,
+          "end": 19.657,
+          "bold": false
+        },
+        {
+          "word": "cockpit.",
+          "start": 19.657,
+          "end": 20.074,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 20.274,
+          "end": 20.491,
+          "bold": false
+        },
+        {
+          "word": "other",
+          "start": 20.491,
+          "end": 20.794,
+          "bold": false
+        },
+        {
+          "word": "records",
+          "start": 20.794,
+          "end": 21.184,
+          "bold": false
+        },
+        {
+          "word": "hundreds",
+          "start": 21.184,
+          "end": 21.617,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 21.617,
+          "end": 21.79,
+          "bold": false
+        },
+        {
+          "word": "measurements",
+          "start": 21.79,
+          "end": 22.397,
+          "bold": true
+        },
+        {
+          "word": "every",
+          "start": 22.397,
+          "end": 22.7,
+          "bold": false
+        },
+        {
+          "word": "second,",
+          "start": 22.7,
+          "end": 23.22,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 23.22,
+          "end": 23.479,
+          "bold": false
+        },
+        {
+          "word": "speed,",
+          "start": 23.479,
+          "end": 23.956,
+          "bold": false
+        },
+        {
+          "word": "height",
+          "start": 23.956,
+          "end": 24.302,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 24.302,
+          "end": 24.519,
+          "bold": false
+        },
+        {
+          "word": "engine",
+          "start": 24.519,
+          "end": 24.865,
+          "bold": false
+        },
+        {
+          "word": "power.",
+          "start": 24.865,
+          "end": 25.169,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S04_break",
+      "beat": "where the myth breaks",
+      "narration": "Now open one up. Most of the inside is ordinary electronics: circuit boards, connectors and a power supply. In a violent crash, almost all of that is allowed to break.",
+      "emphasis": [
+        "ordinary electronics",
+        "allowed to break"
+      ],
+      "visual": "Cutaway: the box lid slides off showing green boards, cables, a power block; they crack apart in a shake.",
+      "camera": "Push-in to the open chassis, shake on the break.",
+      "overlays": [],
+      "sfx": [],
+      "start": 25.469,
+      "duration": 10.354,
+      "end": 35.823,
+      "word_count": 30,
+      "captions": [
+        {
+          "word": "Now",
+          "start": 25.469,
+          "end": 25.842,
+          "bold": false
+        },
+        {
+          "word": "open",
+          "start": 25.842,
+          "end": 26.289,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 26.289,
+          "end": 26.662,
+          "bold": false
+        },
+        {
+          "word": "up.",
+          "start": 26.662,
+          "end": 26.961,
+          "bold": false
+        },
+        {
+          "word": "Most",
+          "start": 27.161,
+          "end": 27.454,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 27.454,
+          "end": 27.65,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 27.65,
+          "end": 27.894,
+          "bold": false
+        },
+        {
+          "word": "inside",
+          "start": 27.894,
+          "end": 28.285,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 28.285,
+          "end": 28.48,
+          "bold": false
+        },
+        {
+          "word": "ordinary",
+          "start": 28.48,
+          "end": 28.969,
+          "bold": false
+        },
+        {
+          "word": "electronics:",
+          "start": 28.969,
+          "end": 29.604,
+          "bold": false
+        },
+        {
+          "word": "circuit",
+          "start": 29.604,
+          "end": 30.044,
+          "bold": false
+        },
+        {
+          "word": "boards,",
+          "start": 30.044,
+          "end": 30.631,
+          "bold": false
+        },
+        {
+          "word": "connectors",
+          "start": 30.631,
+          "end": 31.217,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 31.217,
+          "end": 31.462,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 31.462,
+          "end": 31.608,
+          "bold": false
+        },
+        {
+          "word": "power",
+          "start": 31.608,
+          "end": 31.95,
+          "bold": false
+        },
+        {
+          "word": "supply.",
+          "start": 31.95,
+          "end": 32.341,
+          "bold": false
+        },
+        {
+          "word": "In",
+          "start": 32.541,
+          "end": 32.702,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 32.702,
+          "end": 32.823,
+          "bold": false
+        },
+        {
+          "word": "violent",
+          "start": 32.823,
+          "end": 33.186,
+          "bold": false
+        },
+        {
+          "word": "crash,",
+          "start": 33.186,
+          "end": 33.629,
+          "bold": false
+        },
+        {
+          "word": "almost",
+          "start": 33.629,
+          "end": 33.951,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 33.951,
+          "end": 34.153,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 34.153,
+          "end": 34.314,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 34.314,
+          "end": 34.556,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 34.556,
+          "end": 34.717,
+          "bold": false
+        },
+        {
+          "word": "allowed",
+          "start": 34.717,
+          "end": 35.079,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 35.079,
+          "end": 35.241,
+          "bold": false
+        },
+        {
+          "word": "break.",
+          "start": 35.241,
+          "end": 35.523,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S05_module",
+      "beat": "real mechanism",
+      "narration": "Now watch the small cylinder bolted on top. That's the crash survivable memory unit, and it's the only part designed to make it out.",
+      "emphasis": [
+        "small cylinder",
+        "only part"
+      ],
+      "visual": "Highlight ring around the cylinder on top of the chassis; everything else dims.",
+      "camera": "Zoom onto the cylinder.",
+      "overlays": [],
+      "sfx": [],
+      "start": 35.823,
+      "duration": 7.847,
+      "end": 43.67,
+      "word_count": 24,
+      "captions": [
+        {
+          "word": "Now",
+          "start": 35.823,
+          "end": 36.079,
+          "bold": false
+        },
+        {
+          "word": "watch",
+          "start": 36.079,
+          "end": 36.438,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 36.438,
+          "end": 36.695,
+          "bold": false
+        },
+        {
+          "word": "small",
+          "start": 36.695,
+          "end": 37.054,
+          "bold": false
+        },
+        {
+          "word": "cylinder",
+          "start": 37.054,
+          "end": 37.567,
+          "bold": false
+        },
+        {
+          "word": "bolted",
+          "start": 37.567,
+          "end": 37.977,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 37.977,
+          "end": 38.182,
+          "bold": false
+        },
+        {
+          "word": "top.",
+          "start": 38.182,
+          "end": 38.439,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 38.639,
+          "end": 38.954,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 38.954,
+          "end": 39.18,
+          "bold": false
+        },
+        {
+          "word": "crash",
+          "start": 39.18,
+          "end": 39.495,
+          "bold": false
+        },
+        {
+          "word": "survivable",
+          "start": 39.495,
+          "end": 40.036,
+          "bold": false
+        },
+        {
+          "word": "memory",
+          "start": 40.036,
+          "end": 40.396,
+          "bold": false
+        },
+        {
+          "word": "unit,",
+          "start": 40.396,
+          "end": 40.847,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 40.847,
+          "end": 41.072,
+          "bold": false
+        },
+        {
+          "word": "it's",
+          "start": 41.072,
+          "end": 41.297,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 41.297,
+          "end": 41.522,
+          "bold": false
+        },
+        {
+          "word": "only",
+          "start": 41.522,
+          "end": 41.793,
+          "bold": false
+        },
+        {
+          "word": "part",
+          "start": 41.793,
+          "end": 42.063,
+          "bold": false
+        },
+        {
+          "word": "designed",
+          "start": 42.063,
+          "end": 42.514,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 42.514,
+          "end": 42.694,
+          "bold": false
+        },
+        {
+          "word": "make",
+          "start": 42.694,
+          "end": 42.964,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 42.964,
+          "end": 43.144,
+          "bold": false
+        },
+        {
+          "word": "out.",
+          "start": 43.144,
+          "end": 43.37,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S06_layers",
+      "beat": "real mechanism",
+      "narration": "Think of it like an onion. The outside is a shell of stainless steel or titanium. Under that is a thick layer of insulation that soaks up heat. And at the very centre sits a tiny stack of memory chips, smaller than a deck of cards.",
+      "emphasis": [
+        "onion",
+        "titanium",
+        "insulation",
+        "memory chips"
+      ],
+      "visual": "Cross-section of the cylinder: shell, insulation, chip board appear layer by layer with labels (generic).",
+      "camera": "Push through each layer in turn.",
+      "overlays": [],
+      "sfx": [],
+      "start": 43.67,
+      "duration": 12.932,
+      "end": 56.602,
+      "word_count": 46,
+      "captions": [
+        {
+          "word": "Think",
+          "start": 43.67,
+          "end": 44.004,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 44.004,
+          "end": 44.196,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 44.196,
+          "end": 44.387,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 44.387,
+          "end": 44.674,
+          "bold": false
+        },
+        {
+          "word": "an",
+          "start": 44.674,
+          "end": 44.865,
+          "bold": false
+        },
+        {
+          "word": "onion.",
+          "start": 44.865,
+          "end": 45.2,
+          "bold": true
+        },
+        {
+          "word": "The",
+          "start": 45.4,
+          "end": 45.624,
+          "bold": false
+        },
+        {
+          "word": "outside",
+          "start": 45.624,
+          "end": 46.029,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 46.029,
+          "end": 46.209,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 46.209,
+          "end": 46.343,
+          "bold": false
+        },
+        {
+          "word": "shell",
+          "start": 46.343,
+          "end": 46.658,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 46.658,
+          "end": 46.838,
+          "bold": false
+        },
+        {
+          "word": "stainless",
+          "start": 46.838,
+          "end": 47.332,
+          "bold": false
+        },
+        {
+          "word": "steel",
+          "start": 47.332,
+          "end": 47.647,
+          "bold": false
+        },
+        {
+          "word": "or",
+          "start": 47.647,
+          "end": 47.826,
+          "bold": false
+        },
+        {
+          "word": "titanium.",
+          "start": 47.826,
+          "end": 48.276,
+          "bold": true
+        },
+        {
+          "word": "Under",
+          "start": 48.476,
+          "end": 48.774,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 48.774,
+          "end": 49.03,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 49.03,
+          "end": 49.201,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 49.201,
+          "end": 49.328,
+          "bold": false
+        },
+        {
+          "word": "thick",
+          "start": 49.328,
+          "end": 49.627,
+          "bold": false
+        },
+        {
+          "word": "layer",
+          "start": 49.627,
+          "end": 49.925,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 49.925,
+          "end": 50.096,
+          "bold": false
+        },
+        {
+          "word": "insulation",
+          "start": 50.096,
+          "end": 50.607,
+          "bold": true
+        },
+        {
+          "word": "that",
+          "start": 50.607,
+          "end": 50.863,
+          "bold": false
+        },
+        {
+          "word": "soaks",
+          "start": 50.863,
+          "end": 51.162,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 51.162,
+          "end": 51.332,
+          "bold": false
+        },
+        {
+          "word": "heat.",
+          "start": 51.332,
+          "end": 51.588,
+          "bold": false
+        },
+        {
+          "word": "And",
+          "start": 51.788,
+          "end": 51.997,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 51.997,
+          "end": 52.164,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 52.164,
+          "end": 52.373,
+          "bold": false
+        },
+        {
+          "word": "very",
+          "start": 52.373,
+          "end": 52.624,
+          "bold": false
+        },
+        {
+          "word": "centre",
+          "start": 52.624,
+          "end": 52.958,
+          "bold": false
+        },
+        {
+          "word": "sits",
+          "start": 52.958,
+          "end": 53.209,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 53.209,
+          "end": 53.334,
+          "bold": false
+        },
+        {
+          "word": "tiny",
+          "start": 53.334,
+          "end": 53.585,
+          "bold": false
+        },
+        {
+          "word": "stack",
+          "start": 53.585,
+          "end": 53.877,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 53.877,
+          "end": 54.045,
+          "bold": false
+        },
+        {
+          "word": "memory",
+          "start": 54.045,
+          "end": 54.379,
+          "bold": false
+        },
+        {
+          "word": "chips,",
+          "start": 54.379,
+          "end": 54.839,
+          "bold": false
+        },
+        {
+          "word": "smaller",
+          "start": 54.839,
+          "end": 55.215,
+          "bold": false
+        },
+        {
+          "word": "than",
+          "start": 55.215,
+          "end": 55.466,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 55.466,
+          "end": 55.591,
+          "bold": false
+        },
+        {
+          "word": "deck",
+          "start": 55.591,
+          "end": 55.842,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 55.842,
+          "end": 56.009,
+          "bold": false
+        },
+        {
+          "word": "cards.",
+          "start": 56.009,
+          "end": 56.302,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S07_chips",
+      "beat": "why chips",
+      "narration": "Older recorders used magnetic tape, which could stretch, burn or snap. Today's recorders store everything on solid state memory, with no moving parts to shake loose.",
+      "emphasis": [
+        "magnetic tape",
+        "no moving parts"
+      ],
+      "visual": "Left: tape reel that tangles and smokes. Right: chip that stays calm.",
+      "camera": "Pan from tape to chip.",
+      "overlays": [],
+      "sfx": [],
+      "start": 56.602,
+      "duration": 9.823,
+      "end": 66.424,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "Older",
+          "start": 56.602,
+          "end": 56.918,
+          "bold": false
+        },
+        {
+          "word": "recorders",
+          "start": 56.918,
+          "end": 57.415,
+          "bold": false
+        },
+        {
+          "word": "used",
+          "start": 57.415,
+          "end": 57.686,
+          "bold": false
+        },
+        {
+          "word": "magnetic",
+          "start": 57.686,
+          "end": 58.138,
+          "bold": false
+        },
+        {
+          "word": "tape,",
+          "start": 58.138,
+          "end": 58.59,
+          "bold": false
+        },
+        {
+          "word": "which",
+          "start": 58.59,
+          "end": 58.906,
+          "bold": false
+        },
+        {
+          "word": "could",
+          "start": 58.906,
+          "end": 59.222,
+          "bold": false
+        },
+        {
+          "word": "stretch,",
+          "start": 59.222,
+          "end": 59.81,
+          "bold": false
+        },
+        {
+          "word": "burn",
+          "start": 59.81,
+          "end": 60.081,
+          "bold": false
+        },
+        {
+          "word": "or",
+          "start": 60.081,
+          "end": 60.262,
+          "bold": false
+        },
+        {
+          "word": "snap.",
+          "start": 60.262,
+          "end": 60.533,
+          "bold": false
+        },
+        {
+          "word": "Today's",
+          "start": 60.733,
+          "end": 61.121,
+          "bold": false
+        },
+        {
+          "word": "recorders",
+          "start": 61.121,
+          "end": 61.656,
+          "bold": false
+        },
+        {
+          "word": "store",
+          "start": 61.656,
+          "end": 61.996,
+          "bold": false
+        },
+        {
+          "word": "everything",
+          "start": 61.996,
+          "end": 62.578,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 62.578,
+          "end": 62.773,
+          "bold": false
+        },
+        {
+          "word": "solid",
+          "start": 62.773,
+          "end": 63.113,
+          "bold": false
+        },
+        {
+          "word": "state",
+          "start": 63.113,
+          "end": 63.453,
+          "bold": false
+        },
+        {
+          "word": "memory,",
+          "start": 63.453,
+          "end": 64.036,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 64.036,
+          "end": 64.327,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 64.327,
+          "end": 64.521,
+          "bold": false
+        },
+        {
+          "word": "moving",
+          "start": 64.521,
+          "end": 64.91,
+          "bold": false
+        },
+        {
+          "word": "parts",
+          "start": 64.91,
+          "end": 65.25,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 65.25,
+          "end": 65.444,
+          "bold": false
+        },
+        {
+          "word": "shake",
+          "start": 65.444,
+          "end": 65.784,
+          "bold": false
+        },
+        {
+          "word": "loose.",
+          "start": 65.784,
+          "end": 66.124,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S08_test_intro",
+      "beat": "how we know",
+      "narration": "But how do engineers know it will survive? They try to destroy it on purpose. Before a design is approved, it has to pass a set of brutal tests.",
+      "emphasis": [
+        "destroy it",
+        "brutal tests"
+      ],
+      "visual": "Test lab: the orange module on a stand, warning lights, a checklist with four empty boxes.",
+      "camera": "Slow pan across the lab.",
+      "overlays": [],
+      "sfx": [],
+      "start": 66.424,
+      "duration": 8.565,
+      "end": 74.989,
+      "word_count": 29,
+      "captions": [
+        {
+          "word": "But",
+          "start": 66.424,
+          "end": 66.646,
+          "bold": false
+        },
+        {
+          "word": "how",
+          "start": 66.646,
+          "end": 66.867,
+          "bold": false
+        },
+        {
+          "word": "do",
+          "start": 66.867,
+          "end": 67.044,
+          "bold": false
+        },
+        {
+          "word": "engineers",
+          "start": 67.044,
+          "end": 67.531,
+          "bold": false
+        },
+        {
+          "word": "know",
+          "start": 67.531,
+          "end": 67.797,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 67.797,
+          "end": 67.974,
+          "bold": false
+        },
+        {
+          "word": "will",
+          "start": 67.974,
+          "end": 68.24,
+          "bold": false
+        },
+        {
+          "word": "survive?",
+          "start": 68.24,
+          "end": 68.638,
+          "bold": false
+        },
+        {
+          "word": "They",
+          "start": 68.838,
+          "end": 69.128,
+          "bold": false
+        },
+        {
+          "word": "try",
+          "start": 69.128,
+          "end": 69.37,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 69.37,
+          "end": 69.563,
+          "bold": false
+        },
+        {
+          "word": "destroy",
+          "start": 69.563,
+          "end": 69.998,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 69.998,
+          "end": 70.191,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 70.191,
+          "end": 70.385,
+          "bold": false
+        },
+        {
+          "word": "purpose.",
+          "start": 70.385,
+          "end": 70.819,
+          "bold": false
+        },
+        {
+          "word": "Before",
+          "start": 71.019,
+          "end": 71.373,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 71.373,
+          "end": 71.506,
+          "bold": false
+        },
+        {
+          "word": "design",
+          "start": 71.506,
+          "end": 71.86,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 71.86,
+          "end": 72.036,
+          "bold": false
+        },
+        {
+          "word": "approved,",
+          "start": 72.036,
+          "end": 72.655,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 72.655,
+          "end": 72.832,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 72.832,
+          "end": 73.053,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 73.053,
+          "end": 73.23,
+          "bold": false
+        },
+        {
+          "word": "pass",
+          "start": 73.23,
+          "end": 73.495,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 73.495,
+          "end": 73.628,
+          "bold": false
+        },
+        {
+          "word": "set",
+          "start": 73.628,
+          "end": 73.849,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 73.849,
+          "end": 74.026,
+          "bold": false
+        },
+        {
+          "word": "brutal",
+          "start": 74.026,
+          "end": 74.38,
+          "bold": false
+        },
+        {
+          "word": "tests.",
+          "start": 74.38,
+          "end": 74.689,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S09_impact",
+      "beat": "test 1",
+      "narration": "First comes the impact, and it is violent. The module is hit with a shock of about three thousand four hundred g's. At that moment, a ten gram chip feels as heavy as a thirty-four kilo suitcase.",
+      "emphasis": [
+        "impact",
+        "three thousand four hundred",
+        "suitcase"
+      ],
+      "visual": "Air cannon fires module into a target; freeze frame; a chip on a scale with a suitcase icon and '10 g -> 34 kg'.",
+      "camera": "Follow the module, hard shake on impact.",
+      "overlays": [],
+      "sfx": [],
+      "start": 74.989,
+      "duration": 10.95,
+      "end": 85.939,
+      "word_count": 37,
+      "captions": [
+        {
+          "word": "First",
+          "start": 74.989,
+          "end": 75.296,
+          "bold": false
+        },
+        {
+          "word": "comes",
+          "start": 75.296,
+          "end": 75.602,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 75.602,
+          "end": 75.821,
+          "bold": false
+        },
+        {
+          "word": "impact,",
+          "start": 75.821,
+          "end": 76.346,
+          "bold": true
+        },
+        {
+          "word": "and",
+          "start": 76.346,
+          "end": 76.565,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 76.565,
+          "end": 76.74,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 76.74,
+          "end": 76.915,
+          "bold": false
+        },
+        {
+          "word": "violent.",
+          "start": 76.915,
+          "end": 77.309,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 77.509,
+          "end": 77.723,
+          "bold": false
+        },
+        {
+          "word": "module",
+          "start": 77.723,
+          "end": 78.066,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 78.066,
+          "end": 78.237,
+          "bold": false
+        },
+        {
+          "word": "hit",
+          "start": 78.237,
+          "end": 78.451,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 78.451,
+          "end": 78.708,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 78.708,
+          "end": 78.836,
+          "bold": false
+        },
+        {
+          "word": "shock",
+          "start": 78.836,
+          "end": 79.136,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 79.136,
+          "end": 79.307,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 79.307,
+          "end": 79.607,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 79.607,
+          "end": 79.907,
+          "bold": false
+        },
+        {
+          "word": "thousand",
+          "start": 79.907,
+          "end": 80.335,
+          "bold": false
+        },
+        {
+          "word": "four",
+          "start": 80.335,
+          "end": 80.592,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 80.592,
+          "end": 80.977,
+          "bold": false
+        },
+        {
+          "word": "g's.",
+          "start": 80.977,
+          "end": 81.148,
+          "bold": false
+        },
+        {
+          "word": "At",
+          "start": 81.348,
+          "end": 81.529,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 81.529,
+          "end": 81.8,
+          "bold": false
+        },
+        {
+          "word": "moment,",
+          "start": 81.8,
+          "end": 82.342,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 82.342,
+          "end": 82.478,
+          "bold": false
+        },
+        {
+          "word": "ten",
+          "start": 82.478,
+          "end": 82.703,
+          "bold": false
+        },
+        {
+          "word": "gram",
+          "start": 82.703,
+          "end": 82.974,
+          "bold": false
+        },
+        {
+          "word": "chip",
+          "start": 82.974,
+          "end": 83.245,
+          "bold": false
+        },
+        {
+          "word": "feels",
+          "start": 83.245,
+          "end": 83.562,
+          "bold": false
+        },
+        {
+          "word": "as",
+          "start": 83.562,
+          "end": 83.742,
+          "bold": false
+        },
+        {
+          "word": "heavy",
+          "start": 83.742,
+          "end": 84.058,
+          "bold": false
+        },
+        {
+          "word": "as",
+          "start": 84.058,
+          "end": 84.239,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 84.239,
+          "end": 84.375,
+          "bold": false
+        },
+        {
+          "word": "thirty-four",
+          "start": 84.375,
+          "end": 84.917,
+          "bold": false
+        },
+        {
+          "word": "kilo",
+          "start": 84.917,
+          "end": 85.188,
+          "bold": false
+        },
+        {
+          "word": "suitcase.",
+          "start": 85.188,
+          "end": 85.639,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S10_crush",
+      "beat": "test 2",
+      "narration": "Next, a heavy steel pin is dropped onto it, to copy a sharp piece of wreckage stabbing the case. Then it's squeezed with about five thousand pounds of force, roughly the weight of a big SUV parked on it, from one side after another.",
+      "emphasis": [
+        "steel pin",
+        "squeezed"
+      ],
+      "visual": "A pointed weight drops onto the module, then two plates press in from the sides; module holds.",
+      "camera": "Tilt down with the falling pin.",
+      "overlays": [],
+      "sfx": [],
+      "start": 85.939,
+      "duration": 12.758,
+      "end": 98.697,
+      "word_count": 44,
+      "captions": [
+        {
+          "word": "Next,",
+          "start": 85.939,
+          "end": 86.349,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 86.349,
+          "end": 86.472,
+          "bold": false
+        },
+        {
+          "word": "heavy",
+          "start": 86.472,
+          "end": 86.758,
+          "bold": false
+        },
+        {
+          "word": "steel",
+          "start": 86.758,
+          "end": 87.045,
+          "bold": false
+        },
+        {
+          "word": "pin",
+          "start": 87.045,
+          "end": 87.25,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 87.25,
+          "end": 87.414,
+          "bold": false
+        },
+        {
+          "word": "dropped",
+          "start": 87.414,
+          "end": 87.782,
+          "bold": false
+        },
+        {
+          "word": "onto",
+          "start": 87.782,
+          "end": 88.028,
+          "bold": false
+        },
+        {
+          "word": "it,",
+          "start": 88.028,
+          "end": 88.356,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 88.356,
+          "end": 88.52,
+          "bold": false
+        },
+        {
+          "word": "copy",
+          "start": 88.52,
+          "end": 88.765,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 88.765,
+          "end": 88.888,
+          "bold": false
+        },
+        {
+          "word": "sharp",
+          "start": 88.888,
+          "end": 89.175,
+          "bold": false
+        },
+        {
+          "word": "piece",
+          "start": 89.175,
+          "end": 89.462,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 89.462,
+          "end": 89.625,
+          "bold": false
+        },
+        {
+          "word": "wreckage",
+          "start": 89.625,
+          "end": 90.035,
+          "bold": false
+        },
+        {
+          "word": "stabbing",
+          "start": 90.035,
+          "end": 90.445,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 90.445,
+          "end": 90.649,
+          "bold": false
+        },
+        {
+          "word": "case.",
+          "start": 90.649,
+          "end": 90.895,
+          "bold": false
+        },
+        {
+          "word": "Then",
+          "start": 91.095,
+          "end": 91.361,
+          "bold": false
+        },
+        {
+          "word": "it's",
+          "start": 91.361,
+          "end": 91.582,
+          "bold": false
+        },
+        {
+          "word": "squeezed",
+          "start": 91.582,
+          "end": 92.024,
+          "bold": true
+        },
+        {
+          "word": "with",
+          "start": 92.024,
+          "end": 92.29,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 92.29,
+          "end": 92.6,
+          "bold": false
+        },
+        {
+          "word": "five",
+          "start": 92.6,
+          "end": 92.865,
+          "bold": false
+        },
+        {
+          "word": "thousand",
+          "start": 92.865,
+          "end": 93.308,
+          "bold": false
+        },
+        {
+          "word": "pounds",
+          "start": 93.308,
+          "end": 93.662,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 93.662,
+          "end": 93.839,
+          "bold": false
+        },
+        {
+          "word": "force,",
+          "start": 93.839,
+          "end": 94.326,
+          "bold": false
+        },
+        {
+          "word": "roughly",
+          "start": 94.326,
+          "end": 94.724,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 94.724,
+          "end": 94.945,
+          "bold": false
+        },
+        {
+          "word": "weight",
+          "start": 94.945,
+          "end": 95.299,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 95.299,
+          "end": 95.476,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 95.476,
+          "end": 95.609,
+          "bold": false
+        },
+        {
+          "word": "big",
+          "start": 95.609,
+          "end": 95.83,
+          "bold": false
+        },
+        {
+          "word": "SUV",
+          "start": 95.83,
+          "end": 96.052,
+          "bold": false
+        },
+        {
+          "word": "parked",
+          "start": 96.052,
+          "end": 96.406,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 96.406,
+          "end": 96.583,
+          "bold": false
+        },
+        {
+          "word": "it,",
+          "start": 96.583,
+          "end": 96.937,
+          "bold": false
+        },
+        {
+          "word": "from",
+          "start": 96.937,
+          "end": 97.202,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 97.202,
+          "end": 97.424,
+          "bold": false
+        },
+        {
+          "word": "side",
+          "start": 97.424,
+          "end": 97.689,
+          "bold": false
+        },
+        {
+          "word": "after",
+          "start": 97.689,
+          "end": 97.999,
+          "bold": false
+        },
+        {
+          "word": "another.",
+          "start": 97.999,
+          "end": 98.397,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S11_fire",
+      "beat": "test 3",
+      "narration": "Then comes the fire. The module sits in flames at eleven hundred degrees Celsius for a full hour. That's hot enough to melt the aluminium most of the plane is made of.",
+      "emphasis": [
+        "fire",
+        "eleven hundred",
+        "full hour",
+        "melt"
+      ],
+      "visual": "Module engulfed in flames; a thermometer climbs to 1100 C; a slab of aluminium beside it droops and melts.",
+      "camera": "Slow push-in through the flames.",
+      "overlays": [],
+      "sfx": [],
+      "start": 98.697,
+      "duration": 9.634,
+      "end": 108.331,
+      "word_count": 32,
+      "captions": [
+        {
+          "word": "Then",
+          "start": 98.697,
+          "end": 99.055,
+          "bold": false
+        },
+        {
+          "word": "comes",
+          "start": 99.055,
+          "end": 99.473,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 99.473,
+          "end": 99.771,
+          "bold": false
+        },
+        {
+          "word": "fire.",
+          "start": 99.771,
+          "end": 100.129,
+          "bold": true
+        },
+        {
+          "word": "The",
+          "start": 100.329,
+          "end": 100.555,
+          "bold": false
+        },
+        {
+          "word": "module",
+          "start": 100.555,
+          "end": 100.916,
+          "bold": false
+        },
+        {
+          "word": "sits",
+          "start": 100.916,
+          "end": 101.187,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 101.187,
+          "end": 101.368,
+          "bold": false
+        },
+        {
+          "word": "flames",
+          "start": 101.368,
+          "end": 101.73,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 101.73,
+          "end": 101.91,
+          "bold": false
+        },
+        {
+          "word": "eleven",
+          "start": 101.91,
+          "end": 102.272,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 102.272,
+          "end": 102.679,
+          "bold": false
+        },
+        {
+          "word": "degrees",
+          "start": 102.679,
+          "end": 103.085,
+          "bold": false
+        },
+        {
+          "word": "Celsius",
+          "start": 103.085,
+          "end": 103.492,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 103.492,
+          "end": 103.718,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 103.718,
+          "end": 103.854,
+          "bold": false
+        },
+        {
+          "word": "full",
+          "start": 103.854,
+          "end": 104.125,
+          "bold": false
+        },
+        {
+          "word": "hour.",
+          "start": 104.125,
+          "end": 104.396,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 104.596,
+          "end": 104.889,
+          "bold": false
+        },
+        {
+          "word": "hot",
+          "start": 104.889,
+          "end": 105.099,
+          "bold": false
+        },
+        {
+          "word": "enough",
+          "start": 105.099,
+          "end": 105.434,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 105.434,
+          "end": 105.601,
+          "bold": false
+        },
+        {
+          "word": "melt",
+          "start": 105.601,
+          "end": 105.853,
+          "bold": true
+        },
+        {
+          "word": "the",
+          "start": 105.853,
+          "end": 106.062,
+          "bold": false
+        },
+        {
+          "word": "aluminium",
+          "start": 106.062,
+          "end": 106.523,
+          "bold": false
+        },
+        {
+          "word": "most",
+          "start": 106.523,
+          "end": 106.774,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 106.774,
+          "end": 106.942,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 106.942,
+          "end": 107.151,
+          "bold": false
+        },
+        {
+          "word": "plane",
+          "start": 107.151,
+          "end": 107.445,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 107.445,
+          "end": 107.612,
+          "bold": false
+        },
+        {
+          "word": "made",
+          "start": 107.612,
+          "end": 107.864,
+          "bold": false
+        },
+        {
+          "word": "of.",
+          "start": 107.864,
+          "end": 108.031,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S12_slowburn",
+      "beat": "test 3b",
+      "narration": "After that, it bakes in a smaller fire for ten hours, because wreckage can smoulder for a long time after the flames die down.",
+      "emphasis": [
+        "ten hours",
+        "smoulder"
+      ],
+      "visual": "Clock spins through 10 hours while embers glow under the module.",
+      "camera": "Gentle drift right.",
+      "overlays": [],
+      "sfx": [],
+      "start": 108.331,
+      "duration": 7.178,
+      "end": 115.509,
+      "word_count": 24,
+      "captions": [
+        {
+          "word": "After",
+          "start": 108.331,
+          "end": 108.64,
+          "bold": false
+        },
+        {
+          "word": "that,",
+          "start": 108.64,
+          "end": 109.081,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 109.081,
+          "end": 109.257,
+          "bold": false
+        },
+        {
+          "word": "bakes",
+          "start": 109.257,
+          "end": 109.566,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 109.566,
+          "end": 109.742,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 109.742,
+          "end": 109.874,
+          "bold": false
+        },
+        {
+          "word": "smaller",
+          "start": 109.874,
+          "end": 110.271,
+          "bold": false
+        },
+        {
+          "word": "fire",
+          "start": 110.271,
+          "end": 110.536,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 110.536,
+          "end": 110.756,
+          "bold": false
+        },
+        {
+          "word": "ten",
+          "start": 110.756,
+          "end": 110.976,
+          "bold": false
+        },
+        {
+          "word": "hours,",
+          "start": 110.976,
+          "end": 111.461,
+          "bold": false
+        },
+        {
+          "word": "because",
+          "start": 111.461,
+          "end": 111.858,
+          "bold": false
+        },
+        {
+          "word": "wreckage",
+          "start": 111.858,
+          "end": 112.299,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 112.299,
+          "end": 112.52,
+          "bold": false
+        },
+        {
+          "word": "smoulder",
+          "start": 112.52,
+          "end": 112.96,
+          "bold": true
+        },
+        {
+          "word": "for",
+          "start": 112.96,
+          "end": 113.181,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 113.181,
+          "end": 113.313,
+          "bold": false
+        },
+        {
+          "word": "long",
+          "start": 113.313,
+          "end": 113.578,
+          "bold": false
+        },
+        {
+          "word": "time",
+          "start": 113.578,
+          "end": 113.842,
+          "bold": false
+        },
+        {
+          "word": "after",
+          "start": 113.842,
+          "end": 114.151,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 114.151,
+          "end": 114.371,
+          "bold": false
+        },
+        {
+          "word": "flames",
+          "start": 114.371,
+          "end": 114.724,
+          "bold": false
+        },
+        {
+          "word": "die",
+          "start": 114.724,
+          "end": 114.944,
+          "bold": false
+        },
+        {
+          "word": "down.",
+          "start": 114.944,
+          "end": 115.209,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S13_water",
+      "beat": "test 4",
+      "narration": "Finally comes the water test. It has to survive pressure like the sea twenty thousand feet down, which is deeper than most of the ocean floor.",
+      "emphasis": [
+        "water",
+        "twenty thousand feet"
+      ],
+      "visual": "Module sinks past a depth ruler; a seabed line passes above it.",
+      "camera": "Follow the module down.",
+      "overlays": [],
+      "sfx": [],
+      "start": 115.509,
+      "duration": 8.077,
+      "end": 123.586,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "Finally",
+          "start": 115.509,
+          "end": 115.989,
+          "bold": false
+        },
+        {
+          "word": "comes",
+          "start": 115.989,
+          "end": 116.363,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 116.363,
+          "end": 116.629,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 116.629,
+          "end": 117.003,
+          "bold": true
+        },
+        {
+          "word": "test.",
+          "start": 117.003,
+          "end": 117.323,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 117.523,
+          "end": 117.692,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 117.692,
+          "end": 117.904,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 117.904,
+          "end": 118.074,
+          "bold": false
+        },
+        {
+          "word": "survive",
+          "start": 118.074,
+          "end": 118.455,
+          "bold": false
+        },
+        {
+          "word": "pressure",
+          "start": 118.455,
+          "end": 118.879,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 118.879,
+          "end": 119.133,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 119.133,
+          "end": 119.345,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 119.345,
+          "end": 119.557,
+          "bold": false
+        },
+        {
+          "word": "twenty",
+          "start": 119.557,
+          "end": 119.896,
+          "bold": false
+        },
+        {
+          "word": "thousand",
+          "start": 119.896,
+          "end": 120.32,
+          "bold": false
+        },
+        {
+          "word": "feet",
+          "start": 120.32,
+          "end": 120.574,
+          "bold": false
+        },
+        {
+          "word": "down,",
+          "start": 120.574,
+          "end": 120.998,
+          "bold": false
+        },
+        {
+          "word": "which",
+          "start": 120.998,
+          "end": 121.294,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 121.294,
+          "end": 121.464,
+          "bold": false
+        },
+        {
+          "word": "deeper",
+          "start": 121.464,
+          "end": 121.803,
+          "bold": false
+        },
+        {
+          "word": "than",
+          "start": 121.803,
+          "end": 122.057,
+          "bold": false
+        },
+        {
+          "word": "most",
+          "start": 122.057,
+          "end": 122.311,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 122.311,
+          "end": 122.481,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 122.481,
+          "end": 122.693,
+          "bold": false
+        },
+        {
+          "word": "ocean",
+          "start": 122.693,
+          "end": 122.989,
+          "bold": false
+        },
+        {
+          "word": "floor.",
+          "start": 122.989,
+          "end": 123.286,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S14_tail",
+      "beat": "placement",
+      "narration": "Where it sits helps too. Recorders are often mounted near the tail, which tends to hit last and take less of the force than the nose.",
+      "emphasis": [
+        "tail",
+        "hit last"
+      ],
+      "visual": "Side view of a generic airliner; camera tracks from nose to tail where the orange boxes glow.",
+      "camera": "Long pan along the fuselage.",
+      "overlays": [],
+      "sfx": [],
+      "start": 123.586,
+      "duration": 7.626,
+      "end": 131.212,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "Where",
+          "start": 123.586,
+          "end": 123.957,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 123.957,
+          "end": 124.169,
+          "bold": false
+        },
+        {
+          "word": "sits",
+          "start": 124.169,
+          "end": 124.486,
+          "bold": false
+        },
+        {
+          "word": "helps",
+          "start": 124.486,
+          "end": 124.857,
+          "bold": false
+        },
+        {
+          "word": "too.",
+          "start": 124.857,
+          "end": 125.122,
+          "bold": false
+        },
+        {
+          "word": "Recorders",
+          "start": 125.322,
+          "end": 125.788,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 125.788,
+          "end": 126.0,
+          "bold": false
+        },
+        {
+          "word": "often",
+          "start": 126.0,
+          "end": 126.296,
+          "bold": false
+        },
+        {
+          "word": "mounted",
+          "start": 126.296,
+          "end": 126.677,
+          "bold": false
+        },
+        {
+          "word": "near",
+          "start": 126.677,
+          "end": 126.931,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 126.931,
+          "end": 127.143,
+          "bold": false
+        },
+        {
+          "word": "tail,",
+          "start": 127.143,
+          "end": 127.566,
+          "bold": true
+        },
+        {
+          "word": "which",
+          "start": 127.566,
+          "end": 127.863,
+          "bold": false
+        },
+        {
+          "word": "tends",
+          "start": 127.863,
+          "end": 128.159,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 128.159,
+          "end": 128.328,
+          "bold": false
+        },
+        {
+          "word": "hit",
+          "start": 128.328,
+          "end": 128.54,
+          "bold": false
+        },
+        {
+          "word": "last",
+          "start": 128.54,
+          "end": 128.794,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 128.794,
+          "end": 129.006,
+          "bold": false
+        },
+        {
+          "word": "take",
+          "start": 129.006,
+          "end": 129.26,
+          "bold": false
+        },
+        {
+          "word": "less",
+          "start": 129.26,
+          "end": 129.514,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 129.514,
+          "end": 129.684,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 129.684,
+          "end": 129.895,
+          "bold": false
+        },
+        {
+          "word": "force",
+          "start": 129.895,
+          "end": 130.192,
+          "bold": false
+        },
+        {
+          "word": "than",
+          "start": 130.192,
+          "end": 130.446,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 130.446,
+          "end": 130.657,
+          "bold": false
+        },
+        {
+          "word": "nose.",
+          "start": 130.657,
+          "end": 130.912,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S15_beacon",
+      "beat": "finding it",
+      "narration": "If it lands in the sea, a small beacon on the front starts pinging once every second. Older rules asked for thirty days of pinging, and newer beacons keep going for ninety.",
+      "emphasis": [
+        "beacon",
+        "once every second",
+        "ninety"
+      ],
+      "visual": "Module on the seabed; sonar rings pulse out; a counter goes 30 days -> 90 days.",
+      "camera": "Slow pull-out as rings spread.",
+      "overlays": [],
+      "sfx": [],
+      "start": 131.212,
+      "duration": 9.413,
+      "end": 140.625,
+      "word_count": 32,
+      "captions": [
+        {
+          "word": "If",
+          "start": 131.212,
+          "end": 131.376,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 131.376,
+          "end": 131.54,
+          "bold": false
+        },
+        {
+          "word": "lands",
+          "start": 131.54,
+          "end": 131.828,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 131.828,
+          "end": 131.992,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 131.992,
+          "end": 132.198,
+          "bold": false
+        },
+        {
+          "word": "sea,",
+          "start": 132.198,
+          "end": 132.567,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 132.567,
+          "end": 132.691,
+          "bold": false
+        },
+        {
+          "word": "small",
+          "start": 132.691,
+          "end": 132.978,
+          "bold": false
+        },
+        {
+          "word": "beacon",
+          "start": 132.978,
+          "end": 133.307,
+          "bold": true
+        },
+        {
+          "word": "on",
+          "start": 133.307,
+          "end": 133.471,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 133.471,
+          "end": 133.677,
+          "bold": false
+        },
+        {
+          "word": "front",
+          "start": 133.677,
+          "end": 133.964,
+          "bold": false
+        },
+        {
+          "word": "starts",
+          "start": 133.964,
+          "end": 134.293,
+          "bold": false
+        },
+        {
+          "word": "pinging",
+          "start": 134.293,
+          "end": 134.663,
+          "bold": false
+        },
+        {
+          "word": "once",
+          "start": 134.663,
+          "end": 134.909,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 134.909,
+          "end": 135.197,
+          "bold": false
+        },
+        {
+          "word": "second.",
+          "start": 135.197,
+          "end": 135.525,
+          "bold": false
+        },
+        {
+          "word": "Older",
+          "start": 135.725,
+          "end": 136.035,
+          "bold": false
+        },
+        {
+          "word": "rules",
+          "start": 136.035,
+          "end": 136.345,
+          "bold": false
+        },
+        {
+          "word": "asked",
+          "start": 136.345,
+          "end": 136.654,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 136.654,
+          "end": 136.875,
+          "bold": false
+        },
+        {
+          "word": "thirty",
+          "start": 136.875,
+          "end": 137.229,
+          "bold": false
+        },
+        {
+          "word": "days",
+          "start": 137.229,
+          "end": 137.494,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 137.494,
+          "end": 137.671,
+          "bold": false
+        },
+        {
+          "word": "pinging,",
+          "start": 137.671,
+          "end": 138.246,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 138.246,
+          "end": 138.467,
+          "bold": false
+        },
+        {
+          "word": "newer",
+          "start": 138.467,
+          "end": 138.777,
+          "bold": false
+        },
+        {
+          "word": "beacons",
+          "start": 138.777,
+          "end": 139.175,
+          "bold": false
+        },
+        {
+          "word": "keep",
+          "start": 139.175,
+          "end": 139.44,
+          "bold": false
+        },
+        {
+          "word": "going",
+          "start": 139.44,
+          "end": 139.75,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 139.75,
+          "end": 139.971,
+          "bold": false
+        },
+        {
+          "word": "ninety.",
+          "start": 139.971,
+          "end": 140.325,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "id": "S16_orange",
+      "beat": "colour",
+      "narration": "And what about the colour? It's bright orange with reflective stripes, so searchers can spot it among blackened wreckage. Nobody is completely sure where the name black box came from, but it was never about the paint.",
+      "emphasis": [
+        "bright orange",
+        "reflective stripes"
+      ],
+      "visual": "Search light sweeps dark wreckage and catches the orange box shining.",
+      "camera": "Pan with the search beam.",
+      "overlays": [],
+      "sfx": [],
+      "start": 140.625,
+      "duration": 11.903,
+      "end": 152.527,
+      "word_count": 37,
+      "captions": [
+        {
+          "word": "And",
+          "start": 140.625,
+          "end": 140.841,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 140.841,
+          "end": 141.1,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 141.1,
+          "end": 141.402,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 141.402,
+          "end": 141.618,
+          "bold": false
+        },
+        {
+          "word": "colour?",
+          "start": 141.618,
+          "end": 141.964,
+          "bold": false
+        },
+        {
+          "word": "It's",
+          "start": 142.164,
+          "end": 142.388,
+          "bold": false
+        },
+        {
+          "word": "bright",
+          "start": 142.388,
+          "end": 142.746,
+          "bold": false
+        },
+        {
+          "word": "orange",
+          "start": 142.746,
+          "end": 143.105,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 143.105,
+          "end": 143.374,
+          "bold": false
+        },
+        {
+          "word": "reflective",
+          "start": 143.374,
+          "end": 143.911,
+          "bold": false
+        },
+        {
+          "word": "stripes,",
+          "start": 143.911,
+          "end": 144.494,
+          "bold": false
+        },
+        {
+          "word": "so",
+          "start": 144.494,
+          "end": 144.673,
+          "bold": false
+        },
+        {
+          "word": "searchers",
+          "start": 144.673,
+          "end": 145.166,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 145.166,
+          "end": 145.39,
+          "bold": false
+        },
+        {
+          "word": "spot",
+          "start": 145.39,
+          "end": 145.659,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 145.659,
+          "end": 145.838,
+          "bold": false
+        },
+        {
+          "word": "among",
+          "start": 145.838,
+          "end": 146.152,
+          "bold": false
+        },
+        {
+          "word": "blackened",
+          "start": 146.152,
+          "end": 146.645,
+          "bold": false
+        },
+        {
+          "word": "wreckage.",
+          "start": 146.645,
+          "end": 147.093,
+          "bold": false
+        },
+        {
+          "word": "Nobody",
+          "start": 147.293,
+          "end": 147.633,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 147.633,
+          "end": 147.803,
+          "bold": false
+        },
+        {
+          "word": "completely",
+          "start": 147.803,
+          "end": 148.314,
+          "bold": false
+        },
+        {
+          "word": "sure",
+          "start": 148.314,
+          "end": 148.569,
+          "bold": false
+        },
+        {
+          "word": "where",
+          "start": 148.569,
+          "end": 148.867,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 148.867,
+          "end": 149.079,
+          "bold": false
+        },
+        {
+          "word": "name",
+          "start": 149.079,
+          "end": 149.335,
+          "bold": false
+        },
+        {
+          "word": "black",
+          "start": 149.335,
+          "end": 149.632,
+          "bold": false
+        },
+        {
+          "word": "box",
+          "start": 149.632,
+          "end": 149.845,
+          "bold": false
+        },
+        {
+          "word": "came",
+          "start": 149.845,
+          "end": 150.1,
+          "bold": false
+        },
+        {
+          "word": "from,",
+          "start": 150.1,
+          "end": 150.526,
+          "bold": false
+        },
+        {
+          "word": "but",
+          "start": 150.526,
+          "end": 150.738,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 150.738,
+          "end": 150.909,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 150.909,
+          "end": 151.121,
+          "bold": false
+        },
+        {
+          "word": "never",
+          "start": 151.121,
+          "end": 151.419,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 151.419,
+          "end": 151.717,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 151.717,
+          "end": 151.93,
+          "bold": false
+        },
+        {
+          "word": "paint.",
+          "start": 151.93,
+          "end": 152.227,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S17_lab",
+      "beat": "afterwards",
+      "narration": "Once it's found, investigators carefully open the module in a lab, connect the chips to a reader, and play back the last minutes of the flight.",
+      "emphasis": [
+        "investigators",
+        "last minutes"
+      ],
+      "visual": "Lab bench: module opened, chip wired to a laptop showing a waveform and graph lines.",
+      "camera": "Push-in to the screen.",
+      "overlays": [],
+      "sfx": [],
+      "start": 152.527,
+      "duration": 7.69,
+      "end": 160.217,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "Once",
+          "start": 152.527,
+          "end": 152.778,
+          "bold": false
+        },
+        {
+          "word": "it's",
+          "start": 152.778,
+          "end": 152.987,
+          "bold": false
+        },
+        {
+          "word": "found,",
+          "start": 152.987,
+          "end": 153.446,
+          "bold": false
+        },
+        {
+          "word": "investigators",
+          "start": 153.446,
+          "end": 154.072,
+          "bold": true
+        },
+        {
+          "word": "carefully",
+          "start": 154.072,
+          "end": 154.531,
+          "bold": false
+        },
+        {
+          "word": "open",
+          "start": 154.531,
+          "end": 154.782,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 154.782,
+          "end": 154.991,
+          "bold": false
+        },
+        {
+          "word": "module",
+          "start": 154.991,
+          "end": 155.325,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 155.325,
+          "end": 155.492,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 155.492,
+          "end": 155.617,
+          "bold": false
+        },
+        {
+          "word": "lab,",
+          "start": 155.617,
+          "end": 155.993,
+          "bold": false
+        },
+        {
+          "word": "connect",
+          "start": 155.993,
+          "end": 156.368,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 156.368,
+          "end": 156.577,
+          "bold": false
+        },
+        {
+          "word": "chips",
+          "start": 156.577,
+          "end": 156.869,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 156.869,
+          "end": 157.036,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 157.036,
+          "end": 157.162,
+          "bold": false
+        },
+        {
+          "word": "reader,",
+          "start": 157.162,
+          "end": 157.663,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 157.663,
+          "end": 157.872,
+          "bold": false
+        },
+        {
+          "word": "play",
+          "start": 157.872,
+          "end": 158.122,
+          "bold": false
+        },
+        {
+          "word": "back",
+          "start": 158.122,
+          "end": 158.373,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 158.373,
+          "end": 158.581,
+          "bold": false
+        },
+        {
+          "word": "last",
+          "start": 158.581,
+          "end": 158.832,
+          "bold": false
+        },
+        {
+          "word": "minutes",
+          "start": 158.832,
+          "end": 159.208,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 159.208,
+          "end": 159.375,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 159.375,
+          "end": 159.583,
+          "bold": false
+        },
+        {
+          "word": "flight.",
+          "start": 159.583,
+          "end": 159.917,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S18_ending",
+      "beat": "callback",
+      "narration": "So next time you hear about a black box, picture the tiny orange heart inside. The rest of the aircraft can be lost, but that one module is built to keep the story safe, so the next flight can be safer.",
+      "emphasis": [
+        "tiny orange heart",
+        "next flight"
+      ],
+      "visual": "Pull back from the glowing core through the layers to the whole aircraft flying at sunset.",
+      "camera": "Long pull-out.",
+      "overlays": [],
+      "sfx": [],
+      "start": 160.217,
+      "duration": 11.348,
+      "end": 171.566,
+      "word_count": 41,
+      "captions": [
+        {
+          "word": "So",
+          "start": 160.217,
+          "end": 160.404,
+          "bold": false
+        },
+        {
+          "word": "next",
+          "start": 160.404,
+          "end": 160.684,
+          "bold": false
+        },
+        {
+          "word": "time",
+          "start": 160.684,
+          "end": 160.963,
+          "bold": false
+        },
+        {
+          "word": "you",
+          "start": 160.963,
+          "end": 161.197,
+          "bold": false
+        },
+        {
+          "word": "hear",
+          "start": 161.197,
+          "end": 161.476,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 161.476,
+          "end": 161.803,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 161.803,
+          "end": 161.943,
+          "bold": false
+        },
+        {
+          "word": "black",
+          "start": 161.943,
+          "end": 162.269,
+          "bold": false
+        },
+        {
+          "word": "box,",
+          "start": 162.269,
+          "end": 162.689,
+          "bold": false
+        },
+        {
+          "word": "picture",
+          "start": 162.689,
+          "end": 163.108,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 163.108,
+          "end": 163.342,
+          "bold": false
+        },
+        {
+          "word": "tiny",
+          "start": 163.342,
+          "end": 163.621,
+          "bold": false
+        },
+        {
+          "word": "orange",
+          "start": 163.621,
+          "end": 163.994,
+          "bold": false
+        },
+        {
+          "word": "heart",
+          "start": 163.994,
+          "end": 164.321,
+          "bold": false
+        },
+        {
+          "word": "inside.",
+          "start": 164.321,
+          "end": 164.694,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 164.894,
+          "end": 165.099,
+          "bold": false
+        },
+        {
+          "word": "rest",
+          "start": 165.099,
+          "end": 165.346,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 165.346,
+          "end": 165.511,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 165.511,
+          "end": 165.716,
+          "bold": false
+        },
+        {
+          "word": "aircraft",
+          "start": 165.716,
+          "end": 166.127,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 166.127,
+          "end": 166.333,
+          "bold": false
+        },
+        {
+          "word": "be",
+          "start": 166.333,
+          "end": 166.497,
+          "bold": false
+        },
+        {
+          "word": "lost,",
+          "start": 166.497,
+          "end": 166.908,
+          "bold": false
+        },
+        {
+          "word": "but",
+          "start": 166.908,
+          "end": 167.114,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 167.114,
+          "end": 167.36,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 167.36,
+          "end": 167.566,
+          "bold": false
+        },
+        {
+          "word": "module",
+          "start": 167.566,
+          "end": 167.895,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 167.895,
+          "end": 168.059,
+          "bold": false
+        },
+        {
+          "word": "built",
+          "start": 168.059,
+          "end": 168.347,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 168.347,
+          "end": 168.511,
+          "bold": false
+        },
+        {
+          "word": "keep",
+          "start": 168.511,
+          "end": 168.758,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 168.758,
+          "end": 168.964,
+          "bold": false
+        },
+        {
+          "word": "story",
+          "start": 168.964,
+          "end": 169.251,
+          "bold": false
+        },
+        {
+          "word": "safe,",
+          "start": 169.251,
+          "end": 169.662,
+          "bold": false
+        },
+        {
+          "word": "so",
+          "start": 169.662,
+          "end": 169.827,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 169.827,
+          "end": 170.032,
+          "bold": false
+        },
+        {
+          "word": "next",
+          "start": 170.032,
+          "end": 170.279,
+          "bold": false
+        },
+        {
+          "word": "flight",
+          "start": 170.279,
+          "end": 170.608,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 170.608,
+          "end": 170.813,
+          "bold": false
+        },
+        {
+          "word": "be",
+          "start": 170.813,
+          "end": 170.978,
+          "bold": false
+        },
+        {
+          "word": "safer.",
+          "start": 170.978,
+          "end": 171.266,
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "sources_checked": [
+    "see research_notes.md"
+  ],
+  "unverified": [],
+  "sync_note": "Timings come from the generated voiceover. Sentence timings exact; word times estimated by word length."
+}

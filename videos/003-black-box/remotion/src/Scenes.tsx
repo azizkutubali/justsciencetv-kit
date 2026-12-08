@@ -451,7 +451,7 @@ export const S14: React.FC<{ dur: number }> = ({ dur }) => {
       <rect x={-3000} y={-2000} width={8000} height={6000} fill="#3a2f3a" />
       <rect x={-3000} y={1300} width={8000} height={2000} fill="#2a2228" />
       <Plane glow={g} f={f} />
-      <Label x={1680} y={900} text="RECORDERS" color={C.orange} o={g} size={52} />
+      <Label x={1560} y={880} text="RECORDERS" color={C.orange} o={g} size={52} />
       <Label x={300} y={900} text="nose" color={C.steel} size={44} />
     </Camera>
   );
@@ -502,7 +502,7 @@ export const S16: React.FC<{ dur: number }> = ({ dur }) => {
 
 export const S17: React.FC<{ dur: number }> = ({ dur }) => {
   const f = useCurrentFrame();
-  const scr = appear(f, wordF("S17_lab", "play") || Math.round(dur * 0.6), 12);
+  const scr = appear(f, wordF("S17_lab", "connect") || Math.round(dur * 0.6), 12);
   return (
     <Camera dur={dur} a={{ s: 1.0, x: 0, y: 0 }} b={{ s: 1.8, x: -160, y: 260 }}>
       <Backdrop tint="#23272d" />
