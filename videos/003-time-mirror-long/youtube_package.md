@@ -15,7 +15,7 @@ Alternatives:
 - Physicists Made Light Reverse Without a Mirror. Here's How (88)
 - Light Reflection Without a Mirror: The First Time Mirror (89)
 - DO NOT USE: "Light travels back in time" (false; the video says so)
-Thumbnail pairing: the title already says "time mirror" and "not time travel", so pick a thumbnail that adds something new: "LIGHT HIT TIME" fits best. Owner's pick.
+Thumbnail: thumbnail.png = "LIGHT HIT TIME" (owner choice 2026-12-09).
 
 ## 2. Description
 ----------
