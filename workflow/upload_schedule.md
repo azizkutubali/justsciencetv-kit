@@ -15,36 +15,37 @@ check YouTube Studio → Analytics → Audience → "When your viewers are on Yo
 - Weekday long-form goes live in the US early afternoon (on the east coast; still morning on the west coast).
 - Shorts go live at US lunchtime on weekdays and late morning on weekends.
 
-## Long-form (16:9): US winter
-Upload = finish uploading, set title, thumbnail, description, chapters, captions.srt, then **Schedule** for the go-live time.
+## Which time zone to type into YouTube Studio
+The Schedule box in YouTube Studio shows a time-zone dropdown next to the date and time. On many accounts it defaults to
+**Pacific Time (PT, California)**. Either type the PT times below, or switch that dropdown to
+**(GMT+05:30) India Standard Time** and type the IST times. Both give the same moment.
+- **PST** (US winter, early Nov to mid-March) = UTC-8. **IST = PST + 13 h 30 min.**
+- **PDT** (US summer, mid-March to early Nov) = UTC-7. **IST = PDT + 12 h 30 min.**
+- Pacific is always **3 hours behind** Eastern (ET), all year.
 
-| Day (US) | Goes live (ET) | Goes live (IST) | Upload and schedule by (IST) | Rating |
-|---|---|---|---|---|
-| Sunday | 11:00 AM | Sun 9:30 PM | Sun 6:30 PM | good |
-| Monday | 2:00 PM | **Tue** 12:30 AM | Mon 9:30 PM | ok |
-| Tuesday | 2:00 PM | **Wed** 12:30 AM | Tue 9:30 PM | ok |
-| Wednesday | 2:00 PM | **Thu** 12:30 AM | Wed 9:30 PM | ok |
-| Thursday | 1:00 PM | Thu 11:30 PM | Thu 8:30 PM | **best** |
-| Friday | 1:00 PM | Fri 11:30 PM | Fri 8:30 PM | **best** |
-| Saturday | 11:00 AM | Sat 9:30 PM | Sat 6:30 PM | **best** |
+## Long-form (16:9)
+| Day (US) | Goes live PST (winter) | Goes live PDT (summer) | Goes live IST, winter | Goes live IST, summer | Upload by (IST), winter / summer | Rating |
+|---|---|---|---|---|---|---|
+| Sunday | 8:00 AM | 8:00 AM | Sun 9:30 PM | Sun 8:30 PM | 6:30 PM / 5:30 PM | good |
+| Monday | 11:00 AM | 11:00 AM | **Tue** 12:30 AM | Mon 11:30 PM | 9:30 PM / 8:30 PM | ok |
+| Tuesday | 11:00 AM | 11:00 AM | **Wed** 12:30 AM | Tue 11:30 PM | 9:30 PM / 8:30 PM | ok |
+| Wednesday | 11:00 AM | 11:00 AM | **Thu** 12:30 AM | Wed 11:30 PM | 9:30 PM / 8:30 PM | ok |
+| Thursday | 10:00 AM | 10:00 AM | Thu 11:30 PM | Thu 10:30 PM | 8:30 PM / 7:30 PM | **best** |
+| Friday | 10:00 AM | 10:00 AM | Fri 11:30 PM | Fri 10:30 PM | 8:30 PM / 7:30 PM | **best** |
+| Saturday | 8:00 AM | 8:00 AM | Sat 9:30 PM | Sat 8:30 PM | 6:30 PM / 5:30 PM | **best** |
 
-## Shorts (9:16): US winter
-| Day (US) | Goes live (ET) | Goes live (IST) | Upload and schedule by (IST) | Rating |
-|---|---|---|---|---|
-| Sunday | 10:00 AM | Sun 8:30 PM | Sun 6:30 PM | **best** |
-| Monday | 12:00 PM | Mon 10:30 PM | Mon 8:30 PM | ok |
-| Tuesday | 12:00 PM | Tue 10:30 PM | Tue 8:30 PM | ok |
-| Wednesday | 12:00 PM | Wed 10:30 PM | Wed 8:30 PM | **best** |
-| Thursday | 12:00 PM | Thu 10:30 PM | Thu 8:30 PM | good |
-| Friday | 12:00 PM | Fri 10:30 PM | Fri 8:30 PM | good |
-| Saturday | 10:00 AM | Sat 8:30 PM | Sat 6:30 PM | good |
+## Shorts (9:16)
+| Day (US) | Goes live PST (winter) | Goes live PDT (summer) | Goes live IST, winter | Goes live IST, summer | Upload by (IST), winter / summer | Rating |
+|---|---|---|---|---|---|---|
+| Sunday | 7:00 AM | 7:00 AM | Sun 8:30 PM | Sun 7:30 PM | 6:30 PM / 5:30 PM | **best** |
+| Monday | 9:00 AM | 9:00 AM | Mon 10:30 PM | Mon 9:30 PM | 8:30 PM / 7:30 PM | ok |
+| Tuesday | 9:00 AM | 9:00 AM | Tue 10:30 PM | Tue 9:30 PM | 8:30 PM / 7:30 PM | ok |
+| Wednesday | 9:00 AM | 9:00 AM | Wed 10:30 PM | Wed 9:30 PM | 8:30 PM / 7:30 PM | **best** |
+| Thursday | 9:00 AM | 9:00 AM | Thu 10:30 PM | Thu 9:30 PM | 8:30 PM / 7:30 PM | good |
+| Friday | 9:00 AM | 9:00 AM | Fri 10:30 PM | Fri 9:30 PM | 8:30 PM / 7:30 PM | good |
+| Saturday | 7:00 AM | 7:00 AM | Sat 8:30 PM | Sat 7:30 PM | 6:30 PM / 5:30 PM | good |
 
-## US summer (mid-March to early Nov): same ET times, IST 1 hour earlier
-- Long-form Thu/Fri: live 1:00 PM ET = **10:30 PM IST**, upload by 7:30 PM IST.
-- Long-form Sat/Sun: live 11:00 AM ET = **8:30 PM IST**, upload by 5:30 PM IST.
-- Long-form Mon–Wed: live 2:00 PM ET = **11:30 PM IST**, upload by 8:30 PM IST.
-- Shorts weekdays: live 12:00 PM ET = **9:30 PM IST**, upload by 7:30 PM IST.
-- Shorts weekends: live 10:00 AM ET = **7:30 PM IST**, upload by 5:30 PM IST.
+(Same moments as before in Eastern time: long-form 1 PM ET Thu/Fri, 2 PM ET Mon-Wed, 11 AM ET Sat/Sun; Shorts 12 PM ET weekdays, 10 AM ET weekends.)
 
 ## Weekly pattern for this channel (one long video a week)
 - **Thursday 11:30 PM IST**: long-form goes live.
