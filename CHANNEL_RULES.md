@@ -35,6 +35,7 @@ For EVERY video:
    - Add every fix to `tools/pronunciation.json` so it stays fixed.
 3. Loudness: -16 LUFS, mono or stereo, same level across all videos. Continuous music bed at low volume under the voice (royalty-free, licence noted in the log). Shorts also get SFX: whoosh on whips, ding on reveals (rule I5).
 4. The owner listens to the full voiceover before final render. Claude cannot hear audio, so flagged words must be confirmed by ear.
+5. **Call to action (added 2026-12-10):** never say or show "follow" or "follow for more". The closing call to action is "Subscribe to our channel for more videos." This applies to the narration, captions, end cards and on-screen buttons (use SUBSCRIBE, not FOLLOW). It is the only call to action; no "watch the full video" or similar (see H5).
 
 ## D. Visual and caption rules
 
@@ -84,6 +85,7 @@ Add new rules at the bottom with a date. Do not delete a rule; mark it "retired"
 - 2026-12-09: Rule H5 added: the topic decides the format (real stories and incidents = long-form; how things work = Shorts); each video is standalone. H1's "Shorts are cut from the long video" retired. Approved by owner.
 - 2026-12-09: Rule I5 locked: dings only on key reveals (max one per scene, 3 s apart, none on a question), placed by tools/place_sfx.py. Section I is locked as it stands until the next format study. Approved by owner.
 - 2026-12-09: Rule D4 extended: people in the 3D look are stick figures. Approved by owner.
+- 2026-12-10: Rule C5 added: no "follow for more"; the ending is "Subscribe to our channel for more videos." Requested by owner.
 - 2026-12-08: Section I added (Shorts format: hook timing, fast cuts, 2–4 word captions, layout zones, US English with SFX). D2, D3 and C3 extended to match. Approved by owner.
 
 ## I. Shorts format (added 2026-12-08)
