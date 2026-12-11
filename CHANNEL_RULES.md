@@ -35,7 +35,8 @@ For EVERY video:
    - Add every fix to `tools/pronunciation.json` so it stays fixed.
 3. Loudness: -16 LUFS, mono or stereo, same level across all videos. Continuous music bed at low volume under the voice (royalty-free, licence noted in the log). Shorts also get SFX: whoosh on whips, ding on reveals (rule I5).
 4. The owner listens to the full voiceover before final render. Claude cannot hear audio, so flagged words must be confirmed by ear.
-5. **Call to action (added 2026-12-10):** never say or show "follow" or "follow for more". The closing call to action is "Subscribe to our channel for more videos." This applies to the narration, captions, end cards and on-screen buttons (use SUBSCRIBE, not FOLLOW). It is the only call to action; no "watch the full video" or similar (see H5).
+5. ~~**Call to action (added 2026-12-10):** never say or show "follow" or "follow for more". The closing call to action is "Subscribe to our channel for more videos." This applies to the narration, captions, end cards and on-screen buttons (use SUBSCRIBE, not FOLLOW). It is the only call to action; no "watch the full video" or similar (see H5).~~ **Retired 2026-12-11:** replaced by rule C6.
+6. **No call to action (added 2026-12-11):** no call to action of any kind inside the video: no "subscribe", "follow", "like", "comment" or "watch next", in the narration, captions, end cards or on-screen buttons. The video ends on its last line. Owner decision after the Week 1 audit showed viewers leaving during the ending. The pinned comment (E4) is not part of the video and is unaffected.
 
 ## D. Visual and caption rules
 
@@ -86,6 +87,7 @@ Add new rules at the bottom with a date. Do not delete a rule; mark it "retired"
 - 2026-12-09: Rule I5 locked: dings only on key reveals (max one per scene, 3 s apart, none on a question), placed by tools/place_sfx.py. Section I is locked as it stands until the next format study. Approved by owner.
 - 2026-12-09: Rule D4 extended: people in the 3D look are stick figures. Approved by owner.
 - 2026-12-10: Rule C5 added: no "follow for more"; the ending is "Subscribe to our channel for more videos." Requested by owner.
+- 2026-12-11: Rule C5 retired and replaced by rule C6: no call to action of any kind in the video. Requested by owner.
 - 2026-12-08: Section I added (Shorts format: hook timing, fast cuts, 2–4 word captions, layout zones, US English with SFX). D2, D3 and C3 extended to match. Approved by owner.
 
 ## I. Shorts format (added 2026-12-08)
@@ -98,3 +100,21 @@ Full detail and examples: `templates/shorts_format.md`. Learned from a format st
 4. **Layout.** Top 0–20%: captions and details in our style. Middle 20–75%: full-bleed picture. Bottom 25%: picture only; nothing in the Shorts UI area.
 5. **Sound.** US English only (am_liam), written for a fast, dramatic read. Music bed plus SFX: a whoosh on every whip, a ding only on key reveals (at most one per scene, 3 s apart, never on a question). Locked 2026-12-09.
 6. **Check.** `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json` places the whooshes and dings automatically; then `python tools/check_format.py videos/NNN/audio/scenes_timed.json` must pass before the Gate 5 render.
+
+## J. Script writing: openings, endings, packaging and tracking (added 2026-12-11)
+
+Source: the Week 1 Studio audit (run in Antigravity) checked against the vidIQ audit. It is merged ON TOP of sections A to I: nothing in A to I is changed or retired here, and section I stays locked. The evidence is small (11 videos, 7 days), so J1 to J5 are working rules to be re-checked after the next batch. The script-writing style and format study from the Instagram videos and the inspiration channels will be merged into this section later: style and structure only, never their wording, story or visuals (A4).
+
+1. **Openings.** No warm-up before the real subject. Do not open with "Everyone thinks...", "Picture the myth...", "Most people picture..." or "To see why, start with...". Open on the concrete paradox or number (fits I1). The real mechanism, force or test appears by about 0:08 to 0:10. Evidence: on Submarine and Black Boxes every top drop-off in the opening fell in the first 11 s, on lines like these.
+2. **Endings (Shorts).** End on the last mechanical punchline. No moral or philosophical wrap-up ("So next time you hear about...", "So the scariest part of..."). No call to action follows it (rule C6): the video ends on that punchline. Evidence: relative retention fell from 79% to 11% (Black Boxes) and from 57% to 15% (Submarine) during the wrap-up.
+3. **Analogies stay inline.** An everyday analogy is fine while explaining the real mechanism, never as a 15 to 25 s opening warm-up (Train Brakes spent 0:00 to 0:26 on a bicycle pump).
+4. **Packaging.** Thumbnail text must not repeat words from the title (it already has 3 words max, D5 and H3). Put the subject in the first words of a Short title so it survives a mobile cut.
+5. **Tools advise, they do not gate.** `title.py`, `hookscore.py` and `retention.py` (installed in `~/.claude/skills`, folders yt-package, yt-script, yt-retention; run with `python`) may be used to catch problems. Their scores are never a pass or fail rule: in Week 1 the `title.py` score did not track views (the top Short scored 44/100), and `hookscore.py` says in its own notes that it cannot separate a creator's hits from misses. Its retention "hook leak" figure is also inflated for Shorts, whose curves start above 100% from replays; use the cliff times, not the leak percentage.
+6. **Measuring (extends F3).** At 48 hours and at 7 days, log views, "stayed to watch" %, average % viewed, and the time and spoken line of the biggest retention drop. Week 1 reference: stayed to watch 62.2%. Change ONE variable per batch (length, or hook style, or title framing) so we can tell what worked.
+7. **Open decisions (not changed, owner to decide).** Where the Antigravity rules (`E:\Just Science TV\RULES.md`) differ from A to I:
+   - Short length: they cap Shorts at 45 to 55 s; here there is no cap. Week 1 data does not show length driving views (173 s got 1,522; 78 s got 1,070; 88 s got 140), and no Short under 78 s exists yet, so test it before making it a rule.
+   - ~~Call to action: they ban it; C5 requires "Subscribe to our channel for more videos."~~ Decided 2026-12-11: no call to action at all (C6).
+   - Short titles: they want 45 characters and no hashtags in the title; E1 says 40 characters with hashtags not counted.
+   - Audio: they use -14 LUFS and a ducked music bed; C3 says -16 LUFS and a low music bed. (Owner has also said no music, SFX only.)
+   - Focus: they say hold off on long-form; section H says long-form first for the YPP goal.
+   - Same-slot uploads: they say never publish two videos in the same hour; Week 1 had three uploads at one minute. No evidence yet that it hurts.

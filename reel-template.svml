@@ -92,7 +92,7 @@
     <reel:Shot look="statement" tone="mint" heading="3 / 3" sub="came home" at={t.payoff}/>
     <reel:Caption text="All three came home." at={t.payoff}/>
     <reel:Title text="The Mailbox" at={t.title}/>
-    <reel:End text="Just Science" handle="Follow for more" at={t.outro}/>
+    <reel:End text="Just Science" handle="@justsciencetv" at={t.outro}/>
   </reel:Reel>
 
   <film:Film id="main" canvas={canvas.canvas} timeline={t.timeline} appearance={style.film.main}>

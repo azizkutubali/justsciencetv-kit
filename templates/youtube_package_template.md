@@ -18,9 +18,7 @@ Alternatives:
 
 [Our one-line takeaway.]
 
-[Call to action, different from the last 3 videos.]
-
-Follow @justsciencetv for more how-things-work explainers.
+[No call to action here either (rule C6): end the description on the takeaway and the hashtags. Delete this line.]
 
 #tag1 #tag2 #tag3
 ----------

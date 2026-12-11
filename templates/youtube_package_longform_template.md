@@ -39,7 +39,7 @@ Music: [track, artist, licence]
 [A real question about the video]
 
 ## 5. End screen and cards
-- End screen (last 20 s): subscribe + one related video
+- End screen (last 20 s): one related video only; no subscribe prompt (rule C6)
 - Card: [ ] at [M:SS]
 
 ## 6. Shorts
