@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#2f8fe8}
+#root{position:absolute;inset:0;overflow:hidden;font-family:'Archivo Black','Montserrat',sans-serif}
+svg{position:absolute;left:0;top:0}
+.words{position:absolute;left:0;top:105px;width:1080px;text-align:center;line-height:.92;text-transform:uppercase;
+ -webkit-text-stroke:16px #140b2e;paint-order:stroke fill;text-shadow:0 12px 0 #140b2e}
+.w1{font-size:200px;color:#fff;display:block}
+.w2{font-size:330px;color:#ff4d5e;display:block}
+.w3{font-size:200px;color:#b8ff3a;display:block}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1080" data-height="1920" data-no-timeline>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fe8"/><stop offset=".6" stop-color="#78c4f5"/><stop offset="1" stop-color="#d8f1ff"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff2a0"/><stop offset=".35" stop-color="#ff9a3d" stop-opacity=".95"/><stop offset="1" stop-color="#ff4d5e" stop-opacity="0"/></radialGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a39a8c"/><stop offset="1" stop-color="#5a5246"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#sky)"/>
+<g fill="#fff" opacity=".95"><ellipse cx="860" cy="860" rx="170" ry="46"/><ellipse cx="930" cy="830" rx="90" ry="44"/><ellipse cx="170" cy="1020" rx="200" ry="50"/></g>
+<polygon points="0,1560 160,1470 330,1530 520,1440 720,1520 900,1450 1080,1510 1080,1700 0,1700" fill="#4f9a6a"/>
+<rect y="1690" width="1080" height="230" fill="url(#gr)"/>
+<rect y="1676" width="1080" height="26" fill="#8f86b5"/>
+<g fill="#5a4636"><rect x="30" y="1720" width="70" height="60"/><rect x="250" y="1720" width="70" height="60"/><rect x="470" y="1720" width="70" height="60"/><rect x="690" y="1720" width="70" height="60"/><rect x="910" y="1720" width="70" height="60"/></g>
+<!-- car body + undercarriage -->
+<rect x="-40" y="790" width="1160" height="330" fill="#a33a7a"/>
+<rect x="-40" y="770" width="1160" height="34" fill="#00000040"/>
+<rect x="-40" y="1100" width="1160" height="80" fill="#1d1530"/>
+<rect x="-40" y="1180" width="640" height="46" fill="#2a2150"/>
+<!-- wheel -->
+<circle cx="800" cy="1380" r="400" fill="#2a2540" stroke="#cfc9e6" stroke-width="26"/>
+<circle cx="800" cy="1380" r="300" fill="none" stroke="#cfc9e6" stroke-width="10" opacity=".5"/>
+<line x1="800" y1="1380" x2="1100" y2="1380" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="1012" y2="1592" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="800" y2="1680" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="588" y2="1592" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="500" y2="1380" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="588" y2="1168" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="800" y2="1080" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><line x1="800" y1="1380" x2="1012" y2="1168" stroke="#cfc9e6" stroke-width="14" opacity=".55"/><circle cx="800" cy="1380" r="92" fill="#cfc9e6"/><circle cx="800" cy="1380" r="40" fill="#2a2540"/>
+<!-- glowing brake shoe -->
+<circle cx="430" cy="1300" r="230" fill="url(#glow)"/>
+<rect x="395" y="1170" width="80" height="260" rx="30" fill="#ff7a45" stroke="#fff2a0" stroke-width="8"/>
+<rect x="150" y="1286" width="260" height="34" fill="#cfc9e6"/>
+<g fill="#ffb02e"><circle cx="350" cy="1190" r="12"/><circle cx="300" cy="1250" r="9"/><circle cx="330" cy="1130" r="8"/><circle cx="260" cy="1350" r="10"/><circle cx="390" cy="1470" r="12"/><circle cx="300" cy="1440" r="8"/><circle cx="470" cy="1115" r="9"/><circle cx="220" cy="1200" r="7"/></g>
+<g stroke="#ffe27a" stroke-width="8" stroke-linecap="round"><line x1="330" y1="1210" x2="250" y2="1160"/><line x1="340" y1="1390" x2="250" y2="1430"/><line x1="360" y1="1320" x2="230" y2="1320"/><line x1="440" y1="1150" x2="400" y2="1070"/></g>
+<!-- snapped hose -->
+<rect x="70" y="1170" width="120" height="70" rx="12" fill="#c9a24a"/>
+<path d="M130 1240 Q120 1430 260 1520" stroke="#3be8ff" stroke-width="64" fill="none" stroke-linecap="round"/>
+<path d="M130 1240 Q120 1430 260 1520" stroke="#bff8ff" stroke-width="14" fill="none" stroke-linecap="round" transform="translate(-14 0)" opacity=".8"/>
+<polygon points="230,1500 300,1490 285,1530 315,1540 262,1570 258,1545 228,1548" fill="#140b2e"/>
+<g fill="#fff" stroke="#140b2e" stroke-width="8"><ellipse cx="300" cy="1620" rx="120" ry="64"/><ellipse cx="200" cy="1640" rx="80" ry="50"/><ellipse cx="390" cy="1640" rx="90" ry="52"/><ellipse cx="290" cy="1570" rx="82" ry="48"/></g>
+</svg>
+<div class="words"><span class="w1">Brakes</span><span class="w2">Slam</span><span class="w3">On</span></div>
+</div>
+</body>
+</html>

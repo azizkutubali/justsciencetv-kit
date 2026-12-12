@@ -6,7 +6,7 @@ Work on ONE video at a time. Claude reads CHANNEL_RULES.md first.
 
 ## Gate 1: Plan
 1. Create the folder `videos/NNN-short-name/` (copy `templates/` files you need into it).
-1b. Research first (rule J9): compare 3 candidate topics with vidIQ (search volume, competition, recent outlier videos, title scores) and give the owner the table. The owner picks.
+1b. Research first (rule J9, rewritten 2026-12-15): compare 3 candidate topics with yt-dlp search results (views, age, channel), `yt-viral` outliers and `yt-package` title checks, and give the owner the table. The owner checks the top two on YouTube by hand, then picks. (vidIQ is no longer used.)
 2. Choose the topic. Check the last 3 rows of `log/video_log.csv`; the topic area must differ from the previous video.
 2b. The topic decides the format (rule H5): a real story or incident is long-form (16:9); how something works is a Short (9:16). Each is a standalone video. Write the format and the reason in the plan.
 3. Choose a script structure (`templates/script_structures.md`) and a visual style (`templates/visual_styles.md`) that differ from the last 3 videos.
@@ -20,7 +20,7 @@ Work on ONE video at a time. Claude reads CHANNEL_RULES.md first.
 
 ## Gate 3: Script and scene plan
 7. Write the script in the chosen structure; avoid stand-alone sentences of 3 words or fewer; numbers become pictures. Shorts (rule I1): hook in the first 2 s, danger plus the question by 9 s; short phrases for a fast, dramatic US English read.
-8. Build `scenes.json` (copy `templates/scenes_template.json`): one scene per idea with visual, camera, overlays. Shorts (rule I2, I5): list `shots` (one per 1.5–2.5 s, each on its trigger word, join cut or whip; `reveal` true for reveals; `"cut": false` for a reveal inside the current shot); SFX are placed from these automatically. See `templates/shorts_format.md`.
+8. Build `scenes.json` (copy `templates/scenes_template.json`): one scene per idea with visual, camera, overlays. Shorts (rule I2, I5): list `shots` (one per 1.5–2.5 s, each on its trigger word, join cut or whip; `reveal` true for reveals; `"cut": false` for a reveal inside the current shot); whooshes are placed from these automatically; add prop and tool sounds in `sfx` (rule J11). See `templates/shorts_format.md`.
 9. Owner approves the script.
 
 ## Gate 4: Voice
@@ -28,9 +28,11 @@ Work on ONE video at a time. Claude reads CHANNEL_RULES.md first.
 11. `python tools/voice_gen.py videos/NNN/scenes.json --out videos/NNN/audio`
 12. Read `pronunciation_report.json` (weak automatic check).
 13. OWNER LISTENS to the whole voiceover. Any unclear word: add a fix, regenerate.
-13b. Shorts: `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json` (places every whoosh and ding on its word), then `python tools/check_format.py videos/NNN/audio/scenes_timed.json` must pass (hook timing, cut rate, SFX placed). If you change the shots, re-run both.
+13a. Claude's hearing check (added 2026-12-15; Claude cannot listen, but can measure): `py -3.12 tools/hear_audio.py transcribe <voice file> --script <script txt>` lists every spot where the recording differs from the script; `levels <file>` checks loudness and clipping. Fix or flag the differences before the owner listens. After a render, run `levels` on the video too.
+13b. Shorts: `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json` (places a whoosh on every cut, and any prop sounds, on their words), then `python tools/check_format.py videos/NNN/audio/scenes_timed.json` must pass (hook timing, cut rate, a whoosh on every cut). If you change the shots, re-run both.
 
 ## Gate 5: Visuals
+For Google Flow frames (rule J10), do this first: write `image_prompts.md` (one prompt per shot), generate the frames in Flow, save them as `videos/NNN/frames/shot_00.png` onwards, check each against the research notes, and get the owner's approval of a contact sheet. Steps 14 to 16 then apply to the Remotion project that animates the frames.
 14. Build NEW scene drawings for this video in its own Remotion project (`videos/NNN/remotion/`). Start from `remotion-starter/` only for the captions and sequencing plumbing, not for the drawings.
 15. Tie animation events to spoken words using the word timings in `scenes_timed.json`.
 16. Render stills (one per scene) and look at them before the full render.

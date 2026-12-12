@@ -1,0 +1,869 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 339 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 165 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 460 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 456 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 458 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 456 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 461 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 466 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 461 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 454 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc08.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 457 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc09.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 457 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\compositions\\sc10.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 12
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 9,
+    "findings": [
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "138.7"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 307.72,
+          "y": 269.72,
+          "width": 404.55,
+          "height": 289.37
+        },
+        "time": 38.528,
+        "rect": {
+          "left": 307.72,
+          "top": 269.72,
+          "right": 712.27,
+          "bottom": 559.09,
+          "width": 404.55,
+          "height": 289.37
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "around ninety pounds",
+        "message": "<div> \"around ninety pounds\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 38.528,
+        "lastSeen": 115.583,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          38.528,
+          115.583
+        ]
+      },
+      {
+        "selector": "#s07-card6 > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc07.html",
+        "bbox": {
+          "x": 239.83,
+          "y": 843,
+          "width": 600.33,
+          "height": 179
+        },
+        "time": 100.172,
+        "rect": {
+          "left": 239.83,
+          "top": 843,
+          "right": 840.16,
+          "bottom": 1022,
+          "width": 600.33,
+          "height": 179
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PULL APART = BRAKES",
+        "message": "<div> \"PULL APART = BRAKES\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 100.172,
+        "lastSeen": 100.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          100.172
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 7.706,
+        "selector": "#s01-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -3389.64,
+          "top": -946.5,
+          "right": 4304.76,
+          "bottom": 2914.44,
+          "width": 7694.4,
+          "height": 3860.94
+        },
+        "containerSelector": "#s01-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 3389.64,
+          "right": 3224.76,
+          "top": 946.5,
+          "bottom": 994.44
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": -3389.64,
+          "y": -946.5,
+          "width": 7694.4,
+          "height": 3860.94
+        },
+        "firstSeen": 7.706,
+        "lastSeen": 7.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.706
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 23.117,
+        "selector": "#s02-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -8149.5,
+          "top": -3398.55,
+          "right": 7804.9,
+          "bottom": 4607.14,
+          "width": 15954.4,
+          "height": 8005.69
+        },
+        "containerSelector": "#s02-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 8149.5,
+          "right": 6724.9,
+          "top": 3398.55,
+          "bottom": 2687.14
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc02.html",
+        "bbox": {
+          "x": -8149.5,
+          "y": -3398.55,
+          "width": 15954.4,
+          "height": 8005.69
+        },
+        "firstSeen": 23.117,
+        "lastSeen": 23.117,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.117
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 38.528,
+        "selector": "#s03-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -12376.55,
+          "top": -5641.95,
+          "right": 11574.65,
+          "bottom": 6376.43,
+          "width": 23951.2,
+          "height": 12018.37
+        },
+        "containerSelector": "#s03-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 12376.55,
+          "right": 10494.65,
+          "top": 5641.95,
+          "bottom": 4456.43
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc03.html",
+        "bbox": {
+          "x": -12376.55,
+          "y": -5641.95,
+          "width": 23951.2,
+          "height": 12018.37
+        },
+        "firstSeen": 38.528,
+        "lastSeen": 38.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.528
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 53.939,
+        "selector": "#s04-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -8153.96,
+          "top": -3400.85,
+          "right": 7808.84,
+          "bottom": 4609.06,
+          "width": 15962.8,
+          "height": 8009.91
+        },
+        "containerSelector": "#s04-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 8153.96,
+          "right": 6728.84,
+          "top": 3400.85,
+          "bottom": 2689.06
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc04.html",
+        "bbox": {
+          "x": -8153.96,
+          "y": -3400.85,
+          "width": 15962.8,
+          "height": 8009.91
+        },
+        "firstSeen": 53.939,
+        "lastSeen": 53.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.939
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 69.35,
+        "selector": "#s05-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -3331.15,
+          "top": -1024.46,
+          "right": 4466.85,
+          "bottom": 2888.47,
+          "width": 7798,
+          "height": 3912.92
+        },
+        "containerSelector": "#s05-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 3331.15,
+          "right": 3386.85,
+          "top": 1024.46,
+          "bottom": 968.47
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc05.html",
+        "bbox": {
+          "x": -3331.15,
+          "y": -1024.46,
+          "width": 7798,
+          "height": 3912.92
+        },
+        "firstSeen": 69.35,
+        "lastSeen": 69.35,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          69.35
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 84.761,
+        "selector": "#s06-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -3317.25,
+          "top": -1016.77,
+          "right": 4452.75,
+          "bottom": 2882.1,
+          "width": 7770,
+          "height": 3898.88
+        },
+        "containerSelector": "#s06-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 3317.25,
+          "right": 3372.75,
+          "top": 1016.77,
+          "bottom": 962.1
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc06.html",
+        "bbox": {
+          "x": -3317.25,
+          "y": -1016.77,
+          "width": 7770,
+          "height": 3898.88
+        },
+        "firstSeen": 84.761,
+        "lastSeen": 84.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          84.761
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 100.172,
+        "selector": "#s07-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -7942.07,
+          "top": -3290.68,
+          "right": 7631.53,
+          "bottom": 4523.93,
+          "width": 15573.6,
+          "height": 7814.61
+        },
+        "containerSelector": "#s07-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 7942.07,
+          "right": 6551.53,
+          "top": 3290.68,
+          "bottom": 2603.93
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc07.html",
+        "bbox": {
+          "x": -7942.07,
+          "y": -3290.68,
+          "width": 15573.6,
+          "height": 7814.61
+        },
+        "firstSeen": 100.172,
+        "lastSeen": 100.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          100.172
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 115.583,
+        "selector": "#s09-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -23216.5,
+          "top": -11319.08,
+          "right": 20401.89,
+          "bottom": 10568.01,
+          "width": 43618.4,
+          "height": 21887.09
+        },
+        "containerSelector": "#s09-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 23216.5,
+          "right": 19321.89,
+          "top": 11319.08,
+          "bottom": 8648.01
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc09.html",
+        "bbox": {
+          "x": -23216.5,
+          "y": -11319.08,
+          "width": 43618.4,
+          "height": 21887.09
+        },
+        "firstSeen": 115.583,
+        "lastSeen": 115.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          115.583
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 130.994,
+        "selector": "#s10-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -3215.78,
+          "top": -960.54,
+          "right": 4349.82,
+          "bottom": 2835.77,
+          "width": 7565.6,
+          "height": 3796.31
+        },
+        "containerSelector": "#s10-world",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 3215.78,
+          "right": 3269.82,
+          "top": 960.54,
+          "bottom": 915.77
+        },
+        "dataAttributes": {
+          "data-svg-origin": "0 0"
+        },
+        "sourceFile": "compositions/sc10.html",
+        "bbox": {
+          "x": -3215.78,
+          "y": -960.54,
+          "width": 7565.6,
+          "height": 3796.31
+        },
+        "firstSeen": 130.994,
+        "lastSeen": 130.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          130.994
+        ]
+      }
+    ],
+    "duration": 138.7,
+    "samples": [
+      7.706,
+      23.117,
+      38.528,
+      53.939,
+      69.35,
+      84.761,
+      100.172,
+      115.583,
+      130.994
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 11,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      7.706,
+      38.528,
+      69.35,
+      100.172,
+      130.994
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"1 MILE OF TRAIN\" (4 words) is on screen 0.77 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "1 MILE OF TRAIN",
+        "selector": "#s01-tag0",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": 241.74,
+          "y": 566.62,
+          "width": 596.52,
+          "height": 83.98000000000002
+        },
+        "time": 1.548,
+        "words": 4,
+        "seconds": 0.768,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 0.926,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.158,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.389,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.621,
+            "opacity": 1,
+            "heightPx": 84
+          },
+          {
+            "time": 1.852,
+            "opacity": 1,
+            "heightPx": 83
+          },
+          {
+            "time": 2.084,
+            "opacity": 1,
+            "heightPx": 83
+          },
+          {
+            "time": 2.316,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.547,
+            "opacity": 1,
+            "heightPx": 83
+          },
+          {
+            "time": 2.779,
+            "opacity": 1,
+            "heightPx": 83
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.23199999999999932,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

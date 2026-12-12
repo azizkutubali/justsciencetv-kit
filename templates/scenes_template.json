@@ -14,8 +14,8 @@
       "overlays": ["labels, badges, arrows"],
       "shots": [
         { "on": "trigger", "picture": "What this shot shows, starting on its trigger word (one per 1.5-2.5 s, rule I2).", "join": "cut" },
-        { "on": "word", "picture": "Next shot; join 'whip' on fast beats gets a whoosh automatically.", "join": "whip" },
-        { "on": "key", "picture": "A reveal (number, label, answer); reveal true gets a ding automatically.", "cut": false, "reveal": true }
+        { "on": "word", "picture": "Next shot; every cut gets a whoosh automatically.", "join": "whip" },
+        { "on": "key", "picture": "A reveal (number, label, answer) inside the current shot: no cut, no sound.", "cut": false, "reveal": true }
       ],
       "sfx": []
     },

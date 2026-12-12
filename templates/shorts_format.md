@@ -31,9 +31,9 @@ Times below are from the start of the narration. The 0.5 s cover card (D6) comes
 ## 5. Sound: US English, fast and dramatic, with SFX
 - Narration in US English only: voice **am_liam** (C1). Write for a fast, dramatic read: short phrases, strong verbs, numbers up front. Pronunciation rules (C2) still apply.
 - Music bed under the voice as before (C3).
-- SFX on picture changes: a **whoosh** on every whip and a **ding** only on the key reveals: a number or the answer, not every label. Keep SFX below the voice.
-- **Timing is automatic.** Mark shots `"join": "whip"` or `"reveal": true`; `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json` then places every sound so its loudest moment lands on the word. It uses the big cinematic whoosh when a whip opens a scene or follows a shot of 1 s or more, and the short whoosh between fast cuts. Dings are kept rare (changed 2026-12-09, they were too frequent): at most one per scene, at least 3 s apart, never on a question word, and a reveal marked `"ding": false` stays silent. It drops a ding that would land within 0.3 s of a whoosh, and fades a sound out when the next of its kind starts. It prints every cue and anything it skipped.
-- SFX files must be royalty-free with the licence noted in the log, like music. They live in `remotion-starter/public/sfx/` (`whoosh.mp3` for big whips, `whoosh-simple.mp3` for quick whips, `ding.mp3` for reveals; sources in `SOURCES.md` there), so every new video's Remotion project copied from the starter has them. In `sfx`, use the file name without `.mp3` as `sound`.
+- SFX: a **whoosh** on every scene or frame change, and **prop sounds** for what the picture shows (a drill, a snap). No dings (retired 2026-12-15, rule J11). Keep SFX below the voice.
+- **Timing is automatic.** `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json` puts a whoosh on every cut (not on the very first frame, and not on a reveal inside a shot, `"cut": false`), so its loudest moment lands on the trigger word. It uses the big cinematic whoosh when a cut opens a scene or follows a shot of 1 s or more, and the short whoosh between fast cuts. A shot marked `"whoosh": false` stays silent. Prop sounds come from the scene's `sfx` list. It fades a sound out when the next of its kind starts, and prints every cue and anything it skipped.
+- SFX files must be royalty-free with the licence noted in the log, like music. They live in `remotion-starter/public/sfx/` (`whoosh.mp3` for big whips, `whoosh-simple.mp3` for quick whips, plus prop sounds such as `drill.mp3` as they are added; sources in `SOURCES.md` there), so every new video's Remotion project copied from the starter has them. In `sfx`, use the file name without `.mp3` as `sound`.
 
 ## How it is written down
 In `scenes.json`, each scene lists its `shots` and `sfx` against trigger words:
@@ -44,7 +44,7 @@ In `scenes.json`, each scene lists its `shots` and `sfx` against trigger words:
   { "on": "valley", "picture": "whip down to the car over the valley", "join": "whip" },
   { "on": "1,300", "picture": "height line counts up to 1,300 FT", "cut": false, "reveal": true }
 ],
-"sfx": []   // optional extra sounds: { "on": "word", "sound": "ding" }
+"sfx": []   // prop and tool sounds: { "on": "word", "sound": "drill" }
 ```
 
 After the voiceover, run `python tools/place_sfx.py videos/NNN/audio/scenes_timed.json`, then `python tools/check_format.py videos/NNN/audio/scenes_timed.json`.

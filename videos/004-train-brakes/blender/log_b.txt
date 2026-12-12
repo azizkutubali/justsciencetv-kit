@@ -1,0 +1,610 @@
+E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\train_pilot.py:25: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\train_pilot.py:123: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
+00:50.734  gpu.vulkan       | WARNING Device [GeForce GT 710] does not meet minimum requirements. Missing features are [VK_KHR_dynamic_rendering] 
+00:50.734  gpu.vulkan       | ERROR No Vulkan device found that meets the minimum requirements. Updating GPU driver can improve compatibility.
+00:57.546  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00300.png'
+FRAME 300 7.1s
+01:04.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00301.png'
+FRAME 301 6.8s
+01:11.015  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00302.png'
+FRAME 302 6.6s
+01:17.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00303.png'
+FRAME 303 6.6s
+01:24.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00304.png'
+FRAME 304 6.4s
+01:30.812  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00305.png'
+FRAME 305 6.8s
+01:37.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00306.png'
+FRAME 306 6.8s
+01:44.234  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00307.png'
+FRAME 307 6.5s
+01:50.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00308.png'
+FRAME 308 5.8s
+01:56.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00309.png'
+FRAME 309 6.0s
+02:02.578  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00310.png'
+FRAME 310 6.5s
+02:09.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00311.png'
+FRAME 311 6.5s
+02:16.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00312.png'
+FRAME 312 7.1s
+02:29.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00313.png'
+FRAME 313 13.1s
+02:41.187  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00314.png'
+FRAME 314 11.9s
+02:54.750  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00315.png'
+FRAME 315 13.6s
+03:07.109  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00316.png'
+FRAME 316 12.4s
+03:20.812  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00317.png'
+FRAME 317 13.7s
+03:34.500  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00318.png'
+FRAME 318 13.7s
+03:48.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00319.png'
+FRAME 319 14.0s
+04:00.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00320.png'
+FRAME 320 12.4s
+04:13.750  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00321.png'
+FRAME 321 12.8s
+04:25.343  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00322.png'
+FRAME 322 11.6s
+04:37.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00323.png'
+FRAME 323 12.6s
+04:49.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00324.png'
+FRAME 324 11.6s
+05:02.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00325.png'
+FRAME 325 12.5s
+05:12.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00326.png'
+FRAME 326 10.9s
+05:25.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00327.png'
+FRAME 327 12.8s
+05:38.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00328.png'
+FRAME 328 12.2s
+05:50.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00329.png'
+FRAME 329 12.3s
+06:02.796  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00330.png'
+FRAME 330 12.4s
+06:15.906  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00331.png'
+FRAME 331 13.1s
+06:27.390  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00332.png'
+FRAME 332 11.5s
+06:38.125  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00333.png'
+FRAME 333 10.7s
+06:51.250  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00334.png'
+FRAME 334 13.1s
+07:02.968  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00335.png'
+FRAME 335 11.7s
+07:15.296  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00336.png'
+FRAME 336 12.3s
+07:26.265  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00337.png'
+FRAME 337 11.0s
+07:37.500  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00338.png'
+FRAME 338 11.2s
+07:49.578  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00339.png'
+FRAME 339 12.1s
+08:01.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00340.png'
+FRAME 340 11.9s
+08:13.015  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00341.png'
+FRAME 341 11.5s
+08:24.328  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00342.png'
+FRAME 342 11.3s
+08:36.187  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00343.png'
+FRAME 343 11.9s
+08:47.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00344.png'
+FRAME 344 11.3s
+08:59.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00345.png'
+FRAME 345 11.9s
+09:11.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00346.png'
+FRAME 346 11.6s
+09:23.171  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00347.png'
+FRAME 347 12.1s
+09:34.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00348.png'
+FRAME 348 11.4s
+09:46.937  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00349.png'
+FRAME 349 12.4s
+09:59.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00350.png'
+FRAME 350 12.6s
+10:11.734  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00351.png'
+FRAME 351 12.2s
+10:24.359  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00352.png'
+FRAME 352 12.6s
+10:35.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00353.png'
+FRAME 353 11.3s
+10:48.015  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00354.png'
+FRAME 354 12.4s
+11:00.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00355.png'
+FRAME 355 12.3s
+11:11.875  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00356.png'
+FRAME 356 11.6s
+11:24.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00357.png'
+FRAME 357 12.7s
+11:36.156  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00358.png'
+FRAME 358 11.5s
+11:47.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00359.png'
+FRAME 359 11.2s
+11:58.734  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00360.png'
+FRAME 360 11.3s
+12:09.812  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00361.png'
+FRAME 361 11.1s
+12:21.421  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00362.png'
+FRAME 362 11.6s
+12:33.453  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00363.png'
+FRAME 363 12.0s
+12:46.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00364.png'
+FRAME 364 12.9s
+13:00.625  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00365.png'
+FRAME 365 14.2s
+13:13.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00366.png'
+FRAME 366 12.9s
+13:25.671  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00367.png'
+FRAME 367 12.1s
+13:38.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00368.png'
+FRAME 368 13.0s
+13:51.656  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00369.png'
+FRAME 369 12.9s
+14:03.734  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00370.png'
+FRAME 370 12.1s
+14:16.187  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00371.png'
+FRAME 371 12.4s
+14:28.453  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00372.png'
+FRAME 372 12.3s
+14:40.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00373.png'
+FRAME 373 12.4s
+14:53.500  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00374.png'
+FRAME 374 12.7s
+15:05.812  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00375.png'
+FRAME 375 12.3s
+15:18.718  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00376.png'
+FRAME 376 12.9s
+15:31.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00377.png'
+FRAME 377 13.2s
+15:44.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00378.png'
+FRAME 378 12.7s
+15:56.390  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00379.png'
+FRAME 379 11.7s
+16:08.968  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00380.png'
+FRAME 380 12.6s
+16:20.921  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00381.png'
+FRAME 381 12.0s
+16:31.468  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00382.png'
+FRAME 382 10.5s
+16:43.171  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00383.png'
+FRAME 383 11.7s
+16:53.828  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00384.png'
+FRAME 384 10.6s
+17:06.625  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00385.png'
+FRAME 385 12.8s
+17:17.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00386.png'
+FRAME 386 11.1s
+17:29.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00387.png'
+FRAME 387 12.3s
+17:41.546  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00388.png'
+FRAME 388 11.6s
+17:53.265  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00389.png'
+FRAME 389 11.7s
+18:04.750  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00390.png'
+FRAME 390 11.5s
+18:15.656  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00391.png'
+FRAME 391 11.0s
+18:27.250  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00392.png'
+FRAME 392 11.5s
+18:38.375  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00393.png'
+FRAME 393 11.1s
+18:50.281  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00394.png'
+FRAME 394 11.9s
+19:02.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00395.png'
+FRAME 395 11.7s
+19:21.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00396.png'
+FRAME 396 19.0s
+19:34.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00397.png'
+FRAME 397 13.5s
+19:45.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00398.png'
+FRAME 398 11.0s
+19:56.796  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00399.png'
+FRAME 399 11.2s
+20:07.171  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00400.png'
+FRAME 400 10.4s
+20:17.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00401.png'
+FRAME 401 10.2s
+20:29.109  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00402.png'
+FRAME 402 11.7s
+20:40.625  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00403.png'
+FRAME 403 11.5s
+20:51.328  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00404.png'
+FRAME 404 10.7s
+21:02.296  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00405.png'
+FRAME 405 11.0s
+21:12.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00406.png'
+FRAME 406 10.5s
+21:24.343  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00407.png'
+FRAME 407 11.5s
+21:36.203  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00408.png'
+FRAME 408 11.9s
+21:48.046  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00409.png'
+FRAME 409 11.8s
+21:59.250  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00410.png'
+FRAME 410 11.2s
+22:09.859  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00411.png'
+FRAME 411 10.6s
+22:20.296  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00412.png'
+FRAME 412 10.4s
+22:31.296  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00413.png'
+FRAME 413 11.0s
+22:42.734  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00414.png'
+FRAME 414 11.4s
+22:53.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00415.png'
+FRAME 415 10.6s
+23:04.812  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00416.png'
+FRAME 416 11.5s
+23:15.593  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00417.png'
+FRAME 417 10.8s
+23:27.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00418.png'
+FRAME 418 11.8s
+23:40.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00419.png'
+FRAME 419 12.7s
+23:50.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00420.png'
+FRAME 420 10.9s
+24:01.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00421.png'
+FRAME 421 10.1s
+24:12.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00422.png'
+FRAME 422 11.5s
+24:23.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00423.png'
+FRAME 423 10.8s
+24:34.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00424.png'
+FRAME 424 10.7s
+24:44.218  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00425.png'
+FRAME 425 10.2s
+24:55.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00426.png'
+FRAME 426 11.2s
+25:07.796  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00427.png'
+FRAME 427 12.4s
+25:18.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00428.png'
+FRAME 428 10.8s
+25:29.515  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00429.png'
+FRAME 429 10.9s
+25:40.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00430.png'
+FRAME 430 11.4s
+25:50.906  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00431.png'
+FRAME 431 10.0s
+26:01.265  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00432.png'
+FRAME 432 10.4s
+26:12.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00433.png'
+FRAME 433 11.0s
+26:23.484  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00434.png'
+FRAME 434 11.2s
+26:34.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00435.png'
+FRAME 435 10.8s
+26:45.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00436.png'
+FRAME 436 11.0s
+26:55.906  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00437.png'
+FRAME 437 10.6s
+27:07.156  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00438.png'
+FRAME 438 11.2s
+27:18.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00439.png'
+FRAME 439 10.9s
+27:28.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00440.png'
+FRAME 440 10.9s
+27:40.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00441.png'
+FRAME 441 11.8s
+27:52.671  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00442.png'
+FRAME 442 11.9s
+28:04.125  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00443.png'
+FRAME 443 11.4s
+28:16.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00444.png'
+FRAME 444 12.0s
+28:27.687  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00445.png'
+FRAME 445 11.5s
+28:38.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00446.png'
+FRAME 446 11.2s
+28:50.203  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00447.png'
+FRAME 447 11.4s
+29:01.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00448.png'
+FRAME 448 11.6s
+29:14.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00449.png'
+FRAME 449 12.8s
+29:25.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00450.png'
+FRAME 450 10.9s
+29:37.671  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00451.png'
+FRAME 451 12.1s
+29:49.046  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00452.png'
+FRAME 452 11.4s
+30:00.625  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00453.png'
+FRAME 453 11.6s
+30:11.421  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00454.png'
+FRAME 454 10.8s
+30:23.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00455.png'
+FRAME 455 11.7s
+30:34.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00456.png'
+FRAME 456 11.3s
+30:46.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00457.png'
+FRAME 457 11.7s
+30:57.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00458.png'
+FRAME 458 11.6s
+31:09.250  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00459.png'
+FRAME 459 11.5s
+31:20.437  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00460.png'
+FRAME 460 11.2s
+31:32.359  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00461.png'
+FRAME 461 11.9s
+31:43.375  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00462.png'
+FRAME 462 11.0s
+31:54.625  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00463.png'
+FRAME 463 11.3s
+32:06.453  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00464.png'
+FRAME 464 11.8s
+32:18.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00465.png'
+FRAME 465 11.7s
+32:29.109  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00466.png'
+FRAME 466 10.9s
+32:41.515  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00467.png'
+FRAME 467 12.4s
+32:52.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00468.png'
+FRAME 468 11.2s
+33:04.296  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00469.png'
+FRAME 469 11.6s
+33:15.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00470.png'
+FRAME 470 11.7s
+33:27.328  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00471.png'
+FRAME 471 11.4s
+33:38.328  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00472.png'
+FRAME 472 11.0s
+33:49.546  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00473.png'
+FRAME 473 11.2s
+34:01.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00474.png'
+FRAME 474 12.4s
+34:13.156  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00475.png'
+FRAME 475 11.2s
+34:25.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00476.png'
+FRAME 476 12.0s
+34:36.234  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00477.png'
+FRAME 477 11.1s
+34:47.671  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00478.png'
+FRAME 478 11.4s
+34:59.203  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00479.png'
+FRAME 479 11.5s
+35:11.515  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00480.png'
+FRAME 480 12.3s
+35:23.656  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00481.png'
+FRAME 481 12.1s
+35:35.375  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00482.png'
+FRAME 482 11.7s
+35:47.390  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00483.png'
+FRAME 483 12.0s
+35:57.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00484.png'
+FRAME 484 10.2s
+36:09.218  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00485.png'
+FRAME 485 11.6s
+36:20.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00486.png'
+FRAME 486 11.4s
+36:31.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00487.png'
+FRAME 487 10.9s
+36:43.000  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00488.png'
+FRAME 488 11.4s
+36:53.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00489.png'
+FRAME 489 10.8s
+37:05.515  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00490.png'
+FRAME 490 11.7s
+37:16.156  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00491.png'
+FRAME 491 10.6s
+37:27.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00492.png'
+FRAME 492 11.7s
+37:39.546  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00493.png'
+FRAME 493 11.7s
+37:50.281  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00494.png'
+FRAME 494 10.7s
+38:01.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00495.png'
+FRAME 495 11.3s
+38:13.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00496.png'
+FRAME 496 11.7s
+38:24.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00497.png'
+FRAME 497 11.2s
+38:35.796  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00498.png'
+FRAME 498 11.2s
+38:47.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00499.png'
+FRAME 499 11.8s
+38:59.687  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00500.png'
+FRAME 500 12.1s
+39:11.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00501.png'
+FRAME 501 11.9s
+39:23.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00502.png'
+FRAME 502 11.4s
+39:34.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00503.png'
+FRAME 503 12.0s
+39:46.578  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00504.png'
+FRAME 504 11.6s
+39:58.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00505.png'
+FRAME 505 12.0s
+40:10.015  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00506.png'
+FRAME 506 11.5s
+40:20.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00507.png'
+FRAME 507 10.9s
+40:32.968  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00508.png'
+FRAME 508 12.0s
+40:43.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00509.png'
+FRAME 509 10.6s
+40:54.718  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00510.png'
+FRAME 510 11.1s
+41:06.484  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00511.png'
+FRAME 511 11.8s
+41:17.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00512.png'
+FRAME 512 11.2s
+41:28.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00513.png'
+FRAME 513 10.9s
+41:40.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00514.png'
+FRAME 514 11.9s
+41:52.234  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00515.png'
+FRAME 515 11.7s
+42:03.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00516.png'
+FRAME 516 11.2s
+42:15.093  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00517.png'
+FRAME 517 11.7s
+42:25.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00518.png'
+FRAME 518 10.7s
+42:37.671  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00519.png'
+FRAME 519 11.9s
+42:48.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00520.png'
+FRAME 520 10.4s
+43:00.390  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00521.png'
+FRAME 521 12.3s
+43:11.593  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00522.png'
+FRAME 522 11.2s
+43:23.718  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00523.png'
+FRAME 523 12.1s
+43:35.578  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00524.png'
+FRAME 524 11.9s
+43:46.875  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00525.png'
+FRAME 525 11.3s
+43:58.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00526.png'
+FRAME 526 11.3s
+44:09.437  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00527.png'
+FRAME 527 11.3s
+44:21.046  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00528.png'
+FRAME 528 11.6s
+44:32.421  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00529.png'
+FRAME 529 11.4s
+44:43.171  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00530.png'
+FRAME 530 10.7s
+44:55.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00531.png'
+FRAME 531 12.4s
+45:06.406  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00532.png'
+FRAME 532 10.9s
+45:17.640  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00533.png'
+FRAME 533 11.2s
+45:29.453  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00534.png'
+FRAME 534 11.8s
+45:39.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00535.png'
+FRAME 535 9.7s
+45:49.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00536.png'
+FRAME 536 10.7s
+46:00.250  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00537.png'
+FRAME 537 10.4s
+46:10.875  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00538.png'
+FRAME 538 10.6s
+46:21.984  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00539.png'
+FRAME 539 11.1s
+46:31.765  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00540.png'
+FRAME 540 9.8s
+46:43.265  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00541.png'
+FRAME 541 11.5s
+46:53.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00542.png'
+FRAME 542 9.8s
+47:03.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00543.png'
+FRAME 543 10.5s
+47:13.609  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00544.png'
+FRAME 544 10.0s
+47:23.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00545.png'
+FRAME 545 10.2s
+47:34.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00546.png'
+FRAME 546 10.4s
+47:44.500  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00547.png'
+FRAME 547 10.4s
+47:55.203  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00548.png'
+FRAME 548 10.6s
+48:05.343  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00549.png'
+FRAME 549 10.1s
+48:15.937  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00550.png'
+FRAME 550 10.6s
+48:25.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00551.png'
+FRAME 551 9.9s
+48:37.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00552.png'
+FRAME 552 11.2s
+48:46.734  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00553.png'
+FRAME 553 9.7s
+48:56.187  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00554.png'
+FRAME 554 9.5s
+49:06.484  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00555.png'
+FRAME 555 10.3s
+49:16.140  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00556.png'
+FRAME 556 9.6s
+49:26.312  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00557.png'
+FRAME 557 10.2s
+49:37.375  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00558.png'
+FRAME 558 11.0s
+49:47.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00559.png'
+FRAME 559 10.3s
+49:58.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00560.png'
+FRAME 560 10.3s
+50:08.437  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00561.png'
+FRAME 561 10.4s
+50:18.671  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00562.png'
+FRAME 562 10.2s
+50:29.421  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00563.png'
+FRAME 563 10.7s
+50:39.875  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00564.png'
+FRAME 564 10.4s
+50:50.843  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00565.png'
+FRAME 565 11.0s
+51:01.046  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00566.png'
+FRAME 566 10.2s
+51:11.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00567.png'
+FRAME 567 10.5s
+51:22.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00568.png'
+FRAME 568 10.5s
+51:32.109  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00569.png'
+FRAME 569 10.1s
+51:42.281  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00570.png'
+FRAME 570 10.2s
+51:53.078  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00571.png'
+FRAME 571 10.8s
+52:02.421  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00572.png'
+FRAME 572 9.4s
+52:13.921  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00573.png'
+FRAME 573 11.5s
+52:23.890  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00574.png'
+FRAME 574 10.0s
+52:33.562  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00575.png'
+FRAME 575 9.7s
+52:43.437  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00576.png'
+FRAME 576 9.9s
+52:53.328  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00577.png'
+FRAME 577 9.9s
+53:03.421  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00578.png'
+FRAME 578 10.1s
+53:13.531  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00579.png'
+FRAME 579 10.1s
+53:23.593  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00580.png'
+FRAME 580 10.0s
+53:33.156  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00581.png'
+FRAME 581 9.6s
+53:43.546  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00582.png'
+FRAME 582 10.4s
+53:53.906  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00583.png'
+FRAME 583 10.4s
+54:03.968  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00584.png'
+FRAME 584 10.0s
+54:15.031  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00585.png'
+FRAME 585 11.1s
+54:24.765  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00586.png'
+FRAME 586 9.7s
+54:34.484  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00587.png'
+FRAME 587 9.7s
+54:45.109  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00588.png'
+FRAME 588 10.6s
+54:55.546  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00589.png'
+FRAME 589 10.4s
+55:05.281  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00590.png'
+FRAME 590 9.7s
+55:15.281  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00591.png'
+FRAME 591 10.0s
+55:26.062  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00592.png'
+FRAME 592 10.8s
+55:35.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00593.png'
+FRAME 593 9.8s
+55:45.781  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00594.png'
+FRAME 594 9.9s
+55:56.171  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00595.png'
+FRAME 595 10.4s
+56:05.953  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00596.png'
+FRAME 596 9.8s
+56:15.703  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00597.png'
+FRAME 597 9.7s
+56:26.375  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00598.png'
+FRAME 598 10.7s
+56:36.250  render           | Saved: 'E:\Claude Just Science TV\justsciencetv-kit\videos\004-train-brakes\blender\frames\f_00599.png'
+FRAME 599 9.9s
+DONE 300
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

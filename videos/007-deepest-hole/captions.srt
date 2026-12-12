@@ -1,0 +1,1211 @@
+1
+00:00:00,000 --> 00:00:01,750
+In the far north of Russia, there
+
+2
+00:00:01,770 --> 00:00:03,080
+is a rusty metal cap.
+
+3
+00:00:03,100 --> 00:00:04,730
+Under that cap is a hole in
+
+4
+00:00:04,750 --> 00:00:05,520
+the Earth.
+
+5
+00:00:05,540 --> 00:00:07,830
+And it goes down more than twelve
+
+6
+00:00:07,850 --> 00:00:08,930
+kilometres.
+
+7
+00:00:08,950 --> 00:00:10,390
+So what can stop a drill in
+
+8
+00:00:10,410 --> 00:00:12,040
+solid rock?
+
+9
+00:00:12,060 --> 00:00:14,050
+It is only about twenty three centimetres
+
+10
+00:00:14,070 --> 00:00:14,970
+wide.
+
+11
+00:00:14,990 --> 00:00:16,880
+That is narrower than a school ruler
+
+12
+00:00:16,900 --> 00:00:17,700
+is long.
+
+13
+00:00:17,720 --> 00:00:19,490
+Drop the tallest mountain on Earth
+
+14
+00:00:19,510 --> 00:00:20,130
+into it.
+
+15
+00:00:20,150 --> 00:00:21,730
+The summit would still be far below
+
+16
+00:00:21,750 --> 00:00:22,970
+your feet.
+
+17
+00:00:22,990 --> 00:00:24,340
+The people who drilled it wanted to
+
+18
+00:00:24,360 --> 00:00:25,260
+go further.
+
+19
+00:00:25,280 --> 00:00:26,680
+They had years of time and a
+
+20
+00:00:26,700 --> 00:00:28,690
+whole government behind them.
+
+21
+00:00:28,710 --> 00:00:30,110
+The answer is not one thing.
+
+22
+00:00:30,130 --> 00:00:32,120
+It is a chain of problems.
+
+23
+00:00:32,140 --> 00:00:34,750
+Each fix created the next one.
+
+24
+00:00:34,770 --> 00:00:35,630
+Look at the Earth as if it
+
+25
+00:00:35,650 --> 00:00:37,210
+were cut in half.
+
+26
+00:00:37,230 --> 00:00:38,500
+The part we live on is the
+
+27
+00:00:38,520 --> 00:00:39,420
+crust.
+
+28
+00:00:39,440 --> 00:00:40,970
+Under it sits the mantle, and then
+
+29
+00:00:40,990 --> 00:00:42,020
+the core.
+
+30
+00:00:42,040 --> 00:00:43,560
+Almost everything we know about them
+
+31
+00:00:43,580 --> 00:00:44,980
+comes from signals.
+
+32
+00:00:45,000 --> 00:00:46,590
+Earthquakes send waves right through
+
+33
+00:00:46,610 --> 00:00:47,530
+the planet.
+
+34
+00:00:47,550 --> 00:00:49,590
+Scientists time those waves and guess
+
+35
+00:00:49,610 --> 00:00:51,050
+what they passed through.
+
+36
+00:00:51,070 --> 00:00:52,420
+It is a bit like knocking on
+
+37
+00:00:52,440 --> 00:00:53,140
+a wall.
+
+38
+00:00:53,160 --> 00:00:54,290
+You can learn a lot from the
+
+39
+00:00:54,310 --> 00:00:54,900
+sound.
+
+40
+00:00:54,920 --> 00:00:57,200
+But you never actually see inside the
+
+41
+00:00:57,220 --> 00:00:58,240
+wall.
+
+42
+00:00:58,260 --> 00:01:01,250
+So in 1970, Soviet engineers started
+
+43
+00:01:01,270 --> 00:01:02,230
+to drill.
+
+44
+00:01:02,250 --> 00:01:04,090
+They chose the Kola Peninsula, above
+
+45
+00:01:04,110 --> 00:01:05,440
+the Arctic Circle.
+
+46
+00:01:05,460 --> 00:01:07,860
+The rock there is extremely old.
+
+47
+00:01:07,880 --> 00:01:10,170
+The goal was about fifteen kilometres.
+
+48
+00:01:10,190 --> 00:01:11,920
+The mantle was far deeper than that.
+
+49
+00:01:11,940 --> 00:01:13,780
+Even this target was only a scratch
+
+50
+00:01:13,800 --> 00:01:15,070
+in the crust.
+
+51
+00:01:15,090 --> 00:01:16,610
+Still, nobody had a machine that could
+
+52
+00:01:16,630 --> 00:01:17,080
+do it.
+
+53
+00:01:17,100 --> 00:01:19,540
+So they had to build one.
+
+54
+00:01:19,560 --> 00:01:21,730
+A hand drill is easy to understand.
+
+55
+00:01:21,750 --> 00:01:23,130
+You spin the top, and the bottom
+
+56
+00:01:23,150 --> 00:01:24,240
+spins too.
+
+57
+00:01:24,260 --> 00:01:25,730
+Many oil rigs work in much the
+
+58
+00:01:25,750 --> 00:01:26,680
+same way.
+
+59
+00:01:26,700 --> 00:01:28,090
+A motor at the surface turned the
+
+60
+00:01:28,110 --> 00:01:29,090
+whole pipe.
+
+61
+00:01:29,110 --> 00:01:30,460
+The pipe turned the bit at the
+
+62
+00:01:30,480 --> 00:01:31,650
+bottom.
+
+63
+00:01:31,670 --> 00:01:34,450
+Now stretch that pipe to twelve kilometres.
+
+64
+00:01:34,470 --> 00:01:35,990
+It rubs against the rock all the
+
+65
+00:01:36,010 --> 00:01:36,840
+way down.
+
+66
+00:01:36,860 --> 00:01:39,320
+It twists like a long wet towel.
+
+67
+00:01:39,340 --> 00:01:40,730
+You turn the top, and the bottom
+
+68
+00:01:40,750 --> 00:01:41,910
+barely moves.
+
+69
+00:01:41,930 --> 00:01:43,590
+Turn harder, and the pipe can simply
+
+70
+00:01:43,610 --> 00:01:44,850
+snap.
+
+71
+00:01:44,870 --> 00:01:46,730
+So the engineers stopped spinning the
+
+72
+00:01:46,750 --> 00:01:47,090
+pipe.
+
+73
+00:01:47,110 --> 00:01:49,870
+They moved the motor to the bottom.
+
+74
+00:01:49,890 --> 00:01:51,870
+Watch the mud, because it does the
+
+75
+00:01:51,890 --> 00:01:52,790
+work.
+
+76
+00:01:52,810 --> 00:01:54,950
+Pumps push thick mud down the inside
+
+77
+00:01:54,970 --> 00:01:56,280
+of the pipe.
+
+78
+00:01:56,300 --> 00:01:58,280
+Near the bit, the mud rushes through
+
+79
+00:01:58,300 --> 00:01:58,890
+a turbine.
+
+80
+00:01:58,910 --> 00:02:00,700
+It works like water turning a mill
+
+81
+00:02:00,720 --> 00:02:01,600
+wheel.
+
+82
+00:02:01,620 --> 00:02:04,020
+The turbine spins, and only the bit
+
+83
+00:02:04,040 --> 00:02:05,220
+turns with it.
+
+84
+00:02:05,240 --> 00:02:08,020
+The long pipe above stays almost still.
+
+85
+00:02:08,040 --> 00:02:10,460
+This is called a turbodrill.
+
+86
+00:02:10,480 --> 00:02:12,520
+The mud then climbs back up outside
+
+87
+00:02:12,540 --> 00:02:13,200
+the pipe.
+
+88
+00:02:13,220 --> 00:02:14,540
+It carries the broken rock to the
+
+89
+00:02:14,560 --> 00:02:15,410
+surface.
+
+90
+00:02:15,430 --> 00:02:16,600
+It also cools the bit on the
+
+91
+00:02:16,620 --> 00:02:17,770
+way.
+
+92
+00:02:17,790 --> 00:02:19,720
+One problem was solved, and a bigger
+
+93
+00:02:19,740 --> 00:02:21,350
+one appeared.
+
+94
+00:02:21,370 --> 00:02:23,480
+The pipe no longer had to turn.
+
+95
+00:02:23,500 --> 00:02:25,280
+But it still had to hang there.
+
+96
+00:02:25,300 --> 00:02:27,720
+Every metre added more weight above.
+
+97
+00:02:27,740 --> 00:02:29,450
+The top of the pipe holds everything
+
+98
+00:02:29,470 --> 00:02:30,340
+below it.
+
+99
+00:02:30,360 --> 00:02:31,940
+Think of a chain of people hanging
+
+100
+00:02:31,960 --> 00:02:33,160
+from a ledge.
+
+101
+00:02:33,180 --> 00:02:34,680
+The person at the top holds everyone
+
+102
+00:02:34,700 --> 00:02:35,490
+else.
+
+103
+00:02:35,510 --> 00:02:38,410
+Add enough people, and their grip fails.
+
+104
+00:02:38,430 --> 00:02:40,650
+Steel is strong, but steel is also
+
+105
+00:02:40,670 --> 00:02:41,400
+heavy.
+
+106
+00:02:41,420 --> 00:02:43,490
+At these depths, a long steel pipe
+
+107
+00:02:43,510 --> 00:02:44,610
+nears its limit.
+
+108
+00:02:44,630 --> 00:02:45,900
+It can start to tear under its
+
+109
+00:02:45,920 --> 00:02:47,330
+own weight.
+
+110
+00:02:47,350 --> 00:02:49,190
+Making the pipe thicker sounds like
+
+111
+00:02:49,210 --> 00:02:49,840
+the answer.
+
+112
+00:02:49,860 --> 00:02:51,710
+But a thicker pipe is an even
+
+113
+00:02:51,730 --> 00:02:52,940
+heavier pipe.
+
+114
+00:02:52,960 --> 00:02:54,650
+So the engineers changed the metal
+
+115
+00:02:54,670 --> 00:02:55,870
+instead.
+
+116
+00:02:55,890 --> 00:02:57,570
+They used pipes made from aluminium
+
+117
+00:02:57,590 --> 00:02:58,710
+alloys.
+
+118
+00:02:58,730 --> 00:03:00,570
+Aluminium is about one third the weight
+
+119
+00:03:00,590 --> 00:03:01,570
+of steel.
+
+120
+00:03:01,590 --> 00:03:03,140
+Aircraft are built from similar kinds
+
+121
+00:03:03,160 --> 00:03:04,290
+of metal.
+
+122
+00:03:04,310 --> 00:03:06,140
+Lighter pipe meant less pull at the
+
+123
+00:03:06,160 --> 00:03:07,130
+top.
+
+124
+00:03:07,150 --> 00:03:09,580
+Now the drill could keep going down.
+
+125
+00:03:09,600 --> 00:03:11,480
+Then the bit at the bottom wore
+
+126
+00:03:11,500 --> 00:03:12,590
+out.
+
+127
+00:03:12,610 --> 00:03:14,350
+A drill bit is grinding some very
+
+128
+00:03:14,370 --> 00:03:15,290
+hard rock.
+
+129
+00:03:15,310 --> 00:03:17,650
+Sooner or later, its teeth are gone.
+
+130
+00:03:17,670 --> 00:03:19,270
+On your workbench, you swap the bit
+
+131
+00:03:19,290 --> 00:03:20,420
+in seconds.
+
+132
+00:03:20,440 --> 00:03:22,490
+Here the bit is kilometres under your
+
+133
+00:03:22,510 --> 00:03:23,510
+feet.
+
+134
+00:03:23,530 --> 00:03:24,730
+There is only one way to reach
+
+135
+00:03:24,750 --> 00:03:25,400
+it.
+
+136
+00:03:25,420 --> 00:03:27,010
+You have to pull out the entire
+
+137
+00:03:27,030 --> 00:03:28,110
+pipe.
+
+138
+00:03:28,130 --> 00:03:29,700
+A crane lifts the top section out
+
+139
+00:03:29,720 --> 00:03:30,500
+of the hole.
+
+140
+00:03:30,520 --> 00:03:32,840
+Workers unscrew it and set it aside.
+
+141
+00:03:32,860 --> 00:03:34,460
+Then they lift the next one.
+
+142
+00:03:34,480 --> 00:03:36,660
+They repeat this again and again, all
+
+143
+00:03:36,680 --> 00:03:37,910
+the way down.
+
+144
+00:03:37,930 --> 00:03:38,970
+The new bit goes on at the
+
+145
+00:03:38,990 --> 00:03:39,780
+bottom.
+
+146
+00:03:39,800 --> 00:03:41,470
+Then every section has to go back
+
+147
+00:03:41,490 --> 00:03:42,330
+in.
+
+148
+00:03:42,350 --> 00:03:44,010
+The deeper the hole, the longer this
+
+149
+00:03:44,030 --> 00:03:45,200
+takes.
+
+150
+00:03:45,220 --> 00:03:46,930
+More and more time went into moving
+
+151
+00:03:46,950 --> 00:03:47,800
+pipe.
+
+152
+00:03:47,820 --> 00:03:49,510
+Less and less time went into drilling
+
+153
+00:03:49,530 --> 00:03:50,460
+rock.
+
+154
+00:03:50,480 --> 00:03:52,380
+And the rock coming up was surprising
+
+155
+00:03:52,400 --> 00:03:53,810
+everyone.
+
+156
+00:03:53,830 --> 00:03:55,450
+The scientists had a picture of what
+
+157
+00:03:55,470 --> 00:03:56,600
+lay below.
+
+158
+00:03:56,620 --> 00:03:58,180
+Earthquake waves changed speed at a
+
+159
+00:03:58,200 --> 00:03:59,570
+certain depth.
+
+160
+00:03:59,590 --> 00:04:01,480
+Many experts read that as a change
+
+161
+00:04:01,500 --> 00:04:02,250
+of rock.
+
+162
+00:04:02,270 --> 00:04:04,980
+They expected granite on top and basalt
+
+163
+00:04:05,000 --> 00:04:06,040
+underneath.
+
+164
+00:04:06,060 --> 00:04:08,080
+So the drill reached that depth and
+
+165
+00:04:08,100 --> 00:04:09,230
+kept going.
+
+166
+00:04:09,250 --> 00:04:11,300
+The basalt did not appear.
+
+167
+00:04:11,320 --> 00:04:13,660
+The rock was still broadly granite.
+
+168
+00:04:13,680 --> 00:04:15,720
+Heat and pressure had changed it from
+
+169
+00:04:15,740 --> 00:04:16,730
+within.
+
+170
+00:04:16,750 --> 00:04:18,580
+The signal was real, but the guess
+
+171
+00:04:18,600 --> 00:04:20,040
+was wrong.
+
+172
+00:04:20,060 --> 00:04:21,550
+Then researchers reported something
+
+173
+00:04:21,570 --> 00:04:22,800
+even stranger.
+
+174
+00:04:22,820 --> 00:04:25,490
+There was water, kilometres down, inside
+
+175
+00:04:25,510 --> 00:04:26,730
+cracked rock.
+
+176
+00:04:26,750 --> 00:04:28,390
+A layer of tighter rock above had
+
+177
+00:04:28,410 --> 00:04:29,400
+trapped it.
+
+178
+00:04:29,420 --> 00:04:31,440
+They also reported tiny fossils from
+
+179
+00:04:31,460 --> 00:04:32,770
+ancient sea life.
+
+180
+00:04:32,790 --> 00:04:34,450
+Those were about two billion years
+
+181
+00:04:34,470 --> 00:04:35,430
+old.
+
+182
+00:04:35,450 --> 00:04:37,500
+The hole was becoming a huge scientific
+
+183
+00:04:37,520 --> 00:04:38,350
+success.
+
+184
+00:04:38,370 --> 00:04:40,490
+By the early 1980s, it had passed
+
+185
+00:04:40,510 --> 00:04:41,980
+twelve kilometres.
+
+186
+00:04:42,000 --> 00:04:44,820
+The target of fifteen looked possible.
+
+187
+00:04:44,840 --> 00:04:48,040
+Then came September 1984.
+
+188
+00:04:48,060 --> 00:04:50,080
+Picture the drill string as a very
+
+189
+00:04:50,100 --> 00:04:51,530
+long thread.
+
+190
+00:04:51,550 --> 00:04:53,460
+The hole around it is not perfectly
+
+191
+00:04:53,480 --> 00:04:54,310
+straight.
+
+192
+00:04:54,330 --> 00:04:55,970
+A drill wanders as it moves through
+
+193
+00:04:55,990 --> 00:04:57,050
+layered rock.
+
+194
+00:04:57,070 --> 00:04:58,620
+Softer layers can push it off to
+
+195
+00:04:58,640 --> 00:04:59,820
+one side.
+
+196
+00:04:59,840 --> 00:05:01,720
+Every bend makes the pipe rub the
+
+197
+00:05:01,740 --> 00:05:02,680
+wall.
+
+198
+00:05:02,700 --> 00:05:04,730
+Rubbing means more force is needed
+
+199
+00:05:04,750 --> 00:05:05,930
+to pull it.
+
+200
+00:05:05,950 --> 00:05:08,680
+In 1984, the pipe broke deep inside
+
+201
+00:05:08,700 --> 00:05:09,470
+the hole.
+
+202
+00:05:09,490 --> 00:05:11,200
+About five kilometres of pipe stayed
+
+203
+00:05:11,220 --> 00:05:12,080
+down there.
+
+204
+00:05:12,100 --> 00:05:13,670
+The motor and the bit stayed with
+
+205
+00:05:13,690 --> 00:05:14,410
+it.
+
+206
+00:05:14,430 --> 00:05:15,930
+You cannot send a person to fetch
+
+207
+00:05:15,950 --> 00:05:16,410
+them.
+
+208
+00:05:16,430 --> 00:05:18,130
+You cannot even see them.
+
+209
+00:05:18,150 --> 00:05:19,620
+So the engineers did something that
+
+210
+00:05:19,640 --> 00:05:21,050
+sounds impossible.
+
+211
+00:05:21,070 --> 00:05:22,370
+They gave up on that part of
+
+212
+00:05:22,390 --> 00:05:23,250
+the hole.
+
+213
+00:05:23,270 --> 00:05:24,740
+They went back up to about seven
+
+214
+00:05:24,760 --> 00:05:25,680
+kilometres.
+
+215
+00:05:25,700 --> 00:05:28,130
+From there, they started a new branch.
+
+216
+00:05:28,150 --> 00:05:29,730
+Years of depth had to be drilled
+
+217
+00:05:29,750 --> 00:05:30,610
+again.
+
+218
+00:05:30,630 --> 00:05:32,470
+The drill slowly worked its way back
+
+219
+00:05:32,490 --> 00:05:33,220
+down.
+
+220
+00:05:33,240 --> 00:05:35,420
+By 1990, it reached twelve thousand
+
+221
+00:05:35,440 --> 00:05:37,580
+two hundred and sixty two metres.
+
+222
+00:05:37,600 --> 00:05:39,020
+That was the deepest it would ever
+
+223
+00:05:39,040 --> 00:05:39,990
+go.
+
+224
+00:05:40,010 --> 00:05:41,720
+The deeper you go, the hotter the
+
+225
+00:05:41,740 --> 00:05:42,850
+rock gets.
+
+226
+00:05:42,870 --> 00:05:44,530
+Everyone on the project knew that.
+
+227
+00:05:44,550 --> 00:05:46,450
+They expected about one hundred degrees
+
+228
+00:05:46,470 --> 00:05:46,940
+at the bottom.
+
+229
+00:05:46,960 --> 00:05:48,350
+That is the temperature of boiling
+
+230
+00:05:48,370 --> 00:05:49,190
+water.
+
+231
+00:05:49,210 --> 00:05:50,800
+What they found was about one hundred
+
+232
+00:05:50,820 --> 00:05:51,890
+and eighty.
+
+233
+00:05:51,910 --> 00:05:53,250
+That is as hot as a baking
+
+234
+00:05:53,270 --> 00:05:53,890
+oven.
+
+235
+00:05:53,910 --> 00:05:55,680
+And fifteen kilometres would be much
+
+236
+00:05:55,700 --> 00:05:56,500
+worse.
+
+237
+00:05:56,520 --> 00:05:58,010
+Estimates there reached about three
+
+238
+00:05:58,030 --> 00:05:59,450
+hundred degrees.
+
+239
+00:05:59,470 --> 00:06:01,740
+Heat attacks the motor, the seals and
+
+240
+00:06:01,760 --> 00:06:02,660
+the mud.
+
+241
+00:06:02,680 --> 00:06:04,210
+It attacks the light metal of the
+
+242
+00:06:04,230 --> 00:06:05,510
+pipe too.
+
+243
+00:06:05,530 --> 00:06:07,790
+It also changes the rock itself.
+
+244
+00:06:07,810 --> 00:06:09,610
+Under that heat and pressure, the rock
+
+245
+00:06:09,630 --> 00:06:10,750
+behaved differently.
+
+246
+00:06:10,770 --> 00:06:12,940
+It acted less like a brick wall.
+
+247
+00:06:12,960 --> 00:06:15,840
+It acted more like very stiff putty.
+
+248
+00:06:15,860 --> 00:06:17,290
+Drill a hole in putty and pull
+
+249
+00:06:17,310 --> 00:06:18,210
+out the tool.
+
+250
+00:06:18,230 --> 00:06:20,630
+The hole starts to close behind you.
+
+251
+00:06:20,650 --> 00:06:22,250
+Every time the pipe came out, the
+
+252
+00:06:22,270 --> 00:06:24,070
+bottom could shift.
+
+253
+00:06:24,090 --> 00:06:26,030
+Now look at the whole chain together.
+
+254
+00:06:26,050 --> 00:06:27,820
+A spinning pipe would snap, so the
+
+255
+00:06:27,840 --> 00:06:29,300
+motor moved down.
+
+256
+00:06:29,320 --> 00:06:31,060
+A steel pipe was too heavy, so
+
+257
+00:06:31,080 --> 00:06:32,690
+it became aluminium.
+
+258
+00:06:32,710 --> 00:06:34,700
+Worn bits meant pulling up everything.
+
+259
+00:06:34,720 --> 00:06:37,050
+A wandering hole led to a broken
+
+260
+00:06:37,070 --> 00:06:37,880
+pipe.
+
+261
+00:06:37,900 --> 00:06:39,690
+And the heat was rising with every
+
+262
+00:06:39,710 --> 00:06:40,950
+metre.
+
+263
+00:06:40,970 --> 00:06:42,340
+So was it the heat that stopped
+
+264
+00:06:42,360 --> 00:06:43,310
+them?
+
+265
+00:06:43,330 --> 00:06:45,180
+Heat made going deeper look nearly
+
+266
+00:06:45,200 --> 00:06:45,820
+hopeless.
+
+267
+00:06:45,840 --> 00:06:47,730
+But there was one more problem.
+
+268
+00:06:47,750 --> 00:06:49,680
+This one was above the ground.
+
+269
+00:06:49,700 --> 00:06:51,070
+The hole cost a great deal of
+
+270
+00:06:51,090 --> 00:06:51,770
+money.
+
+271
+00:06:51,790 --> 00:06:53,830
+It did not produce oil or gas.
+
+272
+00:06:53,850 --> 00:06:56,420
+It produced rock samples and measurements.
+
+273
+00:06:56,440 --> 00:06:58,470
+Then the Soviet Union itself began
+
+274
+00:06:58,490 --> 00:06:59,650
+to fall apart.
+
+275
+00:06:59,670 --> 00:07:02,520
+In the early 1990s, drilling stopped.
+
+276
+00:07:02,540 --> 00:07:04,450
+The site was later abandoned.
+
+277
+00:07:04,470 --> 00:07:06,320
+The great drilling rig is gone.
+
+278
+00:07:06,340 --> 00:07:08,680
+The buildings around it are in ruins.
+
+279
+00:07:08,700 --> 00:07:10,220
+A metal cap was fixed over the
+
+280
+00:07:10,240 --> 00:07:11,510
+opening.
+
+281
+00:07:11,530 --> 00:07:12,800
+You may have heard a story about
+
+282
+00:07:12,820 --> 00:07:14,720
+a deep Russian hole.
+
+283
+00:07:14,740 --> 00:07:16,990
+It says microphones recorded screams
+
+284
+00:07:17,010 --> 00:07:18,380
+from hell.
+
+285
+00:07:18,400 --> 00:07:19,910
+That story is a hoax.
+
+286
+00:07:19,930 --> 00:07:21,710
+The real hole is strange enough without
+
+287
+00:07:21,730 --> 00:07:22,610
+it.
+
+288
+00:07:22,630 --> 00:07:25,070
+Twelve kilometres sounds like an enormous
+
+289
+00:07:25,090 --> 00:07:25,930
+distance.
+
+290
+00:07:25,950 --> 00:07:26,920
+You could drive it in a few
+
+291
+00:07:26,940 --> 00:07:28,100
+minutes.
+
+292
+00:07:28,120 --> 00:07:29,550
+The centre of the Earth is over
+
+293
+00:07:29,570 --> 00:07:32,190
+six thousand kilometres down.
+
+294
+00:07:32,210 --> 00:07:34,010
+All that work covered less than one
+
+295
+00:07:34,030 --> 00:07:36,070
+fifth of one percent.
+
+296
+00:07:36,090 --> 00:07:37,660
+If the Earth were an apple, the
+
+297
+00:07:37,680 --> 00:07:39,890
+skin is unbroken.
+
+298
+00:07:39,910 --> 00:07:41,610
+We have sent machines far past the
+
+299
+00:07:41,630 --> 00:07:42,740
+planets.
+
+300
+00:07:42,760 --> 00:07:44,430
+Yet the deepest we have drilled straight
+
+301
+00:07:44,450 --> 00:07:46,110
+down is here.
+
+302
+00:07:46,130 --> 00:07:47,460
+It sits under a cap you could
+
+303
+00:07:47,480 --> 00:07:48,570
+step over.

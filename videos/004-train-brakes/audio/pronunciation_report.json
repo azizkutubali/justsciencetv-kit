@@ -1,0 +1,279 @@
+[
+ {
+  "scene": "S03_flip",
+  "sentence": "So George Westinghouse flipped the logic.",
+  "score": 0.5,
+  "unheard": [
+   "george",
+   "flipped"
+  ]
+ },
+ {
+  "scene": "S03_flip",
+  "sentence": "In his automatic brake, a pipe full of air means brakes off.",
+  "score": 0.5,
+  "unheard": [
+   "brake",
+   "pipe",
+   "brakes"
+  ]
+ },
+ {
+  "scene": "S07_rules",
+  "sentence": "The hoses tear loose, and both halves clamp down by themselves.",
+  "score": 0.5,
+  "unheard": [
+   "tear",
+   "loose",
+   "clamp",
+   "down"
+  ]
+ },
+ {
+  "scene": "S09_catch",
+  "sentence": "There is a catch.",
+  "score": 0.5,
+  "unheard": [
+   "catch"
+  ]
+ },
+ {
+  "scene": "S05_snap",
+  "sentence": "Now the hose snaps and the pipe pressure falls.",
+  "score": 0.6,
+  "unheard": [
+   "hose",
+   "pipe"
+  ]
+ },
+ {
+  "scene": "S05_snap",
+  "sentence": "Stored air rushes into the brake cylinder, the piston shoves out, and the shoes clamp the wheels.",
+  "score": 0.6,
+  "unheard": [
+   "stored",
+   "brake",
+   "cylinder",
+   "shoves"
+  ]
+ },
+ {
+  "scene": "S03_flip",
+  "sentence": "That pipe runs the whole train, and it is called the brake pipe, held at around ninety pounds per square inch.",
+  "score": 0.71,
+  "unheard": [
+   "pipe",
+   "runs",
+   "brake",
+   "pipe"
+  ]
+ },
+ {
+  "scene": "S04_parts",
+  "sentence": "Under every car sits its own tank of stored air, the reservoir, and between the tank and the pipe sits the control valve.",
+  "score": 0.75,
+  "unheard": [
+   "sits",
+   "pipe",
+   "sits"
+  ]
+ },
+ {
+  "scene": "S05_snap",
+  "sentence": "No power, no signal, no driver needed.",
+  "score": 0.75,
+  "unheard": [
+   "needed"
+  ]
+ },
+ {
+  "scene": "S02_myth",
+  "sentence": "The engineer pushes air down a pipe, it fills a cylinder under each car, and the cylinder shoves brake shoes onto the wheels.",
+  "score": 0.79,
+  "unheard": [
+   "shoves",
+   "brake",
+   "onto"
+  ]
+ },
+ {
+  "scene": "S03_flip",
+  "sentence": "Air does not push the brakes on, it holds them off.",
+  "score": 0.8,
+  "unheard": [
+   "push"
+  ]
+ },
+ {
+  "scene": "S10_payoff",
+  "sentence": "So the trick was never stronger brakes, it was flipping the question.",
+  "score": 0.83,
+  "unheard": [
+   "brakes"
+  ]
+ },
+ {
+  "scene": "S07_rules",
+  "sentence": "Federal rules say an emergency must be irretrievable, so once it starts it cannot be undone until the train stops, and a train line that pulls apart must trigger one.",
+  "score": 0.84,
+  "unheard": [
+   "irretrievable",
+   "that",
+   "pulls"
+  ]
+ },
+ {
+  "scene": "S08_history",
+  "sentence": "Westinghouse patented his air brake in eighteen sixty nine, and Congress made air brakes mandatory in eighteen ninety three.",
+  "score": 0.85,
+  "unheard": [
+   "patented",
+   "brakes"
+  ]
+ },
+ {
+  "scene": "S02_myth",
+  "sentence": "That is a straight air brake, and the first air brakes worked this way.",
+  "score": 0.86,
+  "unheard": [
+   "brake"
+  ]
+ },
+ {
+  "scene": "S04_parts",
+  "sentence": "While the pipe is full, the valve seals the tank and tops it up.",
+  "score": 0.86,
+  "unheard": [
+   "tops"
+  ]
+ },
+ {
+  "scene": "S06_wave",
+  "sentence": "And it happens on every car at once, because every car shares the pipe.",
+  "score": 0.86,
+  "unheard": [
+   "shares"
+  ]
+ },
+ {
+  "scene": "S06_wave",
+  "sentence": "Drop it fast, and the valves go to emergency, dumping the whole tank into the cylinder.",
+  "score": 0.89,
+  "unheard": [
+   "valves"
+  ]
+ },
+ {
+  "scene": "S08_history",
+  "sentence": "Before this, brakemen ran along car roofs turning hand wheels, one car at a time.",
+  "score": 0.89,
+  "unheard": [
+   "brakemen"
+  ]
+ },
+ {
+  "scene": "S09_catch",
+  "sentence": "Releasing the brakes means refilling every tank, and that takes time.",
+  "score": 0.89,
+  "unheard": [
+   "refilling"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "If an air hose snaps on a mile-long freight train, the brakes just fail, right?",
+  "score": 0.9,
+  "unheard": [
+   "fail"
+  ]
+ },
+ {
+  "scene": "S09_catch",
+  "sentence": "A driver who brakes again and again can drain the tanks faster than they recharge, and the brakes fade, so engineers plan stops long before they need them.",
+  "score": 0.9,
+  "unheard": [
+   "recharge",
+   "fade"
+  ]
+ },
+ {
+  "scene": "S06_wave",
+  "sentence": "Pressure drops along the train from front to back and each valve responds in turn.",
+  "score": 0.91,
+  "unheard": [
+   "responds"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "Wrong, they slam on at every car at once.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "So how does losing air stop a train?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_myth",
+  "sentence": "Most people picture a bicycle pump.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_myth",
+  "sentence": "But when the hose snaps, the air escapes, nothing pushes, and the brakes let go.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S04_parts",
+  "sentence": "Think of the valve as a referee, watching the pipe on one side and the tank on the other.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_snap",
+  "sentence": "The tank is suddenly stronger than the pipe, so the referee flips.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_snap",
+  "sentence": "Losing air is the signal.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S06_wave",
+  "sentence": "Drop it slowly and you get a gentle stop.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S07_rules",
+  "sentence": "That is why a train that breaks in two does not run away.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_payoff",
+  "sentence": "Instead of asking air to stop the train, the system asks air to let the train go.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_payoff",
+  "sentence": "Lose the air, lose permission.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S10_payoff",
+  "sentence": "Follow for more on how things work.",
+  "score": 1.0,
+  "unheard": []
+ }
+]

@@ -1,0 +1,2112 @@
+{
+  "version": 1,
+  "historyId": "7b7d15d3-4467-473c-92a8-3f9646671466",
+  "currentRevision": "281e61bf-f339-4374-adce-82e8caa0e016",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\41\\41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a5\\a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "assets/sfx/ding.mp3": {
+      "hash": "1c0ea64cddcf3fb9dc98d4c070c114c3a84c11e589f58bdbfa19a2deb60c8196",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1c\\1c0ea64cddcf3fb9dc98d4c070c114c3a84c11e589f58bdbfa19a2deb60c8196"
+    },
+    "assets/sfx/whoosh-simple.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/sfx/whoosh.mp3": {
+      "hash": "ea7eefa6fee1f6f8e08f595b0db5bfa1d941aa8a6c1a8f07a2a4dd02c588bfe4",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ea\\ea7eefa6fee1f6f8e08f595b0db5bfa1d941aa8a6c1a8f07a2a4dd02c588bfe4"
+    },
+    "compositions/captions.html": {
+      "hash": "3acb9594957681cfd5fcb5327c9b720cc058afcce64eced37d090f797b4c3709",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3a\\3acb9594957681cfd5fcb5327c9b720cc058afcce64eced37d090f797b4c3709"
+    },
+    "compositions/sc01.html": {
+      "hash": "ae32f4e30084f5c51b3883d34dffefe4367f1477e52f2c43f50f53a98a086063",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ae\\ae32f4e30084f5c51b3883d34dffefe4367f1477e52f2c43f50f53a98a086063"
+    },
+    "compositions/sc02.html": {
+      "hash": "542e5924304c9250394b2db67e4e1099fd5cc3edbe2c2bd9f2440d5405d393de",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\54\\542e5924304c9250394b2db67e4e1099fd5cc3edbe2c2bd9f2440d5405d393de"
+    },
+    "compositions/sc03.html": {
+      "hash": "e74d6a552383cc617eacd7fe13cc0fa7adab7277d49e24f81fc2ad3e81baf433",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e7\\e74d6a552383cc617eacd7fe13cc0fa7adab7277d49e24f81fc2ad3e81baf433"
+    },
+    "compositions/sc04.html": {
+      "hash": "0e31253cdf03185704e02a49cdb8b8c1f2f11eaff70df63bb4cc918791125ca8",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0e\\0e31253cdf03185704e02a49cdb8b8c1f2f11eaff70df63bb4cc918791125ca8"
+    },
+    "compositions/sc05.html": {
+      "hash": "06b646492125326e6d002e7c971c24fba80825f12d16ad4a72d2e192d846eef7",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\06\\06b646492125326e6d002e7c971c24fba80825f12d16ad4a72d2e192d846eef7"
+    },
+    "compositions/sc06.html": {
+      "hash": "a3e11b4bcfd6747d2569844c2bb37f78b4a8bc53d4465d896d2854ccc6be90c8",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a3\\a3e11b4bcfd6747d2569844c2bb37f78b4a8bc53d4465d896d2854ccc6be90c8"
+    },
+    "compositions/sc07.html": {
+      "hash": "74c4186ef92967a80bad533c53fb84d614eb2760cc2c1f9f5f039520ebd9ee8d",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\74\\74c4186ef92967a80bad533c53fb84d614eb2760cc2c1f9f5f039520ebd9ee8d"
+    },
+    "compositions/sc08.html": {
+      "hash": "95c0d76437ddeec61ecd0f41bcc15515e1b9276a4e5de4e7ef9827ea70de1e3f",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\95\\95c0d76437ddeec61ecd0f41bcc15515e1b9276a4e5de4e7ef9827ea70de1e3f"
+    },
+    "compositions/sc09.html": {
+      "hash": "b5f6223f0cca247dc4ac2c3f1a7b7b05b70e6ebe894eb10988cba5b4ebae5d74",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\b5\\b5f6223f0cca247dc4ac2c3f1a7b7b05b70e6ebe894eb10988cba5b4ebae5d74"
+    },
+    "compositions/sc10.html": {
+      "hash": "e3f0de286bd1756daf8ccbbde5907e30e708442a2ebb043252685f01a668853b",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e3f0de286bd1756daf8ccbbde5907e30e708442a2ebb043252685f01a668853b"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "f18c3a8373941a29fe9312fb643208c2b5f3b510ecb08c69716397fce648f137",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f1\\f18c3a8373941a29fe9312fb643208c2b5f3b510ecb08c69716397fce648f137"
+    },
+    "meta.json": {
+      "hash": "4f5728092d3123cc40544418dc234339289b2c7a8578ccca2c5e8e96a41e80f8",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\4f\\4f5728092d3123cc40544418dc234339289b2c7a8578ccca2c5e8e96a41e80f8"
+    },
+    "package.json": {
+      "hash": "a092dc56ca09dbfc3e2fd4a8888164c42aa1227ae3f55fbe161a752c2c826600",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a0\\a092dc56ca09dbfc3e2fd4a8888164c42aa1227ae3f55fbe161a752c2c826600"
+    },
+    "assets/voiceover.mp3": {
+      "hash": "9c54194563e96d009ada96836de1358ad0bcf7582c76d81d736a706cf7b1fe6c",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\9c\\9c54194563e96d009ada96836de1358ad0bcf7582c76d81d736a706cf7b1fe6c"
+    },
+    "render.log": {
+      "hash": "75ddde79ca90bf77a7f600d56ced7d24ccc64eaacd635a1b8d44a75eab1c3b8c",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\75\\75ddde79ca90bf77a7f600d56ced7d24ccc64eaacd635a1b8d44a75eab1c3b8c"
+    },
+    "render_day.log": {
+      "hash": "13e652b2f0743f3092fbbaab9cbf5983510821f2f42bd4e411cc2d27585d94bc",
+      "content": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\13\\13e652b2f0743f3092fbbaab9cbf5983510821f2f42bd4e411cc2d27585d94bc"
+    }
+  },
+  "revisions": {
+    "510e1649-6ec8-4ea8-b216-902aa3ca0df6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924682143,
+      "endedAt": 1796924682631,
+      "files": {
+        "compositions/captions.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\4e\\4ec6e718a90a52de408a8b429c1a40e46c6d8be4c7ef3016899cda63a9312c2d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3a\\3acb9594957681cfd5fcb5327c9b720cc058afcce64eced37d090f797b4c3709"
+        },
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\82\\82164f202154196e7a00ac710adc2ebb97d73ebd9c1813b0401712f6c7527344",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\90\\9088e32216b06d7c897324d35d7aea9d8695abb34bfb3bcc41fe9a30a19737d8"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\be\\bef636ab5ab097319bebf176931dd38e72174d99d29b954dbddf31d6abc3a6b6",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e8\\e84ea0f09530d754cf43586b65ec0d1d500e52d3fdcade68afc91484b624fe56"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\85\\857f7ccc7893e448921c2bc5b77e1ba70c9616507328d3d6e269069a62324830",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\47\\470f7377aa74616e2093b20140107e2a40b6942bef6db69c03f76203d38912de"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\74\\744787fe6d5475e28e8b45439c0b2019fc9ef1dcb974ee6f42b81dd877451b51",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7c\\7c9df5965758b12ac365a2caaaafeb051a9e03623a12b996eb3334dea2001433"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1f\\1f9e846bba3fdc8df756e9ed3e1e0556da9b526a3d628960460ca24f3169ae01",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3d7a05d946c0d0c5a257ef5d941ba8077afb940838baf28ec587f5e1d99f3e1d"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7e\\7e76234ec06adc97b8f99b181c02023869508aad24392d785eaab1d55b156271",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a1\\a15c17633cd3abced08bb60a04b9b95fa60b99caffe2a7676489da702f856e01"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ef\\ef30faa2dd7b2d6a09f9f61f7ca43cb0640c5fcff7d1296bb86613ab963f0a03",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\b3\\b34eec76305732576614bba9f944f94eb392845b38b49e77218fbf76690d5bef"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c0\\c0679456b2cbfec8eedd4b582424ab4d5dfec79ebe67c4f4101e22a65e70bc17",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f6\\f64945bd03df2fedd52c5111946d911395877cc9f3fb9fb58606a23be9475d7d"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e32e68c46139f0211ca1ffe691752cc0e8930082556779a20f8a9f9ba2df2de3",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\29\\29d7f7d3e126d300ca5ee74c5e84b8bc759852a978f2b826281a7cbaa258078a"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\d7\\d74ac5a63907642cd30b9f8e4b720e6904c8132f44d8ef6666bf5e01027f984c",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0e\\0e6d62c350372b967d228d7caeb3ed8c9d12c28192cd97b7873bd5b2cdc0ee76"
+        },
+        "index.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\cb\\cbb61e385d448863903080a501f472b1ca111a3fd29ca066b6435e05af574bc7",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f1\\f18c3a8373941a29fe9312fb643208c2b5f3b510ecb08c69716397fce648f137"
+        }
+      }
+    },
+    "1ce11157-0198-4d1c-ae85-5ed593a3c2ef": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924735205,
+      "endedAt": 1796924735240,
+      "files": {
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\90\\9088e32216b06d7c897324d35d7aea9d8695abb34bfb3bcc41fe9a30a19737d8",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\49\\499da578a04acdf79449ea9307bc32e06828fcf4ee4a7da190e6bcd0553f17ea"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e8\\e84ea0f09530d754cf43586b65ec0d1d500e52d3fdcade68afc91484b624fe56",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\da\\da170b050dd0f7896391898415981b79b01e421fcbf46e724ffa753b63ba28a1"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\47\\470f7377aa74616e2093b20140107e2a40b6942bef6db69c03f76203d38912de",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3d8c428a3585fdc21abddf5b9956bf6736a6fbe68312c2c9b1d17296b1a0f93c"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7c\\7c9df5965758b12ac365a2caaaafeb051a9e03623a12b996eb3334dea2001433",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\68\\683e96e9d211ed3602ebc6069e0cd8e8e246c81ee2ca8a15cf500f9f4b90780d"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3d7a05d946c0d0c5a257ef5d941ba8077afb940838baf28ec587f5e1d99f3e1d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\4e\\4e4b51ae27de80fc798a147af0d2e2a835ec79d3e742b7014d6d96302440f849"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a1\\a15c17633cd3abced08bb60a04b9b95fa60b99caffe2a7676489da702f856e01",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\55\\5568c4c60ba23f0051d67a3c2f6a284ddc8885abb2c8d510e68e6a5909834b8d"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\b3\\b34eec76305732576614bba9f944f94eb392845b38b49e77218fbf76690d5bef",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\87\\87047f3dee3877a9f7f4583b64acbaa739086a55aff94a1d47058d042fc7da62"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f6\\f64945bd03df2fedd52c5111946d911395877cc9f3fb9fb58606a23be9475d7d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\32\\328fc9ce0b42f795412ba685b104428568cfc841222eb57c4eb3d35b1695abe9"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\29\\29d7f7d3e126d300ca5ee74c5e84b8bc759852a978f2b826281a7cbaa258078a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3b\\3b9a2ae57eb26920f7185d81f3a5621e28482044fd000a1136e998e499431085"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0e\\0e6d62c350372b967d228d7caeb3ed8c9d12c28192cd97b7873bd5b2cdc0ee76",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c6\\c6880eec07171ce5541abbffa546785ab924e597683311103ed3a2088aa6f240"
+        }
+      }
+    },
+    "832e006c-ac79-4fb4-b203-ba5ada077a31": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924780182,
+      "endedAt": 1796924780211,
+      "files": {
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\49\\499da578a04acdf79449ea9307bc32e06828fcf4ee4a7da190e6bcd0553f17ea",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3b\\3bee01397639e656c86700793d2276d28f55551345c1a18d79cb74c3a6c6cc09"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\da\\da170b050dd0f7896391898415981b79b01e421fcbf46e724ffa753b63ba28a1",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\4f\\4fc9daeb2efd8d0f68ef857362a9459b1cf3a696db1168be3dd69a79b2c861af"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3d8c428a3585fdc21abddf5b9956bf6736a6fbe68312c2c9b1d17296b1a0f93c",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c6\\c628f2a5d2fe425b4267352552b6f00a8218449d883e6ce00d5ec279509de33c"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\68\\683e96e9d211ed3602ebc6069e0cd8e8e246c81ee2ca8a15cf500f9f4b90780d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0c\\0ccabf6adc6a06b40b2d1dc02c4b677a25c2abae22dbbe9e23a605744e106446"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\4e\\4e4b51ae27de80fc798a147af0d2e2a835ec79d3e742b7014d6d96302440f849",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e6\\e6a9b293bc0fa662a54fa38295d1c597c07e0522dbe9605b630691c4466f7e90"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\55\\5568c4c60ba23f0051d67a3c2f6a284ddc8885abb2c8d510e68e6a5909834b8d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f4\\f47e33a4182e574a6ac73cb9fcb11b1702e4a7d8fc81fdb93b8c9c65f6b9f96d"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\87\\87047f3dee3877a9f7f4583b64acbaa739086a55aff94a1d47058d042fc7da62",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\da\\da037f219a9f234b5dd62d57667c2575ab54575b58106accbb4da494d81ee6b8"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\32\\328fc9ce0b42f795412ba685b104428568cfc841222eb57c4eb3d35b1695abe9",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\bc\\bccafd01d511e0ebfe06d6c89721c29f67946fa354046072e871a7e0b1b06e9a"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3b\\3b9a2ae57eb26920f7185d81f3a5621e28482044fd000a1136e998e499431085",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\2b\\2b7944e767a8f1bb1d0b2980a0ec158f58d3a6f3cc72ccf5c715680b6bb3ef1d"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c6\\c6880eec07171ce5541abbffa546785ab924e597683311103ed3a2088aa6f240",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\89\\890dcd8b52c7337588c08e5a67f8f55be2ce9099b5edea7cc668a52cbf8570b6"
+        }
+      }
+    },
+    "eb3507f5-f660-4286-b6a3-5233cdad8eed": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924805266,
+      "endedAt": 1796924805296,
+      "files": {
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3b\\3bee01397639e656c86700793d2276d28f55551345c1a18d79cb74c3a6c6cc09",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\b9\\b9d9da74f4420c61d3d537f3678073a17403b8d279e7add03581252d1b4bbd5d"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\4f\\4fc9daeb2efd8d0f68ef857362a9459b1cf3a696db1168be3dd69a79b2c861af",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7f\\7ff50098514b868f98eb7bd8303740e59889621fd5f80c6707566363e20c48da"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c6\\c628f2a5d2fe425b4267352552b6f00a8218449d883e6ce00d5ec279509de33c",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ff\\ffbefff7b1423677b0414de3eea21fc485ad4daf0dc70cf9a958b93a6c2a05c8"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0c\\0ccabf6adc6a06b40b2d1dc02c4b677a25c2abae22dbbe9e23a605744e106446",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7c\\7cbee50809be80a13112f23eedfc1b6d3aeb76cb3ad6ddae3f9e27da8a8ca5c8"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e6\\e6a9b293bc0fa662a54fa38295d1c597c07e0522dbe9605b630691c4466f7e90",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0d\\0dfb7acf579663ec1a78ea80c6cc14f2cf551f0bc2b7af357fc714d9aba0bc6e"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f4\\f47e33a4182e574a6ac73cb9fcb11b1702e4a7d8fc81fdb93b8c9c65f6b9f96d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\5d\\5d434a90d39f44ef6f1be6ff1a3f4309392441e5c86e5f12fff20f75f2dfbe8a"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\da\\da037f219a9f234b5dd62d57667c2575ab54575b58106accbb4da494d81ee6b8",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\04\\041b267554c3b55b6037851493dfe10cbdff457398d142ae3deaef61398e7073"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\bc\\bccafd01d511e0ebfe06d6c89721c29f67946fa354046072e871a7e0b1b06e9a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c8\\c85bfff310456d2fa35a6b3809bbec5bfb64e35c07dada2c118df95bff65e600"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\2b\\2b7944e767a8f1bb1d0b2980a0ec158f58d3a6f3cc72ccf5c715680b6bb3ef1d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\19\\1931381ce54b93647cf45b56e3580d4c9213bcfa07b4d8575146997dd9445c53"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\89\\890dcd8b52c7337588c08e5a67f8f55be2ce9099b5edea7cc668a52cbf8570b6",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\26\\26bc4b402b60507acca34962b3f30f37ffc4437ca64d25a90636329214eccab0"
+        }
+      }
+    },
+    "9db524c4-28db-4e5a-8bc7-7910fc61d1a8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924917951,
+      "endedAt": 1796924918167,
+      "files": {
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\b9\\b9d9da74f4420c61d3d537f3678073a17403b8d279e7add03581252d1b4bbd5d",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\77\\77481ba509b4e3222b07232bc6d3f849e7d463703e7fa2882fca0e26713ca2d6"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7f\\7ff50098514b868f98eb7bd8303740e59889621fd5f80c6707566363e20c48da",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\11\\11de3b2b24793df82912c180eeb8a8d446b392d149b173c5ce4d65fe38a9b1ad"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ff\\ffbefff7b1423677b0414de3eea21fc485ad4daf0dc70cf9a958b93a6c2a05c8",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\10\\10de1d9eabf4324a5b8c1eeeaae7aa7716dc97353ee7e3c2abf08602ad19acef"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\7c\\7cbee50809be80a13112f23eedfc1b6d3aeb76cb3ad6ddae3f9e27da8a8ca5c8",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\5d\\5d031e8b6686bf5b264a40503e7ae66380f9bbd72b692b99e99ad84d7d0b3098"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0d\\0dfb7acf579663ec1a78ea80c6cc14f2cf551f0bc2b7af357fc714d9aba0bc6e",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ff\\ffec57bd9b2d468fd5142c2abbfaf297e4c1e836caa806c36fe9e6f45570a9c3"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\5d\\5d434a90d39f44ef6f1be6ff1a3f4309392441e5c86e5f12fff20f75f2dfbe8a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\62\\624e00bedd5524957a8eefb5285a856d6ec3ef59d3e97428fbbaeb0fc560666a"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\04\\041b267554c3b55b6037851493dfe10cbdff457398d142ae3deaef61398e7073",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\24\\24855f90612775c4231fe222a18e15ddeb9aa3da55a63907afdf08a072e29d28"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\c8\\c85bfff310456d2fa35a6b3809bbec5bfb64e35c07dada2c118df95bff65e600",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\cd\\cdbfd549261a1e636ca5fec8acac6a7b4510880e377470d227238b8fd7726fe4"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\19\\1931381ce54b93647cf45b56e3580d4c9213bcfa07b4d8575146997dd9445c53",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\be\\be7f983abfe5fc1523445da6908ee5cc31a35a5e43402b5cae29bb38de8a7c7a"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\26\\26bc4b402b60507acca34962b3f30f37ffc4437ca64d25a90636329214eccab0",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\67\\672f0384dd04ead35fa00c4b32a0d478d41aca1f0327b72180a2f4df8206ff80"
+        },
+        "render.log": {
+          "before": null,
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\25\\25f878eef7a5604bab57ae1c5fd4432cd02d6a3f187db53745453c5df11351ae"
+        }
+      }
+    },
+    "c4637e02-7273-4d89-b141-fd64e5ee0a9d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924992637,
+      "endedAt": 1796924992641,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\25\\25f878eef7a5604bab57ae1c5fd4432cd02d6a3f187db53745453c5df11351ae",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\82\\82dfd898ab8299f9f923a6b788411f2056d84eee725ca8434f184559d0d52c9c"
+        }
+      }
+    },
+    "67d51be1-cf41-4ffc-9f76-4ea88c7118e4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796924996058,
+      "endedAt": 1796924998067,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\82\\82dfd898ab8299f9f923a6b788411f2056d84eee725ca8434f184559d0d52c9c",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "0349dc4a-e868-45d7-80ee-1d80b51dac99": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925005726,
+      "endedAt": 1796925007735,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f7\\f7b682c59ec52085ce0c53aec7bfcf14c52989c3413253b2e84d19f2219cfb8c"
+        }
+      }
+    },
+    "47cb2ea2-a93a-4c5a-bbb6-e6e3fab4602e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925024597,
+      "endedAt": 1796925030318,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f7\\f7b682c59ec52085ce0c53aec7bfcf14c52989c3413253b2e84d19f2219cfb8c",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\79\\798a378d0c67bf33a3fd676f333bc13fc91ca2caedf97b150bc9a21bbd679a91"
+        }
+      }
+    },
+    "ef5bff6d-2578-4bd6-a3ce-654658b04140": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925030400,
+      "endedAt": 1796925031265,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\79\\798a378d0c67bf33a3fd676f333bc13fc91ca2caedf97b150bc9a21bbd679a91",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3f\\3f144ab31cf186045cd262992fa447063ed4f1c707c236d6423a919fcccbb50c"
+        }
+      }
+    },
+    "f34868ad-c53f-43ea-b707-bbbf4ef2d6f0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925036423,
+      "endedAt": 1796925038431,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3f\\3f144ab31cf186045cd262992fa447063ed4f1c707c236d6423a919fcccbb50c",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\73\\738e290772a4e6d71fd68bafb882d5136ee8c3b5680670d6e570014892b2e307"
+        }
+      }
+    },
+    "67e93128-730a-4dfb-8c3f-536308b3e996": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925330817,
+      "endedAt": 1796925335568,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\73\\738e290772a4e6d71fd68bafb882d5136ee8c3b5680670d6e570014892b2e307",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1c\\1c2e30aa265bf06ba15e8de9225f716276b4f445efd5e4eaaa1858f424375f28"
+        }
+      }
+    },
+    "4ba386d9-2da8-4de4-a7f8-d5bf135dac72": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925339785,
+      "endedAt": 1796925342139,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1c\\1c2e30aa265bf06ba15e8de9225f716276b4f445efd5e4eaaa1858f424375f28",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1c\\1c7a4445a82373d57108b893b5c9d3292f7bc1806a69fa336e66b9637452b827"
+        }
+      }
+    },
+    "eeb44c03-f5f5-4624-8492-a29fe2993a56": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925344684,
+      "endedAt": 1796925346692,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1c\\1c7a4445a82373d57108b893b5c9d3292f7bc1806a69fa336e66b9637452b827",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\80\\80984949b72b3ec65a21b27bf2597a36575a4352091b6587169102da75c3796f"
+        }
+      }
+    },
+    "32204d4c-f9b8-40be-8c45-4ef650dd3c0b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925348175,
+      "endedAt": 1796925350180,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\80\\80984949b72b3ec65a21b27bf2597a36575a4352091b6587169102da75c3796f",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\aa\\aa46b68f5363887f032c5abaefd046a5890e41eaafa9c3c31098021546a33561"
+        }
+      }
+    },
+    "bbb8e3d7-c03e-46fc-beaa-703522851361": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925402784,
+      "endedAt": 1796925405143,
+      "files": {
+        "render.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\aa\\aa46b68f5363887f032c5abaefd046a5890e41eaafa9c3c31098021546a33561",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\75\\75ddde79ca90bf77a7f600d56ced7d24ccc64eaacd635a1b8d44a75eab1c3b8c"
+        }
+      }
+    },
+    "ef9c7317-4e6c-481d-964e-cf98eedfb051": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925584489,
+      "endedAt": 1796925586528,
+      "files": {
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\77\\77481ba509b4e3222b07232bc6d3f849e7d463703e7fa2882fca0e26713ca2d6",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\03\\03b2ec3d8ca6bb928ee09b33216bbf38960a425a1de758831ea0701d54ad9bcf"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\11\\11de3b2b24793df82912c180eeb8a8d446b392d149b173c5ce4d65fe38a9b1ad",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\18\\18e3c8f76f2250e0cd9b3d6c76db4deb3e3a84a49ccee04cab67f26cdc018877"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\10\\10de1d9eabf4324a5b8c1eeeaae7aa7716dc97353ee7e3c2abf08602ad19acef",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1b\\1b6f939337a97c27d0fc49ae41c9eb4e3d83b5e11d751e35b4f7dd522a0e2a9e"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\5d\\5d031e8b6686bf5b264a40503e7ae66380f9bbd72b692b99e99ad84d7d0b3098",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3d36a605f4c3e87d943cb91ee79a586c9a7651ad63f52970c988b4b733b4c57a"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ff\\ffec57bd9b2d468fd5142c2abbfaf297e4c1e836caa806c36fe9e6f45570a9c3",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3de22354aaf8c90ad838e38b56d64d4e73643d314de13cb262a8cb2bd84febac"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\62\\624e00bedd5524957a8eefb5285a856d6ec3ef59d3e97428fbbaeb0fc560666a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\bf\\bfce3984567789f887c0c6464e72d950c6a3df9339af47d8705235138283ee64"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\24\\24855f90612775c4231fe222a18e15ddeb9aa3da55a63907afdf08a072e29d28",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\86\\866f81c47c8e6254ef8e04ac289cebd74e57ebf1396c8503fab85f9c0af7c73f"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\cd\\cdbfd549261a1e636ca5fec8acac6a7b4510880e377470d227238b8fd7726fe4",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\9f\\9ffebdee2ca0715a461b7f54d8881a09ec7b222cb0ac8ef85f2f83ab43c31fd5"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\be\\be7f983abfe5fc1523445da6908ee5cc31a35a5e43402b5cae29bb38de8a7c7a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a4\\a490bf38c96862d3da5fc4be09733696dba9d2fcf180f55b92e68b2fa3dc9950"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\67\\672f0384dd04ead35fa00c4b32a0d478d41aca1f0327b72180a2f4df8206ff80",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\57\\5722013c988df1704cc0f0e43668b6e26519618bc74e1a94a76ba3aabf97daeb"
+        }
+      }
+    },
+    "07c06677-9106-439a-a439-578ac5c51e7f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925608713,
+      "endedAt": 1796925610748,
+      "files": {
+        "compositions/sc01.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\03\\03b2ec3d8ca6bb928ee09b33216bbf38960a425a1de758831ea0701d54ad9bcf",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ae\\ae32f4e30084f5c51b3883d34dffefe4367f1477e52f2c43f50f53a98a086063"
+        },
+        "compositions/sc02.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\18\\18e3c8f76f2250e0cd9b3d6c76db4deb3e3a84a49ccee04cab67f26cdc018877",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\54\\542e5924304c9250394b2db67e4e1099fd5cc3edbe2c2bd9f2440d5405d393de"
+        },
+        "compositions/sc03.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\1b\\1b6f939337a97c27d0fc49ae41c9eb4e3d83b5e11d751e35b4f7dd522a0e2a9e",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e7\\e74d6a552383cc617eacd7fe13cc0fa7adab7277d49e24f81fc2ad3e81baf433"
+        },
+        "compositions/sc04.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3d36a605f4c3e87d943cb91ee79a586c9a7651ad63f52970c988b4b733b4c57a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0e\\0e31253cdf03185704e02a49cdb8b8c1f2f11eaff70df63bb4cc918791125ca8"
+        },
+        "compositions/sc05.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\3d\\3de22354aaf8c90ad838e38b56d64d4e73643d314de13cb262a8cb2bd84febac",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\06\\06b646492125326e6d002e7c971c24fba80825f12d16ad4a72d2e192d846eef7"
+        },
+        "compositions/sc06.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\bf\\bfce3984567789f887c0c6464e72d950c6a3df9339af47d8705235138283ee64",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a3\\a3e11b4bcfd6747d2569844c2bb37f78b4a8bc53d4465d896d2854ccc6be90c8"
+        },
+        "compositions/sc07.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\86\\866f81c47c8e6254ef8e04ac289cebd74e57ebf1396c8503fab85f9c0af7c73f",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\74\\74c4186ef92967a80bad533c53fb84d614eb2760cc2c1f9f5f039520ebd9ee8d"
+        },
+        "compositions/sc08.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\9f\\9ffebdee2ca0715a461b7f54d8881a09ec7b222cb0ac8ef85f2f83ab43c31fd5",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\95\\95c0d76437ddeec61ecd0f41bcc15515e1b9276a4e5de4e7ef9827ea70de1e3f"
+        },
+        "compositions/sc09.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\a4\\a490bf38c96862d3da5fc4be09733696dba9d2fcf180f55b92e68b2fa3dc9950",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\b5\\b5f6223f0cca247dc4ac2c3f1a7b7b05b70e6ebe894eb10988cba5b4ebae5d74"
+        },
+        "compositions/sc10.html": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\57\\5722013c988df1704cc0f0e43668b6e26519618bc74e1a94a76ba3aabf97daeb",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e3f0de286bd1756daf8ccbbde5907e30e708442a2ebb043252685f01a668853b"
+        }
+      }
+    },
+    "0bb0d6b4-16cb-4ecc-85db-4559e970327d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925647847,
+      "endedAt": 1796925649854,
+      "files": {
+        "render_day.log": {
+          "before": null,
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "d0a9c82d-7d68-414c-9fd9-be8970e8dc5a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925655949,
+      "endedAt": 1796925656531,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\d5\\d5c3c37371acb2ac84db97c1375b878e1bdc4a77125684f3b440674db8c047f6"
+        }
+      }
+    },
+    "d03bd007-71fd-464d-86ec-f55f709c914a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925672053,
+      "endedAt": 1796925674383,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\d5\\d5c3c37371acb2ac84db97c1375b878e1bdc4a77125684f3b440674db8c047f6",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\20\\205ff0a265f28c9474069b296fa8fd1615e23f7de3e63ca343ecb58533e543e3"
+        }
+      }
+    },
+    "d33aa930-2e97-4e9d-84c2-05bbf3aabe73": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925692211,
+      "endedAt": 1796925697123,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\20\\205ff0a265f28c9474069b296fa8fd1615e23f7de3e63ca343ecb58533e543e3",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f6\\f6a811b96f4f272762282d90eb9b0d495d851a0790da01618ea58dae84953192"
+        }
+      }
+    },
+    "eb50d621-9d59-4f35-a0d2-13c19b16c2d1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925712435,
+      "endedAt": 1796925714448,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f6\\f6a811b96f4f272762282d90eb9b0d495d851a0790da01618ea58dae84953192",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\db\\dba1f9f1cd1a7d9fa21184d436b263703ccb5e1c58809c1d75331b560047b9b4"
+        }
+      }
+    },
+    "ab03a16d-e16f-4b44-a687-08eb62818793": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925732720,
+      "endedAt": 1796925734722,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\db\\dba1f9f1cd1a7d9fa21184d436b263703ccb5e1c58809c1d75331b560047b9b4",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ef\\ef4bb5f3b1521513566d372c8810e8c1c0b77593fcec728797f6a68ccdc57a3f"
+        }
+      }
+    },
+    "7ba7ebe0-0bb0-491c-80a0-fcdfabc166a8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925752939,
+      "endedAt": 1796925754942,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ef\\ef4bb5f3b1521513566d372c8810e8c1c0b77593fcec728797f6a68ccdc57a3f",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ab\\abec3d99c8f2c28eea9f753f3ba9675bdbc2aca691add94107213e46a052c2a1"
+        }
+      }
+    },
+    "4d9cee9a-1905-47d1-a870-7b45505b3326": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925773117,
+      "endedAt": 1796925775133,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\ab\\abec3d99c8f2c28eea9f753f3ba9675bdbc2aca691add94107213e46a052c2a1",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f6\\f613753f4c94fb2917d5317cd2948997636ceab825d1674c43e1d28ed904b425"
+        }
+      }
+    },
+    "b61c3e8e-03e3-4e94-912f-3b174a1e60e4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925793346,
+      "endedAt": 1796925796010,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f6\\f613753f4c94fb2917d5317cd2948997636ceab825d1674c43e1d28ed904b425",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\d6\\d62295928835d10ed3cbe23b24824c98a308f2be34993af23883c558c95505f5"
+        }
+      }
+    },
+    "6a4a60be-d8cc-48a6-a89d-dcefe73e59b2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925813649,
+      "endedAt": 1796925815667,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\d6\\d62295928835d10ed3cbe23b24824c98a308f2be34993af23883c558c95505f5",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0a\\0aa87d7e4088646eace5d92f9e59a292c49c7230045aae69b5fa9647dc85a53a"
+        }
+      }
+    },
+    "6047a319-ca2e-4073-b509-3e3afb24f431": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925833876,
+      "endedAt": 1796925835889,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\0a\\0aa87d7e4088646eace5d92f9e59a292c49c7230045aae69b5fa9647dc85a53a",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f2\\f24e8f62593ca5690869f71ef99a6492503afed51bd2c6f376fd89b7a691d975"
+        }
+      }
+    },
+    "656aa86a-95f3-4ba3-b8c8-0779bf0d7737": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925853973,
+      "endedAt": 1796925855975,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\f2\\f24e8f62593ca5690869f71ef99a6492503afed51bd2c6f376fd89b7a691d975",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\8a\\8a91c71e8049994040a40b767aa05ac97ee5aac3add6421cd81e4a21805eb523"
+        }
+      }
+    },
+    "281e61bf-f339-4374-adce-82e8caa0e016": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796925885239,
+      "endedAt": 1796925887250,
+      "files": {
+        "render_day.log": {
+          "before": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\8a\\8a91c71e8049994040a40b767aa05ac97ee5aac3add6421cd81e4a21805eb523",
+          "after": "C:\\Users\\azizk\\.cache\\hyperframes\\history\\7b7d15d3-4467-473c-92a8-3f9646671466\\blobs\\13\\13e652b2f0743f3092fbbaab9cbf5983510821f2f42bd4e411cc2d27585d94bc"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "07c06677-9106-439a-a439-578ac5c51e7f",
+      "id": "1cd93ed4-24d1-4264-b2a8-27ddcd720d6d"
+    },
+    "revisions": {
+      "510e1649-6ec8-4ea8-b216-902aa3ca0df6": [
+        {
+          "id": "00bf56f3-5138-40f7-8a69-4f4d3783479d",
+          "scope": "project",
+          "report": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\checks\\00bf56f3-5138-40f7-8a69-4f4d3783479d.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796924713893,
+          "contentHash": "a3b71303e90516facd19c8b3c9cc2633fe5eb6765edde01182d3d5f7ada11c08",
+          "revision": "510e1649-6ec8-4ea8-b216-902aa3ca0df6",
+          "inputFingerprint": "f1d6f979297f1259730a0336cb9aafe7d8eba6b25de653bc522ce5f126e9d8b4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "eb3507f5-f660-4286-b6a3-5233cdad8eed": [
+        {
+          "id": "c3cb9f22-a288-4b67-ac64-e75ae1030b5d",
+          "scope": "project",
+          "report": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\checks\\c3cb9f22-a288-4b67-ac64-e75ae1030b5d.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796924898592,
+          "contentHash": "977c839a13ff8d95a9c6b162d813012bb198e5b91ee413ce81dcb5005a30afbd",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "9db524c4-28db-4e5a-8bc7-7910fc61d1a8": [
+        {
+          "id": "088523a7-2af8-4325-a2f8-82e2aefa2088",
+          "scope": "project",
+          "report": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\checks\\088523a7-2af8-4325-a2f8-82e2aefa2088.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796924949652,
+          "contentHash": "b7101c730bb114f631398b94dc42134e8205542444148adc3180ccc84aaeb03d",
+          "revision": "9db524c4-28db-4e5a-8bc7-7910fc61d1a8",
+          "inputFingerprint": "2608e64d12ba721031b69fef99e399236c21e587999a8ff568eb731ef46fa6d4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "07c06677-9106-439a-a439-578ac5c51e7f": [
+        {
+          "id": "1cd93ed4-24d1-4264-b2a8-27ddcd720d6d",
+          "scope": "project",
+          "report": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\checks\\1cd93ed4-24d1-4264-b2a8-27ddcd720d6d.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796925647396,
+          "contentHash": "7dc0cc0ad5358f02de02dc3f4d4f5388db0bbd98e2df132dff3e74e2388adc31",
+          "revision": "07c06677-9106-439a-a439-578ac5c51e7f",
+          "inputFingerprint": "e29a5defa7c78831bcaa9000af32104482d7fabfd166e4e501afa737b9e29300",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "9a696e29-8f36-4096-a1a7-0ba6a2a764fa",
+        "scope": "project",
+        "report": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\checks\\9a696e29-8f36-4096-a1a7-0ba6a2a764fa.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796924645200,
+        "contentHash": "57c5899580f18a5fd1c8d540d01fd3383c8684c2cd79e0745528fc5d12a807f0",
+        "revision": null,
+        "inputFingerprint": "e37969e0cc230b10ef2150c8f8eb61a0c5e3a0e0377b2f13e14f03a44c3b51d3",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+      "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-6"
+    },
+    "revisions": {
+      "1ce11157-0198-4d1c-ae85-5ed593a3c2ef": [
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-0",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-00-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742556,
+          "contentHash": "0827a80d586228763c606c2d8c207f35154d01a64e4bc430a3318c0d7be9c886",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-1",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-01-at-3.5s.png",
+          "time": 3.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742556,
+          "contentHash": "b3d4ff89ea6e7d45f0cbdc818546abe74f9df182cb97ffc3be824bbc4aae2035",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-2",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-02-at-5.5s.png",
+          "time": 5.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742556,
+          "contentHash": "c947fa816449c4c9ed156fbbb79a83016ce0cdbf41d662f6575e08c4b7ba978c",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-3",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-03-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "1528d39acbf823fee3e129d0093e79bcffd1d661c3a8a2c0292235caf76fcd97",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-4",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-04-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "bad24d80d840020900f7736336fc06ed1184ee0d9fe6d711d48ed746a365e604",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-5",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-05-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "686a069fabbd718452c7b22a2be8fcf6c5b4469793a84d1d8ae0d32a5b6dc9d0",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-6",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-06-at-16s.png",
+          "time": 16,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "7ec6f4b3f52221c09888058fb21718e5b8adfc64a9f8d3efa5def53bb3a21998",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-7",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-07-at-19s.png",
+          "time": 19,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "8cb4cfd9fbf9caec2dfbb9636232529c60f24463a57b1f6ccc2953e64c178f8f",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-8",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-08-at-23s.png",
+          "time": 23,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "a6e31bba2ede31168f46760595ce05e984862c15fd206f8ea5c1e705c2a077cf",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34188955-0831-4297-a83e-54627818af69-9",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\be78e4a0-46f9-49fb-8dd0-77cb26c2358c\\frame-09-at-138.45s.png",
+          "time": 138.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924742557,
+          "contentHash": "5641be02c48b549e522f4c01fc6aa75c67a23ae021c5401146ef2083602aff50",
+          "revision": "1ce11157-0198-4d1c-ae85-5ed593a3c2ef",
+          "inputFingerprint": "b76e9f3450af5447d1b0e76245a96ba44831e731760126786854fb860a96a318",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "832e006c-ac79-4fb4-b203-ba5ada077a31": [
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-0",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-00-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787778,
+          "contentHash": "ac96400e912513fa96c9d6fe707136e8c71477da8077dfb21beba3a52f2f57a5",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-1",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-01-at-3.5s.png",
+          "time": 3.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787778,
+          "contentHash": "7c58a14bcb0ee03734956ca49d2d3349dd9d8a9f1e2e67bfb7637ae1f1e01ad4",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-2",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-02-at-5.5s.png",
+          "time": 5.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787778,
+          "contentHash": "df3861c229c6aa68e10035d46f025308edd95eb142956e0b8b0e93ed992276d2",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-3",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-03-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787779,
+          "contentHash": "e6faa2f04d06d6b86a518952c76815514c7e7aec4a3dc0a900a790aa8eff6044",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-4",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-04-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787779,
+          "contentHash": "b642522ca0af561510abde1d50f393027518305445425973d4e4d0d2fd5a4c95",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-5",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-05-at-29s.png",
+          "time": 29,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787779,
+          "contentHash": "14e813bc341d30dd5afeff29031aaa9d83b3c958c6e9965129d0e52a4dafc631",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-6",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-06-at-33s.png",
+          "time": 33,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787779,
+          "contentHash": "7b21da456eb0b3afdd22a3f981ae3afc69d944f8b0680a5522b48ac1ddccb4ce",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-7",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-07-at-36s.png",
+          "time": 36,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787780,
+          "contentHash": "ca6c0c708bf81f7461a916b2f000048c606a9f08a9ba453ec4271b89600b07c6",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-8",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-08-at-44s.png",
+          "time": 44,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787780,
+          "contentHash": "bcbbd0cba78c9abc393de2fa4855311efa771826351143937c5917f912c97cb2",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-9",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-09-at-47s.png",
+          "time": 47,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787781,
+          "contentHash": "a73d02faffc6ff6825d466dd25f54b8122e9fc5ebacc21ed7a5bbdc0f08cfb6f",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "94868fa6-2cb0-48d7-bf44-b635b7c29387-10",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\94600c1e-aa86-49f7-8f21-c384eeb96ba1\\frame-10-at-138.45s.png",
+          "time": 138.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924787781,
+          "contentHash": "0691c737ba584f59de5fbedbe5a45f372ec826295ee32910337d444f0d2b0cf8",
+          "revision": "832e006c-ac79-4fb4-b203-ba5ada077a31",
+          "inputFingerprint": "46f8d225e45f53cfb187d1631856319fbce55e58a3aad29539c6ff06f3afed75",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "eb3507f5-f660-4286-b6a3-5233cdad8eed": [
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-0",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-00-at-56s.png",
+          "time": 56,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814842,
+          "contentHash": "fe3c5d057a53e0960d71a95be9e1cabfc129cfa910dcf93e65bfe16a58add6b5",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-1",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-01-at-60s.png",
+          "time": 60,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814843,
+          "contentHash": "355826f10b917aa04a9aa50a1f292add0778ab522bead33da67f98df9fafc5e5",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-2",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-02-at-63s.png",
+          "time": 63,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814844,
+          "contentHash": "feece85267baab6c1a929dd6bf4585f191bcf50bde81dcb6207379b5ac535be4",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-3",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-03-at-66s.png",
+          "time": 66,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814844,
+          "contentHash": "15ce370ab28b9745c94343117c51b73f9304b9b95ac2b31e10b977cc12410e85",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-4",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-04-at-73s.png",
+          "time": 73,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814845,
+          "contentHash": "dfad7c4f9d33149bb27b80c5695287b09e58afabf763c2575fb97e8a3e5c4b4c",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-5",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-05-at-79s.png",
+          "time": 79,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814845,
+          "contentHash": "2d2b8eaed01c9741e2b6b4e3f65f718a7508e6c408740a571aca3dd5d3d59c4d",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-6",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-06-at-82s.png",
+          "time": 82,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814846,
+          "contentHash": "7f211d8adfc361738be4ea70647c557e46b15e13498e76ce293251641a1a9b6e",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-7",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-07-at-88s.png",
+          "time": 88,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814846,
+          "contentHash": "bd5552011a4034677178138839d552eba0d97522b98941276d0c3456b5b86298",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-8",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-08-at-92s.png",
+          "time": 92,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814847,
+          "contentHash": "a13cc3fe442d86160583fe0639d954aec335702dc7a91a2d1531a9a5d59d8249",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-9",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-09-at-98s.png",
+          "time": 98,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814848,
+          "contentHash": "4807737e0983a3ed88a4bd9aee1d05926020b7105c25d502429a29b066ace793",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-10",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-10-at-103s.png",
+          "time": 103,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814848,
+          "contentHash": "f97591474169e2b31ccfdb62d9dfae5640c8cd5af51b0e7d836f5495e238371c",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-11",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-11-at-108s.png",
+          "time": 108,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814849,
+          "contentHash": "43c4046a78f9f78d04fd80de27ea2f5395d59e56ea780eba922b668ce49f1d57",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-12",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-12-at-112s.png",
+          "time": 112,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814849,
+          "contentHash": "84594467bbfb83fc666ac91e5c5c152b7bc02e4269400946c307888681eb5925",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-13",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-13-at-118s.png",
+          "time": 118,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814850,
+          "contentHash": "e5d27d5ea9f7afc3dae7c6d0329630740fdf289d63a3d38713c8f174f01bcd3a",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-14",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-14-at-121s.png",
+          "time": 121,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814851,
+          "contentHash": "f26b81b947167aa21c97b8226172fbce6a34aa6d342972d97a26241543c3ef4b",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-15",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-15-at-127s.png",
+          "time": 127,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814852,
+          "contentHash": "4585666e699d95c1c5f61afc30fd122cf2f3889a85e6f0d91d825bc15fe3ba0c",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-16",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-16-at-129s.png",
+          "time": 129,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814852,
+          "contentHash": "c13c22d90b15fe76158671044dbdb976079e661995cb2b2caaaf9b0a11554877",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-17",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-17-at-134s.png",
+          "time": 134,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814853,
+          "contentHash": "27feac82b80a16774ca8f07aa8d930b9845b4f8095d52ed7612ed9f0c218385d",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-18",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-18-at-137s.png",
+          "time": 137,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814854,
+          "contentHash": "9d104df1985988ddbde793ecd029fe2037ebaa1d5558cca47ac28e3ec8bfc3bf",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "eae77a49-1a55-489d-b43d-19eb087dac38-19",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\40f6c495-dbc0-4102-9e24-39ab0a761b02\\frame-19-at-138.45s.png",
+          "time": 138.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924814855,
+          "contentHash": "0691c737ba584f59de5fbedbe5a45f372ec826295ee32910337d444f0d2b0cf8",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "efedaab1-5dd6-4a1d-b15f-c5011648ca86-0",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\c15059d4-9ed8-45f8-bc79-f4e294eeaa3c\\frame-00-at-103.8s.png",
+          "time": 103.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924845232,
+          "contentHash": "0eea424f35f6ee40681468b645292d2bbd7f5ca079c7e29b0536025e568f905f",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "efedaab1-5dd6-4a1d-b15f-c5011648ca86-1",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\c15059d4-9ed8-45f8-bc79-f4e294eeaa3c\\frame-01-at-104.8s.png",
+          "time": 104.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924845233,
+          "contentHash": "307167a2ea49f9f5561559e965fface76be2c7e3bfaed94f284dc31cfba34dca",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "efedaab1-5dd6-4a1d-b15f-c5011648ca86-2",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\c15059d4-9ed8-45f8-bc79-f4e294eeaa3c\\frame-02-at-105.8s.png",
+          "time": 105.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924845234,
+          "contentHash": "ab1ff0638ff79357af4f9eb1ed786a0c8baef9eed3d3f7c68a3f3ede0546552c",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "efedaab1-5dd6-4a1d-b15f-c5011648ca86-3",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\c15059d4-9ed8-45f8-bc79-f4e294eeaa3c\\frame-03-at-106.5s.png",
+          "time": 106.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924845235,
+          "contentHash": "b2ca71c76bad03a95cb020d4386c022ce8750a98de786f207e24e7f967b6bc9f",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "efedaab1-5dd6-4a1d-b15f-c5011648ca86-4",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\c15059d4-9ed8-45f8-bc79-f4e294eeaa3c\\frame-04-at-138.45s.png",
+          "time": 138.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796924845236,
+          "contentHash": "0691c737ba584f59de5fbedbe5a45f372ec826295ee32910337d444f0d2b0cf8",
+          "revision": "eb3507f5-f660-4286-b6a3-5233cdad8eed",
+          "inputFingerprint": "313a8ae8849a4b5648dd0667bea3f3585a01aeceac65e3bbc12f3322502998b1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "ef9c7317-4e6c-481d-964e-cf98eedfb051": [
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-0",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-00-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597278,
+          "contentHash": "c614061b154ffbe3d6e78e6288a985126afacb2c3b971bf2de59b3f0a5f15220",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-1",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-01-at-3.5s.png",
+          "time": 3.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597279,
+          "contentHash": "10a371c6423396c29487935a8bb04a05a1356ccb1976564a342c8bf5d83905fa",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-2",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-02-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597280,
+          "contentHash": "28be9322e461ee58c4d80bceebc6b1cbe55d70b48235b45e2e940950b8d30751",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-3",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-03-at-44s.png",
+          "time": 44,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597281,
+          "contentHash": "5f4e0cc01f951937970fb244a0267566525600a1f393ba06749ac36a999645d2",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-4",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-04-at-73s.png",
+          "time": 73,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597283,
+          "contentHash": "d38e184268392881dd0532a3466689e348a7e927ec819747c81bc0a401d261b0",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-5",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-05-at-100s.png",
+          "time": 100,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597284,
+          "contentHash": "dd5ab76f3e67e0ee607e67e118ddf6da5a16ac008e2ffc486b32410a385875db",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a3fc8151-d7cc-4d3e-adb3-a0d621d624fe-6",
+          "image": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\train-brakes-short\\.hyperframes\\artifacts\\snapshots\\a6e97bf6-bf77-45af-acf1-3870200d52a5\\frame-06-at-138.45s.png",
+          "time": 138.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796925597285,
+          "contentHash": "469e983583a6e4b48c6141686f313e0ed10fdea02a772191f555fd341870f178",
+          "revision": "ef9c7317-4e6c-481d-964e-cf98eedfb051",
+          "inputFingerprint": "a4c9ca7ecba0a59b4206c1ef0de2df8b72de8212d84ec387fa445ec0c9bdc1dc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "767d1364-0f0d-4b7a-9aeb-2805d06a94af",
+      "completedAt": 1796925885160,
+      "output": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\005-train-brakes-hyperframes\\video_final_day_1080x1920.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
