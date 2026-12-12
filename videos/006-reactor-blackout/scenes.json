@@ -1,0 +1,585 @@
+{
+  "project": "006_reactor_blackout",
+  "status": "approved_script_v2",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0,
+    "polish": true
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "A nuclear plant just lost all outside power. Its off switch still works perfectly. Control rods stop the reaction in seconds. So why can the fuel still melt?",
+      "emphasis": [],
+      "visual": "Plant at night, every light dies at once",
+      "camera": "Fast push-in on the plant",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "A",
+          "picture": "Plant at night, every light dies at once",
+          "camera": "Fast push-in on the plant",
+          "join": "cut"
+        },
+        {
+          "on": "Its",
+          "picture": "A big red switch is thrown, green OFF lamp",
+          "camera": "Snap zoom on the lamp",
+          "join": "cut"
+        },
+        {
+          "on": "Control",
+          "picture": "Cutaway: rods slam into the core",
+          "camera": "Tilt following the rods",
+          "join": "whip"
+        },
+        {
+          "on": "So",
+          "picture": "Core glows orange under the OFF lamp",
+          "camera": "Slow push into the glow",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S02_heat",
+      "beat": "heat",
+      "narration": "Stopping the reaction does not stop the heat. Split atoms in the fuel keep breaking down. At first, that makes six percent of full power. In a big plant, that's about two hundred megawatts. That is a hundred thousand kettles, all boiling.",
+      "emphasis": [],
+      "visual": "Chain reaction freezes, orange stays",
+      "camera": "Orbit around the core",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Stopping",
+          "picture": "Chain reaction freezes, orange stays",
+          "camera": "Orbit around the core",
+          "join": "cut"
+        },
+        {
+          "on": "Split",
+          "picture": "Inside a fuel pellet, fragments flickering",
+          "camera": "Macro zoom through the casing",
+          "join": "whip"
+        },
+        {
+          "on": "breaking",
+          "picture": "One atom splits again, a spark flies",
+          "camera": "Punch in",
+          "join": "cut"
+        },
+        {
+          "on": "At",
+          "picture": "Gauge drops from 100 and stops at 6",
+          "camera": "Pan with the needle",
+          "join": "cut"
+        },
+        {
+          "on": "six",
+          "picture": "Gauge needle settling at six",
+          "camera": "Push in on the number",
+          "join": "cut"
+        },
+        {
+          "on": "In",
+          "picture": "\"200 MW\" stamps over the core",
+          "camera": "Pull out with a small shake",
+          "join": "cut"
+        },
+        {
+          "on": "two",
+          "picture": "200 MW lights a whole town's worth of roofs",
+          "cut": true,
+          "reveal": true,
+          "camera": "Snap pull-out",
+          "join": "cut"
+        },
+        {
+          "on": "That",
+          "picture": "Kettles multiply into a wall, steam",
+          "camera": "Fast pull-back",
+          "join": "whip"
+        },
+        {
+          "on": "all",
+          "picture": "The whole wall of kettles boils over",
+          "camera": "Shake with the steam",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S03_cooling",
+      "beat": "cooling",
+      "narration": "So water must keep moving past the fuel. If it stops, the water boils away. But the pumps run on electricity. And the electricity has just gone. So giant diesel generators wake up by themselves. Within seconds, the pumps are spinning again.",
+      "emphasis": [],
+      "visual": "Blue water streaming up between rods",
+      "camera": "Follow the water upward",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "So",
+          "picture": "Blue water streaming up between rods",
+          "camera": "Follow the water upward",
+          "join": "whip"
+        },
+        {
+          "on": "If",
+          "picture": "Bubbles, water level falls, rods exposed",
+          "camera": "Tilt down with the level",
+          "join": "cut"
+        },
+        {
+          "on": "But",
+          "picture": "Pump motor and its power cable",
+          "camera": "Track along the cable",
+          "join": "cut"
+        },
+        {
+          "on": "And",
+          "picture": "Cable ends at a fallen pylon, pump stops",
+          "camera": "Whip pan to the pylon",
+          "join": "whip"
+        },
+        {
+          "on": "So",
+          "picture": "Diesel engine shakes to life",
+          "camera": "Low-angle push, shake",
+          "join": "cut"
+        },
+        {
+          "on": "wake",
+          "picture": "Smoke puffs from the exhaust stacks",
+          "camera": "Tilt up the stacks",
+          "join": "cut"
+        },
+        {
+          "on": "Within",
+          "picture": "Impeller spins, water flows, lamps green",
+          "camera": "Spin-in on the impeller",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S04_headfake",
+      "beat": "head_fake",
+      "narration": "So is the problem finally solved? In 2011, Japan's Fukushima plant faced this test. Its diesels started exactly as designed. Then, within an hour, the sea arrived. The wave stood about fifteen meters high. It poured straight over the sea wall.",
+      "emphasis": [],
+      "visual": "Calm green control board",
+      "camera": "Slow pull-out",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "So",
+          "picture": "Calm green control board",
+          "camera": "Slow pull-out",
+          "join": "cut"
+        },
+        {
+          "on": "In",
+          "picture": "Date stamp over the coastline and plant",
+          "camera": "Map zoom down to the coast",
+          "join": "whip"
+        },
+        {
+          "on": "Japan's",
+          "picture": "Close on the plant at the water's edge",
+          "camera": "Push in from the sea",
+          "join": "cut"
+        },
+        {
+          "on": "Its",
+          "picture": "Generators running, green ticks",
+          "camera": "Pan along the row",
+          "join": "cut"
+        },
+        {
+          "on": "exactly",
+          "picture": "Close on a green status lamp",
+          "camera": "Snap zoom",
+          "join": "cut"
+        },
+        {
+          "on": "Then,",
+          "picture": "Dark swell rising on the horizon",
+          "camera": "Push toward the horizon",
+          "join": "cut"
+        },
+        {
+          "on": "sea",
+          "picture": "Dark water filling the frame",
+          "camera": "Low push over the water",
+          "join": "cut"
+        },
+        {
+          "on": "The",
+          "picture": "Wave beside a four-storey building, height line",
+          "camera": "Tilt up the wave",
+          "join": "cut"
+        },
+        {
+          "on": "fifteen",
+          "picture": "reveal inside the shot",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "It",
+          "picture": "Water crashes over the wall",
+          "camera": "Camera shake, follow the water",
+          "join": "whip"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S05_flood",
+      "beat": "flood",
+      "narration": "The generators sat in low rooms. So did the switchboards and many batteries. Water filled the rooms, and cooling stopped.",
+      "emphasis": [],
+      "visual": "Cutaway: generators below ground level",
+      "camera": "Drop down through the floors",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "The",
+          "picture": "Cutaway: generators below ground level",
+          "camera": "Drop down through the floors",
+          "join": "cut"
+        },
+        {
+          "on": "So",
+          "picture": "Switchboards, battery racks in the same level",
+          "camera": "Pan across the basement",
+          "join": "cut"
+        },
+        {
+          "on": "Water",
+          "picture": "Rooms flood, lamps die one by one",
+          "camera": "Water line rises past the lens",
+          "join": "cut"
+        },
+        {
+          "on": "cooling",
+          "picture": "A pump stops turning",
+          "camera": "Push in on the stopped pump",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S06_hydrogen",
+      "beat": "hydrogen",
+      "narration": "The fuel began to overheat. Its metal casing reacted with the steam. That reaction made hydrogen gas. The gas collected under the roof. The reactors had already shut down. Hydrogen explosions tore the buildings open.",
+      "emphasis": [],
+      "visual": "Rods turn from orange to white",
+      "camera": "Push in tight",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "The",
+          "picture": "Rods turn from orange to white",
+          "camera": "Push in tight",
+          "join": "whip"
+        },
+        {
+          "on": "Its",
+          "picture": "Rod surface cracking, steam touching metal",
+          "camera": "Macro slide along the rod",
+          "join": "cut"
+        },
+        {
+          "on": "That",
+          "picture": "Small bubbles labelled H2",
+          "camera": "Follow one bubble up",
+          "join": "cut"
+        },
+        {
+          "on": "The",
+          "picture": "Pale cloud grows under the roof",
+          "camera": "Tilt up to the roof",
+          "join": "cut"
+        },
+        {
+          "on": "reactors",
+          "picture": "Green OFF lamp in the foreground",
+          "camera": "Rack focus from lamp to roof",
+          "join": "cut"
+        },
+        {
+          "on": "Hydrogen",
+          "picture": "Roof blows apart",
+          "camera": "Shockwave shake, fast pull-back",
+          "join": "whip"
+        },
+        {
+          "on": "tore",
+          "picture": "Debris flying past the lens",
+          "camera": "Fast push through the debris",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S07_survivor",
+      "beat": "surprise",
+      "narration": "But one diesel generator kept running. It was cooled by air, not seawater. It alone kept two reactors safe.",
+      "emphasis": [],
+      "visual": "One lit generator in a dark site",
+      "camera": "Fast push to the single light",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "But",
+          "picture": "One lit generator in a dark site",
+          "camera": "Fast push to the single light",
+          "join": "whip"
+        },
+        {
+          "on": "It",
+          "picture": "Fan spinning on a dry generator",
+          "camera": "Orbit the fan",
+          "join": "cut"
+        },
+        {
+          "on": "air,",
+          "picture": "reveal inside the shot",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "It",
+          "picture": "Units 5 and 6 light up",
+          "camera": "Pull out to show both",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S08_passive",
+      "beat": "payoff",
+      "narration": "Some newer designs now store water up high. Gravity does the work of the pumps. No grid and no operator are needed. That holds for three full days. The safest backup pump is no pump at all.",
+      "emphasis": [],
+      "visual": "Modern plant, big tank above",
+      "camera": "Tilt up to the tank",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Some",
+          "picture": "Modern plant, big tank above",
+          "camera": "Tilt up to the tank",
+          "join": "whip"
+        },
+        {
+          "on": "Gravity",
+          "picture": "Water falls, a loop circulates",
+          "camera": "Follow the water down",
+          "join": "cut"
+        },
+        {
+          "on": "No",
+          "picture": "Dark grid, empty chair, water still moving",
+          "camera": "Slow pan from chair to loop",
+          "join": "cut"
+        },
+        {
+          "on": "That",
+          "picture": "Clock runs 72 hours",
+          "camera": "Push in on the clock",
+          "join": "cut"
+        },
+        {
+          "on": "The",
+          "picture": "The pump fades out, water keeps circling",
+          "camera": "Long slow pull-out, hold",
+          "join": "cut"
+        },
+        {
+          "on": "pump",
+          "picture": "reveal inside the shot",
+          "cut": false,
+          "reveal": true
+        }
+      ],
+      "sfx": []
+    }
+  ],
+  "youtube": {
+    "title": "The Reactor Is Off. Why Can It Melt?",
+    "description": "",
+    "tags": []
+  },
+  "sources_checked": [
+    "see research_notes.md"
+  ],
+  "unverified": [],
+  "delivery": {
+    "A nuclear plant just lost outside power.": {
+      "speed": 0.98,
+      "pause": 0.3
+    },
+    "Its off switch still works.": {
+      "speed": 1.03,
+      "pause": 0.19
+    },
+    "Control rods stop it in seconds.": {
+      "speed": 1.0,
+      "pause": 0.3
+    },
+    "So why can the fuel still melt?": {
+      "speed": 0.98,
+      "pause": 0.3
+    },
+    "Stopping the reaction does not stop the heat.": {
+      "speed": 0.98,
+      "pause": 0.33
+    },
+    "Split atoms in the fuel keep breaking down.": {
+      "speed": 0.98,
+      "pause": 0.4
+    },
+    "At first, that makes six percent of full power.": {
+      "speed": 0.98,
+      "pause": 0.39
+    },
+    "In a big plant, that's about two hundred megawatts.": {
+      "speed": 0.98,
+      "pause": 0.37
+    },
+    "That is a hundred thousand kettles, all boiling.": {
+      "speed": 0.98,
+      "pause": 0.68
+    },
+    "So water must keep moving past the fuel.": {
+      "speed": 0.98,
+      "pause": 0.23
+    },
+    "If it stops, the water boils away.": {
+      "speed": 0.98,
+      "pause": 0.55
+    },
+    "But the pumps run on electricity.": {
+      "speed": 1.22,
+      "pause": 0.38
+    },
+    "And the electricity has just gone.": {
+      "speed": 1.02,
+      "pause": 0.58
+    },
+    "So giant diesel generators wake up by themselves.": {
+      "speed": 0.98,
+      "pause": 0.15
+    },
+    "Within seconds, the pumps are spinning again.": {
+      "speed": 0.98,
+      "pause": 0.64
+    },
+    "So is the problem finally solved?": {
+      "speed": 1.22,
+      "pause": 0.59
+    },
+    "In 2011, Japan's Fukushima plant faced this test.": {
+      "speed": 0.98,
+      "pause": 0.33
+    },
+    "Its diesels started exactly as designed.": {
+      "speed": 0.98,
+      "pause": 0.49
+    },
+    "Then, within an hour, the sea arrived.": {
+      "speed": 0.98,
+      "pause": 0.53
+    },
+    "The wave stood about fifteen meters high.": {
+      "speed": 1.03,
+      "pause": 0.21
+    },
+    "It poured straight over the sea wall.": {
+      "speed": 0.98,
+      "pause": 0.47
+    },
+    "The generators sat in low rooms.": {
+      "speed": 1.04,
+      "pause": 0.32
+    },
+    "So did the switchboards and many batteries.": {
+      "speed": 1.04,
+      "pause": 0.36
+    },
+    "Water filled the rooms, and cooling stopped.": {
+      "speed": 0.98,
+      "pause": 0.7
+    },
+    "The fuel began to overheat.": {
+      "speed": 1.2,
+      "pause": 0.33
+    },
+    "Its metal casing reacted with the steam.": {
+      "speed": 1.09,
+      "pause": 0.45
+    },
+    "That reaction made hydrogen gas.": {
+      "speed": 1.0,
+      "pause": 0.3
+    },
+    "The gas collected under the roof.": {
+      "speed": 1.1,
+      "pause": 0.39
+    },
+    "The reactors had already shut down.": {
+      "speed": 1.19,
+      "pause": 0.49
+    },
+    "Hydrogen explosions tore the buildings open.": {
+      "speed": 1.07,
+      "pause": 0.7
+    },
+    "But one diesel generator kept running.": {
+      "speed": 1.17,
+      "pause": 0.32
+    },
+    "It was cooled by air, not seawater.": {
+      "speed": 1.06,
+      "pause": 0.43
+    },
+    "It alone kept two reactors safe.": {
+      "speed": 1.0,
+      "pause": 0.7
+    },
+    "Some newer designs now store water up high.": {
+      "speed": 0.98,
+      "pause": 0.29
+    },
+    "Gravity does the work of the pumps.": {
+      "speed": 1.18,
+      "pause": 0.23
+    },
+    "No grid and no operator are needed.": {
+      "speed": 1.05,
+      "pause": 0.45
+    },
+    "That holds for three full days.": {
+      "speed": 1.01,
+      "pause": 0.5
+    },
+    "The safest backup pump is no pump at all.": {
+      "speed": 1.0,
+      "pause": 0.3
+    }
+  }
+}

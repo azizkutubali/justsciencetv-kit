@@ -34,7 +34,8 @@ def main():
     problems, warnings, cuts = [], [], []
 
     voice = spec.get("voice", {}).get("voice", "am_liam")
-    if not re.match(r"a[mf]_", voice):
+    recorded = spec.get("voice", {}).get("engine") == "recorded"  # owner-supplied narration
+    if not recorded and not re.match(r"a[mf]_", voice):
         problems.append(f"voice '{voice}' is not US English (use am_liam)")
 
     words = [w for s in scenes for w in s.get("captions", [])]

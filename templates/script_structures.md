@@ -1,6 +1,6 @@
 # Script structures (menu)
 
-Pick ONE per video. It must differ from the last 3 videos in `log/video_log.csv`. Combine only if the video still feels clearly different from the last one.
+Every structure runs on the engine in `script_framework.md` (rule J8). Pick ONE per video. It must differ from the last 3 videos in `log/video_log.csv`. Combine only if the video still feels clearly different from the last one.
 
 Target (Shorts): 90–130 seconds, 280–420 spoken words (about 190 words per minute).
 Target (long-form, rule H): 6–10 minutes, about 1,000–1,600 spoken words, split into 4–7 chapters. Each chapter opens with a question the viewer wants answered and ends with a hook into the next; something new on screen every 30–45 seconds.
@@ -17,7 +17,7 @@ Beats: The obvious fix fails at this scale → the real procedure, step by step 
 Ending: reveal that the hard part is not what people assume.
 
 ## 3. Myth bust
-Hook: "Everyone thinks X is why Y works. It isn't."
+Hook: show X apparently doing the job, then break it at once (no "Everyone thinks..." preamble, rule J1).
 Beats: Show the myth working on screen → show where it breaks → the real mechanism → how to spot it in daily life.
 Ending: a "next time you see it, notice..." callback.
 
@@ -48,4 +48,4 @@ Ending: what happens at the end of the journey.
 - Name terms only when the idea is already understood.
 - Include our own angle (research notes → "Our original angle").
 - Avoid stand-alone sentences of 3 words or fewer.
-- The ending line must be different from the last 3 videos' endings. A "send this to that friend who..." line is allowed at most every third video.
+- The ending line must be different from the last 3 videos' endings. No call to action of any kind, including "send this to that friend..." (rule C6).

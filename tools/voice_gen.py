@@ -20,6 +20,9 @@ Notes:
 - Pronunciation fixes come from tools/pronunciation.json (spoken replacements and phoneme replacements).
 - Very short sentences (3 words or fewer) are synthesised together with the next sentence and split at the
   quietest point, because stand-alone short sentences come out unclear with this voice.
+- Optional lively delivery: scenes.json may hold "delivery": {sentence: {"say", "speed", "pause"}} (what
+  the voice reads, how fast, silence after it). Captions keep the narration wording. "voice": {"polish": true}
+  adds a little presence (EQ). Without these keys nothing changes.
 - The offline recogniser is a WEAK check. A human must listen to the final voiceover.
 """
 import argparse, json, os, re, subprocess, sys
@@ -78,8 +81,12 @@ def main():
             p = p.replace(a, b)
         return p
 
+    delivery = spec.get("delivery", {})
+
     def synth(t):
-        a, _ = k.create(phon(t), voice=voice, speed=speed, lang="en-us", is_phonemes=True)
+        d = delivery.get(t, {})
+        a, _ = k.create(phon(d.get("say", t)), voice=voice, speed=d.get("speed", speed), lang="en-us",
+                        is_phonemes=True)
         return a.astype(np.float32)
 
     def asr(x):
@@ -121,11 +128,13 @@ def main():
                 miss = [w for w in exp if w not in got]
                 report.append({"scene": s["id"], "sentence": sen, "score": round(1 - len(miss) / max(1, len(exp)), 2), "unheard": miss})
                 if i + 1 < len(sents):
-                    chunks.append(np.zeros(int(PAUSE * SR), dtype=np.float32))
+                    gap = delivery.get(sen, {}).get("pause", PAUSE)
+                    chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
                 i += 1
         audio = np.concatenate(chunks)
-        dur = len(audio) / SR + TAIL
-        parts += [audio, np.zeros(int(TAIL * SR), dtype=np.float32)]
+        tail = max(TAIL, delivery.get(sents[-1], {}).get("pause", 0))
+        dur = len(audio) / SR + tail
+        parts += [audio, np.zeros(int(tail * SR), dtype=np.float32)]
 
         bold = {re.sub(r"[^\w']", "", w).lower() for w in s.get("emphasis", [])}
         caps, cur = [], t
@@ -139,7 +148,7 @@ def main():
                 caps.append({"word": w, "start": round(c, 3), "end": round(c + d, 3),
                              "bold": re.sub(r"[^\w']", "", w).lower() in bold})
                 c += d
-            cur += sd + (PAUSE if si < len(info) - 1 else 0)
+            cur += sd + (delivery.get(sen, {}).get("pause", PAUSE) if si < len(info) - 1 else 0)
         s.update(start=round(t, 3), duration=round(dur, 3), end=round(t + dur, 3),
                  word_count=len(caps), captions=caps)
         t += dur
@@ -150,7 +159,10 @@ def main():
     json.dump(spec, open(os.path.join(args.out, "scenes_timed.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     raw = os.path.join(args.out, "voiceover_raw.wav")
     sf.write(raw, np.concatenate(parts), SR)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-16:TP=-1.5:LRA=7",
+    chain = "loudnorm=I=-16:TP=-1.5:LRA=7"
+    if spec.get("voice", {}).get("polish"):
+        chain = "equalizer=f=3500:t=q:w=1:g=3," + chain
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", chain,
                     "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "160k",
                     os.path.join(args.out, "voiceover.mp3")], check=True)
     for f in ("_t.wav", "_t.raw", "voiceover_raw.wav"):

@@ -1,0 +1,154 @@
+{
+ "A nuclear plant just lost outside power.": {
+  "speed": 0.98,
+  "pause": 0.3
+ },
+ "Its off switch still works.": {
+  "speed": 1.03,
+  "pause": 0.19
+ },
+ "Control rods stop it in seconds.": {
+  "speed": 1.0,
+  "pause": 0.3
+ },
+ "So why can the fuel still melt?": {
+  "speed": 0.98,
+  "pause": 0.3
+ },
+ "Stopping the reaction does not stop the heat.": {
+  "speed": 0.98,
+  "pause": 0.33
+ },
+ "Split atoms in the fuel keep breaking down.": {
+  "speed": 0.98,
+  "pause": 0.4
+ },
+ "At first, that makes six percent of full power.": {
+  "speed": 0.98,
+  "pause": 0.39
+ },
+ "In a big plant, that's about two hundred megawatts.": {
+  "speed": 0.98,
+  "pause": 0.37
+ },
+ "That is a hundred thousand kettles, all boiling.": {
+  "speed": 0.98,
+  "pause": 0.68
+ },
+ "So water must keep moving past the fuel.": {
+  "speed": 0.98,
+  "pause": 0.23
+ },
+ "If it stops, the water boils away.": {
+  "speed": 0.98,
+  "pause": 0.55
+ },
+ "But the pumps run on electricity.": {
+  "speed": 1.22,
+  "pause": 0.38
+ },
+ "And the electricity has just gone.": {
+  "speed": 1.02,
+  "pause": 0.58
+ },
+ "So giant diesel generators wake up by themselves.": {
+  "speed": 0.98,
+  "pause": 0.15
+ },
+ "Within seconds, the pumps are spinning again.": {
+  "speed": 0.98,
+  "pause": 0.64
+ },
+ "So is the problem finally solved?": {
+  "speed": 1.22,
+  "pause": 0.59
+ },
+ "In 2011, Japan's Fukushima plant faced this test.": {
+  "speed": 0.98,
+  "pause": 0.33
+ },
+ "Its diesels started exactly as designed.": {
+  "speed": 0.98,
+  "pause": 0.49
+ },
+ "Then, within an hour, the sea arrived.": {
+  "speed": 0.98,
+  "pause": 0.53
+ },
+ "The wave stood about fifteen meters high.": {
+  "speed": 1.03,
+  "pause": 0.21
+ },
+ "It poured straight over the sea wall.": {
+  "speed": 0.98,
+  "pause": 0.47
+ },
+ "The generators sat in low rooms.": {
+  "speed": 1.04,
+  "pause": 0.32
+ },
+ "So did the switchboards and many batteries.": {
+  "speed": 1.04,
+  "pause": 0.36
+ },
+ "Water filled the rooms, and cooling stopped.": {
+  "speed": 0.98,
+  "pause": 0.7
+ },
+ "The fuel began to overheat.": {
+  "speed": 1.2,
+  "pause": 0.33
+ },
+ "Its metal casing reacted with the steam.": {
+  "speed": 1.09,
+  "pause": 0.45
+ },
+ "That reaction made hydrogen gas.": {
+  "speed": 1.0,
+  "pause": 0.3
+ },
+ "The gas collected under the roof.": {
+  "speed": 1.1,
+  "pause": 0.39
+ },
+ "The reactors had already shut down.": {
+  "speed": 1.19,
+  "pause": 0.49
+ },
+ "Hydrogen explosions tore the buildings open.": {
+  "speed": 1.07,
+  "pause": 0.7
+ },
+ "But one diesel generator kept running.": {
+  "speed": 1.17,
+  "pause": 0.32
+ },
+ "It was cooled by air, not seawater.": {
+  "speed": 1.06,
+  "pause": 0.43
+ },
+ "It alone kept two reactors safe.": {
+  "speed": 1.0,
+  "pause": 0.7
+ },
+ "Some newer designs now store water up high.": {
+  "speed": 0.98,
+  "pause": 0.29
+ },
+ "Gravity does the work of the pumps.": {
+  "speed": 1.18,
+  "pause": 0.23
+ },
+ "No grid and no operator are needed.": {
+  "speed": 1.05,
+  "pause": 0.45
+ },
+ "That holds for three full days.": {
+  "speed": 1.01,
+  "pause": 0.5
+ },
+ "The safest backup pump is no pump at all.": {
+  "speed": 1.0,
+  "pause": 0.3
+ }
+}

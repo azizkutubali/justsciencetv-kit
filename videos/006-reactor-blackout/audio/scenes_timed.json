@@ -1,0 +1,2247 @@
+{
+  "project": "006_reactor_blackout",
+  "status": "approved_script_v2",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_length_sec": 99.7
+  },
+  "voice": {
+    "engine": "recorded",
+    "voice": "owner reference recording",
+    "source": "audio/reference_voice.wav",
+    "approved": "owner, 2026-12-12 (exception to rule C1)"
+  },
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "A nuclear plant just lost all outside power. Its off switch still works perfectly. Control rods stop the reaction in seconds. So why can the fuel still melt?",
+      "emphasis": [],
+      "visual": "Plant at night, every light dies at once",
+      "camera": "Fast push-in on the plant",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "A",
+          "picture": "Plant at night, every light dies at once",
+          "camera": "Fast push-in on the plant",
+          "join": "cut"
+        },
+        {
+          "on": "Its",
+          "picture": "A big red switch is thrown, green OFF lamp",
+          "camera": "Snap zoom on the lamp",
+          "join": "cut"
+        },
+        {
+          "on": "Control",
+          "picture": "Cutaway: rods slam into the core",
+          "camera": "Tilt following the rods",
+          "join": "whip"
+        },
+        {
+          "on": "So",
+          "picture": "Core glows orange under the OFF lamp",
+          "camera": "Slow push into the glow",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 0.0,
+      "duration": 9.561,
+      "end": 9.561,
+      "word_count": 28,
+      "captions": [
+        {
+          "word": "A",
+          "start": 0.09,
+          "end": 0.144,
+          "bold": false
+        },
+        {
+          "word": "nuclear",
+          "start": 0.144,
+          "end": 0.586,
+          "bold": false
+        },
+        {
+          "word": "plant",
+          "start": 0.586,
+          "end": 0.929,
+          "bold": false
+        },
+        {
+          "word": "just",
+          "start": 0.929,
+          "end": 1.199,
+          "bold": false
+        },
+        {
+          "word": "lost",
+          "start": 1.199,
+          "end": 1.533,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 1.533,
+          "end": 1.894,
+          "bold": false
+        },
+        {
+          "word": "outside",
+          "start": 1.894,
+          "end": 2.335,
+          "bold": false
+        },
+        {
+          "word": "power.",
+          "start": 2.335,
+          "end": 2.732,
+          "bold": false
+        },
+        {
+          "word": "Its",
+          "start": 2.84,
+          "end": 2.967,
+          "bold": false
+        },
+        {
+          "word": "off",
+          "start": 2.967,
+          "end": 3.201,
+          "bold": false
+        },
+        {
+          "word": "switch",
+          "start": 3.201,
+          "end": 3.526,
+          "bold": false
+        },
+        {
+          "word": "still",
+          "start": 3.526,
+          "end": 3.769,
+          "bold": false
+        },
+        {
+          "word": "works",
+          "start": 3.769,
+          "end": 3.977,
+          "bold": false
+        },
+        {
+          "word": "perfectly.",
+          "start": 3.977,
+          "end": 4.509,
+          "bold": false
+        },
+        {
+          "word": "Control",
+          "start": 4.617,
+          "end": 5.05,
+          "bold": false
+        },
+        {
+          "word": "rods",
+          "start": 5.05,
+          "end": 5.356,
+          "bold": false
+        },
+        {
+          "word": "stop",
+          "start": 5.356,
+          "end": 5.645,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 5.645,
+          "end": 5.717,
+          "bold": false
+        },
+        {
+          "word": "reaction",
+          "start": 5.717,
+          "end": 6.195,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 6.195,
+          "end": 6.294,
+          "bold": false
+        },
+        {
+          "word": "seconds.",
+          "start": 6.294,
+          "end": 6.835,
+          "bold": false
+        },
+        {
+          "word": "So",
+          "start": 6.943,
+          "end": 7.115,
+          "bold": false
+        },
+        {
+          "word": "why",
+          "start": 7.115,
+          "end": 7.484,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 7.484,
+          "end": 7.647,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 7.647,
+          "end": 7.719,
+          "bold": false
+        },
+        {
+          "word": "fuel",
+          "start": 7.719,
+          "end": 8.143,
+          "bold": false
+        },
+        {
+          "word": "still",
+          "start": 8.143,
+          "end": 8.449,
+          "bold": false
+        },
+        {
+          "word": "melt?",
+          "start": 8.449,
+          "end": 8.9,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S02_heat",
+      "beat": "heat",
+      "narration": "Stopping the reaction does not stop the heat. Split atoms in the fuel keep breaking down. At first, that makes six percent of full power. In a big plant, that's about two hundred megawatts. That is a hundred thousand kettles, all boiling.",
+      "emphasis": [],
+      "visual": "Chain reaction freezes, orange stays",
+      "camera": "Orbit around the core",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Stopping",
+          "picture": "Chain reaction freezes, orange stays",
+          "camera": "Orbit around the core",
+          "join": "cut"
+        },
+        {
+          "on": "Split",
+          "picture": "Inside a fuel pellet, fragments flickering",
+          "camera": "Macro zoom through the casing",
+          "join": "whip"
+        },
+        {
+          "on": "breaking",
+          "picture": "One atom splits again, a spark flies",
+          "camera": "Punch in",
+          "join": "cut"
+        },
+        {
+          "on": "At",
+          "picture": "Gauge drops from 100 and stops at 6",
+          "camera": "Pan with the needle",
+          "join": "cut"
+        },
+        {
+          "on": "six",
+          "picture": "Gauge needle settling at six",
+          "camera": "Push in on the number",
+          "join": "cut"
+        },
+        {
+          "on": "In",
+          "picture": "\"200 MW\" stamps over the core",
+          "camera": "Pull out with a small shake",
+          "join": "cut"
+        },
+        {
+          "on": "two",
+          "picture": "200 MW lights a whole town's worth of roofs",
+          "cut": true,
+          "reveal": true,
+          "camera": "Snap pull-out",
+          "join": "cut"
+        },
+        {
+          "on": "That",
+          "picture": "Kettles multiply into a wall, steam",
+          "camera": "Fast pull-back",
+          "join": "whip"
+        },
+        {
+          "on": "all",
+          "picture": "The whole wall of kettles boils over",
+          "camera": "Shake with the steam",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 9.561,
+      "duration": 15.49,
+      "end": 25.051,
+      "word_count": 42,
+      "captions": [
+        {
+          "word": "Stopping",
+          "start": 9.611,
+          "end": 10.001,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 10.001,
+          "end": 10.071,
+          "bold": false
+        },
+        {
+          "word": "reaction",
+          "start": 10.071,
+          "end": 10.661,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 10.661,
+          "end": 10.931,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 10.931,
+          "end": 11.281,
+          "bold": false
+        },
+        {
+          "word": "stop",
+          "start": 11.281,
+          "end": 11.641,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 11.641,
+          "end": 11.731,
+          "bold": false
+        },
+        {
+          "word": "heat.",
+          "start": 11.731,
+          "end": 12.101,
+          "bold": false
+        },
+        {
+          "word": "Split",
+          "start": 12.431,
+          "end": 12.891,
+          "bold": false
+        },
+        {
+          "word": "atoms",
+          "start": 12.891,
+          "end": 13.311,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 13.311,
+          "end": 13.391,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 13.391,
+          "end": 13.471,
+          "bold": false
+        },
+        {
+          "word": "fuel",
+          "start": 13.471,
+          "end": 13.931,
+          "bold": false
+        },
+        {
+          "word": "keep",
+          "start": 13.931,
+          "end": 14.351,
+          "bold": false
+        },
+        {
+          "word": "breaking",
+          "start": 14.351,
+          "end": 14.741,
+          "bold": false
+        },
+        {
+          "word": "down.",
+          "start": 14.741,
+          "end": 15.161,
+          "bold": false
+        },
+        {
+          "word": "At",
+          "start": 15.561,
+          "end": 15.681,
+          "bold": false
+        },
+        {
+          "word": "first,",
+          "start": 15.681,
+          "end": 16.051,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 16.051,
+          "end": 16.311,
+          "bold": false
+        },
+        {
+          "word": "makes",
+          "start": 16.311,
+          "end": 16.591,
+          "bold": false
+        },
+        {
+          "word": "six",
+          "start": 16.591,
+          "end": 16.891,
+          "bold": false
+        },
+        {
+          "word": "percent",
+          "start": 16.891,
+          "end": 17.371,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 17.371,
+          "end": 17.451,
+          "bold": false
+        },
+        {
+          "word": "full",
+          "start": 17.451,
+          "end": 17.721,
+          "bold": false
+        },
+        {
+          "word": "power.",
+          "start": 17.721,
+          "end": 18.201,
+          "bold": false
+        },
+        {
+          "word": "In",
+          "start": 18.591,
+          "end": 18.671,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 18.671,
+          "end": 18.711,
+          "bold": false
+        },
+        {
+          "word": "big",
+          "start": 18.711,
+          "end": 18.921,
+          "bold": false
+        },
+        {
+          "word": "plant,",
+          "start": 18.921,
+          "end": 19.311,
+          "bold": false
+        },
+        {
+          "word": "that's",
+          "start": 19.311,
+          "end": 19.581,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 19.581,
+          "end": 19.941,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 19.941,
+          "end": 20.241,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 20.241,
+          "end": 20.691,
+          "bold": false
+        },
+        {
+          "word": "megawatts.",
+          "start": 20.691,
+          "end": 21.301,
+          "bold": false
+        },
+        {
+          "word": "That",
+          "start": 21.671,
+          "end": 21.851,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 21.851,
+          "end": 22.031,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 22.031,
+          "end": 22.091,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 22.091,
+          "end": 22.661,
+          "bold": false
+        },
+        {
+          "word": "thousand",
+          "start": 22.661,
+          "end": 23.201,
+          "bold": false
+        },
+        {
+          "word": "kettles,",
+          "start": 23.201,
+          "end": 23.641,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 23.641,
+          "end": 23.931,
+          "bold": false
+        },
+        {
+          "word": "boiling.",
+          "start": 23.931,
+          "end": 24.421,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S03_cooling",
+      "beat": "cooling",
+      "narration": "So water must keep moving past the fuel. If it stops, the water boils away. But the pumps run on electricity. And the electricity has just gone. So giant diesel generators wake up by themselves. Within seconds, the pumps are spinning again.",
+      "emphasis": [],
+      "visual": "Blue water streaming up between rods",
+      "camera": "Follow the water upward",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "So",
+          "picture": "Blue water streaming up between rods",
+          "camera": "Follow the water upward",
+          "join": "whip"
+        },
+        {
+          "on": "If",
+          "picture": "Bubbles, water level falls, rods exposed",
+          "camera": "Tilt down with the level",
+          "join": "cut"
+        },
+        {
+          "on": "But",
+          "picture": "Pump motor and its power cable",
+          "camera": "Track along the cable",
+          "join": "cut"
+        },
+        {
+          "on": "And",
+          "picture": "Cable ends at a fallen pylon, pump stops",
+          "camera": "Whip pan to the pylon",
+          "join": "whip"
+        },
+        {
+          "on": "So",
+          "picture": "Diesel engine shakes to life",
+          "camera": "Low-angle push, shake",
+          "join": "cut"
+        },
+        {
+          "on": "wake",
+          "picture": "Smoke puffs from the exhaust stacks",
+          "camera": "Tilt up the stacks",
+          "join": "cut"
+        },
+        {
+          "on": "Within",
+          "picture": "Impeller spins, water flows, lamps green",
+          "camera": "Spin-in on the impeller",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 25.051,
+      "duration": 15.9,
+      "end": 40.951,
+      "word_count": 42,
+      "captions": [
+        {
+          "word": "So",
+          "start": 25.101,
+          "end": 25.261,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 25.261,
+          "end": 25.771,
+          "bold": false
+        },
+        {
+          "word": "must",
+          "start": 25.771,
+          "end": 26.011,
+          "bold": false
+        },
+        {
+          "word": "keep",
+          "start": 26.011,
+          "end": 26.241,
+          "bold": false
+        },
+        {
+          "word": "moving",
+          "start": 26.241,
+          "end": 26.641,
+          "bold": false
+        },
+        {
+          "word": "past",
+          "start": 26.641,
+          "end": 27.001,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 27.001,
+          "end": 27.081,
+          "bold": false
+        },
+        {
+          "word": "fuel.",
+          "start": 27.081,
+          "end": 27.591,
+          "bold": false
+        },
+        {
+          "word": "If",
+          "start": 27.821,
+          "end": 27.931,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 27.931,
+          "end": 28.021,
+          "bold": false
+        },
+        {
+          "word": "stops,",
+          "start": 28.021,
+          "end": 28.461,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 28.671,
+          "end": 28.761,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 28.761,
+          "end": 29.061,
+          "bold": false
+        },
+        {
+          "word": "boils",
+          "start": 29.061,
+          "end": 29.451,
+          "bold": false
+        },
+        {
+          "word": "away.",
+          "start": 29.451,
+          "end": 29.851,
+          "bold": false
+        },
+        {
+          "word": "But",
+          "start": 30.401,
+          "end": 30.511,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 30.511,
+          "end": 30.581,
+          "bold": false
+        },
+        {
+          "word": "pumps",
+          "start": 30.581,
+          "end": 30.901,
+          "bold": false
+        },
+        {
+          "word": "run",
+          "start": 30.901,
+          "end": 31.141,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 31.141,
+          "end": 31.261,
+          "bold": false
+        },
+        {
+          "word": "electricity.",
+          "start": 31.261,
+          "end": 31.981,
+          "bold": false
+        },
+        {
+          "word": "And",
+          "start": 32.361,
+          "end": 32.451,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 32.451,
+          "end": 32.511,
+          "bold": false
+        },
+        {
+          "word": "electricity",
+          "start": 32.511,
+          "end": 33.291,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 33.291,
+          "end": 33.551,
+          "bold": false
+        },
+        {
+          "word": "just",
+          "start": 33.551,
+          "end": 33.811,
+          "bold": false
+        },
+        {
+          "word": "gone.",
+          "start": 33.811,
+          "end": 34.321,
+          "bold": false
+        },
+        {
+          "word": "So",
+          "start": 34.901,
+          "end": 35.081,
+          "bold": false
+        },
+        {
+          "word": "giant",
+          "start": 35.081,
+          "end": 35.571,
+          "bold": false
+        },
+        {
+          "word": "diesel",
+          "start": 35.571,
+          "end": 36.041,
+          "bold": false
+        },
+        {
+          "word": "generators",
+          "start": 36.041,
+          "end": 36.641,
+          "bold": false
+        },
+        {
+          "word": "wake",
+          "start": 36.641,
+          "end": 36.931,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 36.931,
+          "end": 37.111,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 37.111,
+          "end": 37.331,
+          "bold": false
+        },
+        {
+          "word": "themselves.",
+          "start": 37.331,
+          "end": 37.961,
+          "bold": false
+        },
+        {
+          "word": "Within",
+          "start": 38.111,
+          "end": 38.431,
+          "bold": false
+        },
+        {
+          "word": "seconds,",
+          "start": 38.431,
+          "end": 38.951,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 38.951,
+          "end": 39.151,
+          "bold": false
+        },
+        {
+          "word": "pumps",
+          "start": 39.151,
+          "end": 39.471,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 39.471,
+          "end": 39.591,
+          "bold": false
+        },
+        {
+          "word": "spinning",
+          "start": 39.591,
+          "end": 40.011,
+          "bold": false
+        },
+        {
+          "word": "again.",
+          "start": 40.011,
+          "end": 40.361,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S04_headfake",
+      "beat": "head_fake",
+      "narration": "So is the problem finally solved? In 2011, Japan's Fukushima plant faced this test. Its diesels started exactly as designed. Then, within an hour, the sea arrived. The wave stood about fifteen meters high. It poured straight over the sea wall.",
+      "emphasis": [],
+      "visual": "Calm green control board",
+      "camera": "Slow pull-out",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "So",
+          "picture": "Calm green control board",
+          "camera": "Slow pull-out",
+          "join": "cut"
+        },
+        {
+          "on": "In",
+          "picture": "Date stamp over the coastline and plant",
+          "camera": "Map zoom down to the coast",
+          "join": "whip"
+        },
+        {
+          "on": "Japan's",
+          "picture": "Close on the plant at the water's edge",
+          "camera": "Push in from the sea",
+          "join": "cut"
+        },
+        {
+          "on": "Its",
+          "picture": "Generators running, green ticks",
+          "camera": "Pan along the row",
+          "join": "cut"
+        },
+        {
+          "on": "exactly",
+          "picture": "Close on a green status lamp",
+          "camera": "Snap zoom",
+          "join": "cut"
+        },
+        {
+          "on": "Then,",
+          "picture": "Dark swell rising on the horizon",
+          "camera": "Push toward the horizon",
+          "join": "cut"
+        },
+        {
+          "on": "sea",
+          "picture": "Dark water filling the frame",
+          "camera": "Low push over the water",
+          "join": "cut"
+        },
+        {
+          "on": "The",
+          "picture": "Wave beside a four-storey building, height line",
+          "camera": "Tilt up the wave",
+          "join": "cut"
+        },
+        {
+          "on": "fifteen",
+          "picture": "reveal inside the shot",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "It",
+          "picture": "Water crashes over the wall",
+          "camera": "Camera shake, follow the water",
+          "join": "whip"
+        }
+      ],
+      "sfx": [],
+      "start": 40.951,
+      "duration": 17.24,
+      "end": 58.191,
+      "word_count": 41,
+      "captions": [
+        {
+          "word": "So",
+          "start": 41.001,
+          "end": 41.271,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 41.271,
+          "end": 41.431,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 41.431,
+          "end": 41.491,
+          "bold": false
+        },
+        {
+          "word": "problem",
+          "start": 41.491,
+          "end": 41.851,
+          "bold": false
+        },
+        {
+          "word": "finally",
+          "start": 41.851,
+          "end": 42.211,
+          "bold": false
+        },
+        {
+          "word": "solved?",
+          "start": 42.211,
+          "end": 42.691,
+          "bold": false
+        },
+        {
+          "word": "In",
+          "start": 43.281,
+          "end": 43.371,
+          "bold": false
+        },
+        {
+          "word": "2011,",
+          "start": 43.371,
+          "end": 44.291,
+          "bold": false
+        },
+        {
+          "word": "Japan's",
+          "start": 44.471,
+          "end": 44.931,
+          "bold": false
+        },
+        {
+          "word": "Fukushima",
+          "start": 44.931,
+          "end": 45.461,
+          "bold": false
+        },
+        {
+          "word": "plant",
+          "start": 45.461,
+          "end": 45.831,
+          "bold": false
+        },
+        {
+          "word": "faced",
+          "start": 45.831,
+          "end": 46.151,
+          "bold": false
+        },
+        {
+          "word": "this",
+          "start": 46.151,
+          "end": 46.411,
+          "bold": false
+        },
+        {
+          "word": "test.",
+          "start": 46.411,
+          "end": 46.801,
+          "bold": false
+        },
+        {
+          "word": "Its",
+          "start": 47.131,
+          "end": 47.311,
+          "bold": false
+        },
+        {
+          "word": "diesels",
+          "start": 47.311,
+          "end": 47.841,
+          "bold": false
+        },
+        {
+          "word": "started",
+          "start": 47.841,
+          "end": 48.271,
+          "bold": false
+        },
+        {
+          "word": "exactly",
+          "start": 48.271,
+          "end": 49.031,
+          "bold": false
+        },
+        {
+          "word": "as",
+          "start": 49.031,
+          "end": 49.171,
+          "bold": false
+        },
+        {
+          "word": "designed.",
+          "start": 49.171,
+          "end": 49.711,
+          "bold": false
+        },
+        {
+          "word": "Then,",
+          "start": 50.201,
+          "end": 50.581,
+          "bold": false
+        },
+        {
+          "word": "within",
+          "start": 50.581,
+          "end": 50.951,
+          "bold": false
+        },
+        {
+          "word": "an",
+          "start": 50.951,
+          "end": 51.051,
+          "bold": false
+        },
+        {
+          "word": "hour,",
+          "start": 51.051,
+          "end": 51.531,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 51.791,
+          "end": 51.891,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 51.891,
+          "end": 52.401,
+          "bold": false
+        },
+        {
+          "word": "arrived.",
+          "start": 52.401,
+          "end": 52.951,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 53.481,
+          "end": 53.541,
+          "bold": false
+        },
+        {
+          "word": "wave",
+          "start": 53.541,
+          "end": 53.861,
+          "bold": false
+        },
+        {
+          "word": "stood",
+          "start": 53.861,
+          "end": 54.101,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 54.101,
+          "end": 54.301,
+          "bold": false
+        },
+        {
+          "word": "fifteen",
+          "start": 54.301,
+          "end": 54.931,
+          "bold": false
+        },
+        {
+          "word": "meters",
+          "start": 54.931,
+          "end": 55.231,
+          "bold": false
+        },
+        {
+          "word": "high.",
+          "start": 55.231,
+          "end": 55.641,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 55.851,
+          "end": 55.971,
+          "bold": false
+        },
+        {
+          "word": "poured",
+          "start": 55.971,
+          "end": 56.271,
+          "bold": false
+        },
+        {
+          "word": "straight",
+          "start": 56.271,
+          "end": 56.871,
+          "bold": false
+        },
+        {
+          "word": "over",
+          "start": 56.871,
+          "end": 57.101,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 57.101,
+          "end": 57.201,
+          "bold": false
+        },
+        {
+          "word": "sea",
+          "start": 57.201,
+          "end": 57.421,
+          "bold": false
+        },
+        {
+          "word": "wall.",
+          "start": 57.421,
+          "end": 57.771,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S05_flood",
+      "beat": "flood",
+      "narration": "The generators sat in low rooms. So did the switchboards and many batteries. Water filled the rooms, and cooling stopped.",
+      "emphasis": [],
+      "visual": "Cutaway: generators below ground level",
+      "camera": "Drop down through the floors",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "The",
+          "picture": "Cutaway: generators below ground level",
+          "camera": "Drop down through the floors",
+          "join": "cut"
+        },
+        {
+          "on": "So",
+          "picture": "Switchboards, battery racks in the same level",
+          "camera": "Pan across the basement",
+          "join": "cut"
+        },
+        {
+          "on": "Water",
+          "picture": "Rooms flood, lamps die one by one",
+          "camera": "Water line rises past the lens",
+          "join": "cut"
+        },
+        {
+          "on": "cooling",
+          "picture": "A pump stops turning",
+          "camera": "Push in on the stopped pump",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 58.191,
+      "duration": 7.88,
+      "end": 66.071,
+      "word_count": 20,
+      "captions": [
+        {
+          "word": "The",
+          "start": 58.241,
+          "end": 58.321,
+          "bold": false
+        },
+        {
+          "word": "generators",
+          "start": 58.321,
+          "end": 58.921,
+          "bold": false
+        },
+        {
+          "word": "sat",
+          "start": 58.921,
+          "end": 59.211,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 59.211,
+          "end": 59.311,
+          "bold": false
+        },
+        {
+          "word": "low",
+          "start": 59.311,
+          "end": 59.611,
+          "bold": false
+        },
+        {
+          "word": "rooms.",
+          "start": 59.611,
+          "end": 60.141,
+          "bold": false
+        },
+        {
+          "word": "So",
+          "start": 60.461,
+          "end": 60.661,
+          "bold": false
+        },
+        {
+          "word": "did",
+          "start": 60.661,
+          "end": 60.791,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 60.791,
+          "end": 60.851,
+          "bold": false
+        },
+        {
+          "word": "switchboards",
+          "start": 60.851,
+          "end": 61.591,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 61.591,
+          "end": 61.721,
+          "bold": false
+        },
+        {
+          "word": "many",
+          "start": 61.721,
+          "end": 61.961,
+          "bold": false
+        },
+        {
+          "word": "batteries.",
+          "start": 61.961,
+          "end": 62.541,
+          "bold": false
+        },
+        {
+          "word": "Water",
+          "start": 62.901,
+          "end": 63.271,
+          "bold": false
+        },
+        {
+          "word": "filled",
+          "start": 63.271,
+          "end": 63.661,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 63.661,
+          "end": 63.721,
+          "bold": false
+        },
+        {
+          "word": "rooms,",
+          "start": 63.721,
+          "end": 64.211,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 64.361,
+          "end": 64.481,
+          "bold": false
+        },
+        {
+          "word": "cooling",
+          "start": 64.481,
+          "end": 64.901,
+          "bold": false
+        },
+        {
+          "word": "stopped.",
+          "start": 64.901,
+          "end": 65.411,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S06_hydrogen",
+      "beat": "hydrogen",
+      "narration": "The fuel began to overheat. Its metal casing reacted with the steam. That reaction made hydrogen gas. The gas collected under the roof. The reactors had already shut down. Hydrogen explosions tore the buildings open.",
+      "emphasis": [],
+      "visual": "Rods turn from orange to white",
+      "camera": "Push in tight",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "The",
+          "picture": "Rods turn from orange to white",
+          "camera": "Push in tight",
+          "join": "whip"
+        },
+        {
+          "on": "Its",
+          "picture": "Rod surface cracking, steam touching metal",
+          "camera": "Macro slide along the rod",
+          "join": "cut"
+        },
+        {
+          "on": "That",
+          "picture": "Small bubbles labelled H2",
+          "camera": "Follow one bubble up",
+          "join": "cut"
+        },
+        {
+          "on": "The",
+          "picture": "Pale cloud grows under the roof",
+          "camera": "Tilt up to the roof",
+          "join": "cut"
+        },
+        {
+          "on": "reactors",
+          "picture": "Green OFF lamp in the foreground",
+          "camera": "Rack focus from lamp to roof",
+          "join": "cut"
+        },
+        {
+          "on": "Hydrogen",
+          "picture": "Roof blows apart",
+          "camera": "Shockwave shake, fast pull-back",
+          "join": "whip"
+        },
+        {
+          "on": "tore",
+          "picture": "Debris flying past the lens",
+          "camera": "Fast push through the debris",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 66.071,
+      "duration": 14.18,
+      "end": 80.251,
+      "word_count": 35,
+      "captions": [
+        {
+          "word": "The",
+          "start": 66.121,
+          "end": 66.211,
+          "bold": false
+        },
+        {
+          "word": "fuel",
+          "start": 66.211,
+          "end": 66.591,
+          "bold": false
+        },
+        {
+          "word": "began",
+          "start": 66.591,
+          "end": 66.831,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 66.831,
+          "end": 66.891,
+          "bold": false
+        },
+        {
+          "word": "overheat.",
+          "start": 66.891,
+          "end": 67.581,
+          "bold": false
+        },
+        {
+          "word": "Its",
+          "start": 67.911,
+          "end": 68.091,
+          "bold": false
+        },
+        {
+          "word": "metal",
+          "start": 68.091,
+          "end": 68.391,
+          "bold": false
+        },
+        {
+          "word": "casing",
+          "start": 68.391,
+          "end": 68.841,
+          "bold": false
+        },
+        {
+          "word": "reacted",
+          "start": 68.841,
+          "end": 69.291,
+          "bold": false
+        },
+        {
+          "word": "with",
+          "start": 69.291,
+          "end": 69.451,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 69.451,
+          "end": 69.521,
+          "bold": false
+        },
+        {
+          "word": "steam.",
+          "start": 69.521,
+          "end": 70.001,
+          "bold": false
+        },
+        {
+          "word": "That",
+          "start": 70.451,
+          "end": 70.571,
+          "bold": false
+        },
+        {
+          "word": "reaction",
+          "start": 70.571,
+          "end": 71.211,
+          "bold": false
+        },
+        {
+          "word": "made",
+          "start": 71.211,
+          "end": 71.441,
+          "bold": false
+        },
+        {
+          "word": "hydrogen",
+          "start": 71.441,
+          "end": 72.101,
+          "bold": false
+        },
+        {
+          "word": "gas.",
+          "start": 72.101,
+          "end": 72.581,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 72.881,
+          "end": 73.031,
+          "bold": false
+        },
+        {
+          "word": "gas",
+          "start": 73.031,
+          "end": 73.371,
+          "bold": false
+        },
+        {
+          "word": "collected",
+          "start": 73.371,
+          "end": 73.861,
+          "bold": false
+        },
+        {
+          "word": "under",
+          "start": 73.861,
+          "end": 74.021,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 74.021,
+          "end": 74.121,
+          "bold": false
+        },
+        {
+          "word": "roof.",
+          "start": 74.121,
+          "end": 74.521,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 74.911,
+          "end": 75.001,
+          "bold": false
+        },
+        {
+          "word": "reactors",
+          "start": 75.001,
+          "end": 75.471,
+          "bold": false
+        },
+        {
+          "word": "had",
+          "start": 75.471,
+          "end": 75.581,
+          "bold": false
+        },
+        {
+          "word": "already",
+          "start": 75.581,
+          "end": 75.931,
+          "bold": false
+        },
+        {
+          "word": "shut",
+          "start": 75.931,
+          "end": 76.161,
+          "bold": false
+        },
+        {
+          "word": "down.",
+          "start": 76.161,
+          "end": 76.541,
+          "bold": false
+        },
+        {
+          "word": "Hydrogen",
+          "start": 77.031,
+          "end": 77.531,
+          "bold": false
+        },
+        {
+          "word": "explosions",
+          "start": 77.531,
+          "end": 78.161,
+          "bold": false
+        },
+        {
+          "word": "tore",
+          "start": 78.161,
+          "end": 78.641,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 78.641,
+          "end": 78.741,
+          "bold": false
+        },
+        {
+          "word": "buildings",
+          "start": 78.741,
+          "end": 79.131,
+          "bold": false
+        },
+        {
+          "word": "open.",
+          "start": 79.131,
+          "end": 79.451,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S07_survivor",
+      "beat": "surprise",
+      "narration": "But one diesel generator kept running. It was cooled by air, not seawater. It alone kept two reactors safe.",
+      "emphasis": [],
+      "visual": "One lit generator in a dark site",
+      "camera": "Fast push to the single light",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "But",
+          "picture": "One lit generator in a dark site",
+          "camera": "Fast push to the single light",
+          "join": "whip"
+        },
+        {
+          "on": "It",
+          "picture": "Fan spinning on a dry generator",
+          "camera": "Orbit the fan",
+          "join": "cut"
+        },
+        {
+          "on": "air,",
+          "picture": "reveal inside the shot",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "It",
+          "picture": "Units 5 and 6 light up",
+          "camera": "Pull out to show both",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 80.251,
+      "duration": 7.25,
+      "end": 87.501,
+      "word_count": 19,
+      "captions": [
+        {
+          "word": "But",
+          "start": 80.301,
+          "end": 80.431,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 80.431,
+          "end": 80.751,
+          "bold": false
+        },
+        {
+          "word": "diesel",
+          "start": 80.751,
+          "end": 81.061,
+          "bold": false
+        },
+        {
+          "word": "generator",
+          "start": 81.061,
+          "end": 81.561,
+          "bold": false
+        },
+        {
+          "word": "kept",
+          "start": 81.561,
+          "end": 81.841,
+          "bold": false
+        },
+        {
+          "word": "running.",
+          "start": 81.841,
+          "end": 82.201,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 82.521,
+          "end": 82.591,
+          "bold": false
+        },
+        {
+          "word": "was",
+          "start": 82.591,
+          "end": 82.701,
+          "bold": false
+        },
+        {
+          "word": "cooled",
+          "start": 82.701,
+          "end": 82.941,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 82.941,
+          "end": 83.101,
+          "bold": false
+        },
+        {
+          "word": "air,",
+          "start": 83.101,
+          "end": 83.571,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 83.571,
+          "end": 83.741,
+          "bold": false
+        },
+        {
+          "word": "seawater.",
+          "start": 83.741,
+          "end": 84.311,
+          "bold": false
+        },
+        {
+          "word": "It",
+          "start": 84.741,
+          "end": 84.971,
+          "bold": false
+        },
+        {
+          "word": "alone",
+          "start": 84.971,
+          "end": 85.491,
+          "bold": false
+        },
+        {
+          "word": "kept",
+          "start": 85.491,
+          "end": 85.751,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 85.751,
+          "end": 85.991,
+          "bold": false
+        },
+        {
+          "word": "reactors",
+          "start": 85.991,
+          "end": 86.511,
+          "bold": false
+        },
+        {
+          "word": "safe.",
+          "start": 86.511,
+          "end": 86.851,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S08_passive",
+      "beat": "payoff",
+      "narration": "Some newer designs now store water up high. Gravity does the work of the pumps. No grid and no operator are needed. That holds for three full days. The safest backup pump is no pump at all.",
+      "emphasis": [],
+      "visual": "Modern plant, big tank above",
+      "camera": "Tilt up to the tank",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Some",
+          "picture": "Modern plant, big tank above",
+          "camera": "Tilt up to the tank",
+          "join": "whip"
+        },
+        {
+          "on": "Gravity",
+          "picture": "Water falls, a loop circulates",
+          "camera": "Follow the water down",
+          "join": "cut"
+        },
+        {
+          "on": "No",
+          "picture": "Dark grid, empty chair, water still moving",
+          "camera": "Slow pan from chair to loop",
+          "join": "cut"
+        },
+        {
+          "on": "That",
+          "picture": "Clock runs 72 hours",
+          "camera": "Push in on the clock",
+          "join": "cut"
+        },
+        {
+          "on": "The",
+          "picture": "The pump fades out, water keeps circling",
+          "camera": "Long slow pull-out, hold",
+          "join": "cut"
+        },
+        {
+          "on": "pump",
+          "picture": "reveal inside the shot",
+          "cut": false,
+          "reveal": true
+        }
+      ],
+      "sfx": [],
+      "start": 87.501,
+      "duration": 12.15,
+      "end": 99.651,
+      "word_count": 37,
+      "captions": [
+        {
+          "word": "Some",
+          "start": 87.551,
+          "end": 87.781,
+          "bold": false
+        },
+        {
+          "word": "newer",
+          "start": 87.781,
+          "end": 88.051,
+          "bold": false
+        },
+        {
+          "word": "designs",
+          "start": 88.051,
+          "end": 88.541,
+          "bold": false
+        },
+        {
+          "word": "now",
+          "start": 88.541,
+          "end": 88.711,
+          "bold": false
+        },
+        {
+          "word": "store",
+          "start": 88.711,
+          "end": 89.011,
+          "bold": false
+        },
+        {
+          "word": "water",
+          "start": 89.011,
+          "end": 89.471,
+          "bold": false
+        },
+        {
+          "word": "up",
+          "start": 89.471,
+          "end": 89.661,
+          "bold": false
+        },
+        {
+          "word": "high.",
+          "start": 89.661,
+          "end": 90.191,
+          "bold": false
+        },
+        {
+          "word": "Gravity",
+          "start": 90.481,
+          "end": 91.041,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 91.041,
+          "end": 91.251,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 91.251,
+          "end": 91.311,
+          "bold": false
+        },
+        {
+          "word": "work",
+          "start": 91.311,
+          "end": 91.521,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 91.521,
+          "end": 91.621,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 91.621,
+          "end": 91.691,
+          "bold": false
+        },
+        {
+          "word": "pumps.",
+          "start": 91.691,
+          "end": 92.061,
+          "bold": false
+        },
+        {
+          "word": "No",
+          "start": 92.291,
+          "end": 92.481,
+          "bold": false
+        },
+        {
+          "word": "grid",
+          "start": 92.481,
+          "end": 92.921,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 92.921,
+          "end": 93.091,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 93.091,
+          "end": 93.291,
+          "bold": false
+        },
+        {
+          "word": "operator",
+          "start": 93.291,
+          "end": 93.841,
+          "bold": false
+        },
+        {
+          "word": "are",
+          "start": 93.841,
+          "end": 93.931,
+          "bold": false
+        },
+        {
+          "word": "needed.",
+          "start": 93.931,
+          "end": 94.331,
+          "bold": false
+        },
+        {
+          "word": "That",
+          "start": 94.781,
+          "end": 94.931,
+          "bold": false
+        },
+        {
+          "word": "holds",
+          "start": 94.931,
+          "end": 95.231,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 95.231,
+          "end": 95.361,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 95.361,
+          "end": 95.851,
+          "bold": false
+        },
+        {
+          "word": "full",
+          "start": 95.851,
+          "end": 96.271,
+          "bold": false
+        },
+        {
+          "word": "days.",
+          "start": 96.271,
+          "end": 96.711,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 97.211,
+          "end": 97.301,
+          "bold": false
+        },
+        {
+          "word": "safest",
+          "start": 97.301,
+          "end": 97.781,
+          "bold": false
+        },
+        {
+          "word": "backup",
+          "start": 97.781,
+          "end": 98.151,
+          "bold": false
+        },
+        {
+          "word": "pump",
+          "start": 98.151,
+          "end": 98.441,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 98.691,
+          "end": 98.841,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 98.841,
+          "end": 99.101,
+          "bold": false
+        },
+        {
+          "word": "pump",
+          "start": 99.101,
+          "end": 99.341,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 99.341,
+          "end": 99.421,
+          "bold": false
+        },
+        {
+          "word": "all.",
+          "start": 99.421,
+          "end": 99.651,
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Reactor Is Off. Why Can It Melt?",
+    "description": "",
+    "tags": []
+  },
+  "sources_checked": [
+    "see research_notes.md"
+  ],
+  "unverified": [],
+  "sync_note": "Word timings force-aligned to the owner's recording.",
+  "sfx_cues": [
+    {
+      "at": 3.767,
+      "hit": 4.617,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S01_hook whip on 'Control'",
+      "frame": 113,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 11.581,
+      "hit": 12.431,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_heat whip on 'Split'",
+      "frame": 347,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 19.841,
+      "hit": 19.941,
+      "sound": "ding",
+      "from": 0.0,
+      "duration": 1.1,
+      "volume": 0.25,
+      "label": "S02_heat reveal 'two'",
+      "frame": 595,
+      "from_frame": 0,
+      "frames": 33
+    },
+    {
+      "at": 20.821,
+      "hit": 21.671,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_heat whip on 'That'",
+      "frame": 625,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 24.251,
+      "hit": 25.101,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S03_cooling whip on 'So'",
+      "frame": 728,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 31.511,
+      "hit": 32.361,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S03_cooling whip on 'And'",
+      "frame": 945,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 42.431,
+      "hit": 43.281,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_headfake whip on 'In'",
+      "frame": 1273,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 54.201,
+      "hit": 54.301,
+      "sound": "ding",
+      "from": 0.0,
+      "duration": 1.1,
+      "volume": 0.25,
+      "label": "S04_headfake reveal 'fifteen'",
+      "frame": 1626,
+      "from_frame": 0,
+      "frames": 33
+    },
+    {
+      "at": 55.001,
+      "hit": 55.851,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_headfake whip on 'It'",
+      "frame": 1650,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 65.271,
+      "hit": 66.121,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_hydrogen whip on 'The'",
+      "frame": 1958,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 76.181,
+      "hit": 77.031,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_hydrogen whip on 'Hydrogen'",
+      "frame": 2285,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 79.451,
+      "hit": 80.301,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S07_survivor whip on 'But'",
+      "frame": 2384,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 83.001,
+      "hit": 83.101,
+      "sound": "ding",
+      "from": 0.0,
+      "duration": 1.1,
+      "volume": 0.25,
+      "label": "S07_survivor reveal 'air,'",
+      "frame": 2490,
+      "from_frame": 0,
+      "frames": 33
+    },
+    {
+      "at": 86.701,
+      "hit": 87.551,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S08_passive whip on 'Some'",
+      "frame": 2601,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 98.051,
+      "hit": 98.151,
+      "sound": "ding",
+      "from": 0.0,
+      "duration": 1.1,
+      "volume": 0.25,
+      "label": "S08_passive reveal 'pump'",
+      "frame": 2942,
+      "from_frame": 0,
+      "frames": 33
+    }
+  ]
+}

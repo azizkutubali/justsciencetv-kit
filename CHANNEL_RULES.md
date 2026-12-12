@@ -118,3 +118,5 @@ Source: the Week 1 Studio audit (run in Antigravity) checked against the vidIQ a
    - Audio: they use -14 LUFS and a ducked music bed; C3 says -16 LUFS and a low music bed. (Owner has also said no music, SFX only.)
    - Focus: they say hold off on long-form; section H says long-form first for the YPP goal.
    - Same-slot uploads: they say never publish two videos in the same hour; Week 1 had three uploads at one minute. No evidence yet that it hurts.
+   - Title length vs inspiration videos (2026-12-12): several of their multi-million-view titles run 45 to 60 characters; E1 (40) stays until the owner changes it.
+8. **Retention framework (added 2026-12-12).** Every script follows `templates/script_framework.md` (hook moves, domino links, ending, titles, pre-voice check). It is the engine inside whichever structure is chosen; structures still rotate (A2). Learned from the owner's inspiration videos as structure only (A4). Adopted at the owner's request.
