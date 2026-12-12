@@ -120,3 +120,9 @@ Source: the Week 1 Studio audit (run in Antigravity) checked against the vidIQ a
    - Same-slot uploads: they say never publish two videos in the same hour; Week 1 had three uploads at one minute. No evidence yet that it hurts.
    - Title length vs inspiration videos (2026-12-12): several of their multi-million-view titles run 45 to 60 characters; E1 (40) stays until the owner changes it.
 8. **Retention framework (added 2026-12-12).** Every script follows `templates/script_framework.md` (hook moves, domino links, ending, titles, pre-voice check). It is the engine inside whichever structure is chosen; structures still rotate (A2). Learned from the owner's inspiration videos as structure only (A4). Adopted at the owner's request.
+9. **Topic and keyword research before any script (added 2026-12-12).** For each new video, compare 3 candidate topics with vidIQ and show the owner one table before Gate 1 approval:
+   - Demand: monthly search volume and competition for the main phrase, plus related and question phrases.
+   - Virality: recent outlier videos on the topic (Shorts for a Short), especially from small channels, with their views and outlier score.
+   - Title: 5 to 10 titles within E1; score the best 2 or 3 (advisory only, J5). Put the main keyword in the title, the first description line and the tags, only where it reads naturally and is true (B3).
+   - Verdict: which topic and why, and what the numbers cannot tell us. Research improves the odds; it cannot guarantee views.
+   The owner picks the topic. The figures used go in the research notes.

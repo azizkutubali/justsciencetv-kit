@@ -6,6 +6,7 @@ Work on ONE video at a time. Claude reads CHANNEL_RULES.md first.
 
 ## Gate 1: Plan
 1. Create the folder `videos/NNN-short-name/` (copy `templates/` files you need into it).
+1b. Research first (rule J9): compare 3 candidate topics with vidIQ (search volume, competition, recent outlier videos, title scores) and give the owner the table. The owner picks.
 2. Choose the topic. Check the last 3 rows of `log/video_log.csv`; the topic area must differ from the previous video.
 2b. The topic decides the format (rule H5): a real story or incident is long-form (16:9); how something works is a Short (9:16). Each is a standalone video. Write the format and the reason in the plan.
 3. Choose a script structure (`templates/script_structures.md`) and a visual style (`templates/visual_styles.md`) that differ from the last 3 videos.

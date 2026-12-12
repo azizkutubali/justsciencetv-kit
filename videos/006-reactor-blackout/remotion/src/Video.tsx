@@ -5,6 +5,7 @@ import { Audio } from "@remotion/media";
 import spec from "./scenes.json";
 import { Captions } from "./Captions";
 import * as A from "./art";
+import { Cover } from "./Cover";
 
 export const FPS = 30;
 export const COVER = 15; // rule D6: 0.5 s cover card before narration
@@ -115,20 +116,6 @@ const ShotView: React.FC<{ i: number; dur: number }> = ({ i, dur }) => {
     </AbsoluteFill>
   );
 };
-
-/** 0.5 s cover card: 3 words, large, top; subject below (rules D5, D6). */
-export const Cover: React.FC = () => (
-  <AbsoluteFill>
-    <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-      <g transform="translate(0 170)">
-        <A.Reactor t={0.4} rods={1} heat={1} />
-      </g>
-      <rect x={0} y={0} width={1080} height={600} fill={A.C.deep} opacity={0.9} />
-      <A.Label x={540} y={300} text="STILL TOO" size={150} />
-      <A.Label x={540} y={530} text="HOT" size={260} color={A.C.orange} />
-    </svg>
-  </AbsoluteFill>
-);
 
 type Cue = { frame: number; from_frame: number; frames: number; sound: string; volume: number };
 const CUES: Cue[] = (spec as { sfx_cues?: Cue[] }).sfx_cues ?? [];
