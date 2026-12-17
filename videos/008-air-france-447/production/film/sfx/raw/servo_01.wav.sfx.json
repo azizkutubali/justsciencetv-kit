@@ -1,0 +1,21 @@
+{
+ "file": "servo_01.wav",
+ "sha256": "37f5891596431ebf424689c7d8e44320c6ceb3e4e95a2fbe4486720512a7b846",
+ "source": {
+  "type": "procedural",
+  "recipe": "motor",
+  "params": {
+   "seconds": 1.2,
+   "rpm": 4200.0,
+   "spinup": 0.15,
+   "spindown": 0.4
+  },
+  "seed": 1,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

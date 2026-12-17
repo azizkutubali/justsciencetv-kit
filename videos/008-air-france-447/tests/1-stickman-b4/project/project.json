@@ -1,0 +1,738 @@
+{
+ "version": 1,
+ "style": "B4",
+ "width": 1280,
+ "height": 720,
+ "fps": 30,
+ "voice": {
+  "path": "narration.wav",
+  "lead": 0,
+  "tail": 0,
+  "name": "am_liam (local Kokoro)",
+  "id": "local-kokoro-am_liam",
+  "user_override": "Owner rule C1: the channel voice is local Kokoro am_liam; online voices are never allowed."
+ },
+ "captions": [
+  {
+   "start": 0.2,
+   "end": 1.919,
+   "text": "At ten past two in the morning,"
+  },
+  {
+   "start": 1.919,
+   "end": 3.269,
+   "text": "by the plane's own clock,"
+  },
+  {
+   "start": 3.269,
+   "end": 4.292,
+   "text": "over the Atlantic,"
+  },
+  {
+   "start": 4.292,
+   "end": 6.339,
+   "text": "a working airliner lost its speed readings."
+  },
+  {
+   "start": 6.639,
+   "end": 7.633,
+   "text": "Four minutes later,"
+  },
+  {
+   "start": 7.633,
+   "end": 9.62,
+   "text": "two hundred and twenty-eight people were gone."
+  },
+  {
+   "start": 9.92,
+   "end": 11.877,
+   "text": "Here is what makes it hard to believe."
+  },
+  {
+   "start": 12.177,
+   "end": 13.342,
+   "text": "No engine failed,"
+  },
+  {
+   "start": 13.342,
+   "end": 14.411,
+   "text": "and no wing broke."
+  },
+  {
+   "start": 14.711,
+   "end": 16.82,
+   "text": "The storm did not tear the plane apart."
+  },
+  {
+   "start": 17.12,
+   "end": 19.017,
+   "text": "So how does a plane that is not broken"
+  },
+  {
+   "start": 19.017,
+   "end": 20.004,
+   "text": "fall out of the sky?"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "end": 3,
+   "layers": [
+    {
+     "id": "hook-before",
+     "type": "image",
+     "path": "art/s1_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "hook-after",
+     "type": "image",
+     "path": "art/s1_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 1.05,
+     "keys": [
+      {
+       "t": 1.05,
+       "alpha": 0
+      },
+      {
+       "t": 1.35,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "id": "hook-shadow",
+     "type": "shadow",
+     "x": 0,
+     "y": 0,
+     "w": 760,
+     "h": 720
+    },
+    {
+     "id": "hook-setup",
+     "type": "text",
+     "b4Hook": "setup",
+     "text": "AT 2:10 AM",
+     "x": 60,
+     "y": 144,
+     "w": 550,
+     "size": 62,
+     "bold": true,
+     "color": "#fff3df"
+    },
+    {
+     "id": "hook-payoff",
+     "type": "text",
+     "b4Hook": "payoff",
+     "text": "SPEED LOST.",
+     "x": 60,
+     "y": 324,
+     "w": 550,
+     "size": 96,
+     "bold": true,
+     "color": "#ee695b",
+     "from": 0.65,
+     "pivotX": 275,
+     "pivotY": 110.39999999999999,
+     "keys": [
+      {
+       "t": 0.65,
+       "scaleX": 1.035,
+       "scaleY": 1.035
+      },
+      {
+       "t": 0.8500000000000001,
+       "scaleX": 1,
+       "scaleY": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 3.0,
+   "end": 5.3,
+   "layers": [
+    {
+     "id": "sea-bg",
+     "type": "image",
+     "path": "art/s2_bg.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "plane-fly",
+     "type": "image",
+     "path": "art/plane_sprite.png",
+     "x": -160,
+     "y": 170,
+     "w": 560,
+     "h": 280,
+     "keys": [
+      {
+       "t": 0,
+       "x": -160,
+       "y": 175,
+       "w": 560
+      },
+      {
+       "t": 2.3,
+       "x": 820,
+       "y": 135,
+       "w": 560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 5.3,
+   "end": 6.7,
+   "layers": [
+    {
+     "id": "pitot-before",
+     "type": "image",
+     "path": "art/s3_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "pitot-after",
+     "type": "image",
+     "path": "art/s3_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "alpha": 0
+      },
+      {
+       "t": 0.7,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 6.7,
+   "end": 9.4,
+   "layers": [
+    {
+     "id": "clock-before",
+     "type": "image",
+     "path": "art/s4_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "clock-after",
+     "type": "image",
+     "path": "art/s4_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 1.0,
+     "keys": [
+      {
+       "t": 1.0,
+       "alpha": 0
+      },
+      {
+       "t": 1.5,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 9.4,
+   "end": 12.2,
+   "layers": [
+    {
+     "id": "puzzle-before",
+     "type": "image",
+     "path": "art/s5_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "puzzle-after",
+     "type": "image",
+     "path": "art/s5_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 0.8,
+     "keys": [
+      {
+       "t": 0.8,
+       "alpha": 0
+      },
+      {
+       "t": 1.1,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 12.2,
+   "end": 14.7,
+   "layers": [
+    {
+     "id": "checks-before",
+     "type": "image",
+     "path": "art/s6_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "checks-after",
+     "type": "image",
+     "path": "art/s6_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 0.6,
+     "keys": [
+      {
+       "t": 0.6,
+       "alpha": 0
+      },
+      {
+       "t": 0.9,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 14.7,
+   "end": 16.8,
+   "layers": [
+    {
+     "id": "storm-before",
+     "type": "image",
+     "path": "art/s7_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "storm-after",
+     "type": "image",
+     "path": "art/s7_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "alpha": 0
+      },
+      {
+       "t": 0.8,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 16.8,
+   "end": 19.0,
+   "layers": [
+    {
+     "id": "fall-before",
+     "type": "image",
+     "path": "art/s8_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "fall-after",
+     "type": "image",
+     "path": "art/s8_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 0.7,
+     "keys": [
+      {
+       "t": 0.7,
+       "alpha": 0
+      },
+      {
+       "t": 1.4,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 19.0,
+   "end": 20.3,
+   "layers": [
+    {
+     "id": "ask-before",
+     "type": "image",
+     "path": "art/s9_before.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "ask-after",
+     "type": "image",
+     "path": "art/s9_after.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "from": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "alpha": 0
+      },
+      {
+       "t": 0.7,
+       "alpha": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 2.88,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 5.18,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 6.58,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 9.28,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 12.08,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 14.58,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 16.68,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "audio/whoosh.wav",
+   "time": 18.88,
+   "gain": 0.22
+  }
+ ],
+ "ambience": [
+  {
+   "path": "audio/ambience_cabin.wav",
+   "start": 0,
+   "end": 20.304229,
+   "gain": 0.06,
+   "loop": true,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8
+  }
+ ],
+ "dialogue": [],
+ "audio_cuts": [],
+ "picture_motion": {
+  "author_id": "claude-author-8-test",
+  "shots": [
+   {
+    "shot": 0,
+    "kind": "state_reveal",
+    "intent": "The airspeed gauge falls to zero and the SPD flag lights",
+    "before": "The gauge reads normally",
+    "after": "The gauge reads zero with a red SPD flag",
+    "layer_ids": [
+     "hook-before",
+     "hook-after"
+    ],
+    "region": {
+     "x": 790,
+     "y": 350,
+     "w": 250,
+     "h": 235
+    },
+    "times": {
+     "before": 0.9,
+     "mid": 1.2,
+     "after": 1.5,
+     "hold": 2.0
+    }
+   },
+   {
+    "shot": 1,
+    "kind": "local_action",
+    "intent": "The airliner crosses the night Atlantic",
+    "before": "The plane is at the left edge",
+    "after": "The plane is at the right",
+    "layer_ids": [
+     "sea-bg",
+     "plane-fly"
+    ],
+    "region": {
+     "x": 0,
+     "y": 60,
+     "w": 1280,
+     "h": 330
+    },
+    "times": {
+     "before": 3.3,
+     "mid": 4.1,
+     "after": 4.9,
+     "hold": 5.15
+    },
+    "reuse_reason": "Night sea backdrop shared with shot 7"
+   },
+   {
+    "shot": 2,
+    "kind": "state_reveal",
+    "intent": "Ice crystals appear in the speed sensor tube",
+    "before": "The tube mouth is clear",
+    "after": "Ice crystals block the tube mouth",
+    "layer_ids": [
+     "pitot-before",
+     "pitot-after"
+    ],
+    "region": {
+     "x": 1040,
+     "y": 270,
+     "w": 240,
+     "h": 150
+    },
+    "times": {
+     "before": 5.55,
+     "mid": 5.85,
+     "after": 6.1,
+     "hold": 6.4
+    }
+   },
+   {
+    "shot": 3,
+    "kind": "state_reveal",
+    "intent": "The clock moves from 02:10 to 02:14",
+    "before": "The clock reads 02:10",
+    "after": "The clock reads 02:14",
+    "layer_ids": [
+     "clock-before",
+     "clock-after"
+    ],
+    "region": {
+     "x": 300,
+     "y": 80,
+     "w": 680,
+     "h": 250
+    },
+    "times": {
+     "before": 7.0,
+     "mid": 7.95,
+     "after": 8.3,
+     "hold": 8.9
+    }
+   },
+   {
+    "shot": 4,
+    "kind": "state_reveal",
+    "intent": "The pilot looks puzzled and question marks appear",
+    "before": "The pilot stands calm",
+    "after": "The pilot tilts his head with question marks",
+    "layer_ids": [
+     "puzzle-before",
+     "puzzle-after"
+    ],
+    "region": {
+     "x": 380,
+     "y": 40,
+     "w": 640,
+     "h": 340
+    },
+    "times": {
+     "before": 9.8,
+     "mid": 10.3,
+     "after": 10.6,
+     "hold": 11.2
+    }
+   },
+   {
+    "shot": 5,
+    "kind": "state_reveal",
+    "intent": "Green checks confirm the engine and the wing are fine",
+    "before": "No checks yet",
+    "after": "Green checks and a green engine",
+    "layer_ids": [
+     "checks-before",
+     "checks-after"
+    ],
+    "region": {
+     "x": 200,
+     "y": 300,
+     "w": 600,
+     "h": 300
+    },
+    "times": {
+     "before": 12.5,
+     "mid": 12.95,
+     "after": 13.15,
+     "hold": 13.7
+    }
+   },
+   {
+    "shot": 6,
+    "kind": "state_reveal",
+    "intent": "Lightning flashes beside the intact plane",
+    "before": "The storm is dark",
+    "after": "A lightning bolt lights the cloud",
+    "layer_ids": [
+     "storm-before",
+     "storm-after"
+    ],
+    "region": {
+     "x": 880,
+     "y": 100,
+     "w": 260,
+     "h": 440
+    },
+    "times": {
+     "before": 14.9,
+     "mid": 15.3,
+     "after": 15.6,
+     "hold": 16.0
+    }
+   },
+   {
+    "shot": 7,
+    "kind": "state_reveal",
+    "intent": "The plane pitches nose-up and starts to drop",
+    "before": "The plane flies level",
+    "after": "The plane is nose-up and lower",
+    "layer_ids": [
+     "fall-before",
+     "fall-after"
+    ],
+    "region": {
+     "x": 120,
+     "y": 60,
+     "w": 840,
+     "h": 520
+    },
+    "times": {
+     "before": 17.2,
+     "mid": 17.85,
+     "after": 18.3,
+     "hold": 18.8
+    }
+   },
+   {
+    "shot": 8,
+    "kind": "state_reveal",
+    "intent": "A big question mark appears beside the tilted plane",
+    "before": "No question mark",
+    "after": "A big orange question mark",
+    "layer_ids": [
+     "ask-before",
+     "ask-after"
+    ],
+    "region": {
+     "x": 720,
+     "y": 150,
+     "w": 380,
+     "h": 400
+    },
+    "times": {
+     "before": 19.1,
+     "mid": 19.4,
+     "after": 19.8,
+     "hold": 20.1
+    }
+   }
+  ]
+ },
+ "opening": {
+  "version": 1,
+  "preset": "b4-hook-v1",
+  "shadow": "hook-shadow",
+  "setup": "hook-setup",
+  "payoff": "hook-payoff",
+  "picture": {
+   "before": "hook-before",
+   "after": "hook-after",
+   "meaning": "The airspeed gauge drops to zero and the SPD flag lights red; the pilot's face turns worried",
+   "region": {
+    "x": 790,
+    "y": 350,
+    "w": 250,
+    "h": 235
+   }
+  }
+ }
+}

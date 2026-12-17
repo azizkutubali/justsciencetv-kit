@@ -1,0 +1,20 @@
+{
+ "file": "low_tone_01.wav",
+ "sha256": "1e1e89b63198320290e08d7461d3bef677446b9ecabb021ea051e7c95abdfd00",
+ "source": {
+  "type": "procedural",
+  "recipe": "subdrop",
+  "params": {
+   "seconds": 1.6,
+   "from_hz": 110.0,
+   "to_hz": 45.0
+  },
+  "seed": 1,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

@@ -1,0 +1,46 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01",
+   "caption": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+   "vo": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 2,
+   "scene": "T01",
+   "caption": "Four minutes later, two hundred and twenty-eight people were gone.",
+   "vo": "Four minutes later, two hundred and twenty-eight people were gone.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 3,
+   "scene": "T01",
+   "caption": "Here is what makes it hard to believe.",
+   "vo": "Here is what makes it hard to believe.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 4,
+   "scene": "T01",
+   "caption": "No engine failed, and no wing broke.",
+   "vo": "No engine failed, and no wing broke.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 5,
+   "scene": "T01",
+   "caption": "The storm did not tear the plane apart.",
+   "vo": "The storm did not tear the plane apart.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 6,
+   "scene": "T01",
+   "caption": "So how does a plane that is not broken fall out of the sky?",
+   "vo": "So how does a plane that is not broken fall out of the sky?",
+   "gap_after": 0.5
+  }
+ ]
+}

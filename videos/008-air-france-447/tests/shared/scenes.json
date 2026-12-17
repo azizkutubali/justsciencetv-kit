@@ -1,0 +1,65 @@
+{
+ "project": "008_tests",
+ "status": "test",
+ "format": {
+  "aspect": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_liam",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "beat": "test",
+   "narration": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+   "emphasis": [],
+   "visual": "",
+   "camera": ""
+  },
+  {
+   "id": "S02",
+   "beat": "test",
+   "narration": "Four minutes later, two hundred and twenty-eight people were gone.",
+   "emphasis": [],
+   "visual": "",
+   "camera": ""
+  },
+  {
+   "id": "S03",
+   "beat": "test",
+   "narration": "Here is what makes it hard to believe.",
+   "emphasis": [],
+   "visual": "",
+   "camera": ""
+  },
+  {
+   "id": "S04",
+   "beat": "test",
+   "narration": "No engine failed, and no wing broke.",
+   "emphasis": [],
+   "visual": "",
+   "camera": ""
+  },
+  {
+   "id": "S05",
+   "beat": "test",
+   "narration": "The storm did not tear the plane apart.",
+   "emphasis": [],
+   "visual": "",
+   "camera": ""
+  },
+  {
+   "id": "S06",
+   "beat": "test",
+   "narration": "So how does a plane that is not broken fall out of the sky?",
+   "emphasis": [],
+   "visual": "",
+   "camera": ""
+  }
+ ]
+}

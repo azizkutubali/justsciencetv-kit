@@ -1,0 +1,1 @@
+export const EV = {"over": 102, "lost": 160, "s2": 203, "four": 203, "two": 233, "gone": 286, "s3": 302, "s4": 369, "engine": 375, "wing": 417, "s5": 445, "storm": 452, "tear": 475, "s6": 518, "fall": 575, "total": 643};

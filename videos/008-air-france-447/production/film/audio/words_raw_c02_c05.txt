@@ -1,0 +1,129 @@
+language en, length 330.0 s
+[   0.00 ->    4.76] the size of a thumb will start everything. A plane has no speedometer wheel. It measures
+   the@0.00 size@0.12 of@0.38 a@0.54 thumb@0.60 will@0.86 start@1.08 everything.@1.34 A@2.36 plane@2.42 has@2.66 no@2.92 speedometer@3.16 wheel.@3.62 It@4.52 measures@4.58
+[   4.76 ->   10.70] speed with small tubes on the outside, called pitot tubes. Air rushes into the tube. The harder
+   speed@4.76 with@5.20 small@5.48 tubes@5.72 on@6.02 the@6.26 outside,@6.36 called@7.10 pitot@7.28 tubes.@7.68 Air@8.50 rushes@8.60 into@9.04 the@9.40 tube.@9.58 The@10.40 harder@10.50
+[  10.70 ->   15.86] it pushes, the faster the plane is moving. Think of holding your hand out of a car window. The faster
+   it@10.70 pushes,@10.90 the@11.44 faster@11.50 the@11.72 plane@11.98 is@12.22 moving.@12.40 Think@13.16 of@13.28 holding@13.42 your@13.64 hand@13.88 out@14.18 of@14.44 a@14.52 car@14.60 window.@14.80 The@15.62 faster@15.70
+[  15.86 ->   21.46] the car, the harder the wind pushes your palm. Now imagine that tube fills with ice. At that height,
+   the@15.86 car,@16.16 the@16.60 harder@16.68 the@16.88 wind@17.10 pushes@17.32 your@17.68 palm.@17.94 Now@18.72 imagine@18.74 that@19.26 tube@19.46 fills@19.74 with@20.02 ice.@20.26 At@21.02 that@21.10 height,@21.24
+[  21.50 ->   27.74] the air is far below freezing. Tiny ice crystals block the tubes on flight 447. This had happened
+   the@21.50 air@21.68 is@21.92 far@22.08 below@22.28 freezing.@22.64 Tiny@23.56 ice@23.72 crystals@24.00 block@24.40 the@24.78 tubes@25.00 on@25.20 flight@25.44 447.@25.68 This@27.02 had@27.30 happened@27.42
+[  27.74 ->   33.02] before. In the year before the accident, other planes had briefly lost their speed readings in the
+   before.@27.74 In@28.68 the@28.86 year@28.94 before@29.12 the@29.34 accident,@29.56 other@30.34 planes@30.56 had@30.82 briefly@31.12 lost@31.36 their@31.78 speed@32.04 readings@32.28 in@32.60 the@32.92
+[  33.02 ->   37.98] same way. Air France had decided to replace those tubes. The first new ones had reached the
+   same@33.02 way.@33.24 Air@33.80 France@33.98 had@34.26 decided@34.50 to@34.86 replace@35.14 those@35.40 tubes.@35.76 The@36.60 first@36.70 new@36.90 ones@37.12 had@37.32 reached@37.54 the@37.76
+[  37.98 ->   43.52] airline only 6 days earlier. This plane still had the old ones. The computer lost its speed,
+   airline@37.98 only@38.18 6@38.72 days@38.98 earlier.@39.26 This@40.06 plane@40.22 still@40.46 had@40.80 the@41.08 old@41.24 ones.@41.42 The@42.16 computer@42.24 lost@42.54 its@43.00 speed,@43.24
+[  43.94 ->   48.94] and it could no longer trust what it was told. So it did something sensible. It handed control
+   and@43.94 it@44.14 could@44.24 no@44.34 longer@44.52 trust@44.76 what@45.08 it@45.36 was@45.46 told.@45.56 So@46.28 it@46.42 did@46.52 something@46.64 sensible.@46.92 It@48.24 handed@48.28 control@48.52
+[  48.94 ->   55.46] back to the pilots. The captain was still on his brake. Now here is the twist. This was not yet a
+   back@48.94 to@49.38 the@49.62 pilots.@49.72 The@50.56 captain@50.66 was@50.88 still@51.18 on@51.44 his@51.62 brake.@51.76 Now@52.58 here@52.78 is@53.04 the@53.34 twist.@53.48 This@54.22 was@54.52 not@54.66 yet@54.96 a@55.26
+[  55.46 ->   61.00] disaster. The false readings lasted about half a minute. The engines were fine and the wings were
+   disaster.@55.46 The@56.48 false@56.60 readings@56.76 lasted@57.08 about@57.60 half@58.04 a@58.30 minute.@58.48 The@59.04 engines@59.14 were@59.38 fine@59.78 and@60.12 the@60.44 wings@60.54 were@60.72
+[  61.00 ->   67.40] fine. So why did it fall? The pilot flying was 32 years old. When the autopilot dropped out,
+   fine.@61.00 So@61.80 why@61.94 did@62.24 it@62.40 fall?@62.50 The@63.44 pilot@63.56 flying@63.78 was@64.12 32@64.52 years@64.82 old.@65.30 When@65.98 the@66.12 autopilot@66.24 dropped@66.80 out,@67.06
+[  67.60 ->   71.94] the plane rolled a little. The report says his control inputs made the flight path less stable.
+   the@67.60 plane@67.62 rolled@67.84 a@68.08 little.@68.30 The@68.82 report@68.94 says@69.16 his@69.48 control@69.64 inputs@69.96 made@70.38 the@70.74 flight@70.88 path@71.10 less@71.34 stable.@71.64
+[  72.46 ->   78.62] He moved the stick sideways and he pulled it back. The nose went up. The plane climbed from 35,000 feet
+   He@72.46 moved@72.54 the@72.70 stick@72.92 sideways@73.08 and@73.42 he@73.90 pulled@74.00 it@74.18 back.@74.36 The@75.04 nose@75.14 went@75.40 up.@75.72 The@76.48 plane@76.56 climbed@76.78 from@77.00 35@77.32 ,000@77.66 feet@78.40
+[  78.62 ->   83.86] to about 38,000. At that height, the air is so thin that the engines could not keep the plane
+   to@78.62 about@78.96 38@79.16 ,000.@79.64 At@80.54 that@80.70 height,@80.84 the@81.24 air@81.36 is@81.54 so@81.68 thin@81.86 that@82.18 the@82.44 engines@82.58 could@82.84 not@83.16 keep@83.32 the@83.52 plane@83.64
+[  83.86 ->   88.92] climbing. To understand this, you need to know how an airbus is flown. The pilot does not move
+   climbing.@83.86 To@84.58 understand@84.74 this,@85.04 you@85.74 need@85.80 to@85.94 know@86.06 how@86.20 an@86.40 airbus@86.54 is@86.88 flown.@87.10 The@87.84 pilot@87.94 does@88.16 not@88.42 move@88.64
+[  88.92 ->   94.44] the wings directly. He moves a small stick and a computer decides how to move the wings. In normal
+   the@88.92 wings@89.08 directly.@89.26 He@90.36 moves@90.44 a@90.62 small@90.82 stick@91.04 and@91.44 a@91.82 computer@91.90 decides@92.16 how@92.60 to@92.98 move@93.10 the@93.26 wings.@93.40 In@94.16 normal@94.24
+[  94.44 ->   99.78] flight, that computer is also a guardian. It protects the plane from stalling. So when it stops
+   flight,@94.44 that@95.14 computer@95.24 is@95.52 also@95.88 a@96.24 guardian.@96.34 It@97.14 protects@97.24 the@97.52 plane@97.78 from@98.00 stalling.@98.24 So@99.12 when@99.30 it@99.44 stops@99.54
+[  99.78 ->  104.46] guarding, the change is easy to miss. When the speed readings failed, the plane switched to a
+   guarding,@99.78 the@100.48 change@100.54 is@100.76 easy@101.04 to@101.26 miss.@101.56 When@102.16 the@102.26 speed@102.36 readings@102.56 failed,@102.88 the@103.58 plane@103.64 switched@103.86 to@104.08 a@104.38
+[ 104.46 ->  109.58] different mode. It is called alternate law. In that mode, the protection against a stall no
+   different@104.46 mode.@104.66 It@105.42 is@105.54 called@105.68 alternate@105.94 law.@106.64 In@107.36 that@107.50 mode,@107.64 the@108.10 protection@108.16 against@108.48 a@108.90 stall@109.08 no@109.28
+[ 109.58 ->  115.56] longer worked. So the plane would now let him do it. Now the idea you need. A wing only lifts when
+   longer@109.58 worked.@109.96 So@110.70 the@110.84 plane@110.94 would@111.18 now@111.38 let@111.60 him@111.84 do@111.94 it.@112.10 Now@112.58 the@112.86 idea@113.08 you@113.46 need.@113.72 A@114.32 wing@114.54 only@114.70 lifts@114.90 when@115.36
+[ 115.56 ->  121.38] air flows smoothly over it. Tilt it too steeply and the air breaks away. The lift collapses that is
+   air@115.56 flows@115.74 smoothly@116.04 over@116.40 it.@116.92 Tilt@117.34 it@117.58 too@117.70 steeply@117.88 and@118.40 the@118.64 air@118.76 breaks@118.96 away.@119.24 The@120.04 lift@120.14 collapses@120.32 that@120.88 is@121.22
+[ 121.38 ->  126.42] called a stall. It is not the engine stopping. It is the wing losing its grip on the air.
+   called@121.38 a@121.72 stall.@121.90 It@122.44 is@122.54 not@122.68 the@122.88 engine@123.06 stopping.@123.28 It@124.42 is@124.50 the@124.60 wing@124.76 losing@124.96 its@125.34 grip@125.66 on@125.90 the@126.10 air.@126.20
+[ 126.86 ->  131.80] Go back to your hand out of the car window. Tilt it a little and it rises. Tilt it too far
+   Go@126.86 back@126.98 to@127.22 your@127.42 hand@127.52 out@127.80 of@127.98 the@128.06 car@128.16 window.@128.36 Tilt@129.16 it@129.34 a@129.48 little@129.56 and@129.74 it@130.02 rises.@130.12 Tilt@131.12 it@131.26 too@131.38 far@131.56
+[ 131.80 ->  136.56] and the wind just tumbles over it and your hand drops. That is what the wings were doing now.
+   and@131.80 the@132.06 wind@132.16 just@132.32 tumbles@132.56 over@132.82 it@133.30 and@133.44 your@133.66 hand@133.76 drops.@133.98 That@134.78 is@134.96 what@135.06 the@135.26 wings@135.40 were@135.60 doing@135.94 now.@136.14
+[ 136.56 ->  143.20] The plane did warn them. At 51 seconds past 10, a synthetic voice said stall and a loud alarm
+   The@136.56 plane@137.18 did@137.50 warn@137.82 them.@138.16 At@138.78 51@139.06 seconds@139.38 past@139.78 10,@140.14 a@140.66 synthetic@140.70 voice@140.98 said@141.40 stall@141.70 and@142.04 a@142.54 loud@142.62 alarm@142.90
+[ 143.20 ->  148.84] sounded. The plane was still climbing. The report says that at this moment, only one thing would
+   sounded.@143.20 The@144.06 plane@144.16 was@144.42 still@144.72 climbing.@144.96 The@145.92 report@146.00 says@146.18 that@146.58 at@146.82 this@146.94 moment,@147.12 only@147.84 one@148.10 thing@148.42 would@148.70
+[ 148.84 ->  153.30] have brought it back within its limits. A push of the stick nose down. Nothing changed
+   have@148.84 brought@148.92 it@149.12 back@149.26 within@149.44 its@149.66 limits.@149.88 A@150.66 push@150.72 of@150.92 the@151.10 stick@151.22 nose@151.46 down.@151.74 Nothing@152.66 changed@153.00
+[ 153.30 ->  158.76] over the next minutes that alarm sounded again and again. For one stretch, it sounded for 54 seconds
+   over@153.30 the@153.96 next@154.14 minutes@154.32 that@154.58 alarm@154.88 sounded@155.04 again@155.48 and@155.84 again.@156.00 For@156.50 one@156.60 stretch,@156.74 it@157.16 sounded@157.38 for@157.56 54@157.84 seconds@158.16
+[ 158.76 ->  164.28] without stopping. You would expect that to settle it. But here is the strange part. The alarm
+   without@158.76 stopping.@158.98 You@159.94 would@160.06 expect@160.18 that@160.38 to@160.80 settle@160.98 it.@161.24 But@161.86 here@162.00 is@162.24 the@162.44 strange@162.62 part.@162.90 The@163.84 alarm@163.94
+[ 164.28 ->  169.22] depended on a reading of how steeply the wing met the air. By design, when the measured speed falls
+   depended@164.28 on@164.50 a@164.94 reading@165.00 of@165.26 how@165.50 steeply@165.66 the@166.18 wing@166.32 met@166.48 the@166.72 air.@166.86 By@167.46 design,@167.58 when@168.22 the@168.28 measured@168.38 speed@168.62 falls@168.90
+[ 169.22 ->  174.70] below 60 knots, the plane treats that reading as invalid. And when the reading is invalid, the alarm
+   below@169.22 60@169.56 knots,@169.90 the@170.78 plane@170.86 treats@171.08 that@171.32 reading@171.66 as@171.86 invalid.@172.16 And@173.02 when@173.10 the@173.24 reading@173.36 is@173.56 invalid,@173.78 the@174.46 alarm@174.56
+[ 174.70 ->  180.60] stops. When the nose came down, the readings became valid again and the alarm came back. When the nose
+   stops.@174.70 When@175.76 the@175.86 nose@175.98 came@176.20 down,@176.42 the@176.94 readings@177.00 became@177.22 valid@177.62 again@177.92 and@178.26 the@178.76 alarm@178.88 came@179.08 back.@179.46 When@180.14 the@180.24 nose@180.32
+[ 180.60 ->  185.52] went up, the readings failed and the alarm fell silent. The report says the pilot flying pulled
+   went@180.60 up,@180.76 the@181.06 readings@181.12 failed@181.32 and@181.68 the@182.14 alarm@182.24 fell@182.56 silent.@182.84 The@183.72 report@183.82 says@184.04 the@184.36 pilot@184.52 flying@184.76 pulled@185.28
+[ 185.52 ->  190.68] the nose up on at least two such occasions. So the right move was met with noise and the wrong move
+   the@185.52 nose@185.72 up@185.96 on@186.14 at@186.34 least@186.42 two@186.54 such@186.78 occasions.@186.98 So@187.94 the@188.08 right@188.18 move@188.36 was@188.62 met@188.88 with@189.04 noise@189.22 and@189.44 the@190.08 wrong@190.16 move@190.34
+[ 190.68 ->  195.76] with silence. The report says the pilots made no reference to the warning. It says they apparently
+   with@190.68 silence.@190.88 The@191.76 report@191.84 says@192.06 the@192.42 pilots@192.60 made@192.88 no@193.24 reference@193.52 to@193.80 the@194.14 warning.@194.20 It@194.90 says@194.96 they@195.12 apparently@195.34
+[ 195.76 ->  200.94] did not realize the plane had stalled. So the crew never put together the picture the wings were showing.
+   did@195.76 not@196.08 realize@196.28 the@196.58 plane@196.92 had@197.16 stalled.@197.32 So@198.12 the@198.20 crew@198.32 never@198.48 put@198.74 together@199.02 the@199.36 picture@199.54 the@199.84 wings@200.20 were@200.40 showing.@200.68
+[ 201.40 ->  206.34] That difference in understanding cost the most. Why would trained pilots miss it? Think about the
+   That@201.40 difference@201.50 in@201.82 understanding@202.04 cost@202.52 the@202.92 most.@203.20 Why@203.98 would@204.08 trained@204.24 pilots@204.50 miss@204.86 it?@205.22 Think@205.88 about@205.98 the@206.20
+[ 206.34 ->  211.50] last time an alarm went off in the middle of the night. Your heart races and your thinking narrows.
+   last@206.34 time@206.54 an@206.90 alarm@207.24 went@207.50 off@207.82 in@208.06 the@208.22 middle@208.30 of@208.48 the@208.60 night.@208.72 Your@209.30 heart@209.42 races@209.66 and@209.98 your@210.40 thinking@210.50 narrows.@210.74
+[ 211.80 ->  217.08] Now add a dark sky, a storm and several alarms at once. The report calls this the startle effect.
+   Now@211.80 add@211.92 a@212.16 dark@212.26 sky,@212.46 a@212.94 storm@213.04 and@213.30 several@213.58 alarms@213.86 at@214.28 once.@214.48 The@215.20 report@215.28 calls@215.50 this@215.92 the@216.20 startle@216.40 effect.@216.88
+[ 217.08 ->  221.24] It also found that the crew had never trained for manual flying at that height.
+   It@217.08 also@217.38 found@217.88 that@218.38 the@218.56 crew@218.62 had@218.84 never@219.08 trained@219.34 for@219.64 manual@219.86 flying@220.10 at@220.56 that@220.88 height.@221.00
+[ 221.68 ->  224.72] And the cockpit did not show clearly that the speed readings disagreed.
+   And@221.68 the@221.74 cockpit@221.82 did@222.06 not@222.42 show@222.58 clearly@222.78 that@223.04 the@223.50 speed@223.62 readings@223.88 disagreed.@224.24
+[ 225.34 ->  229.62] So the simplest rule was lost. When a plane is stalled, the nose must go down.
+   So@225.34 the@225.46 simplest@225.56 rule@225.88 was@226.26 lost.@226.62 When@227.42 a@227.54 plane@227.60 is@227.82 stalled,@227.98 the@228.52 nose@228.56 must@228.80 go@229.08 down.@229.34
+[ 230.10 ->  234.92] There were two seats and two sticks. They do not move togethers. When one pilot pulls,
+   There@230.10 were@230.32 two@230.44 seats@230.64 and@230.94 two@231.20 sticks.@231.40 They@232.20 do@232.40 not@232.56 move@232.74 togethers.@233.06 When@234.00 one@234.10 pilot@234.26 pulls,@234.60
+[ 235.24 ->  238.98] the other pilot gets little sign of it. Seconds before the captain came in,
+   the@235.24 other@235.32 pilot@235.48 gets@235.80 little@236.08 sign@236.34 of@236.66 it.@236.88 Seconds@237.28 before@237.56 the@237.94 captain@238.16 came@238.38 in,@238.74
+[ 239.24 ->  243.82] the second co-pilot tried to take over. The pilot flying took the control straight back
+   the@239.24 second@239.38 co@239.68 -pilot@239.90 tried@240.28 to@240.54 take@240.70 over.@240.88 The@241.52 pilot@241.60 flying@241.80 took@242.14 the@242.52 control@242.70 straight@242.98 back@243.32
+[ 243.82 ->  248.28] without a word. The captain re-entered the cockpit at 2.11 and 42 seconds,
+   without@243.82 a@244.18 word.@244.32 The@245.02 captain@245.08 re@245.36 -entered@245.64 the@245.84 cockpit@245.94 at@246.18 2@246.58 .11@246.82 and@247.20 42@247.36 seconds,@247.88
+[ 248.82 ->  253.56] a little under two minutes after the autopilot cut out. He walked into a cockpit full of alarms.
+   a@248.82 little@248.92 under@249.08 two@249.28 minutes@249.52 after@249.74 the@250.06 autopilot@250.28 cut@250.82 out.@251.08 He@251.72 walked@251.84 into@252.00 a@252.24 cockpit@252.42 full@252.74 of@253.10 alarms.@253.24
+[ 254.14 ->  258.66] He had missed everything that came before. As he came in, all the speed readings failed again,
+   He@254.14 had@254.26 missed@254.36 everything@254.52 that@254.98 came@255.34 before.@255.58 As@256.50 he@256.60 came@256.72 in,@256.94 all@257.28 the@257.36 speed@257.48 readings@257.68 failed@257.96 again,@258.34
+[ 258.94 ->  264.38] and the alarm fell silent. The report says that by then, it was doubtless already too late to recover
+   and@258.94 the@259.10 alarm@259.20 fell@259.52 silent.@259.78 The@260.70 report@260.76 says@260.96 that@261.32 by@261.54 then,@261.78 it@262.42 was@262.46 doubtless@262.54 already@262.84 too@263.40 late@263.68 to@263.90 recover@264.12
+[ 264.38 ->  269.50] control. The report describes a crew whose teamwork broke down. The plane was falling at
+   control.@264.38 The@265.30 report@265.40 describes@265.64 a@265.98 crew@266.34 whose@266.56 teamwork@266.94 broke@267.18 down.@267.62 The@268.30 plane@268.46 was@268.64 falling@268.86 at@269.26
+[ 269.50 ->  274.64] almost 11,000 feet a minute. Its nose was pointed up, but it was dropping like an elevator.
+   almost@269.50 11@269.86 ,000@270.26 feet@270.84 a@271.02 minute.@271.16 Its@271.76 nose@271.88 was@272.08 pointed@272.38 up,@272.68 but@273.20 it@273.38 was@273.46 dropping@273.56 like@273.84 an@274.30 elevator.@274.42
+[ 275.28 ->  279.84] That is the cruel part of a deep stall. The instruments can look like a plane that is climbing.
+   That@275.28 is@275.44 the@275.56 cruel@275.70 part@275.88 of@276.32 a@276.56 deep@276.62 stall.@276.82 The@277.64 instruments@277.74 can@278.00 look@278.40 like@278.60 a@278.76 plane@278.86 that@279.12 is@279.46 climbing.@279.58
+[ 280.46 ->  286.04] The wings are not flying at all. The engines worked normally and answered every command until the end.
+   The@280.46 wings@280.58 are@280.80 not@281.08 flying@281.28 at@281.64 all.@281.98 The@282.54 engines@282.66 worked@282.90 normally@283.30 and@283.72 answered@284.24 every@284.50 command@284.78 until@285.24 the@285.66 end.@285.88
+[ 286.44 ->  290.42] They could not help. The thing that could help was almost the opposite of instinct.
+   They@286.44 could@286.60 not@286.78 help.@287.00 The@287.62 thing@287.96 that@288.20 could@288.34 help@288.48 was@288.74 almost@288.96 the@289.32 opposite@289.54 of@289.88 instinct.@290.16
+[ 291.14 ->  294.76] The report says the crew made no inputs that would have made recovery possible.
+   The@291.14 report@291.20 says@291.44 the@291.76 crew@291.94 made@292.10 no@292.44 inputs@292.72 that@293.06 would@293.46 have@293.58 made@293.68 recovery@293.86 possible.@294.08
+[ 294.76 ->  297.42] Nose down and let the air find the wings again.
+   Nose@294.76 down@295.44 and@295.78 let@296.06 the@296.24 air@296.34 find@296.56 the@296.84 wings@296.96 again.@297.10
+[ 297.90 ->  301.04] The moment that mattered came early in the first seconds of the alarm.
+   The@297.90 moment@297.96 that@298.20 mattered@298.42 came@298.70 early@299.00 in@299.38 the@299.84 first@299.94 seconds@300.16 of@300.52 the@300.72 alarm.@300.82
+[ 301.58 ->  306.72] Let us put it on a clock. At 10 past 2, the speed readings fail and the autopilot lets go.
+   Let@301.58 us@301.72 put@301.86 it@302.06 on@302.18 a@302.34 clock.@302.46 At@303.28 10@303.36 past@303.58 2,@303.82 the@304.28 speed@304.36 readings@304.54 fail@304.84 and@305.20 the@305.46 autopilot@305.56 lets@306.10 go.@306.42
+[ 307.12 ->  313.06] In the next minute, the nose goes up and the plane climbs. The captain walks in at about 11 42 past 2.
+   In@307.12 the@307.20 next@307.28 minute,@307.48 the@307.80 nose@307.90 goes@308.16 up@308.38 and@308.68 the@308.92 plane@309.02 climbs.@309.22 The@310.18 captain@310.26 walks@310.48 in@310.80 at@311.06 about@311.28 11@311.48 42@311.76 past@312.26 2.@312.72
+[ 313.36 ->  316.94] For almost three more minutes, the plane keeps falling, with its nose still up.
+   For@313.36 almost@313.52 three@313.72 more@314.06 minutes,@314.30 the@314.52 plane@314.74 keeps@314.92 falling,@315.16 with@315.52 its@316.00 nose@316.12 still@316.36 up.@316.76
+[ 317.30 ->  321.78] At 2 14 and 17 seconds, the ground warning says sink rate, and then pull up.
+   At@317.30 2@317.42 14@317.62 and@318.00 17@318.14 seconds,@318.48 the@319.00 ground@319.12 warning@319.32 says@319.64 sink@319.98 rate,@320.32 and@321.02 then@321.18 pull@321.32 up.@321.58
+[ 321.78 ->  325.84] It never recovers. The recorders stop at 2 14 and 28 seconds.
+   It@321.78 never@322.24 recovers.@322.44 The@323.46 recorders@323.48 stop@323.92 at@324.12 2@324.32 14@324.48 and@324.82 28@325.14 seconds.@325.54
+[ 326.44 ->  329.88] On the ground, nobody knew yet, but in those four minutes, the
+   On@326.44 the@326.54 ground,@326.68 nobody@327.24 knew@327.48 yet,@327.76 but@328.20 in@328.52 those@328.64 four@328.82 minutes,@329.14 the@329.80

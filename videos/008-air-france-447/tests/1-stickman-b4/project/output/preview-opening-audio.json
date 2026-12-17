@@ -1,0 +1,24 @@
+{
+  "schema": "b4-opening-audio-diagnostic-v1",
+  "file": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview.mp4",
+  "sha256": "b77758f410634385ea942bea964e9194e03b3dfb4d52f8dead145a530f2bc794",
+  "filter": "mono, highpass 250 Hz, lowpass 5000 Hz; not a physical phone test",
+  "status": "needs_review",
+  "first_perceptible_onset_seconds": 0.22,
+  "longest_quiet_gap_seconds": 0.22,
+  "flagged_gaps": [],
+  "findings": [
+    "delayed_or_missing_perceptible_onset"
+  ],
+  "analyzed_seconds": 3,
+  "thresholds": {
+    "window_ms": 20,
+    "sustained_onset_ms": 40,
+    "onset_deadline_ms": 100,
+    "onset_rms_dbfs": -36,
+    "quiet_rms_dbfs": -44,
+    "quiet_gap_ms": 600
+  },
+  "physical_listening": "not performed",
+  "human_acceptance": "not implied"
+}

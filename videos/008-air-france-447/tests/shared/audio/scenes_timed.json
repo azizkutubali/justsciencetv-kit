@@ -1,0 +1,517 @@
+{
+  "project": "008_tests",
+  "status": "test",
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "target_length_sec": 20.3
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "beat": "test",
+      "narration": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "start": 0.2,
+      "duration": 6.439,
+      "end": 6.639,
+      "word_count": 22,
+      "captions": [
+        {
+          "word": "At",
+          "start": 0.2,
+          "end": 0.364,
+          "bold": false
+        },
+        {
+          "word": "ten",
+          "start": 0.364,
+          "end": 0.568,
+          "bold": false
+        },
+        {
+          "word": "past",
+          "start": 0.568,
+          "end": 0.814,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 0.814,
+          "end": 1.018,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 1.018,
+          "end": 1.182,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 1.182,
+          "end": 1.387,
+          "bold": false
+        },
+        {
+          "word": "morning,",
+          "start": 1.387,
+          "end": 1.919,
+          "bold": false
+        },
+        {
+          "word": "by",
+          "start": 1.919,
+          "end": 2.083,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 2.083,
+          "end": 2.287,
+          "bold": false
+        },
+        {
+          "word": "plane's",
+          "start": 2.287,
+          "end": 2.615,
+          "bold": false
+        },
+        {
+          "word": "own",
+          "start": 2.615,
+          "end": 2.819,
+          "bold": false
+        },
+        {
+          "word": "clock,",
+          "start": 2.819,
+          "end": 3.269,
+          "bold": false
+        },
+        {
+          "word": "over",
+          "start": 3.269,
+          "end": 3.515,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 3.515,
+          "end": 3.72,
+          "bold": false
+        },
+        {
+          "word": "Atlantic,",
+          "start": 3.72,
+          "end": 4.292,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 4.292,
+          "end": 4.415,
+          "bold": false
+        },
+        {
+          "word": "working",
+          "start": 4.415,
+          "end": 4.784,
+          "bold": false
+        },
+        {
+          "word": "airliner",
+          "start": 4.784,
+          "end": 5.193,
+          "bold": false
+        },
+        {
+          "word": "lost",
+          "start": 5.193,
+          "end": 5.438,
+          "bold": false
+        },
+        {
+          "word": "its",
+          "start": 5.438,
+          "end": 5.643,
+          "bold": false
+        },
+        {
+          "word": "speed",
+          "start": 5.643,
+          "end": 5.929,
+          "bold": false
+        },
+        {
+          "word": "readings.",
+          "start": 5.929,
+          "end": 6.339,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "beat": "test",
+      "narration": "Four minutes later, two hundred and twenty-eight people were gone.",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "start": 6.639,
+      "duration": 3.282,
+      "end": 9.92,
+      "word_count": 10,
+      "captions": [
+        {
+          "word": "Four",
+          "start": 6.639,
+          "end": 6.868,
+          "bold": false
+        },
+        {
+          "word": "minutes",
+          "start": 6.868,
+          "end": 7.212,
+          "bold": false
+        },
+        {
+          "word": "later,",
+          "start": 7.212,
+          "end": 7.633,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 7.633,
+          "end": 7.824,
+          "bold": false
+        },
+        {
+          "word": "hundred",
+          "start": 7.824,
+          "end": 8.168,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 8.168,
+          "end": 8.359,
+          "bold": false
+        },
+        {
+          "word": "twenty-eight",
+          "start": 8.359,
+          "end": 8.856,
+          "bold": false
+        },
+        {
+          "word": "people",
+          "start": 8.856,
+          "end": 9.162,
+          "bold": false
+        },
+        {
+          "word": "were",
+          "start": 9.162,
+          "end": 9.391,
+          "bold": false
+        },
+        {
+          "word": "gone.",
+          "start": 9.391,
+          "end": 9.62,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "beat": "test",
+      "narration": "Here is what makes it hard to believe.",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "start": 9.92,
+      "duration": 2.257,
+      "end": 12.177,
+      "word_count": 8,
+      "captions": [
+        {
+          "word": "Here",
+          "start": 9.92,
+          "end": 10.176,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 10.176,
+          "end": 10.346,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 10.346,
+          "end": 10.601,
+          "bold": false
+        },
+        {
+          "word": "makes",
+          "start": 10.601,
+          "end": 10.899,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 10.899,
+          "end": 11.069,
+          "bold": false
+        },
+        {
+          "word": "hard",
+          "start": 11.069,
+          "end": 11.324,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 11.324,
+          "end": 11.494,
+          "bold": false
+        },
+        {
+          "word": "believe.",
+          "start": 11.494,
+          "end": 11.877,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "beat": "test",
+      "narration": "No engine failed, and no wing broke.",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "start": 12.177,
+      "duration": 2.534,
+      "end": 14.711,
+      "word_count": 7,
+      "captions": [
+        {
+          "word": "No",
+          "start": 12.177,
+          "end": 12.371,
+          "bold": false
+        },
+        {
+          "word": "engine",
+          "start": 12.371,
+          "end": 12.76,
+          "bold": false
+        },
+        {
+          "word": "failed,",
+          "start": 12.76,
+          "end": 13.342,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 13.342,
+          "end": 13.585,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 13.585,
+          "end": 13.779,
+          "bold": false
+        },
+        {
+          "word": "wing",
+          "start": 13.779,
+          "end": 14.071,
+          "bold": false
+        },
+        {
+          "word": "broke.",
+          "start": 14.071,
+          "end": 14.411,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "beat": "test",
+      "narration": "The storm did not tear the plane apart.",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "start": 14.711,
+      "duration": 2.409,
+      "end": 17.12,
+      "word_count": 8,
+      "captions": [
+        {
+          "word": "The",
+          "start": 14.711,
+          "end": 14.935,
+          "bold": false
+        },
+        {
+          "word": "storm",
+          "start": 14.935,
+          "end": 15.249,
+          "bold": false
+        },
+        {
+          "word": "did",
+          "start": 15.249,
+          "end": 15.474,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 15.474,
+          "end": 15.698,
+          "bold": false
+        },
+        {
+          "word": "tear",
+          "start": 15.698,
+          "end": 15.967,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 15.967,
+          "end": 16.192,
+          "bold": false
+        },
+        {
+          "word": "plane",
+          "start": 16.192,
+          "end": 16.506,
+          "bold": false
+        },
+        {
+          "word": "apart.",
+          "start": 16.506,
+          "end": 16.82,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "beat": "test",
+      "narration": "So how does a plane that is not broken fall out of the sky?",
+      "emphasis": [],
+      "visual": "",
+      "camera": "",
+      "start": 17.12,
+      "duration": 3.184,
+      "end": 20.304,
+      "word_count": 14,
+      "captions": [
+        {
+          "word": "So",
+          "start": 17.12,
+          "end": 17.278,
+          "bold": false
+        },
+        {
+          "word": "how",
+          "start": 17.278,
+          "end": 17.476,
+          "bold": false
+        },
+        {
+          "word": "does",
+          "start": 17.476,
+          "end": 17.713,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 17.713,
+          "end": 17.831,
+          "bold": false
+        },
+        {
+          "word": "plane",
+          "start": 17.831,
+          "end": 18.108,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 18.108,
+          "end": 18.345,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 18.345,
+          "end": 18.503,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 18.503,
+          "end": 18.7,
+          "bold": false
+        },
+        {
+          "word": "broken",
+          "start": 18.7,
+          "end": 19.017,
+          "bold": false
+        },
+        {
+          "word": "fall",
+          "start": 19.017,
+          "end": 19.254,
+          "bold": false
+        },
+        {
+          "word": "out",
+          "start": 19.254,
+          "end": 19.451,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 19.451,
+          "end": 19.609,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 19.609,
+          "end": 19.807,
+          "bold": false
+        },
+        {
+          "word": "sky?",
+          "start": 19.807,
+          "end": 20.004,
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "sync_note": "Timings come from the generated voiceover. Sentence timings exact; word times estimated by word length."
+}

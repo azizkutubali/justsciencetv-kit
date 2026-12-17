@@ -1,0 +1,21 @@
+{
+ "file": "engine_jet_01.wav",
+ "sha256": "10d044dc48283ecdcbc534931b538ced0c14bc0753d89c872d530ea619d775e5",
+ "source": {
+  "type": "procedural",
+  "recipe": "jet",
+  "params": {
+   "seconds": 24.0,
+   "throttle": 0.72,
+   "spool": 0.1,
+   "whine": 0.35
+  },
+  "seed": 1,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

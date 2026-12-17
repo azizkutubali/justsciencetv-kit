@@ -1,0 +1,2959 @@
+{
+  "schema": 1,
+  "status": "pending_independent_review",
+  "diagnostic_status": "technical_only",
+  "scope": "picture only",
+  "delivery_ready": false,
+  "output": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview.mp4",
+  "output_sha256": "b77758f410634385ea942bea964e9194e03b3dfb4d52f8dead145a530f2bc794",
+  "project_fingerprint": "0dd956f1eb945d115762009121c496cacd4c66b7fb2bf2cac82ed68d0d2553d4",
+  "plan_sha256": "932e3de20a368770116eafaf06311786ebdf6f98e7a1ba9190d72ff412a10158",
+  "range": {
+    "start": 0,
+    "end": 20.3
+  },
+  "metadata": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration": 20.3
+  },
+  "plan": {
+    "schema": 1,
+    "status": "planned",
+    "scope": "picture only",
+    "delivery_ready": false,
+    "author_id": "claude-author-8-test",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "scope_start": 0,
+    "scope_end": 20.3,
+    "shots": [
+      {
+        "shot": 0,
+        "id": "shot-0",
+        "kind": "state_reveal",
+        "intent": "The airspeed gauge falls to zero and the SPD flag lights",
+        "before": "The gauge reads normally",
+        "after": "The gauge reads zero with a red SPD flag",
+        "layer_ids": [
+          "hook-before",
+          "hook-after"
+        ],
+        "region": {
+          "x": 790,
+          "y": 350,
+          "w": 250,
+          "h": 235
+        },
+        "times": {
+          "before": 0.9,
+          "mid": 1.2,
+          "after": 1.5,
+          "hold": 2
+        },
+        "frame_indices": {
+          "before": 27,
+          "mid": 36,
+          "after": 45,
+          "hold": 60
+        },
+        "clip_start_frame": 0,
+        "clip_end_frame": 90,
+        "resources": [
+          {
+            "id": "hook-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s1_before.png",
+            "sha256": "43a5ded9555dd97cf840c3eb9c07c505ba66e5150a47f2a2b8b84311d8dce78d",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "hook-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s1_after.png",
+            "sha256": "3fe2a29810f6554f510d69a1ce16409eb40ca5eac14717ed0ed1f8f5b794db9a",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "hook-before",
+          "hook-after"
+        ]
+      },
+      {
+        "shot": 1,
+        "id": "shot-1",
+        "kind": "local_action",
+        "intent": "The airliner crosses the night Atlantic",
+        "before": "The plane is at the left edge",
+        "after": "The plane is at the right",
+        "layer_ids": [
+          "sea-bg",
+          "plane-fly"
+        ],
+        "region": {
+          "x": 0,
+          "y": 60,
+          "w": 1280,
+          "h": 330
+        },
+        "times": {
+          "before": 3.3,
+          "mid": 4.1,
+          "after": 4.9,
+          "hold": 5.15
+        },
+        "frame_indices": {
+          "before": 99,
+          "mid": 123,
+          "after": 147,
+          "hold": 155
+        },
+        "clip_start_frame": 90,
+        "clip_end_frame": 159,
+        "resources": [
+          {
+            "id": "sea-bg",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s2_bg.png",
+            "sha256": "6e849b4be0da4cee43c7975000a2517991c81f3846a8ad361b035cbd641cfd30",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "plane-fly",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\plane_sprite.png",
+            "sha256": "e01c98fd9dbcde79cdf1e39cfac12c157461b8e6440046e81d64735cfa4fbb2e",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "sea-bg"
+        ],
+        "reuse_reason": "Night sea backdrop shared with shot 7"
+      },
+      {
+        "shot": 2,
+        "id": "shot-2",
+        "kind": "state_reveal",
+        "intent": "Ice crystals appear in the speed sensor tube",
+        "before": "The tube mouth is clear",
+        "after": "Ice crystals block the tube mouth",
+        "layer_ids": [
+          "pitot-before",
+          "pitot-after"
+        ],
+        "region": {
+          "x": 1040,
+          "y": 270,
+          "w": 240,
+          "h": 150
+        },
+        "times": {
+          "before": 5.55,
+          "mid": 5.85,
+          "after": 6.1,
+          "hold": 6.4
+        },
+        "frame_indices": {
+          "before": 167,
+          "mid": 176,
+          "after": 183,
+          "hold": 192
+        },
+        "clip_start_frame": 159,
+        "clip_end_frame": 201,
+        "resources": [
+          {
+            "id": "pitot-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s3_before.png",
+            "sha256": "1e32a04514015c77104b3a56ca51e373616d1f06e823a38384ee813cea7d1798",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "pitot-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s3_after.png",
+            "sha256": "97dd05d69f3868b25bfca092cb26eb16e5e666316257d3b5376d585fc1973f56",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "pitot-before",
+          "pitot-after"
+        ]
+      },
+      {
+        "shot": 3,
+        "id": "shot-3",
+        "kind": "state_reveal",
+        "intent": "The clock moves from 02:10 to 02:14",
+        "before": "The clock reads 02:10",
+        "after": "The clock reads 02:14",
+        "layer_ids": [
+          "clock-before",
+          "clock-after"
+        ],
+        "region": {
+          "x": 300,
+          "y": 80,
+          "w": 680,
+          "h": 250
+        },
+        "times": {
+          "before": 7,
+          "mid": 7.95,
+          "after": 8.3,
+          "hold": 8.9
+        },
+        "frame_indices": {
+          "before": 210,
+          "mid": 239,
+          "after": 249,
+          "hold": 267
+        },
+        "clip_start_frame": 201,
+        "clip_end_frame": 282,
+        "resources": [
+          {
+            "id": "clock-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s4_before.png",
+            "sha256": "eaf71679b5bf7bdec4319a84052cc46afa02310e7c4d8de76394be8cff56bf4a",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "clock-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s4_after.png",
+            "sha256": "1956c70b046439bad7b303f22e2a9294af6146ca0b7582221f39665605e1af00",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "clock-before",
+          "clock-after"
+        ]
+      },
+      {
+        "shot": 4,
+        "id": "shot-4",
+        "kind": "state_reveal",
+        "intent": "The pilot looks puzzled and question marks appear",
+        "before": "The pilot stands calm",
+        "after": "The pilot tilts his head with question marks",
+        "layer_ids": [
+          "puzzle-before",
+          "puzzle-after"
+        ],
+        "region": {
+          "x": 380,
+          "y": 40,
+          "w": 640,
+          "h": 340
+        },
+        "times": {
+          "before": 9.8,
+          "mid": 10.3,
+          "after": 10.6,
+          "hold": 11.2
+        },
+        "frame_indices": {
+          "before": 294,
+          "mid": 309,
+          "after": 318,
+          "hold": 336
+        },
+        "clip_start_frame": 282,
+        "clip_end_frame": 366,
+        "resources": [
+          {
+            "id": "puzzle-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s5_before.png",
+            "sha256": "230020d650759a2a13b208eaac33d60a2189b38564471169a384ac03c1f91cef",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "puzzle-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s5_after.png",
+            "sha256": "9c040ffad7c7f1df32c14bf7995007e314ceb2c153f9d7cad5345b5309d5f29a",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "puzzle-before",
+          "puzzle-after"
+        ]
+      },
+      {
+        "shot": 5,
+        "id": "shot-5",
+        "kind": "state_reveal",
+        "intent": "Green checks confirm the engine and the wing are fine",
+        "before": "No checks yet",
+        "after": "Green checks and a green engine",
+        "layer_ids": [
+          "checks-before",
+          "checks-after"
+        ],
+        "region": {
+          "x": 200,
+          "y": 300,
+          "w": 600,
+          "h": 300
+        },
+        "times": {
+          "before": 12.5,
+          "mid": 12.95,
+          "after": 13.15,
+          "hold": 13.7
+        },
+        "frame_indices": {
+          "before": 375,
+          "mid": 389,
+          "after": 395,
+          "hold": 411
+        },
+        "clip_start_frame": 366,
+        "clip_end_frame": 441,
+        "resources": [
+          {
+            "id": "checks-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s6_before.png",
+            "sha256": "cef6ec3488cccce302ca4ec0da0736aac2caa8dcadd619bdbea2a109d9ffc746",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "checks-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s6_after.png",
+            "sha256": "b00230b7daa3018be1e7724f82c1cd66e599d76573d02997dda250ad46b9bb6a",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "checks-before",
+          "checks-after"
+        ]
+      },
+      {
+        "shot": 6,
+        "id": "shot-6",
+        "kind": "state_reveal",
+        "intent": "Lightning flashes beside the intact plane",
+        "before": "The storm is dark",
+        "after": "A lightning bolt lights the cloud",
+        "layer_ids": [
+          "storm-before",
+          "storm-after"
+        ],
+        "region": {
+          "x": 880,
+          "y": 100,
+          "w": 260,
+          "h": 440
+        },
+        "times": {
+          "before": 14.9,
+          "mid": 15.3,
+          "after": 15.6,
+          "hold": 16
+        },
+        "frame_indices": {
+          "before": 447,
+          "mid": 459,
+          "after": 468,
+          "hold": 480
+        },
+        "clip_start_frame": 441,
+        "clip_end_frame": 504,
+        "resources": [
+          {
+            "id": "storm-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s7_before.png",
+            "sha256": "54108318b78adc56207b38b6453212a0164b2f7a771aa072e5b9e94bea1c1dab",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "storm-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s7_after.png",
+            "sha256": "9114e66912b95d8426c14122487582c579cde8ef7ce805da781b343d53bd02e2",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "storm-before",
+          "storm-after"
+        ]
+      },
+      {
+        "shot": 7,
+        "id": "shot-7",
+        "kind": "state_reveal",
+        "intent": "The plane pitches nose-up and starts to drop",
+        "before": "The plane flies level",
+        "after": "The plane is nose-up and lower",
+        "layer_ids": [
+          "fall-before",
+          "fall-after"
+        ],
+        "region": {
+          "x": 120,
+          "y": 60,
+          "w": 840,
+          "h": 520
+        },
+        "times": {
+          "before": 17.2,
+          "mid": 17.85,
+          "after": 18.3,
+          "hold": 18.8
+        },
+        "frame_indices": {
+          "before": 516,
+          "mid": 536,
+          "after": 549,
+          "hold": 564
+        },
+        "clip_start_frame": 504,
+        "clip_end_frame": 570,
+        "resources": [
+          {
+            "id": "fall-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s8_before.png",
+            "sha256": "682bf658b89023065a771d243d425c22673865e478b55b8409b2f6d914360339",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "fall-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s8_after.png",
+            "sha256": "48649f3e0f7b9c58a8a61ba789faa5d06e6c48d4b44f724fa4f17bb3f8fd0d5c",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "fall-before",
+          "fall-after"
+        ]
+      },
+      {
+        "shot": 8,
+        "id": "shot-8",
+        "kind": "state_reveal",
+        "intent": "A big question mark appears beside the tilted plane",
+        "before": "No question mark",
+        "after": "A big orange question mark",
+        "layer_ids": [
+          "ask-before",
+          "ask-after"
+        ],
+        "region": {
+          "x": 720,
+          "y": 150,
+          "w": 380,
+          "h": 400
+        },
+        "times": {
+          "before": 19.1,
+          "mid": 19.4,
+          "after": 19.8,
+          "hold": 20.1
+        },
+        "frame_indices": {
+          "before": 573,
+          "mid": 582,
+          "after": 594,
+          "hold": 603
+        },
+        "clip_start_frame": 570,
+        "clip_end_frame": 609,
+        "resources": [
+          {
+            "id": "ask-before",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s9_before.png",
+            "sha256": "09909eabed00719ac7979c01efff17e4f8bdf5da899ea071c595aabbf9b44d9e",
+            "asset_role": "story_candidate"
+          },
+          {
+            "id": "ask-after",
+            "path": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\art\\s9_after.png",
+            "sha256": "f2159a58b8914f702a9c1e9744f7ed55e22372d791f6dcd7008339e52c9aecf2",
+            "asset_role": "story_candidate"
+          }
+        ],
+        "full_scene_ids": [
+          "ask-before",
+          "ask-after"
+        ]
+      }
+    ],
+    "limits": [
+      "B4 shots have a hard three-second maximum, including motivated holds. Cuts, crops, captions and decorative motion do not establish a new principal-picture state; review continuous state duration across shot boundaries.",
+      "Pixel diagnostics establish visible local picture change and current-media provenance, not meaningful acting or aesthetic quality.",
+      "Real repetition, narrative causality, coherent anatomy/contact and long-form pacing require independent complete playback.",
+      "Known reference bytes and close whole-image copies are blocked. story_asset_origin independently checks each visible scene against the current story, including crops/composites and old scene or character reuse; a clean hash check does not prove originality.",
+      "Reviewer identity, independence, actual playback and judgment are declarations, not authenticated facts.",
+      "This is picture-only review. Typography, captions, sound, reference matching and user acceptance remain separate gates.",
+      "Tool or model limitations may be disclosed; they do not waive formal B4 requirements."
+    ]
+  },
+  "diagnostic": {
+    "status": "file_diagnostic_pass",
+    "diagnostic_status": "technical_only",
+    "scope": "picture only",
+    "delivery_ready": false,
+    "frames_checked": 609,
+    "max_mean": 0.006641158315178206,
+    "paint": [
+      {
+        "shot": 0,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "hook-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.09531048431765447,
+                  "fraction": 0.8657736468015309
+                },
+                "visible": {
+                  "mean": 0.09531048431765447,
+                  "fraction": 0.8657736468015309
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.09531048431765447,
+                  "fraction": 0.8657736468015309
+                },
+                "visible": {
+                  "mean": 0.04807227064326767,
+                  "fraction": 0.2449425915800984
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.09531048431765447,
+                  "fraction": 0.8657736468015309
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.09531048431765447,
+                  "fraction": 0.8657736468015309
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "hook-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.059343117600604504,
+                  "fraction": 0.2878622197922362
+                },
+                "visible": {
+                  "mean": 0.061334991441448806,
+                  "fraction": 0.5691634773100055
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.1197232674735721,
+                  "fraction": 0.8846364133406233
+                },
+                "visible": {
+                  "mean": 0.1238699671594514,
+                  "fraction": 0.5910333515582286
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.1197232674735721,
+                  "fraction": 0.8846364133406233
+                },
+                "visible": {
+                  "mean": 0.1238699671594514,
+                  "fraction": 0.5910333515582286
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.1238699671594514,
+          "fraction": 0.5910333515582286
+        },
+        "held": {
+          "mean": 0.1238699671594514,
+          "fraction": 0.5910333515582286
+        },
+        "outside": {
+          "mean": 0.0004828473477807074,
+          "fraction": 0.0012606132512698826
+        },
+        "mid_from_before": {
+          "mean": 0.061334991441448806,
+          "fraction": 0.5691634773100055
+        },
+        "mid_from_after": {
+          "mean": 0.06253497571801134,
+          "fraction": 0.5691634773100055
+        },
+        "composite": {
+          "mean": 0.1238699671594514,
+          "fraction": 0.5910333515582286
+        },
+        "composite_hold": {
+          "mean": 0.1238699671594514,
+          "fraction": 0.5910333515582286
+        },
+        "transition_samples": [
+          27,
+          30,
+          33,
+          36,
+          39,
+          42,
+          45
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.010299567248076825,
+            "fraction": 0.026790595954073265
+          },
+          {
+            "mean": 0.05379560243999512,
+            "fraction": 0.5667031164570804
+          },
+          {
+            "mean": 0.053070894842355734,
+            "fraction": 0.5549480590486605
+          },
+          {
+            "mean": 0.009692785442954651,
+            "fraction": 0.057955166757791145
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.011192565114133805,
+          "best": 0.011192565114133805,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 1,
+        "kind": "local_action",
+        "members": [
+          {
+            "id": "sea-bg",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.1207341129222688,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.10509803921567712,
+                  "fraction": 0.9
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.1207341129222688,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.10461310929993513,
+                  "fraction": 0.8905873493975903
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.1207341129222688,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.10524559020394293,
+                  "fraction": 0.8885918674698795
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.1207341129222688,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.10594633435702518,
+                  "fraction": 0.8920557228915663
+                }
+              }
+            ]
+          },
+          {
+            "id": "plane-fly",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.057988030553586666,
+                  "fraction": 0.08821536144578314
+                },
+                "visible": {
+                  "mean": 0.046702889991337815,
+                  "fraction": 0.10060240963855421
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.06203106543822265,
+                  "fraction": 0.09597138554216868
+                },
+                "visible": {
+                  "mean": 0.05093545751634004,
+                  "fraction": 0.11106927710843373
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.06302080872509695,
+                  "fraction": 0.09676204819277108
+                },
+                "visible": {
+                  "mean": 0.0525907551775732,
+                  "fraction": 0.11381777108433735
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.06172744901173297,
+                  "fraction": 0.09469126506024096
+                },
+                "visible": {
+                  "mean": 0.051720460272463104,
+                  "fraction": 0.11020331325301205
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.09929364516890876,
+          "fraction": 0.21442018072289157
+        },
+        "held": {
+          "mean": 0.09842335026379778,
+          "fraction": 0.21080572289156627
+        },
+        "outside": {
+          "mean": 0.002011867461761342,
+          "fraction": 0.006829896907216495
+        },
+        "mid_from_before": {
+          "mean": 0.09763834750767511,
+          "fraction": 0.21167168674698794
+        },
+        "mid_from_after": {
+          "mean": 0.10352621269391475,
+          "fraction": 0.22488704819277108
+        },
+        "composite": {
+          "mean": 0.09929364516890876,
+          "fraction": 0.21442018072289157
+        },
+        "composite_hold": {
+          "mean": 0.09842335026379778,
+          "fraction": 0.21080572289156627
+        },
+        "transition_samples": [
+          99,
+          107,
+          115,
+          123,
+          131,
+          139,
+          147
+        ],
+        "steps": [
+          {
+            "mean": 0.045772846287109446,
+            "fraction": 0.12251506024096386
+          },
+          {
+            "mean": 0.057334878730608926,
+            "fraction": 0.14201807228915664
+          },
+          {
+            "mean": 0.06339145798881796,
+            "fraction": 0.15481927710843374
+          },
+          {
+            "mean": 0.06482872667139121,
+            "fraction": 0.15990210843373495
+          },
+          {
+            "mean": 0.06385084455468942,
+            "fraction": 0.15753012048192772
+          },
+          {
+            "mean": 0.056923970391369615,
+            "fraction": 0.14935993975903614
+          }
+        ],
+        "global_registration": {
+          "original": 0.05902176686490393,
+          "best": 0.057298965632298825,
+          "ratio": 0.9708107478966453,
+          "transform": {
+            "dx": -6,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "pitot-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.17992168639227188,
+                  "fraction": 0.9373873873873874
+                },
+                "visible": {
+                  "mean": 0.17992168639227188,
+                  "fraction": 0.9373873873873874
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.17992168639227188,
+                  "fraction": 0.9373873873873874
+                },
+                "visible": {
+                  "mean": 0.0747989165636225,
+                  "fraction": 0.9328828828828829
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.17992168639227188,
+                  "fraction": 0.9373873873873874
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.17992168639227188,
+                  "fraction": 0.9373873873873874
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "pitot-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.18082023199670202,
+                  "fraction": 0.972972972972973
+                },
+                "visible": {
+                  "mean": 0.08741977271389013,
+                  "fraction": 0.2725225225225225
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.30742801625154637,
+                  "fraction": 0.9747747747747748
+                },
+                "visible": {
+                  "mean": 0.14789966437025245,
+                  "fraction": 0.2779279279279279
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.30742801625154637,
+                  "fraction": 0.9747747747747748
+                },
+                "visible": {
+                  "mean": 0.14789966437025245,
+                  "fraction": 0.2779279279279279
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.14789966437025245,
+          "fraction": 0.2779279279279279
+        },
+        "held": {
+          "mean": 0.14789966437025245,
+          "fraction": 0.2779279279279279
+        },
+        "outside": {
+          "mean": 0,
+          "fraction": 0
+        },
+        "mid_from_before": {
+          "mean": 0.08741977271389013,
+          "fraction": 0.2725225225225225
+        },
+        "mid_from_after": {
+          "mean": 0.06239474768886594,
+          "fraction": 0.2648648648648649
+        },
+        "composite": {
+          "mean": 0.14789966437025245,
+          "fraction": 0.2779279279279279
+        },
+        "composite_hold": {
+          "mean": 0.14789966437025245,
+          "fraction": 0.2779279279279279
+        },
+        "transition_samples": [
+          167,
+          170,
+          172,
+          175,
+          178,
+          180,
+          183
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.0064929635517870605,
+            "fraction": 0
+          },
+          {
+            "mean": 0.05739739739739957,
+            "fraction": 0.2626126126126126
+          },
+          {
+            "mean": 0.06886769122063177,
+            "fraction": 0.2671171171171171
+          },
+          {
+            "mean": 0.019656715539069357,
+            "fraction": 0.20135135135135135
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.008152760603740997,
+          "best": 0.008152760603740997,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "clock-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.11969169367094089,
+                  "fraction": 0.17450980392156862
+                },
+                "visible": {
+                  "mean": 0.11969169367094089,
+                  "fraction": 0.17450980392156862
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.11969169367094089,
+                  "fraction": 0.17450980392156862
+                },
+                "visible": {
+                  "mean": 0.05426569756443444,
+                  "fraction": 0.17282913165266106
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.11969169367094089,
+                  "fraction": 0.17450980392156862
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.11969169367094089,
+                  "fraction": 0.17450980392156862
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "clock-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.051050206575003206,
+                  "fraction": 0.16479925303454715
+                },
+                "visible": {
+                  "mean": 0.024471540250088738,
+                  "fraction": 0.18309990662931838
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.09150534287787171,
+                  "fraction": 0.16825396825396827
+                },
+                "visible": {
+                  "mean": 0.04278708433264338,
+                  "fraction": 0.18748832866479925
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.09150534287787171,
+                  "fraction": 0.16825396825396827
+                },
+                "visible": {
+                  "mean": 0.04278708433264338,
+                  "fraction": 0.18748832866479925
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.04278708433264338,
+          "fraction": 0.18748832866479925
+        },
+        "held": {
+          "mean": 0.04278708433264338,
+          "fraction": 0.18748832866479925
+        },
+        "outside": {
+          "mean": 0,
+          "fraction": 0
+        },
+        "mid_from_before": {
+          "mean": 0.024471540250088738,
+          "fraction": 0.18309990662931838
+        },
+        "mid_from_after": {
+          "mean": 0.02059134765016783,
+          "fraction": 0.17983193277310924
+        },
+        "composite": {
+          "mean": 0.04278708433264338,
+          "fraction": 0.18748832866479925
+        },
+        "composite_hold": {
+          "mean": 0.04278708433264338,
+          "fraction": 0.18748832866479925
+        },
+        "transition_samples": [
+          210,
+          217,
+          223,
+          230,
+          236,
+          243,
+          249
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.012078992817172549,
+            "fraction": 0.045471521942110175
+          },
+          {
+            "mean": 0.027517377321299292,
+            "fraction": 0.1843137254901961
+          },
+          {
+            "mean": 0.005625186893931162,
+            "fraction": 0.033520074696545284
+          }
+        ],
+        "global_registration": {
+          "original": 0.01132259710691083,
+          "best": 0.01132259710691083,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "puzzle-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.11387197231834467,
+                  "fraction": 0.9622794117647059
+                },
+                "visible": {
+                  "mean": 0.11387197231834467,
+                  "fraction": 0.9622794117647059
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.11387197231834467,
+                  "fraction": 0.9622794117647059
+                },
+                "visible": {
+                  "mean": 0.08435467128028279,
+                  "fraction": 0.875
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.11387197231834467,
+                  "fraction": 0.9622794117647059
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.11387197231834467,
+                  "fraction": 0.9622794117647059
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "puzzle-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.037963956170701176,
+                  "fraction": 0.09875
+                },
+                "visible": {
+                  "mean": 0.013038350634371407,
+                  "fraction": 0.05536764705882353
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.1406654171472578,
+                  "fraction": 0.9385294117647058
+                },
+                "visible": {
+                  "mean": 0.04496587850826584,
+                  "fraction": 0.10808823529411765
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.1406654171472578,
+                  "fraction": 0.9385294117647058
+                },
+                "visible": {
+                  "mean": 0.04496587850826584,
+                  "fraction": 0.10808823529411765
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.04496587850826584,
+          "fraction": 0.10808823529411765
+        },
+        "held": {
+          "mean": 0.04496587850826584,
+          "fraction": 0.10808823529411765
+        },
+        "outside": {
+          "mean": 0.0027634284016636963,
+          "fraction": 0.005545454545454545
+        },
+        "mid_from_before": {
+          "mean": 0.013038350634371407,
+          "fraction": 0.05536764705882353
+        },
+        "mid_from_after": {
+          "mean": 0.034762014609767175,
+          "fraction": 0.1050735294117647
+        },
+        "composite": {
+          "mean": 0.04496587850826584,
+          "fraction": 0.10808823529411765
+        },
+        "composite_hold": {
+          "mean": 0.04496587850826584,
+          "fraction": 0.10808823529411765
+        },
+        "transition_samples": [
+          294,
+          298,
+          302,
+          306,
+          310,
+          314,
+          318
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.020344194540561883,
+            "fraction": 0.06838235294117648
+          },
+          {
+            "mean": 0.026467993079583713,
+            "fraction": 0.08992647058823529
+          },
+          {
+            "mean": 0.0027517301038063363,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.015297650591768241,
+          "best": 0.015297650591768241,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "checks-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.2796746550472454,
+                  "fraction": 0.9567111111111111
+                },
+                "visible": {
+                  "mean": 0.2796746550472454,
+                  "fraction": 0.9567111111111111
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.2796746550472454,
+                  "fraction": 0.9567111111111111
+                },
+                "visible": {
+                  "mean": 0.11618335511982582,
+                  "fraction": 0.8468444444444444
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.2796746550472454,
+                  "fraction": 0.9567111111111111
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.2796746550472454,
+                  "fraction": 0.9567111111111111
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "checks-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.17673969498910908,
+                  "fraction": 0.9302222222222222
+                },
+                "visible": {
+                  "mean": 0.021072941176470697,
+                  "fraction": 0.11946666666666667
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.301145911401642,
+                  "fraction": 0.9404444444444444
+                },
+                "visible": {
+                  "mean": 0.034669571532316576,
+                  "fraction": 0.12133333333333333
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.301145911401642,
+                  "fraction": 0.9404444444444444
+                },
+                "visible": {
+                  "mean": 0.034669571532316576,
+                  "fraction": 0.12133333333333333
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.034669571532316576,
+          "fraction": 0.12133333333333333
+        },
+        "held": {
+          "mean": 0.034669571532316576,
+          "fraction": 0.12133333333333333
+        },
+        "outside": {
+          "mean": 0,
+          "fraction": 0
+        },
+        "mid_from_before": {
+          "mean": 0.021072941176470697,
+          "fraction": 0.11946666666666667
+        },
+        "mid_from_after": {
+          "mean": 0.015224981844589636,
+          "fraction": 0.116
+        },
+        "composite": {
+          "mean": 0.034669571532316576,
+          "fraction": 0.12133333333333333
+        },
+        "composite_hold": {
+          "mean": 0.034669571532316576,
+          "fraction": 0.12133333333333333
+        },
+        "transition_samples": [
+          375,
+          378,
+          382,
+          385,
+          388,
+          392,
+          395
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.00264807552650689,
+            "fraction": 0
+          },
+          {
+            "mean": 0.01490579520697166,
+            "fraction": 0.11493333333333333
+          },
+          {
+            "mean": 0.02023808278867077,
+            "fraction": 0.11875555555555556
+          },
+          {
+            "mean": 0.0026638779956426922,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.008759740132289157,
+          "best": 0.008759740132289157,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 6,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "storm-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.21413373554550547,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.21413373554550547,
+                  "fraction": 1
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.21413373554550547,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.1066688605512166,
+                  "fraction": 1
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.21413373554550547,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.21413373554550547,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "storm-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.1499478038301512,
+                  "fraction": 0.9523076923076923
+                },
+                "visible": {
+                  "mean": 0.054003016591251465,
+                  "fraction": 0.21006993006993008
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.2995093011563725,
+                  "fraction": 0.955944055944056
+                },
+                "visible": {
+                  "mean": 0.10820659079482432,
+                  "fraction": 0.4183216783216783
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.2995093011563725,
+                  "fraction": 0.955944055944056
+                },
+                "visible": {
+                  "mean": 0.10820659079482432,
+                  "fraction": 0.4183216783216783
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.10820659079482432,
+          "fraction": 0.4183216783216783
+        },
+        "held": {
+          "mean": 0.10820659079482432,
+          "fraction": 0.4183216783216783
+        },
+        "outside": {
+          "mean": 0.013942931913433584,
+          "fraction": 0.17000991080277503
+        },
+        "mid_from_before": {
+          "mean": 0.054003016591251465,
+          "fraction": 0.21006993006993008
+        },
+        "mid_from_after": {
+          "mean": 0.0542043054984211,
+          "fraction": 0.20993006993006993
+        },
+        "composite": {
+          "mean": 0.10820659079482432,
+          "fraction": 0.4183216783216783
+        },
+        "composite_hold": {
+          "mean": 0.10820659079482432,
+          "fraction": 0.4183216783216783
+        },
+        "transition_samples": [
+          447,
+          451,
+          454,
+          458,
+          461,
+          465,
+          468
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.004810640340052094,
+            "fraction": 0
+          },
+          {
+            "mean": 0.03885808309337681,
+            "fraction": 0.20713286713286713
+          },
+          {
+            "mean": 0.040947209653094715,
+            "fraction": 0.2067132867132867
+          },
+          {
+            "mean": 0.02772430184194966,
+            "fraction": 0.1972027972027972
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.027754715499813672,
+          "best": 0.027754715499813672,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      },
+      {
+        "shot": 7,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "fall-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.21924331441977624,
+                  "fraction": 0.9767032967032967
+                },
+                "visible": {
+                  "mean": 0.21924331441977624,
+                  "fraction": 0.9767032967032967
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.21924331441977624,
+                  "fraction": 0.9767032967032967
+                },
+                "visible": {
+                  "mean": 0.10117436376259992,
+                  "fraction": 0.7694505494505495
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.21924331441977624,
+                  "fraction": 0.9767032967032967
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.21924331441977624,
+                  "fraction": 0.9767032967032967
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "fall-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.11165036270917972,
+                  "fraction": 0.8279120879120879
+                },
+                "visible": {
+                  "mean": 0.07344485144486004,
+                  "fraction": 0.2834065934065934
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.2052610787904835,
+                  "fraction": 0.9776190476190476
+                },
+                "visible": {
+                  "mean": 0.13542320859967763,
+                  "fraction": 0.29003663003663005
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.2052610787904835,
+                  "fraction": 0.9776190476190476
+                },
+                "visible": {
+                  "mean": 0.13542320859967763,
+                  "fraction": 0.29003663003663005
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.13542320859967763,
+          "fraction": 0.29003663003663005
+        },
+        "held": {
+          "mean": 0.13542320859967763,
+          "fraction": 0.29003663003663005
+        },
+        "outside": {
+          "mean": 0,
+          "fraction": 0
+        },
+        "mid_from_before": {
+          "mean": 0.07344485144486004,
+          "fraction": 0.2834065934065934
+        },
+        "mid_from_after": {
+          "mean": 0.06383284253872905,
+          "fraction": 0.2792307692307692
+        },
+        "composite": {
+          "mean": 0.13542320859967763,
+          "fraction": 0.29003663003663005
+        },
+        "composite_hold": {
+          "mean": 0.13542320859967763,
+          "fraction": 0.29003663003663005
+        },
+        "transition_samples": [
+          516,
+          522,
+          527,
+          533,
+          538,
+          544,
+          549
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.004554047259931555,
+            "fraction": 0
+          },
+          {
+            "mean": 0.042416098063158526,
+            "fraction": 0.2561172161172161
+          },
+          {
+            "mean": 0.04906720294955342,
+            "fraction": 0.26377289377289376
+          },
+          {
+            "mean": 0.04206176829706518,
+            "fraction": 0.2550549450549451
+          },
+          {
+            "mean": 0.004378414613710054,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.08412382971206502,
+          "best": 0.08241329564858867,
+          "ratio": 0.9796664741806087,
+          "transform": {
+            "dx": -2,
+            "dy": 1,
+            "scale": 0.96
+          }
+        }
+      },
+      {
+        "shot": 8,
+        "kind": "state_reveal",
+        "members": [
+          {
+            "id": "ask-before",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0.1659528035775736,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.1659528035775736,
+                  "fraction": 1
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.1659528035775736,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0.1397188854489212,
+                  "fraction": 1
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.1659528035775736,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.1659528035775736,
+                  "fraction": 1
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "ask-after",
+            "phases": [
+              {
+                "phase": "before",
+                "isolated": {
+                  "mean": 0,
+                  "fraction": 0
+                },
+                "visible": {
+                  "mean": 0,
+                  "fraction": 0
+                }
+              },
+              {
+                "phase": "mid",
+                "isolated": {
+                  "mean": 0.034064258685931346,
+                  "fraction": 0.28726315789473683
+                },
+                "visible": {
+                  "mean": 0.011153353973170688,
+                  "fraction": 0.12852631578947368
+                }
+              },
+              {
+                "phase": "after",
+                "isolated": {
+                  "mean": 0.20500295837633767,
+                  "fraction": 0.9491578947368421
+                },
+                "visible": {
+                  "mean": 0.06267313381492917,
+                  "fraction": 0.18778947368421053
+                }
+              },
+              {
+                "phase": "hold",
+                "isolated": {
+                  "mean": 0.20500295837633767,
+                  "fraction": 0.9491578947368421
+                },
+                "visible": {
+                  "mean": 0.06267313381492917,
+                  "fraction": 0.18778947368421053
+                }
+              }
+            ]
+          }
+        ],
+        "change": {
+          "mean": 0.06267313381492917,
+          "fraction": 0.18778947368421053
+        },
+        "held": {
+          "mean": 0.06267313381492917,
+          "fraction": 0.18778947368421053
+        },
+        "outside": {
+          "mean": 0,
+          "fraction": 0
+        },
+        "mid_from_before": {
+          "mean": 0.011153353973170688,
+          "fraction": 0.12852631578947368
+        },
+        "mid_from_after": {
+          "mean": 0.05439862401100303,
+          "fraction": 0.18736842105263157
+        },
+        "composite": {
+          "mean": 0.06267313381492917,
+          "fraction": 0.18778947368421053
+        },
+        "composite_hold": {
+          "mean": 0.06267313381492917,
+          "fraction": 0.18778947368421053
+        },
+        "transition_samples": [
+          573,
+          577,
+          580,
+          584,
+          587,
+          591,
+          594
+        ],
+        "steps": [
+          {
+            "mean": 0,
+            "fraction": 0
+          },
+          {
+            "mean": 0.002508290333677322,
+            "fraction": 0
+          },
+          {
+            "mean": 0.02373278293773543,
+            "fraction": 0.17410526315789474
+          },
+          {
+            "mean": 0.023967113863088682,
+            "fraction": 0.17673684210526316
+          },
+          {
+            "mean": 0.017132851737185654,
+            "fraction": 0.15547368421052632
+          },
+          {
+            "mean": 0,
+            "fraction": 0
+          }
+        ],
+        "global_registration": {
+          "original": 0.014140611199434753,
+          "best": 0.014140611199434753,
+          "ratio": 1,
+          "transform": {
+            "dx": 0,
+            "dy": 0,
+            "scale": 1
+          }
+        }
+      }
+    ],
+    "phase_matches": [
+      {
+        "shot": 0,
+        "phase": "before",
+        "current_error": 0.006822584455469211,
+        "alternative_error": 0.10459973226237917
+      },
+      {
+        "shot": 0,
+        "phase": "mid",
+        "current_error": 0.007572249783448218,
+        "alternative_error": 0.10773257736829518
+      },
+      {
+        "shot": 0,
+        "phase": "hold",
+        "current_error": 0.010729620236289192,
+        "alternative_error": 0.209890885731509
+      },
+      {
+        "shot": 1,
+        "phase": "before",
+        "current_error": 0.0069603932541651824,
+        "alternative_error": 0.4626773922047271
+      },
+      {
+        "shot": 1,
+        "phase": "mid",
+        "current_error": 0.007673731458898359,
+        "alternative_error": 0.4609900364376145
+      },
+      {
+        "shot": 1,
+        "phase": "hold",
+        "current_error": 0.007476515098274497,
+        "alternative_error": 0.4679834610068567
+      },
+      {
+        "shot": 2,
+        "phase": "before",
+        "current_error": 0.005041394335511966,
+        "alternative_error": 0.3220196078431387
+      },
+      {
+        "shot": 2,
+        "phase": "mid",
+        "current_error": 0.009218174005472977,
+        "alternative_error": 0.23526245561661724
+      },
+      {
+        "shot": 2,
+        "phase": "hold",
+        "current_error": 0.009934213336750791,
+        "alternative_error": 0.5282391387927686
+      },
+      {
+        "shot": 3,
+        "phase": "before",
+        "current_error": 0.011787757980094559,
+        "alternative_error": 0.1299121308274298
+      },
+      {
+        "shot": 3,
+        "phase": "mid",
+        "current_error": 0.009858642711722267,
+        "alternative_error": 0.10861908986163007
+      },
+      {
+        "shot": 3,
+        "phase": "hold",
+        "current_error": 0.010348475054358213,
+        "alternative_error": 0.23066671890200308
+      },
+      {
+        "shot": 4,
+        "phase": "before",
+        "current_error": 0.004552444863863534,
+        "alternative_error": 0.19462619272308174
+      },
+      {
+        "shot": 4,
+        "phase": "mid",
+        "current_error": 0.006650762056682502,
+        "alternative_error": 0.32104725739587997
+      },
+      {
+        "shot": 4,
+        "phase": "hold",
+        "current_error": 0.00749942489072925,
+        "alternative_error": 0.4172099757777536
+      },
+      {
+        "shot": 5,
+        "phase": "before",
+        "current_error": 0.005202280962397445,
+        "alternative_error": 0.17107217980965672
+      },
+      {
+        "shot": 5,
+        "phase": "mid",
+        "current_error": 0.007276688453159016,
+        "alternative_error": 0.12607691138470944
+      },
+      {
+        "shot": 5,
+        "phase": "hold",
+        "current_error": 0.009590855431747142,
+        "alternative_error": 0.2826322305721121
+      },
+      {
+        "shot": 6,
+        "phase": "before",
+        "current_error": 0.001404988626490449,
+        "alternative_error": 0.22846040665209388
+      },
+      {
+        "shot": 6,
+        "phase": "mid",
+        "current_error": 0.008727104548984994,
+        "alternative_error": 0.23320331247764545
+      },
+      {
+        "shot": 6,
+        "phase": "hold",
+        "current_error": 0.008662446605940077,
+        "alternative_error": 0.2854984303432552
+      },
+      {
+        "shot": 7,
+        "phase": "before",
+        "current_error": 0.005359494281153633,
+        "alternative_error": 0.25831431054280846
+      },
+      {
+        "shot": 7,
+        "phase": "mid",
+        "current_error": 0.006181248120261265,
+        "alternative_error": 0.23037481224781797
+      },
+      {
+        "shot": 7,
+        "phase": "hold",
+        "current_error": 0.006660528616796493,
+        "alternative_error": 0.4667836370510231
+      },
+      {
+        "shot": 8,
+        "phase": "before",
+        "current_error": 0.004460016668859922,
+        "alternative_error": 0.06853314032548302
+      },
+      {
+        "shot": 8,
+        "phase": "mid",
+        "current_error": 0.0058360872438862985,
+        "alternative_error": 0.28321950503047616
+      },
+      {
+        "shot": 8,
+        "phase": "hold",
+        "current_error": 0.00831974737460584,
+        "alternative_error": 0.3339810530953889
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "shot-0-before",
+      "shot": 0,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 27,
+      "crop": [
+        790,
+        350,
+        250,
+        235
+      ],
+      "file": "shot-0-before.png",
+      "sha256": "28ef1078f6b662ec8ef8034b47c80f59ae6971a725af193421f44fefc15c63b2"
+    },
+    {
+      "id": "shot-0-mid",
+      "shot": 0,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 36,
+      "crop": [
+        790,
+        350,
+        250,
+        235
+      ],
+      "file": "shot-0-mid.png",
+      "sha256": "6ed8a2977fc63a9fd89ce9f398b342fcd7e2f70f8c62009a59e5e258c98d4502"
+    },
+    {
+      "id": "shot-0-after",
+      "shot": 0,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 45,
+      "crop": [
+        790,
+        350,
+        250,
+        235
+      ],
+      "file": "shot-0-after.png",
+      "sha256": "9984477de14b79b4498c47b256248509d5694cfbd7707f1cf491bb34fdab18fd"
+    },
+    {
+      "id": "shot-0-hold",
+      "shot": 0,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 60,
+      "crop": [
+        790,
+        350,
+        250,
+        235
+      ],
+      "file": "shot-0-hold.png",
+      "sha256": "d9962b484802352d6c41b79d1afd4e5479b19cdc52d253146b5ec4e052ca9d96"
+    },
+    {
+      "id": "shot-0-continuous",
+      "shot": 0,
+      "type": "clip",
+      "start_frame": 0,
+      "end_frame": 90,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-0-continuous.mp4",
+      "sha256": "3b91b8cdf00796b9a2bd5959d6a526e44b1012d405feb4f0394c161370ece8f3"
+    },
+    {
+      "id": "shot-1-before",
+      "shot": 1,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 99,
+      "crop": [
+        0,
+        60,
+        1280,
+        330
+      ],
+      "file": "shot-1-before.png",
+      "sha256": "ceedc571185d801a1a9da7de59c30f689122042e2301b75f0ca9899c4a5abe6e"
+    },
+    {
+      "id": "shot-1-mid",
+      "shot": 1,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 123,
+      "crop": [
+        0,
+        60,
+        1280,
+        330
+      ],
+      "file": "shot-1-mid.png",
+      "sha256": "3de612fe3ad3b518b6482f4029936137ac557e722455e8e37835f3afdff29b64"
+    },
+    {
+      "id": "shot-1-after",
+      "shot": 1,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 147,
+      "crop": [
+        0,
+        60,
+        1280,
+        330
+      ],
+      "file": "shot-1-after.png",
+      "sha256": "5922ac8567dc30a1bd31889e05221fe7f8a812ea5857ce2702a9bffd71187854"
+    },
+    {
+      "id": "shot-1-hold",
+      "shot": 1,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 155,
+      "crop": [
+        0,
+        60,
+        1280,
+        330
+      ],
+      "file": "shot-1-hold.png",
+      "sha256": "187c5b52fca76bf964ee9f663f3984aa7ac41358a2dde20623d2e5f8eb6402a5"
+    },
+    {
+      "id": "shot-1-continuous",
+      "shot": 1,
+      "type": "clip",
+      "start_frame": 90,
+      "end_frame": 159,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-1-continuous.mp4",
+      "sha256": "8ddde9687a6cb7d3de58ca6b6d2b9427cd1d1d15819212f8850c2d12b4929a6d"
+    },
+    {
+      "id": "shot-2-before",
+      "shot": 2,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 167,
+      "crop": [
+        1040,
+        270,
+        240,
+        150
+      ],
+      "file": "shot-2-before.png",
+      "sha256": "ec0ae2e9a7443b4fcac5d6bacf483cebce95bf9c78c8a3eaa18054154185bc07"
+    },
+    {
+      "id": "shot-2-mid",
+      "shot": 2,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 176,
+      "crop": [
+        1040,
+        270,
+        240,
+        150
+      ],
+      "file": "shot-2-mid.png",
+      "sha256": "156f04c0d75a60ba56cb0d9717bbb56ab113aa6ca7e53047db59153d033f9897"
+    },
+    {
+      "id": "shot-2-after",
+      "shot": 2,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 183,
+      "crop": [
+        1040,
+        270,
+        240,
+        150
+      ],
+      "file": "shot-2-after.png",
+      "sha256": "14cc51ee709df58b1ee29a8eb648d47dea104a94e3a595a7918d5c9073a9f374"
+    },
+    {
+      "id": "shot-2-hold",
+      "shot": 2,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 192,
+      "crop": [
+        1040,
+        270,
+        240,
+        150
+      ],
+      "file": "shot-2-hold.png",
+      "sha256": "aa80f66f3a9db3a66ff015732bf5e2af30fbd3bf40fbe3681ee2598beac83cfe"
+    },
+    {
+      "id": "shot-2-continuous",
+      "shot": 2,
+      "type": "clip",
+      "start_frame": 159,
+      "end_frame": 201,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-2-continuous.mp4",
+      "sha256": "5ad8a5732d064dfa5001f6fcc00ce54d0730f6871c6d7f09c8c96628cd3ca8e1"
+    },
+    {
+      "id": "shot-3-before",
+      "shot": 3,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 210,
+      "crop": [
+        300,
+        80,
+        680,
+        250
+      ],
+      "file": "shot-3-before.png",
+      "sha256": "b63981c82365e5b50dc20e4e685295bafbc76adca3064545b1bd10d4efa7e51b"
+    },
+    {
+      "id": "shot-3-mid",
+      "shot": 3,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 239,
+      "crop": [
+        300,
+        80,
+        680,
+        250
+      ],
+      "file": "shot-3-mid.png",
+      "sha256": "eac565fb01846333dfc0d5269633ad56dcf2f91e2aa474eb479d2781385a7f75"
+    },
+    {
+      "id": "shot-3-after",
+      "shot": 3,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 249,
+      "crop": [
+        300,
+        80,
+        680,
+        250
+      ],
+      "file": "shot-3-after.png",
+      "sha256": "c801a966ad591142145774ffc70b1b5a8981eeb092d197fe97e8b4bc36e555da"
+    },
+    {
+      "id": "shot-3-hold",
+      "shot": 3,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 267,
+      "crop": [
+        300,
+        80,
+        680,
+        250
+      ],
+      "file": "shot-3-hold.png",
+      "sha256": "4bdfa24a0f44166ffd0578c13de4de65715b9989e0b94f9630c93e8cfc16fb6d"
+    },
+    {
+      "id": "shot-3-continuous",
+      "shot": 3,
+      "type": "clip",
+      "start_frame": 201,
+      "end_frame": 282,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-3-continuous.mp4",
+      "sha256": "c8a9841435f5da4e588a09c60414289d132392b4657003d970061f1de8bffb5b"
+    },
+    {
+      "id": "shot-4-before",
+      "shot": 4,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 294,
+      "crop": [
+        380,
+        40,
+        640,
+        340
+      ],
+      "file": "shot-4-before.png",
+      "sha256": "f5a3b62b1683a2fc29474452a96f979f29e7d901df9623af4cb3ad83aa8d9e47"
+    },
+    {
+      "id": "shot-4-mid",
+      "shot": 4,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 309,
+      "crop": [
+        380,
+        40,
+        640,
+        340
+      ],
+      "file": "shot-4-mid.png",
+      "sha256": "6aa532e1aebfee46ea215f5a83029fcc7240028ace4a3b1d57c4572b8018f2f5"
+    },
+    {
+      "id": "shot-4-after",
+      "shot": 4,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 318,
+      "crop": [
+        380,
+        40,
+        640,
+        340
+      ],
+      "file": "shot-4-after.png",
+      "sha256": "6331526a25170123b6ffea70eebf430ba44f3ef1b7609ca91e9e17d08274b6a3"
+    },
+    {
+      "id": "shot-4-hold",
+      "shot": 4,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 336,
+      "crop": [
+        380,
+        40,
+        640,
+        340
+      ],
+      "file": "shot-4-hold.png",
+      "sha256": "7037c0abbccbc0ee1ce7bc9450b5c2f3fe7bcb94806a64af0705b9b0ed0025d6"
+    },
+    {
+      "id": "shot-4-continuous",
+      "shot": 4,
+      "type": "clip",
+      "start_frame": 282,
+      "end_frame": 366,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-4-continuous.mp4",
+      "sha256": "512c450075ce92ebd30e91856d3f1d068be55f43e5f3e51f9cf71d34a1c8d11b"
+    },
+    {
+      "id": "shot-5-before",
+      "shot": 5,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 375,
+      "crop": [
+        200,
+        300,
+        600,
+        300
+      ],
+      "file": "shot-5-before.png",
+      "sha256": "bedee9d656753913c563b82e9abca78a9cf17901a4c8e0e4cb0e1aa72662e459"
+    },
+    {
+      "id": "shot-5-mid",
+      "shot": 5,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 389,
+      "crop": [
+        200,
+        300,
+        600,
+        300
+      ],
+      "file": "shot-5-mid.png",
+      "sha256": "5b9d7f6784dca92e6c5b76daf04e402dcdce2d558d5c7952eb2d74a20c49478c"
+    },
+    {
+      "id": "shot-5-after",
+      "shot": 5,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 395,
+      "crop": [
+        200,
+        300,
+        600,
+        300
+      ],
+      "file": "shot-5-after.png",
+      "sha256": "19cd75d44adedd7e1e5ecfb9642915953bbdae6e7b5b394337c0a6626f7612d8"
+    },
+    {
+      "id": "shot-5-hold",
+      "shot": 5,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 411,
+      "crop": [
+        200,
+        300,
+        600,
+        300
+      ],
+      "file": "shot-5-hold.png",
+      "sha256": "e79a1502a898752cb846c1e91eb0de4bf9c97d618ab1ba416fff3730ed8c6df3"
+    },
+    {
+      "id": "shot-5-continuous",
+      "shot": 5,
+      "type": "clip",
+      "start_frame": 366,
+      "end_frame": 441,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-5-continuous.mp4",
+      "sha256": "09f15e8b306c4ecd37d82917942e3145528d5648ca6e63cab3874572751d6fa4"
+    },
+    {
+      "id": "shot-6-before",
+      "shot": 6,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 447,
+      "crop": [
+        880,
+        100,
+        260,
+        440
+      ],
+      "file": "shot-6-before.png",
+      "sha256": "cb8c8448ed43b05d315d0dc02b32dca89da16f3c8c714e0469f320721a364873"
+    },
+    {
+      "id": "shot-6-mid",
+      "shot": 6,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 459,
+      "crop": [
+        880,
+        100,
+        260,
+        440
+      ],
+      "file": "shot-6-mid.png",
+      "sha256": "a9f71c70728cb20c231eab48412ca7ec657ea28cff38fa14f3969a4c4728f358"
+    },
+    {
+      "id": "shot-6-after",
+      "shot": 6,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 468,
+      "crop": [
+        880,
+        100,
+        260,
+        440
+      ],
+      "file": "shot-6-after.png",
+      "sha256": "0360893a7510098efc6b05a7f4055492539f39452697cf440c218ee49223a62e"
+    },
+    {
+      "id": "shot-6-hold",
+      "shot": 6,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 480,
+      "crop": [
+        880,
+        100,
+        260,
+        440
+      ],
+      "file": "shot-6-hold.png",
+      "sha256": "5c3daa1c2c6e6dbf003ff8c36944e75798b02b1b2a97733437760dfb47a14d99"
+    },
+    {
+      "id": "shot-6-continuous",
+      "shot": 6,
+      "type": "clip",
+      "start_frame": 441,
+      "end_frame": 504,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-6-continuous.mp4",
+      "sha256": "2fc6e92b39f7403709f9f12edc1ec6431a7a2035803e4e88d788c2ddece54f65"
+    },
+    {
+      "id": "shot-7-before",
+      "shot": 7,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 516,
+      "crop": [
+        120,
+        60,
+        840,
+        520
+      ],
+      "file": "shot-7-before.png",
+      "sha256": "05ec6485576587b07034dc1cd434ae1b1a65063d8881b4c9e2e5e5f43f7d0ba2"
+    },
+    {
+      "id": "shot-7-mid",
+      "shot": 7,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 536,
+      "crop": [
+        120,
+        60,
+        840,
+        520
+      ],
+      "file": "shot-7-mid.png",
+      "sha256": "77da286f2ff0076320f595d902747821fc979cd55c5be4549b43b5ceea2027ca"
+    },
+    {
+      "id": "shot-7-after",
+      "shot": 7,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 549,
+      "crop": [
+        120,
+        60,
+        840,
+        520
+      ],
+      "file": "shot-7-after.png",
+      "sha256": "e1e8fb1f33b98383c136cb3995e1405d256c099e7d9c90a3dc1f8920522a36b2"
+    },
+    {
+      "id": "shot-7-hold",
+      "shot": 7,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 564,
+      "crop": [
+        120,
+        60,
+        840,
+        520
+      ],
+      "file": "shot-7-hold.png",
+      "sha256": "9c4d971b9146bdbc726fb236b8ee5c90fdcf8030b866a43e52818242db0af728"
+    },
+    {
+      "id": "shot-7-continuous",
+      "shot": 7,
+      "type": "clip",
+      "start_frame": 504,
+      "end_frame": 570,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-7-continuous.mp4",
+      "sha256": "f6c0144d8c502c40c56ffcf21a700ebbe22b3b7c806ef586c44fc4da1739f323"
+    },
+    {
+      "id": "shot-8-before",
+      "shot": 8,
+      "type": "png",
+      "phase": "before",
+      "frame_index": 573,
+      "crop": [
+        720,
+        150,
+        380,
+        400
+      ],
+      "file": "shot-8-before.png",
+      "sha256": "19b0a847c5afe7b0914ef9aeeecfddd6b062fb7da503335e27b015e8a58722ca"
+    },
+    {
+      "id": "shot-8-mid",
+      "shot": 8,
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 582,
+      "crop": [
+        720,
+        150,
+        380,
+        400
+      ],
+      "file": "shot-8-mid.png",
+      "sha256": "2bab43449be3131bae43a459165081d341c66e8b7eb088ae5cf3ec384647ccc4"
+    },
+    {
+      "id": "shot-8-after",
+      "shot": 8,
+      "type": "png",
+      "phase": "after",
+      "frame_index": 594,
+      "crop": [
+        720,
+        150,
+        380,
+        400
+      ],
+      "file": "shot-8-after.png",
+      "sha256": "69723a46104c62fcb330e4a8411aa6f1325733fa75f50857c5d9cfb15815df32"
+    },
+    {
+      "id": "shot-8-hold",
+      "shot": 8,
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 603,
+      "crop": [
+        720,
+        150,
+        380,
+        400
+      ],
+      "file": "shot-8-hold.png",
+      "sha256": "e3e962013e79c53a8d8f0f5ea0d71adaec03f24c58e6c6aff80f221f79afe625"
+    },
+    {
+      "id": "shot-8-continuous",
+      "shot": 8,
+      "type": "clip",
+      "start_frame": 570,
+      "end_frame": 609,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "audio": "source_if_present",
+      "file": "shot-8-continuous.mp4",
+      "sha256": "29ae8bc7ef7bf3180e44514164bda58e260b86c02d6cf188e836f5cb48588ab7"
+    }
+  ],
+  "evidence_dir": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-picture",
+  "ledger_file": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-picture\\evidence.json",
+  "template_file": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-picture\\review-template.json",
+  "limits": [
+    "B4 shots have a hard three-second maximum, including motivated holds. Cuts, crops, captions and decorative motion do not establish a new principal-picture state; review continuous state duration across shot boundaries.",
+    "Pixel diagnostics establish visible local picture change and current-media provenance, not meaningful acting or aesthetic quality.",
+    "Real repetition, narrative causality, coherent anatomy/contact and long-form pacing require independent complete playback.",
+    "Known reference bytes and close whole-image copies are blocked. story_asset_origin independently checks each visible scene against the current story, including crops/composites and old scene or character reuse; a clean hash check does not prove originality.",
+    "Reviewer identity, independence, actual playback and judgment are declarations, not authenticated facts.",
+    "This is picture-only review. Typography, captions, sound, reference matching and user acceptance remain separate gates.",
+    "Tool or model limitations may be disclosed; they do not waive formal B4 requirements."
+  ]
+}

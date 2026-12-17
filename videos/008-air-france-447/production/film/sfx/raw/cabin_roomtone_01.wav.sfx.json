@@ -1,0 +1,21 @@
+{
+ "file": "cabin_roomtone_01.wav",
+ "sha256": "3be71ccacfc480d1103e12127b617f72f849f28b4d87f77a4c080a4da20f9de6",
+ "source": {
+  "type": "procedural",
+  "recipe": "roomtone",
+  "params": {
+   "seconds": 24.0,
+   "fan": 0.55,
+   "hum": 0.25,
+   "hum_hz": 115.0
+  },
+  "seed": 1,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

@@ -1,0 +1,8988 @@
+{
+ "words": [
+  {
+   "word": "In",
+   "para": 0,
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "start": 0.1,
+   "end": 0.16
+  },
+  {
+   "word": "far",
+   "para": 0,
+   "start": 0.16,
+   "end": 0.58
+  },
+  {
+   "word": "north",
+   "para": 0,
+   "start": 0.58,
+   "end": 0.87
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "start": 0.87,
+   "end": 0.99
+  },
+  {
+   "word": "Russia,",
+   "para": 0,
+   "start": 0.99,
+   "end": 1.48
+  },
+  {
+   "word": "there",
+   "para": 0,
+   "start": 1.48,
+   "end": 1.77
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 1.77,
+   "end": 1.87
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "start": 1.87,
+   "end": 1.9
+  },
+  {
+   "word": "rusty",
+   "para": 0,
+   "start": 1.9,
+   "end": 2.42
+  },
+  {
+   "word": "metal",
+   "para": 0,
+   "start": 2.42,
+   "end": 2.71
+  },
+  {
+   "word": "cap.",
+   "para": 0,
+   "start": 2.71,
+   "end": 3.05
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "start": 3.05,
+   "end": 3.15
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 3.59,
+   "end": 3.83
+  },
+  {
+   "word": "bolted",
+   "para": 0,
+   "start": 3.83,
+   "end": 4.18
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "start": 4.18,
+   "end": 4.26
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "start": 4.26,
+   "end": 4.33
+  },
+  {
+   "word": "ground",
+   "para": 0,
+   "start": 4.33,
+   "end": 4.74
+  },
+  {
+   "word": "among",
+   "para": 0,
+   "start": 4.74,
+   "end": 5.01
+  },
+  {
+   "word": "broken",
+   "para": 0,
+   "start": 5.01,
+   "end": 5.37
+  },
+  {
+   "word": "concrete.",
+   "para": 0,
+   "start": 5.37,
+   "end": 5.88
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "start": 6.24,
+   "end": 6.35
+  },
+  {
+   "word": "could",
+   "para": 0,
+   "start": 6.35,
+   "end": 6.49
+  },
+  {
+   "word": "step",
+   "para": 0,
+   "start": 6.49,
+   "end": 6.79
+  },
+  {
+   "word": "over",
+   "para": 0,
+   "start": 6.79,
+   "end": 7.06
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "start": 7.06,
+   "end": 7.12
+  },
+  {
+   "word": "without",
+   "para": 0,
+   "start": 7.12,
+   "end": 7.39
+  },
+  {
+   "word": "looking",
+   "para": 0,
+   "start": 7.39,
+   "end": 7.64
+  },
+  {
+   "word": "down.",
+   "para": 0,
+   "start": 7.64,
+   "end": 7.98
+  },
+  {
+   "word": "Under",
+   "para": 0,
+   "start": 8.55,
+   "end": 8.75
+  },
+  {
+   "word": "that",
+   "para": 0,
+   "start": 8.75,
+   "end": 8.94
+  },
+  {
+   "word": "cap",
+   "para": 0,
+   "start": 8.94,
+   "end": 9.29
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 9.29,
+   "end": 9.55
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "start": 9.55,
+   "end": 9.6
+  },
+  {
+   "word": "hole",
+   "para": 0,
+   "start": 9.6,
+   "end": 10.05
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "start": 10.05,
+   "end": 10.2
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "start": 10.2,
+   "end": 10.37
+  },
+  {
+   "word": "Earth.",
+   "para": 0,
+   "start": 10.37,
+   "end": 10.8
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "start": 11.19,
+   "end": 11.26
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 11.26,
+   "end": 11.4
+  },
+  {
+   "word": "only",
+   "para": 0,
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "word": "about",
+   "para": 0,
+   "start": 11.6,
+   "end": 11.85
+  },
+  {
+   "word": "twenty",
+   "para": 0,
+   "start": 11.85,
+   "end": 12.23
+  },
+  {
+   "word": "three",
+   "para": 0,
+   "start": 12.23,
+   "end": 12.55
+  },
+  {
+   "word": "centimetres",
+   "para": 0,
+   "start": 12.55,
+   "end": 13.2
+  },
+  {
+   "word": "wide.",
+   "para": 0,
+   "start": 13.2,
+   "end": 13.69
+  },
+  {
+   "word": "That",
+   "para": 0,
+   "start": 14.12,
+   "end": 14.27
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 14.27,
+   "end": 14.41
+  },
+  {
+   "word": "narrower",
+   "para": 0,
+   "start": 14.41,
+   "end": 15.02
+  },
+  {
+   "word": "than",
+   "para": 0,
+   "start": 15.02,
+   "end": 15.16
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "start": 15.16,
+   "end": 15.19
+  },
+  {
+   "word": "school",
+   "para": 0,
+   "start": 15.19,
+   "end": 15.68
+  },
+  {
+   "word": "ruler",
+   "para": 0,
+   "start": 15.68,
+   "end": 16.03
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 16.03,
+   "end": 16.15
+  },
+  {
+   "word": "long.",
+   "para": 0,
+   "start": 16.15,
+   "end": 16.64
+  },
+  {
+   "word": "And",
+   "para": 0,
+   "start": 16.64,
+   "end": 16.73
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "start": 17.2,
+   "end": 17.37
+  },
+  {
+   "word": "goes",
+   "para": 0,
+   "start": 17.37,
+   "end": 17.69
+  },
+  {
+   "word": "down",
+   "para": 0,
+   "start": 17.69,
+   "end": 17.96
+  },
+  {
+   "word": "more",
+   "para": 0,
+   "start": 17.96,
+   "end": 18.17
+  },
+  {
+   "word": "than",
+   "para": 0,
+   "start": 18.17,
+   "end": 18.36
+  },
+  {
+   "word": "twelve",
+   "para": 0,
+   "start": 18.36,
+   "end": 18.95
+  },
+  {
+   "word": "kilometres.",
+   "para": 0,
+   "start": 18.95,
+   "end": 19.69
+  },
+  {
+   "word": "Drop",
+   "para": 0,
+   "start": 20.2,
+   "end": 20.54
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "start": 20.54,
+   "end": 20.65
+  },
+  {
+   "word": "tallest",
+   "para": 0,
+   "start": 20.65,
+   "end": 21.17
+  },
+  {
+   "word": "mountain",
+   "para": 0,
+   "start": 21.17,
+   "end": 21.45
+  },
+  {
+   "word": "on",
+   "para": 0,
+   "start": 21.45,
+   "end": 21.58
+  },
+  {
+   "word": "Earth",
+   "para": 0,
+   "start": 21.58,
+   "end": 21.99
+  },
+  {
+   "word": "into",
+   "para": 0,
+   "start": 21.99,
+   "end": 22.22
+  },
+  {
+   "word": "it.",
+   "para": 0,
+   "start": 22.22,
+   "end": 22.4
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "start": 22.63,
+   "end": 22.72
+  },
+  {
+   "word": "summit",
+   "para": 0,
+   "start": 22.72,
+   "end": 23.08
+  },
+  {
+   "word": "would",
+   "para": 0,
+   "start": 23.08,
+   "end": 23.24
+  },
+  {
+   "word": "still",
+   "para": 0,
+   "start": 23.24,
+   "end": 23.46
+  },
+  {
+   "word": "be",
+   "para": 0,
+   "start": 23.46,
+   "end": 23.58
+  },
+  {
+   "word": "far",
+   "para": 0,
+   "start": 23.58,
+   "end": 23.98
+  },
+  {
+   "word": "below",
+   "para": 0,
+   "start": 23.98,
+   "end": 24.23
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "start": 24.23,
+   "end": 24.36
+  },
+  {
+   "word": "feet.",
+   "para": 0,
+   "start": 24.36,
+   "end": 24.79
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "start": 25.47,
+   "end": 25.57
+  },
+  {
+   "word": "people",
+   "para": 0,
+   "start": 25.57,
+   "end": 25.83
+  },
+  {
+   "word": "who",
+   "para": 0,
+   "start": 25.83,
+   "end": 25.94
+  },
+  {
+   "word": "drilled",
+   "para": 0,
+   "start": 25.94,
+   "end": 26.31
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "start": 26.31,
+   "end": 26.45
+  },
+  {
+   "word": "wanted",
+   "para": 0,
+   "start": 26.45,
+   "end": 26.76
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "start": 26.76,
+   "end": 26.84
+  },
+  {
+   "word": "go",
+   "para": 0,
+   "start": 26.84,
+   "end": 27.0
+  },
+  {
+   "word": "further.",
+   "para": 0,
+   "start": 27.0,
+   "end": 27.46
+  },
+  {
+   "word": "They",
+   "para": 0,
+   "start": 27.76,
+   "end": 27.86
+  },
+  {
+   "word": "had",
+   "para": 0,
+   "start": 27.86,
+   "end": 28.01
+  },
+  {
+   "word": "years",
+   "para": 0,
+   "start": 28.01,
+   "end": 28.48
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "start": 28.48,
+   "end": 28.56
+  },
+  {
+   "word": "time",
+   "para": 0,
+   "start": 28.56,
+   "end": 28.97
+  },
+  {
+   "word": "and",
+   "para": 0,
+   "start": 28.97,
+   "end": 29.15
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "start": 29.15,
+   "end": 29.18
+  },
+  {
+   "word": "whole",
+   "para": 0,
+   "start": 29.18,
+   "end": 29.62
+  },
+  {
+   "word": "government",
+   "para": 0,
+   "start": 29.62,
+   "end": 30.03
+  },
+  {
+   "word": "behind",
+   "para": 0,
+   "start": 30.03,
+   "end": 30.39
+  },
+  {
+   "word": "them.",
+   "para": 0,
+   "start": 30.39,
+   "end": 30.59
+  },
+  {
+   "word": "So",
+   "para": 0,
+   "start": 31.13,
+   "end": 31.28
+  },
+  {
+   "word": "what",
+   "para": 0,
+   "start": 31.28,
+   "end": 31.42
+  },
+  {
+   "word": "can",
+   "para": 0,
+   "start": 31.42,
+   "end": 31.58
+  },
+  {
+   "word": "stop",
+   "para": 0,
+   "start": 31.58,
+   "end": 31.97
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "start": 31.97,
+   "end": 32.01
+  },
+  {
+   "word": "drill",
+   "para": 0,
+   "start": 32.01,
+   "end": 32.5
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "start": 32.5,
+   "end": 32.59
+  },
+  {
+   "word": "solid",
+   "para": 0,
+   "start": 32.59,
+   "end": 33.07
+  },
+  {
+   "word": "rock?",
+   "para": 0,
+   "start": 33.07,
+   "end": 33.67
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "start": 34.16,
+   "end": 34.34
+  },
+  {
+   "word": "answer",
+   "para": 0,
+   "start": 34.34,
+   "end": 34.63
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 34.63,
+   "end": 34.76
+  },
+  {
+   "word": "not",
+   "para": 0,
+   "start": 34.76,
+   "end": 35.01
+  },
+  {
+   "word": "one",
+   "para": 0,
+   "start": 35.01,
+   "end": 35.32
+  },
+  {
+   "word": "thing.",
+   "para": 0,
+   "start": 35.32,
+   "end": 35.58
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "start": 35.58,
+   "end": 35.68
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "start": 35.92,
+   "end": 36.16
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "start": 36.16,
+   "end": 36.21
+  },
+  {
+   "word": "chain",
+   "para": 0,
+   "start": 36.21,
+   "end": 36.67
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "start": 36.67,
+   "end": 36.76
+  },
+  {
+   "word": "problems.",
+   "para": 0,
+   "start": 36.76,
+   "end": 37.41
+  },
+  {
+   "word": "Each",
+   "para": 0,
+   "start": 37.59,
+   "end": 37.85
+  },
+  {
+   "word": "fix",
+   "para": 0,
+   "start": 37.85,
+   "end": 38.26
+  },
+  {
+   "word": "created",
+   "para": 0,
+   "start": 38.26,
+   "end": 38.75
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "start": 38.75,
+   "end": 38.82
+  },
+  {
+   "word": "next",
+   "para": 0,
+   "start": 38.82,
+   "end": 39.08
+  },
+  {
+   "word": "one.",
+   "para": 0,
+   "start": 39.08,
+   "end": 39.3
+  },
+  {
+   "word": "Look",
+   "para": 1,
+   "start": 40.22,
+   "end": 40.41
+  },
+  {
+   "word": "at",
+   "para": 1,
+   "start": 40.41,
+   "end": 40.47
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 40.47,
+   "end": 40.6
+  },
+  {
+   "word": "Earth",
+   "para": 1,
+   "start": 40.6,
+   "end": 40.82
+  },
+  {
+   "word": "as",
+   "para": 1,
+   "start": 40.82,
+   "end": 40.95
+  },
+  {
+   "word": "if",
+   "para": 1,
+   "start": 40.95,
+   "end": 41.04
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "start": 41.04,
+   "end": 41.1
+  },
+  {
+   "word": "were",
+   "para": 1,
+   "start": 41.1,
+   "end": 41.25
+  },
+  {
+   "word": "cut",
+   "para": 1,
+   "start": 41.25,
+   "end": 41.58
+  },
+  {
+   "word": "in",
+   "para": 1,
+   "start": 41.58,
+   "end": 41.65
+  },
+  {
+   "word": "half.",
+   "para": 1,
+   "start": 41.65,
+   "end": 42.18
+  },
+  {
+   "word": "The",
+   "para": 1,
+   "start": 42.68,
+   "end": 42.76
+  },
+  {
+   "word": "part",
+   "para": 1,
+   "start": 42.76,
+   "end": 42.99
+  },
+  {
+   "word": "we",
+   "para": 1,
+   "start": 42.99,
+   "end": 43.16
+  },
+  {
+   "word": "live",
+   "para": 1,
+   "start": 43.16,
+   "end": 43.44
+  },
+  {
+   "word": "on",
+   "para": 1,
+   "start": 43.44,
+   "end": 43.73
+  },
+  {
+   "word": "is",
+   "para": 1,
+   "start": 43.73,
+   "end": 43.9
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 43.9,
+   "end": 43.97
+  },
+  {
+   "word": "crust.",
+   "para": 1,
+   "start": 43.97,
+   "end": 44.48
+  },
+  {
+   "word": "Under",
+   "para": 1,
+   "start": 44.89,
+   "end": 45.12
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "start": 45.12,
+   "end": 45.21
+  },
+  {
+   "word": "sits",
+   "para": 1,
+   "start": 45.21,
+   "end": 45.46
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 45.46,
+   "end": 45.54
+  },
+  {
+   "word": "mantle,",
+   "para": 1,
+   "start": 45.54,
+   "end": 46.23
+  },
+  {
+   "word": "and",
+   "para": 1,
+   "start": 46.23,
+   "end": 46.33
+  },
+  {
+   "word": "then",
+   "para": 1,
+   "start": 46.33,
+   "end": 46.44
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 46.44,
+   "end": 46.5
+  },
+  {
+   "word": "core.",
+   "para": 1,
+   "start": 46.5,
+   "end": 46.9
+  },
+  {
+   "word": "Almost",
+   "para": 1,
+   "start": 47.49,
+   "end": 47.89
+  },
+  {
+   "word": "everything",
+   "para": 1,
+   "start": 47.89,
+   "end": 48.35
+  },
+  {
+   "word": "we",
+   "para": 1,
+   "start": 48.35,
+   "end": 48.45
+  },
+  {
+   "word": "know",
+   "para": 1,
+   "start": 48.45,
+   "end": 48.66
+  },
+  {
+   "word": "about",
+   "para": 1,
+   "start": 48.66,
+   "end": 48.89
+  },
+  {
+   "word": "them",
+   "para": 1,
+   "start": 48.89,
+   "end": 49.03
+  },
+  {
+   "word": "comes",
+   "para": 1,
+   "start": 49.03,
+   "end": 49.31
+  },
+  {
+   "word": "from",
+   "para": 1,
+   "start": 49.31,
+   "end": 49.46
+  },
+  {
+   "word": "signals.",
+   "para": 1,
+   "start": 49.46,
+   "end": 50.13
+  },
+  {
+   "word": "Earthquakes",
+   "para": 1,
+   "start": 50.45,
+   "end": 50.91
+  },
+  {
+   "word": "send",
+   "para": 1,
+   "start": 50.91,
+   "end": 51.08
+  },
+  {
+   "word": "waves",
+   "para": 1,
+   "start": 51.08,
+   "end": 51.5
+  },
+  {
+   "word": "right",
+   "para": 1,
+   "start": 51.5,
+   "end": 51.84
+  },
+  {
+   "word": "through",
+   "para": 1,
+   "start": 51.84,
+   "end": 52.06
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 52.06,
+   "end": 52.13
+  },
+  {
+   "word": "planet.",
+   "para": 1,
+   "start": 52.13,
+   "end": 52.65
+  },
+  {
+   "word": "Scientists",
+   "para": 1,
+   "start": 53.0,
+   "end": 53.7
+  },
+  {
+   "word": "time",
+   "para": 1,
+   "start": 53.7,
+   "end": 54.07
+  },
+  {
+   "word": "those",
+   "para": 1,
+   "start": 54.07,
+   "end": 54.29
+  },
+  {
+   "word": "waves",
+   "para": 1,
+   "start": 54.29,
+   "end": 54.66
+  },
+  {
+   "word": "and",
+   "para": 1,
+   "start": 54.66,
+   "end": 54.75
+  },
+  {
+   "word": "guess",
+   "para": 1,
+   "start": 54.75,
+   "end": 55.06
+  },
+  {
+   "word": "what",
+   "para": 1,
+   "start": 55.06,
+   "end": 55.22
+  },
+  {
+   "word": "they",
+   "para": 1,
+   "start": 55.22,
+   "end": 55.31
+  },
+  {
+   "word": "passed",
+   "para": 1,
+   "start": 55.31,
+   "end": 55.65
+  },
+  {
+   "word": "through.",
+   "para": 1,
+   "start": 55.65,
+   "end": 55.92
+  },
+  {
+   "word": "It",
+   "para": 1,
+   "start": 56.52,
+   "end": 56.65
+  },
+  {
+   "word": "is",
+   "para": 1,
+   "start": 56.65,
+   "end": 56.8
+  },
+  {
+   "word": "a",
+   "para": 1,
+   "start": 56.8,
+   "end": 56.84
+  },
+  {
+   "word": "bit",
+   "para": 1,
+   "start": 56.84,
+   "end": 57.04
+  },
+  {
+   "word": "like",
+   "para": 1,
+   "start": 57.04,
+   "end": 57.3
+  },
+  {
+   "word": "knocking",
+   "para": 1,
+   "start": 57.3,
+   "end": 57.78
+  },
+  {
+   "word": "on",
+   "para": 1,
+   "start": 57.78,
+   "end": 57.89
+  },
+  {
+   "word": "a",
+   "para": 1,
+   "start": 57.89,
+   "end": 57.94
+  },
+  {
+   "word": "wall.",
+   "para": 1,
+   "start": 57.94,
+   "end": 58.44
+  },
+  {
+   "word": "You",
+   "para": 1,
+   "start": 58.61,
+   "end": 58.7
+  },
+  {
+   "word": "can",
+   "para": 1,
+   "start": 58.7,
+   "end": 58.87
+  },
+  {
+   "word": "learn",
+   "para": 1,
+   "start": 58.87,
+   "end": 59.15
+  },
+  {
+   "word": "a",
+   "para": 1,
+   "start": 59.15,
+   "end": 59.18
+  },
+  {
+   "word": "lot",
+   "para": 1,
+   "start": 59.18,
+   "end": 59.53
+  },
+  {
+   "word": "from",
+   "para": 1,
+   "start": 59.53,
+   "end": 59.7
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 59.7,
+   "end": 59.76
+  },
+  {
+   "word": "sound.",
+   "para": 1,
+   "start": 59.76,
+   "end": 60.37
+  },
+  {
+   "word": "But",
+   "para": 1,
+   "start": 60.37,
+   "end": 60.57
+  },
+  {
+   "word": "you",
+   "para": 1,
+   "start": 60.89,
+   "end": 61.0
+  },
+  {
+   "word": "never",
+   "para": 1,
+   "start": 61.0,
+   "end": 61.23
+  },
+  {
+   "word": "actually",
+   "para": 1,
+   "start": 61.23,
+   "end": 61.56
+  },
+  {
+   "word": "see",
+   "para": 1,
+   "start": 61.56,
+   "end": 62.05
+  },
+  {
+   "word": "inside",
+   "para": 1,
+   "start": 62.05,
+   "end": 62.6
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 62.6,
+   "end": 62.67
+  },
+  {
+   "word": "wall.",
+   "para": 1,
+   "start": 62.67,
+   "end": 63.08
+  },
+  {
+   "word": "So",
+   "para": 1,
+   "start": 63.71,
+   "end": 63.97
+  },
+  {
+   "word": "in",
+   "para": 1,
+   "start": 64.31,
+   "end": 64.41
+  },
+  {
+   "word": "1970,",
+   "para": 1,
+   "start": 64.41,
+   "end": 65.39
+  },
+  {
+   "word": "Soviet",
+   "para": 1,
+   "start": 65.39,
+   "end": 65.83
+  },
+  {
+   "word": "engineers",
+   "para": 1,
+   "start": 65.83,
+   "end": 66.33
+  },
+  {
+   "word": "started",
+   "para": 1,
+   "start": 66.33,
+   "end": 66.72
+  },
+  {
+   "word": "to",
+   "para": 1,
+   "start": 66.72,
+   "end": 66.82
+  },
+  {
+   "word": "drill.",
+   "para": 1,
+   "start": 66.82,
+   "end": 67.26
+  },
+  {
+   "word": "They",
+   "para": 1,
+   "start": 67.7,
+   "end": 67.81
+  },
+  {
+   "word": "chose",
+   "para": 1,
+   "start": 67.81,
+   "end": 68.12
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 68.12,
+   "end": 68.19
+  },
+  {
+   "word": "Kola",
+   "para": 1,
+   "start": 68.19,
+   "end": 68.58
+  },
+  {
+   "word": "Peninsula,",
+   "para": 1,
+   "start": 68.58,
+   "end": 69.2
+  },
+  {
+   "word": "above",
+   "para": 1,
+   "start": 69.35,
+   "end": 69.56
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 69.56,
+   "end": 69.7
+  },
+  {
+   "word": "Arctic",
+   "para": 1,
+   "start": 69.7,
+   "end": 69.97
+  },
+  {
+   "word": "Circle.",
+   "para": 1,
+   "start": 69.97,
+   "end": 70.41
+  },
+  {
+   "word": "The",
+   "para": 1,
+   "start": 70.91,
+   "end": 70.98
+  },
+  {
+   "word": "rock",
+   "para": 1,
+   "start": 70.98,
+   "end": 71.3
+  },
+  {
+   "word": "there",
+   "para": 1,
+   "start": 71.3,
+   "end": 71.53
+  },
+  {
+   "word": "is",
+   "para": 1,
+   "start": 71.53,
+   "end": 71.65
+  },
+  {
+   "word": "extremely",
+   "para": 1,
+   "start": 71.65,
+   "end": 72.35
+  },
+  {
+   "word": "old.",
+   "para": 1,
+   "start": 72.35,
+   "end": 72.75
+  },
+  {
+   "word": "The",
+   "para": 1,
+   "start": 73.33,
+   "end": 73.42
+  },
+  {
+   "word": "goal",
+   "para": 1,
+   "start": 73.42,
+   "end": 73.66
+  },
+  {
+   "word": "was",
+   "para": 1,
+   "start": 73.66,
+   "end": 73.82
+  },
+  {
+   "word": "about",
+   "para": 1,
+   "start": 73.82,
+   "end": 74.03
+  },
+  {
+   "word": "fifteen",
+   "para": 1,
+   "start": 74.03,
+   "end": 74.65
+  },
+  {
+   "word": "kilometres.",
+   "para": 1,
+   "start": 74.65,
+   "end": 75.4
+  },
+  {
+   "word": "The",
+   "para": 1,
+   "start": 75.64,
+   "end": 75.71
+  },
+  {
+   "word": "mantle",
+   "para": 1,
+   "start": 75.71,
+   "end": 76.04
+  },
+  {
+   "word": "was",
+   "para": 1,
+   "start": 76.04,
+   "end": 76.24
+  },
+  {
+   "word": "far",
+   "para": 1,
+   "start": 76.24,
+   "end": 76.56
+  },
+  {
+   "word": "deeper",
+   "para": 1,
+   "start": 76.56,
+   "end": 76.86
+  },
+  {
+   "word": "than",
+   "para": 1,
+   "start": 76.86,
+   "end": 77.0
+  },
+  {
+   "word": "that.",
+   "para": 1,
+   "start": 77.0,
+   "end": 77.39
+  },
+  {
+   "word": "Even",
+   "para": 1,
+   "start": 77.39,
+   "end": 77.69
+  },
+  {
+   "word": "this",
+   "para": 1,
+   "start": 77.69,
+   "end": 77.91
+  },
+  {
+   "word": "target",
+   "para": 1,
+   "start": 77.91,
+   "end": 78.3
+  },
+  {
+   "word": "was",
+   "para": 1,
+   "start": 78.3,
+   "end": 78.46
+  },
+  {
+   "word": "only",
+   "para": 1,
+   "start": 78.46,
+   "end": 78.69
+  },
+  {
+   "word": "a",
+   "para": 1,
+   "start": 78.69,
+   "end": 78.72
+  },
+  {
+   "word": "scratch",
+   "para": 1,
+   "start": 78.72,
+   "end": 79.25
+  },
+  {
+   "word": "in",
+   "para": 1,
+   "start": 79.25,
+   "end": 79.31
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "start": 79.31,
+   "end": 79.37
+  },
+  {
+   "word": "crust.",
+   "para": 1,
+   "start": 79.37,
+   "end": 79.86
+  },
+  {
+   "word": "Still,",
+   "para": 1,
+   "start": 80.54,
+   "end": 80.87
+  },
+  {
+   "word": "nobody",
+   "para": 1,
+   "start": 80.87,
+   "end": 81.25
+  },
+  {
+   "word": "had",
+   "para": 1,
+   "start": 81.25,
+   "end": 81.39
+  },
+  {
+   "word": "a",
+   "para": 1,
+   "start": 81.39,
+   "end": 81.42
+  },
+  {
+   "word": "machine",
+   "para": 1,
+   "start": 81.42,
+   "end": 81.87
+  },
+  {
+   "word": "that",
+   "para": 1,
+   "start": 81.87,
+   "end": 81.96
+  },
+  {
+   "word": "could",
+   "para": 1,
+   "start": 81.96,
+   "end": 82.08
+  },
+  {
+   "word": "do",
+   "para": 1,
+   "start": 82.08,
+   "end": 82.28
+  },
+  {
+   "word": "it.",
+   "para": 1,
+   "start": 82.28,
+   "end": 82.55
+  },
+  {
+   "word": "So",
+   "para": 1,
+   "start": 82.55,
+   "end": 82.75
+  },
+  {
+   "word": "they",
+   "para": 1,
+   "start": 82.75,
+   "end": 82.95
+  },
+  {
+   "word": "had",
+   "para": 1,
+   "start": 82.95,
+   "end": 83.1
+  },
+  {
+   "word": "to",
+   "para": 1,
+   "start": 83.1,
+   "end": 83.16
+  },
+  {
+   "word": "build",
+   "para": 1,
+   "start": 83.16,
+   "end": 83.36
+  },
+  {
+   "word": "one.",
+   "para": 1,
+   "start": 83.36,
+   "end": 83.66
+  },
+  {
+   "word": "A",
+   "para": 2,
+   "start": 85.01,
+   "end": 85.05
+  },
+  {
+   "word": "hand",
+   "para": 2,
+   "start": 85.05,
+   "end": 85.36
+  },
+  {
+   "word": "drill",
+   "para": 2,
+   "start": 85.36,
+   "end": 85.65
+  },
+  {
+   "word": "is",
+   "para": 2,
+   "start": 85.65,
+   "end": 85.78
+  },
+  {
+   "word": "easy",
+   "para": 2,
+   "start": 85.78,
+   "end": 86.18
+  },
+  {
+   "word": "to",
+   "para": 2,
+   "start": 86.18,
+   "end": 86.31
+  },
+  {
+   "word": "understand.",
+   "para": 2,
+   "start": 86.31,
+   "end": 86.93
+  },
+  {
+   "word": "You",
+   "para": 2,
+   "start": 87.2,
+   "end": 87.31
+  },
+  {
+   "word": "spin",
+   "para": 2,
+   "start": 87.31,
+   "end": 87.51
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 87.51,
+   "end": 87.58
+  },
+  {
+   "word": "top,",
+   "para": 2,
+   "start": 87.58,
+   "end": 88.14
+  },
+  {
+   "word": "and",
+   "para": 2,
+   "start": 88.14,
+   "end": 88.27
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 88.27,
+   "end": 88.33
+  },
+  {
+   "word": "bottom",
+   "para": 2,
+   "start": 88.33,
+   "end": 88.6
+  },
+  {
+   "word": "spins",
+   "para": 2,
+   "start": 88.6,
+   "end": 88.91
+  },
+  {
+   "word": "too.",
+   "para": 2,
+   "start": 88.91,
+   "end": 89.15
+  },
+  {
+   "word": "Many",
+   "para": 2,
+   "start": 89.71,
+   "end": 89.94
+  },
+  {
+   "word": "oil",
+   "para": 2,
+   "start": 89.94,
+   "end": 90.25
+  },
+  {
+   "word": "rigs",
+   "para": 2,
+   "start": 90.25,
+   "end": 90.55
+  },
+  {
+   "word": "work",
+   "para": 2,
+   "start": 90.55,
+   "end": 90.78
+  },
+  {
+   "word": "in",
+   "para": 2,
+   "start": 90.78,
+   "end": 90.86
+  },
+  {
+   "word": "much",
+   "para": 2,
+   "start": 90.86,
+   "end": 91.12
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 91.12,
+   "end": 91.2
+  },
+  {
+   "word": "same",
+   "para": 2,
+   "start": 91.2,
+   "end": 91.47
+  },
+  {
+   "word": "way.",
+   "para": 2,
+   "start": 91.47,
+   "end": 91.75
+  },
+  {
+   "word": "A",
+   "para": 2,
+   "start": 92.15,
+   "end": 92.2
+  },
+  {
+   "word": "motor",
+   "para": 2,
+   "start": 92.2,
+   "end": 92.6
+  },
+  {
+   "word": "at",
+   "para": 2,
+   "start": 92.6,
+   "end": 92.67
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 92.67,
+   "end": 92.74
+  },
+  {
+   "word": "surface",
+   "para": 2,
+   "start": 92.74,
+   "end": 93.23
+  },
+  {
+   "word": "turned",
+   "para": 2,
+   "start": 93.23,
+   "end": 93.49
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 93.49,
+   "end": 93.56
+  },
+  {
+   "word": "whole",
+   "para": 2,
+   "start": 93.56,
+   "end": 93.84
+  },
+  {
+   "word": "pipe.",
+   "para": 2,
+   "start": 93.84,
+   "end": 94.29
+  },
+  {
+   "word": "The",
+   "para": 2,
+   "start": 94.56,
+   "end": 94.65
+  },
+  {
+   "word": "pipe",
+   "para": 2,
+   "start": 94.65,
+   "end": 95.08
+  },
+  {
+   "word": "turned",
+   "para": 2,
+   "start": 95.08,
+   "end": 95.43
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 95.43,
+   "end": 95.5
+  },
+  {
+   "word": "bit",
+   "para": 2,
+   "start": 95.5,
+   "end": 95.79
+  },
+  {
+   "word": "at",
+   "para": 2,
+   "start": 95.79,
+   "end": 95.86
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 95.86,
+   "end": 95.93
+  },
+  {
+   "word": "bottom.",
+   "para": 2,
+   "start": 95.93,
+   "end": 96.31
+  },
+  {
+   "word": "Now",
+   "para": 2,
+   "start": 97.12,
+   "end": 97.22
+  },
+  {
+   "word": "stretch",
+   "para": 2,
+   "start": 97.22,
+   "end": 97.7
+  },
+  {
+   "word": "that",
+   "para": 2,
+   "start": 97.7,
+   "end": 97.87
+  },
+  {
+   "word": "pipe",
+   "para": 2,
+   "start": 97.87,
+   "end": 98.23
+  },
+  {
+   "word": "to",
+   "para": 2,
+   "start": 98.23,
+   "end": 98.35
+  },
+  {
+   "word": "twelve",
+   "para": 2,
+   "start": 98.35,
+   "end": 98.77
+  },
+  {
+   "word": "kilometres.",
+   "para": 2,
+   "start": 98.77,
+   "end": 99.42
+  },
+  {
+   "word": "It",
+   "para": 2,
+   "start": 99.92,
+   "end": 100.08
+  },
+  {
+   "word": "rubs",
+   "para": 2,
+   "start": 100.08,
+   "end": 100.34
+  },
+  {
+   "word": "against",
+   "para": 2,
+   "start": 100.34,
+   "end": 100.59
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 100.59,
+   "end": 100.66
+  },
+  {
+   "word": "rock",
+   "para": 2,
+   "start": 100.66,
+   "end": 101.07
+  },
+  {
+   "word": "all",
+   "para": 2,
+   "start": 101.07,
+   "end": 101.4
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 101.4,
+   "end": 101.46
+  },
+  {
+   "word": "way",
+   "para": 2,
+   "start": 101.46,
+   "end": 101.66
+  },
+  {
+   "word": "down.",
+   "para": 2,
+   "start": 101.66,
+   "end": 102.04
+  },
+  {
+   "word": "It",
+   "para": 2,
+   "start": 102.31,
+   "end": 102.44
+  },
+  {
+   "word": "twists",
+   "para": 2,
+   "start": 102.44,
+   "end": 102.98
+  },
+  {
+   "word": "like",
+   "para": 2,
+   "start": 102.98,
+   "end": 103.14
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "start": 103.14,
+   "end": 103.18
+  },
+  {
+   "word": "long",
+   "para": 2,
+   "start": 103.18,
+   "end": 103.57
+  },
+  {
+   "word": "wet",
+   "para": 2,
+   "start": 103.57,
+   "end": 103.8
+  },
+  {
+   "word": "towel.",
+   "para": 2,
+   "start": 103.8,
+   "end": 104.29
+  },
+  {
+   "word": "You",
+   "para": 2,
+   "start": 104.79,
+   "end": 104.89
+  },
+  {
+   "word": "turn",
+   "para": 2,
+   "start": 104.89,
+   "end": 105.1
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 105.1,
+   "end": 105.17
+  },
+  {
+   "word": "top,",
+   "para": 2,
+   "start": 105.17,
+   "end": 105.75
+  },
+  {
+   "word": "and",
+   "para": 2,
+   "start": 105.75,
+   "end": 105.85
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 105.85,
+   "end": 105.91
+  },
+  {
+   "word": "bottom",
+   "para": 2,
+   "start": 105.91,
+   "end": 106.2
+  },
+  {
+   "word": "barely",
+   "para": 2,
+   "start": 106.2,
+   "end": 106.47
+  },
+  {
+   "word": "moves.",
+   "para": 2,
+   "start": 106.47,
+   "end": 106.91
+  },
+  {
+   "word": "Turn",
+   "para": 2,
+   "start": 107.38,
+   "end": 107.57
+  },
+  {
+   "word": "harder,",
+   "para": 2,
+   "start": 107.57,
+   "end": 108.17
+  },
+  {
+   "word": "and",
+   "para": 2,
+   "start": 108.17,
+   "end": 108.31
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 108.31,
+   "end": 108.38
+  },
+  {
+   "word": "pipe",
+   "para": 2,
+   "start": 108.38,
+   "end": 108.59
+  },
+  {
+   "word": "can",
+   "para": 2,
+   "start": 108.59,
+   "end": 108.74
+  },
+  {
+   "word": "simply",
+   "para": 2,
+   "start": 108.74,
+   "end": 109.06
+  },
+  {
+   "word": "snap.",
+   "para": 2,
+   "start": 109.06,
+   "end": 109.53
+  },
+  {
+   "word": "So",
+   "para": 2,
+   "start": 110.32,
+   "end": 110.5
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 110.5,
+   "end": 110.84
+  },
+  {
+   "word": "engineers",
+   "para": 2,
+   "start": 110.84,
+   "end": 111.33
+  },
+  {
+   "word": "stopped",
+   "para": 2,
+   "start": 111.33,
+   "end": 111.71
+  },
+  {
+   "word": "spinning",
+   "para": 2,
+   "start": 111.71,
+   "end": 112.13
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 112.13,
+   "end": 112.2
+  },
+  {
+   "word": "pipe.",
+   "para": 2,
+   "start": 112.2,
+   "end": 112.56
+  },
+  {
+   "word": "They",
+   "para": 2,
+   "start": 112.56,
+   "end": 112.96
+  },
+  {
+   "word": "moved",
+   "para": 2,
+   "start": 112.96,
+   "end": 113.16
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 113.16,
+   "end": 113.22
+  },
+  {
+   "word": "motor",
+   "para": 2,
+   "start": 113.22,
+   "end": 113.72
+  },
+  {
+   "word": "to",
+   "para": 2,
+   "start": 113.72,
+   "end": 113.89
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 113.89,
+   "end": 113.97
+  },
+  {
+   "word": "bottom.",
+   "para": 2,
+   "start": 113.97,
+   "end": 114.42
+  },
+  {
+   "word": "Watch",
+   "para": 2,
+   "start": 115.34,
+   "end": 115.76
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 115.76,
+   "end": 115.87
+  },
+  {
+   "word": "mud,",
+   "para": 2,
+   "start": 115.87,
+   "end": 116.34
+  },
+  {
+   "word": "because",
+   "para": 2,
+   "start": 116.46,
+   "end": 116.76
+  },
+  {
+   "word": "it",
+   "para": 2,
+   "start": 116.76,
+   "end": 117.03
+  },
+  {
+   "word": "does",
+   "para": 2,
+   "start": 117.03,
+   "end": 117.26
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 117.26,
+   "end": 117.34
+  },
+  {
+   "word": "work.",
+   "para": 2,
+   "start": 117.34,
+   "end": 117.71
+  },
+  {
+   "word": "Pumps",
+   "para": 2,
+   "start": 118.26,
+   "end": 118.63
+  },
+  {
+   "word": "push",
+   "para": 2,
+   "start": 118.63,
+   "end": 118.92
+  },
+  {
+   "word": "thick",
+   "para": 2,
+   "start": 118.92,
+   "end": 119.22
+  },
+  {
+   "word": "mud",
+   "para": 2,
+   "start": 119.22,
+   "end": 119.56
+  },
+  {
+   "word": "down",
+   "para": 2,
+   "start": 119.56,
+   "end": 119.86
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 119.86,
+   "end": 120.03
+  },
+  {
+   "word": "inside",
+   "para": 2,
+   "start": 120.03,
+   "end": 120.42
+  },
+  {
+   "word": "of",
+   "para": 2,
+   "start": 120.42,
+   "end": 120.49
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 120.49,
+   "end": 120.58
+  },
+  {
+   "word": "pipe.",
+   "para": 2,
+   "start": 120.58,
+   "end": 121.0
+  },
+  {
+   "word": "Near",
+   "para": 2,
+   "start": 121.75,
+   "end": 121.98
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 121.98,
+   "end": 122.08
+  },
+  {
+   "word": "bit,",
+   "para": 2,
+   "start": 122.08,
+   "end": 122.61
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 122.61,
+   "end": 122.72
+  },
+  {
+   "word": "mud",
+   "para": 2,
+   "start": 122.72,
+   "end": 122.96
+  },
+  {
+   "word": "rushes",
+   "para": 2,
+   "start": 122.96,
+   "end": 123.57
+  },
+  {
+   "word": "through",
+   "para": 2,
+   "start": 123.57,
+   "end": 123.75
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "start": 123.75,
+   "end": 123.81
+  },
+  {
+   "word": "turbine.",
+   "para": 2,
+   "start": 123.81,
+   "end": 124.36
+  },
+  {
+   "word": "It",
+   "para": 2,
+   "start": 124.36,
+   "end": 124.49
+  },
+  {
+   "word": "works",
+   "para": 2,
+   "start": 124.74,
+   "end": 125.05
+  },
+  {
+   "word": "like",
+   "para": 2,
+   "start": 125.05,
+   "end": 125.19
+  },
+  {
+   "word": "water",
+   "para": 2,
+   "start": 125.19,
+   "end": 125.61
+  },
+  {
+   "word": "turning",
+   "para": 2,
+   "start": 125.61,
+   "end": 125.9
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "start": 125.9,
+   "end": 125.95
+  },
+  {
+   "word": "mill",
+   "para": 2,
+   "start": 125.95,
+   "end": 126.17
+  },
+  {
+   "word": "wheel.",
+   "para": 2,
+   "start": 126.17,
+   "end": 126.45
+  },
+  {
+   "word": "The",
+   "para": 2,
+   "start": 127.07,
+   "end": 127.16
+  },
+  {
+   "word": "turbine",
+   "para": 2,
+   "start": 127.16,
+   "end": 127.69
+  },
+  {
+   "word": "spins,",
+   "para": 2,
+   "start": 127.69,
+   "end": 128.45
+  },
+  {
+   "word": "and",
+   "para": 2,
+   "start": 128.45,
+   "end": 128.66
+  },
+  {
+   "word": "only",
+   "para": 2,
+   "start": 128.66,
+   "end": 129.04
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 129.04,
+   "end": 129.12
+  },
+  {
+   "word": "bit",
+   "para": 2,
+   "start": 129.12,
+   "end": 129.49
+  },
+  {
+   "word": "turns",
+   "para": 2,
+   "start": 129.49,
+   "end": 129.86
+  },
+  {
+   "word": "with",
+   "para": 2,
+   "start": 129.86,
+   "end": 130.09
+  },
+  {
+   "word": "it.",
+   "para": 2,
+   "start": 130.09,
+   "end": 130.28
+  },
+  {
+   "word": "The",
+   "para": 2,
+   "start": 130.69,
+   "end": 130.78
+  },
+  {
+   "word": "long",
+   "para": 2,
+   "start": 130.78,
+   "end": 131.1
+  },
+  {
+   "word": "pipe",
+   "para": 2,
+   "start": 131.1,
+   "end": 131.37
+  },
+  {
+   "word": "above",
+   "para": 2,
+   "start": 131.37,
+   "end": 131.79
+  },
+  {
+   "word": "stays",
+   "para": 2,
+   "start": 131.79,
+   "end": 132.16
+  },
+  {
+   "word": "almost",
+   "para": 2,
+   "start": 132.16,
+   "end": 132.54
+  },
+  {
+   "word": "still.",
+   "para": 2,
+   "start": 132.54,
+   "end": 132.92
+  },
+  {
+   "word": "This",
+   "para": 2,
+   "start": 133.49,
+   "end": 133.64
+  },
+  {
+   "word": "is",
+   "para": 2,
+   "start": 133.64,
+   "end": 133.75
+  },
+  {
+   "word": "called",
+   "para": 2,
+   "start": 133.75,
+   "end": 134.16
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "start": 134.16,
+   "end": 134.23
+  },
+  {
+   "word": "turbodrill.",
+   "para": 2,
+   "start": 134.23,
+   "end": 135.16
+  },
+  {
+   "word": "The",
+   "para": 2,
+   "start": 135.93,
+   "end": 136.01
+  },
+  {
+   "word": "mud",
+   "para": 2,
+   "start": 136.01,
+   "end": 136.38
+  },
+  {
+   "word": "then",
+   "para": 2,
+   "start": 136.38,
+   "end": 136.64
+  },
+  {
+   "word": "climbs",
+   "para": 2,
+   "start": 136.64,
+   "end": 137.03
+  },
+  {
+   "word": "back",
+   "para": 2,
+   "start": 137.03,
+   "end": 137.27
+  },
+  {
+   "word": "up",
+   "para": 2,
+   "start": 137.27,
+   "end": 137.49
+  },
+  {
+   "word": "outside",
+   "para": 2,
+   "start": 137.49,
+   "end": 137.99
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 137.99,
+   "end": 138.06
+  },
+  {
+   "word": "pipe.",
+   "para": 2,
+   "start": 138.06,
+   "end": 138.44
+  },
+  {
+   "word": "It",
+   "para": 2,
+   "start": 138.67,
+   "end": 138.76
+  },
+  {
+   "word": "carries",
+   "para": 2,
+   "start": 138.76,
+   "end": 139.1
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 139.1,
+   "end": 139.18
+  },
+  {
+   "word": "broken",
+   "para": 2,
+   "start": 139.18,
+   "end": 139.51
+  },
+  {
+   "word": "rock",
+   "para": 2,
+   "start": 139.51,
+   "end": 139.83
+  },
+  {
+   "word": "to",
+   "para": 2,
+   "start": 139.83,
+   "end": 139.93
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 139.93,
+   "end": 140.01
+  },
+  {
+   "word": "surface.",
+   "para": 2,
+   "start": 140.01,
+   "end": 140.53
+  },
+  {
+   "word": "It",
+   "para": 2,
+   "start": 140.88,
+   "end": 140.99
+  },
+  {
+   "word": "also",
+   "para": 2,
+   "start": 140.99,
+   "end": 141.2
+  },
+  {
+   "word": "cools",
+   "para": 2,
+   "start": 141.2,
+   "end": 141.56
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 141.56,
+   "end": 141.65
+  },
+  {
+   "word": "bit",
+   "para": 2,
+   "start": 141.65,
+   "end": 141.9
+  },
+  {
+   "word": "on",
+   "para": 2,
+   "start": 141.9,
+   "end": 142.0
+  },
+  {
+   "word": "the",
+   "para": 2,
+   "start": 142.0,
+   "end": 142.07
+  },
+  {
+   "word": "way.",
+   "para": 2,
+   "start": 142.07,
+   "end": 142.37
+  },
+  {
+   "word": "One",
+   "para": 2,
+   "start": 143.24,
+   "end": 143.43
+  },
+  {
+   "word": "problem",
+   "para": 2,
+   "start": 143.43,
+   "end": 143.8
+  },
+  {
+   "word": "was",
+   "para": 2,
+   "start": 143.8,
+   "end": 143.92
+  },
+  {
+   "word": "solved,",
+   "para": 2,
+   "start": 143.92,
+   "end": 144.43
+  },
+  {
+   "word": "and",
+   "para": 2,
+   "start": 144.68,
+   "end": 144.87
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "start": 144.87,
+   "end": 144.92
+  },
+  {
+   "word": "bigger",
+   "para": 2,
+   "start": 144.92,
+   "end": 145.19
+  },
+  {
+   "word": "one",
+   "para": 2,
+   "start": 145.19,
+   "end": 145.46
+  },
+  {
+   "word": "appeared.",
+   "para": 2,
+   "start": 145.46,
+   "end": 146.0
+  },
+  {
+   "word": "The",
+   "para": 3,
+   "start": 146.82,
+   "end": 146.88
+  },
+  {
+   "word": "pipe",
+   "para": 3,
+   "start": 146.88,
+   "end": 147.33
+  },
+  {
+   "word": "no",
+   "para": 3,
+   "start": 147.33,
+   "end": 147.56
+  },
+  {
+   "word": "longer",
+   "para": 3,
+   "start": 147.56,
+   "end": 147.88
+  },
+  {
+   "word": "had",
+   "para": 3,
+   "start": 147.88,
+   "end": 148.05
+  },
+  {
+   "word": "to",
+   "para": 3,
+   "start": 148.05,
+   "end": 148.12
+  },
+  {
+   "word": "turn.",
+   "para": 3,
+   "start": 148.12,
+   "end": 148.67
+  },
+  {
+   "word": "But",
+   "para": 3,
+   "start": 148.95,
+   "end": 149.08
+  },
+  {
+   "word": "it",
+   "para": 3,
+   "start": 149.08,
+   "end": 149.16
+  },
+  {
+   "word": "still",
+   "para": 3,
+   "start": 149.16,
+   "end": 149.42
+  },
+  {
+   "word": "had",
+   "para": 3,
+   "start": 149.42,
+   "end": 149.57
+  },
+  {
+   "word": "to",
+   "para": 3,
+   "start": 149.57,
+   "end": 149.64
+  },
+  {
+   "word": "hang",
+   "para": 3,
+   "start": 149.64,
+   "end": 150.04
+  },
+  {
+   "word": "there.",
+   "para": 3,
+   "start": 150.04,
+   "end": 150.38
+  },
+  {
+   "word": "Every",
+   "para": 3,
+   "start": 150.75,
+   "end": 151.03
+  },
+  {
+   "word": "metre",
+   "para": 3,
+   "start": 151.03,
+   "end": 151.42
+  },
+  {
+   "word": "added",
+   "para": 3,
+   "start": 151.42,
+   "end": 151.75
+  },
+  {
+   "word": "more",
+   "para": 3,
+   "start": 151.75,
+   "end": 151.98
+  },
+  {
+   "word": "weight",
+   "para": 3,
+   "start": 151.98,
+   "end": 152.27
+  },
+  {
+   "word": "above.",
+   "para": 3,
+   "start": 152.27,
+   "end": 152.7
+  },
+  {
+   "word": "The",
+   "para": 3,
+   "start": 153.19,
+   "end": 153.28
+  },
+  {
+   "word": "top",
+   "para": 3,
+   "start": 153.28,
+   "end": 153.53
+  },
+  {
+   "word": "of",
+   "para": 3,
+   "start": 153.53,
+   "end": 153.59
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 153.59,
+   "end": 153.66
+  },
+  {
+   "word": "pipe",
+   "para": 3,
+   "start": 153.66,
+   "end": 153.95
+  },
+  {
+   "word": "holds",
+   "para": 3,
+   "start": 153.95,
+   "end": 154.37
+  },
+  {
+   "word": "everything",
+   "para": 3,
+   "start": 154.37,
+   "end": 154.92
+  },
+  {
+   "word": "below",
+   "para": 3,
+   "start": 154.92,
+   "end": 155.24
+  },
+  {
+   "word": "it.",
+   "para": 3,
+   "start": 155.24,
+   "end": 155.41
+  },
+  {
+   "word": "Think",
+   "para": 3,
+   "start": 155.81,
+   "end": 155.96
+  },
+  {
+   "word": "of",
+   "para": 3,
+   "start": 155.96,
+   "end": 156.04
+  },
+  {
+   "word": "a",
+   "para": 3,
+   "start": 156.04,
+   "end": 156.1
+  },
+  {
+   "word": "chain",
+   "para": 3,
+   "start": 156.1,
+   "end": 156.47
+  },
+  {
+   "word": "of",
+   "para": 3,
+   "start": 156.47,
+   "end": 156.56
+  },
+  {
+   "word": "people",
+   "para": 3,
+   "start": 156.56,
+   "end": 157.01
+  },
+  {
+   "word": "hanging",
+   "para": 3,
+   "start": 157.01,
+   "end": 157.41
+  },
+  {
+   "word": "from",
+   "para": 3,
+   "start": 157.41,
+   "end": 157.6
+  },
+  {
+   "word": "a",
+   "para": 3,
+   "start": 157.6,
+   "end": 157.63
+  },
+  {
+   "word": "ledge.",
+   "para": 3,
+   "start": 157.63,
+   "end": 158.09
+  },
+  {
+   "word": "The",
+   "para": 3,
+   "start": 158.63,
+   "end": 158.69
+  },
+  {
+   "word": "person",
+   "para": 3,
+   "start": 158.69,
+   "end": 159.02
+  },
+  {
+   "word": "at",
+   "para": 3,
+   "start": 159.02,
+   "end": 159.09
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 159.09,
+   "end": 159.17
+  },
+  {
+   "word": "top",
+   "para": 3,
+   "start": 159.17,
+   "end": 159.53
+  },
+  {
+   "word": "holds",
+   "para": 3,
+   "start": 159.53,
+   "end": 159.82
+  },
+  {
+   "word": "everyone",
+   "para": 3,
+   "start": 159.82,
+   "end": 160.15
+  },
+  {
+   "word": "else.",
+   "para": 3,
+   "start": 160.15,
+   "end": 160.51
+  },
+  {
+   "word": "Add",
+   "para": 3,
+   "start": 160.96,
+   "end": 161.2
+  },
+  {
+   "word": "enough",
+   "para": 3,
+   "start": 161.2,
+   "end": 161.47
+  },
+  {
+   "word": "people,",
+   "para": 3,
+   "start": 161.47,
+   "end": 161.91
+  },
+  {
+   "word": "and",
+   "para": 3,
+   "start": 162.02,
+   "end": 162.17
+  },
+  {
+   "word": "their",
+   "para": 3,
+   "start": 162.17,
+   "end": 162.26
+  },
+  {
+   "word": "grip",
+   "para": 3,
+   "start": 162.26,
+   "end": 162.56
+  },
+  {
+   "word": "fails.",
+   "para": 3,
+   "start": 162.56,
+   "end": 163.12
+  },
+  {
+   "word": "Steel",
+   "para": 3,
+   "start": 163.88,
+   "end": 164.3
+  },
+  {
+   "word": "is",
+   "para": 3,
+   "start": 164.3,
+   "end": 164.38
+  },
+  {
+   "word": "strong,",
+   "para": 3,
+   "start": 164.38,
+   "end": 164.98
+  },
+  {
+   "word": "but",
+   "para": 3,
+   "start": 164.98,
+   "end": 165.17
+  },
+  {
+   "word": "steel",
+   "para": 3,
+   "start": 165.17,
+   "end": 165.58
+  },
+  {
+   "word": "is",
+   "para": 3,
+   "start": 165.58,
+   "end": 165.7
+  },
+  {
+   "word": "also",
+   "para": 3,
+   "start": 165.7,
+   "end": 166.12
+  },
+  {
+   "word": "heavy.",
+   "para": 3,
+   "start": 166.12,
+   "end": 166.53
+  },
+  {
+   "word": "At",
+   "para": 3,
+   "start": 166.87,
+   "end": 167.01
+  },
+  {
+   "word": "these",
+   "para": 3,
+   "start": 167.01,
+   "end": 167.29
+  },
+  {
+   "word": "depths,",
+   "para": 3,
+   "start": 167.29,
+   "end": 167.71
+  },
+  {
+   "word": "a",
+   "para": 3,
+   "start": 167.71,
+   "end": 167.82
+  },
+  {
+   "word": "long",
+   "para": 3,
+   "start": 167.82,
+   "end": 168.22
+  },
+  {
+   "word": "steel",
+   "para": 3,
+   "start": 168.22,
+   "end": 168.56
+  },
+  {
+   "word": "pipe",
+   "para": 3,
+   "start": 168.56,
+   "end": 168.96
+  },
+  {
+   "word": "nears",
+   "para": 3,
+   "start": 168.96,
+   "end": 169.25
+  },
+  {
+   "word": "its",
+   "para": 3,
+   "start": 169.25,
+   "end": 169.4
+  },
+  {
+   "word": "limit.",
+   "para": 3,
+   "start": 169.4,
+   "end": 169.8
+  },
+  {
+   "word": "It",
+   "para": 3,
+   "start": 170.08,
+   "end": 170.18
+  },
+  {
+   "word": "can",
+   "para": 3,
+   "start": 170.18,
+   "end": 170.27
+  },
+  {
+   "word": "start",
+   "para": 3,
+   "start": 170.27,
+   "end": 170.49
+  },
+  {
+   "word": "to",
+   "para": 3,
+   "start": 170.49,
+   "end": 170.58
+  },
+  {
+   "word": "tear",
+   "para": 3,
+   "start": 170.58,
+   "end": 171.04
+  },
+  {
+   "word": "under",
+   "para": 3,
+   "start": 171.04,
+   "end": 171.24
+  },
+  {
+   "word": "its",
+   "para": 3,
+   "start": 171.24,
+   "end": 171.37
+  },
+  {
+   "word": "own",
+   "para": 3,
+   "start": 171.37,
+   "end": 171.5
+  },
+  {
+   "word": "weight.",
+   "para": 3,
+   "start": 171.5,
+   "end": 171.97
+  },
+  {
+   "word": "Making",
+   "para": 3,
+   "start": 172.8,
+   "end": 173.1
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 173.1,
+   "end": 173.17
+  },
+  {
+   "word": "pipe",
+   "para": 3,
+   "start": 173.17,
+   "end": 173.43
+  },
+  {
+   "word": "thicker",
+   "para": 3,
+   "start": 173.43,
+   "end": 173.96
+  },
+  {
+   "word": "sounds",
+   "para": 3,
+   "start": 173.96,
+   "end": 174.5
+  },
+  {
+   "word": "like",
+   "para": 3,
+   "start": 174.5,
+   "end": 174.66
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 174.66,
+   "end": 174.87
+  },
+  {
+   "word": "answer.",
+   "para": 3,
+   "start": 174.87,
+   "end": 175.31
+  },
+  {
+   "word": "But",
+   "para": 3,
+   "start": 175.31,
+   "end": 175.65
+  },
+  {
+   "word": "a",
+   "para": 3,
+   "start": 175.65,
+   "end": 175.71
+  },
+  {
+   "word": "thicker",
+   "para": 3,
+   "start": 175.71,
+   "end": 176.05
+  },
+  {
+   "word": "pipe",
+   "para": 3,
+   "start": 176.05,
+   "end": 176.36
+  },
+  {
+   "word": "is",
+   "para": 3,
+   "start": 176.36,
+   "end": 176.75
+  },
+  {
+   "word": "an",
+   "para": 3,
+   "start": 176.75,
+   "end": 176.85
+  },
+  {
+   "word": "even",
+   "para": 3,
+   "start": 176.85,
+   "end": 177.18
+  },
+  {
+   "word": "heavier",
+   "para": 3,
+   "start": 177.18,
+   "end": 177.66
+  },
+  {
+   "word": "pipe.",
+   "para": 3,
+   "start": 177.66,
+   "end": 178.1
+  },
+  {
+   "word": "So",
+   "para": 3,
+   "start": 178.41,
+   "end": 178.58
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 178.58,
+   "end": 178.71
+  },
+  {
+   "word": "engineers",
+   "para": 3,
+   "start": 178.71,
+   "end": 179.22
+  },
+  {
+   "word": "changed",
+   "para": 3,
+   "start": 179.22,
+   "end": 179.59
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 179.59,
+   "end": 179.66
+  },
+  {
+   "word": "metal",
+   "para": 3,
+   "start": 179.66,
+   "end": 180.12
+  },
+  {
+   "word": "instead.",
+   "para": 3,
+   "start": 180.12,
+   "end": 180.63
+  },
+  {
+   "word": "They",
+   "para": 3,
+   "start": 181.34,
+   "end": 181.43
+  },
+  {
+   "word": "used",
+   "para": 3,
+   "start": 181.43,
+   "end": 181.72
+  },
+  {
+   "word": "pipes",
+   "para": 3,
+   "start": 181.72,
+   "end": 182.11
+  },
+  {
+   "word": "made",
+   "para": 3,
+   "start": 182.11,
+   "end": 182.34
+  },
+  {
+   "word": "from",
+   "para": 3,
+   "start": 182.34,
+   "end": 182.52
+  },
+  {
+   "word": "aluminium",
+   "para": 3,
+   "start": 182.52,
+   "end": 183.04
+  },
+  {
+   "word": "alloys.",
+   "para": 3,
+   "start": 183.04,
+   "end": 183.65
+  },
+  {
+   "word": "Aluminium",
+   "para": 3,
+   "start": 184.18,
+   "end": 184.61
+  },
+  {
+   "word": "is",
+   "para": 3,
+   "start": 184.61,
+   "end": 184.72
+  },
+  {
+   "word": "about",
+   "para": 3,
+   "start": 184.72,
+   "end": 184.96
+  },
+  {
+   "word": "one",
+   "para": 3,
+   "start": 184.96,
+   "end": 185.32
+  },
+  {
+   "word": "third",
+   "para": 3,
+   "start": 185.32,
+   "end": 185.74
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 185.74,
+   "end": 185.8
+  },
+  {
+   "word": "weight",
+   "para": 3,
+   "start": 185.8,
+   "end": 186.04
+  },
+  {
+   "word": "of",
+   "para": 3,
+   "start": 186.04,
+   "end": 186.11
+  },
+  {
+   "word": "steel.",
+   "para": 3,
+   "start": 186.11,
+   "end": 186.6
+  },
+  {
+   "word": "Aircraft",
+   "para": 3,
+   "start": 187.04,
+   "end": 187.51
+  },
+  {
+   "word": "are",
+   "para": 3,
+   "start": 187.51,
+   "end": 187.56
+  },
+  {
+   "word": "built",
+   "para": 3,
+   "start": 187.56,
+   "end": 187.79
+  },
+  {
+   "word": "from",
+   "para": 3,
+   "start": 187.79,
+   "end": 187.95
+  },
+  {
+   "word": "similar",
+   "para": 3,
+   "start": 187.95,
+   "end": 188.32
+  },
+  {
+   "word": "kinds",
+   "para": 3,
+   "start": 188.32,
+   "end": 188.61
+  },
+  {
+   "word": "of",
+   "para": 3,
+   "start": 188.61,
+   "end": 188.67
+  },
+  {
+   "word": "metal.",
+   "para": 3,
+   "start": 188.67,
+   "end": 189.01
+  },
+  {
+   "word": "Lighter",
+   "para": 3,
+   "start": 189.76,
+   "end": 190.13
+  },
+  {
+   "word": "pipe",
+   "para": 3,
+   "start": 190.13,
+   "end": 190.59
+  },
+  {
+   "word": "meant",
+   "para": 3,
+   "start": 190.59,
+   "end": 190.86
+  },
+  {
+   "word": "less",
+   "para": 3,
+   "start": 190.86,
+   "end": 191.12
+  },
+  {
+   "word": "pull",
+   "para": 3,
+   "start": 191.12,
+   "end": 191.46
+  },
+  {
+   "word": "at",
+   "para": 3,
+   "start": 191.46,
+   "end": 191.52
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 191.52,
+   "end": 191.61
+  },
+  {
+   "word": "top.",
+   "para": 3,
+   "start": 191.61,
+   "end": 192.0
+  },
+  {
+   "word": "Now",
+   "para": 3,
+   "start": 192.6,
+   "end": 192.85
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 192.85,
+   "end": 192.93
+  },
+  {
+   "word": "drill",
+   "para": 3,
+   "start": 192.93,
+   "end": 193.2
+  },
+  {
+   "word": "could",
+   "para": 3,
+   "start": 193.2,
+   "end": 193.34
+  },
+  {
+   "word": "keep",
+   "para": 3,
+   "start": 193.34,
+   "end": 193.52
+  },
+  {
+   "word": "going",
+   "para": 3,
+   "start": 193.52,
+   "end": 193.79
+  },
+  {
+   "word": "down.",
+   "para": 3,
+   "start": 193.79,
+   "end": 194.15
+  },
+  {
+   "word": "Then",
+   "para": 3,
+   "start": 195.05,
+   "end": 195.45
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 195.64,
+   "end": 195.73
+  },
+  {
+   "word": "bit",
+   "para": 3,
+   "start": 195.73,
+   "end": 195.96
+  },
+  {
+   "word": "at",
+   "para": 3,
+   "start": 195.96,
+   "end": 196.05
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "start": 196.05,
+   "end": 196.12
+  },
+  {
+   "word": "bottom",
+   "para": 3,
+   "start": 196.12,
+   "end": 196.61
+  },
+  {
+   "word": "wore",
+   "para": 3,
+   "start": 196.61,
+   "end": 196.95
+  },
+  {
+   "word": "out.",
+   "para": 3,
+   "start": 196.95,
+   "end": 197.3
+  },
+  {
+   "word": "A",
+   "para": 4,
+   "start": 198.06,
+   "end": 198.12
+  },
+  {
+   "word": "drill",
+   "para": 4,
+   "start": 198.12,
+   "end": 198.38
+  },
+  {
+   "word": "bit",
+   "para": 4,
+   "start": 198.38,
+   "end": 198.6
+  },
+  {
+   "word": "is",
+   "para": 4,
+   "start": 198.6,
+   "end": 198.75
+  },
+  {
+   "word": "grinding",
+   "para": 4,
+   "start": 198.75,
+   "end": 199.19
+  },
+  {
+   "word": "some",
+   "para": 4,
+   "start": 199.19,
+   "end": 199.39
+  },
+  {
+   "word": "very",
+   "para": 4,
+   "start": 199.39,
+   "end": 199.82
+  },
+  {
+   "word": "hard",
+   "para": 4,
+   "start": 199.82,
+   "end": 200.09
+  },
+  {
+   "word": "rock.",
+   "para": 4,
+   "start": 200.09,
+   "end": 200.49
+  },
+  {
+   "word": "Sooner",
+   "para": 4,
+   "start": 200.76,
+   "end": 201.03
+  },
+  {
+   "word": "or",
+   "para": 4,
+   "start": 201.03,
+   "end": 201.12
+  },
+  {
+   "word": "later,",
+   "para": 4,
+   "start": 201.12,
+   "end": 201.5
+  },
+  {
+   "word": "its",
+   "para": 4,
+   "start": 201.5,
+   "end": 201.68
+  },
+  {
+   "word": "teeth",
+   "para": 4,
+   "start": 201.68,
+   "end": 201.94
+  },
+  {
+   "word": "are",
+   "para": 4,
+   "start": 201.94,
+   "end": 202.0
+  },
+  {
+   "word": "gone.",
+   "para": 4,
+   "start": 202.0,
+   "end": 202.42
+  },
+  {
+   "word": "On",
+   "para": 4,
+   "start": 203.12,
+   "end": 203.25
+  },
+  {
+   "word": "your",
+   "para": 4,
+   "start": 203.25,
+   "end": 203.34
+  },
+  {
+   "word": "workbench,",
+   "para": 4,
+   "start": 203.34,
+   "end": 204.07
+  },
+  {
+   "word": "you",
+   "para": 4,
+   "start": 204.07,
+   "end": 204.17
+  },
+  {
+   "word": "swap",
+   "para": 4,
+   "start": 204.17,
+   "end": 204.49
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 204.49,
+   "end": 204.56
+  },
+  {
+   "word": "bit",
+   "para": 4,
+   "start": 204.56,
+   "end": 204.74
+  },
+  {
+   "word": "in",
+   "para": 4,
+   "start": 204.74,
+   "end": 204.83
+  },
+  {
+   "word": "seconds.",
+   "para": 4,
+   "start": 204.83,
+   "end": 205.39
+  },
+  {
+   "word": "Here",
+   "para": 4,
+   "start": 205.89,
+   "end": 206.31
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 206.43,
+   "end": 206.51
+  },
+  {
+   "word": "bit",
+   "para": 4,
+   "start": 206.51,
+   "end": 206.7
+  },
+  {
+   "word": "is",
+   "para": 4,
+   "start": 206.7,
+   "end": 206.9
+  },
+  {
+   "word": "kilometres",
+   "para": 4,
+   "start": 206.9,
+   "end": 207.65
+  },
+  {
+   "word": "under",
+   "para": 4,
+   "start": 207.65,
+   "end": 207.8
+  },
+  {
+   "word": "your",
+   "para": 4,
+   "start": 207.8,
+   "end": 207.96
+  },
+  {
+   "word": "feet.",
+   "para": 4,
+   "start": 207.96,
+   "end": 208.47
+  },
+  {
+   "word": "There",
+   "para": 4,
+   "start": 208.98,
+   "end": 209.09
+  },
+  {
+   "word": "is",
+   "para": 4,
+   "start": 209.09,
+   "end": 209.19
+  },
+  {
+   "word": "only",
+   "para": 4,
+   "start": 209.19,
+   "end": 209.37
+  },
+  {
+   "word": "one",
+   "para": 4,
+   "start": 209.37,
+   "end": 209.62
+  },
+  {
+   "word": "way",
+   "para": 4,
+   "start": 209.62,
+   "end": 209.84
+  },
+  {
+   "word": "to",
+   "para": 4,
+   "start": 209.84,
+   "end": 209.91
+  },
+  {
+   "word": "reach",
+   "para": 4,
+   "start": 209.91,
+   "end": 210.2
+  },
+  {
+   "word": "it.",
+   "para": 4,
+   "start": 210.2,
+   "end": 210.4
+  },
+  {
+   "word": "You",
+   "para": 4,
+   "start": 210.87,
+   "end": 210.97
+  },
+  {
+   "word": "have",
+   "para": 4,
+   "start": 210.97,
+   "end": 211.13
+  },
+  {
+   "word": "to",
+   "para": 4,
+   "start": 211.13,
+   "end": 211.22
+  },
+  {
+   "word": "pull",
+   "para": 4,
+   "start": 211.22,
+   "end": 211.52
+  },
+  {
+   "word": "out",
+   "para": 4,
+   "start": 211.52,
+   "end": 211.84
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 211.84,
+   "end": 211.98
+  },
+  {
+   "word": "entire",
+   "para": 4,
+   "start": 211.98,
+   "end": 212.48
+  },
+  {
+   "word": "pipe.",
+   "para": 4,
+   "start": 212.48,
+   "end": 212.92
+  },
+  {
+   "word": "A",
+   "para": 4,
+   "start": 213.58,
+   "end": 213.63
+  },
+  {
+   "word": "crane",
+   "para": 4,
+   "start": 213.63,
+   "end": 214.0
+  },
+  {
+   "word": "lifts",
+   "para": 4,
+   "start": 214.0,
+   "end": 214.27
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 214.27,
+   "end": 214.37
+  },
+  {
+   "word": "top",
+   "para": 4,
+   "start": 214.37,
+   "end": 214.64
+  },
+  {
+   "word": "section",
+   "para": 4,
+   "start": 214.64,
+   "end": 215.06
+  },
+  {
+   "word": "out",
+   "para": 4,
+   "start": 215.06,
+   "end": 215.17
+  },
+  {
+   "word": "of",
+   "para": 4,
+   "start": 215.17,
+   "end": 215.23
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 215.23,
+   "end": 215.29
+  },
+  {
+   "word": "hole.",
+   "para": 4,
+   "start": 215.29,
+   "end": 215.62
+  },
+  {
+   "word": "Workers",
+   "para": 4,
+   "start": 215.97,
+   "end": 216.31
+  },
+  {
+   "word": "unscrew",
+   "para": 4,
+   "start": 216.31,
+   "end": 216.79
+  },
+  {
+   "word": "it",
+   "para": 4,
+   "start": 216.79,
+   "end": 216.9
+  },
+  {
+   "word": "and",
+   "para": 4,
+   "start": 216.9,
+   "end": 217.08
+  },
+  {
+   "word": "set",
+   "para": 4,
+   "start": 217.08,
+   "end": 217.27
+  },
+  {
+   "word": "it",
+   "para": 4,
+   "start": 217.27,
+   "end": 217.33
+  },
+  {
+   "word": "aside.",
+   "para": 4,
+   "start": 217.33,
+   "end": 217.8
+  },
+  {
+   "word": "Then",
+   "para": 4,
+   "start": 218.31,
+   "end": 218.53
+  },
+  {
+   "word": "they",
+   "para": 4,
+   "start": 218.53,
+   "end": 218.64
+  },
+  {
+   "word": "lift",
+   "para": 4,
+   "start": 218.64,
+   "end": 218.91
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 218.91,
+   "end": 218.97
+  },
+  {
+   "word": "next",
+   "para": 4,
+   "start": 218.97,
+   "end": 219.21
+  },
+  {
+   "word": "one.",
+   "para": 4,
+   "start": 219.21,
+   "end": 219.41
+  },
+  {
+   "word": "They",
+   "para": 4,
+   "start": 219.93,
+   "end": 220.03
+  },
+  {
+   "word": "repeat",
+   "para": 4,
+   "start": 220.03,
+   "end": 220.35
+  },
+  {
+   "word": "this",
+   "para": 4,
+   "start": 220.35,
+   "end": 220.57
+  },
+  {
+   "word": "again",
+   "para": 4,
+   "start": 220.57,
+   "end": 221.08
+  },
+  {
+   "word": "and",
+   "para": 4,
+   "start": 221.08,
+   "end": 221.26
+  },
+  {
+   "word": "again,",
+   "para": 4,
+   "start": 221.26,
+   "end": 221.72
+  },
+  {
+   "word": "all",
+   "para": 4,
+   "start": 221.92,
+   "end": 222.13
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 222.13,
+   "end": 222.19
+  },
+  {
+   "word": "way",
+   "para": 4,
+   "start": 222.19,
+   "end": 222.37
+  },
+  {
+   "word": "down.",
+   "para": 4,
+   "start": 222.37,
+   "end": 222.73
+  },
+  {
+   "word": "The",
+   "para": 4,
+   "start": 223.38,
+   "end": 223.46
+  },
+  {
+   "word": "new",
+   "para": 4,
+   "start": 223.46,
+   "end": 223.68
+  },
+  {
+   "word": "bit",
+   "para": 4,
+   "start": 223.68,
+   "end": 223.87
+  },
+  {
+   "word": "goes",
+   "para": 4,
+   "start": 223.87,
+   "end": 224.16
+  },
+  {
+   "word": "on",
+   "para": 4,
+   "start": 224.16,
+   "end": 224.3
+  },
+  {
+   "word": "at",
+   "para": 4,
+   "start": 224.3,
+   "end": 224.37
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 224.37,
+   "end": 224.44
+  },
+  {
+   "word": "bottom.",
+   "para": 4,
+   "start": 224.44,
+   "end": 224.9
+  },
+  {
+   "word": "Then",
+   "para": 4,
+   "start": 225.25,
+   "end": 225.45
+  },
+  {
+   "word": "every",
+   "para": 4,
+   "start": 225.45,
+   "end": 225.85
+  },
+  {
+   "word": "section",
+   "para": 4,
+   "start": 225.85,
+   "end": 226.25
+  },
+  {
+   "word": "has",
+   "para": 4,
+   "start": 226.25,
+   "end": 226.46
+  },
+  {
+   "word": "to",
+   "para": 4,
+   "start": 226.46,
+   "end": 226.53
+  },
+  {
+   "word": "go",
+   "para": 4,
+   "start": 226.53,
+   "end": 226.68
+  },
+  {
+   "word": "back",
+   "para": 4,
+   "start": 226.68,
+   "end": 226.94
+  },
+  {
+   "word": "in.",
+   "para": 4,
+   "start": 226.94,
+   "end": 227.17
+  },
+  {
+   "word": "The",
+   "para": 4,
+   "start": 227.8,
+   "end": 227.88
+  },
+  {
+   "word": "deeper",
+   "para": 4,
+   "start": 227.88,
+   "end": 228.18
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 228.18,
+   "end": 228.27
+  },
+  {
+   "word": "hole,",
+   "para": 4,
+   "start": 228.27,
+   "end": 228.64
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 228.89,
+   "end": 228.96
+  },
+  {
+   "word": "longer",
+   "para": 4,
+   "start": 228.96,
+   "end": 229.27
+  },
+  {
+   "word": "this",
+   "para": 4,
+   "start": 229.27,
+   "end": 229.48
+  },
+  {
+   "word": "takes.",
+   "para": 4,
+   "start": 229.48,
+   "end": 229.84
+  },
+  {
+   "word": "More",
+   "para": 4,
+   "start": 230.67,
+   "end": 231.02
+  },
+  {
+   "word": "and",
+   "para": 4,
+   "start": 231.02,
+   "end": 231.11
+  },
+  {
+   "word": "more",
+   "para": 4,
+   "start": 231.11,
+   "end": 231.32
+  },
+  {
+   "word": "time",
+   "para": 4,
+   "start": 231.32,
+   "end": 231.72
+  },
+  {
+   "word": "went",
+   "para": 4,
+   "start": 231.72,
+   "end": 231.89
+  },
+  {
+   "word": "into",
+   "para": 4,
+   "start": 231.89,
+   "end": 232.07
+  },
+  {
+   "word": "moving",
+   "para": 4,
+   "start": 232.07,
+   "end": 232.4
+  },
+  {
+   "word": "pipe.",
+   "para": 4,
+   "start": 232.4,
+   "end": 232.8
+  },
+  {
+   "word": "Less",
+   "para": 4,
+   "start": 233.27,
+   "end": 233.57
+  },
+  {
+   "word": "and",
+   "para": 4,
+   "start": 233.57,
+   "end": 233.68
+  },
+  {
+   "word": "less",
+   "para": 4,
+   "start": 233.68,
+   "end": 233.94
+  },
+  {
+   "word": "time",
+   "para": 4,
+   "start": 233.94,
+   "end": 234.32
+  },
+  {
+   "word": "went",
+   "para": 4,
+   "start": 234.32,
+   "end": 234.48
+  },
+  {
+   "word": "into",
+   "para": 4,
+   "start": 234.48,
+   "end": 234.64
+  },
+  {
+   "word": "drilling",
+   "para": 4,
+   "start": 234.64,
+   "end": 234.98
+  },
+  {
+   "word": "rock.",
+   "para": 4,
+   "start": 234.98,
+   "end": 235.45
+  },
+  {
+   "word": "And",
+   "para": 4,
+   "start": 235.93,
+   "end": 236.06
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "start": 236.06,
+   "end": 236.12
+  },
+  {
+   "word": "rock",
+   "para": 4,
+   "start": 236.12,
+   "end": 236.38
+  },
+  {
+   "word": "coming",
+   "para": 4,
+   "start": 236.38,
+   "end": 236.71
+  },
+  {
+   "word": "up",
+   "para": 4,
+   "start": 236.71,
+   "end": 236.94
+  },
+  {
+   "word": "was",
+   "para": 4,
+   "start": 236.94,
+   "end": 237.16
+  },
+  {
+   "word": "surprising",
+   "para": 4,
+   "start": 237.16,
+   "end": 237.85
+  },
+  {
+   "word": "everyone.",
+   "para": 4,
+   "start": 237.85,
+   "end": 238.47
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "start": 239.28,
+   "end": 239.34
+  },
+  {
+   "word": "scientists",
+   "para": 5,
+   "start": 239.34,
+   "end": 239.96
+  },
+  {
+   "word": "had",
+   "para": 5,
+   "start": 239.96,
+   "end": 240.11
+  },
+  {
+   "word": "a",
+   "para": 5,
+   "start": 240.11,
+   "end": 240.15
+  },
+  {
+   "word": "picture",
+   "para": 5,
+   "start": 240.15,
+   "end": 240.64
+  },
+  {
+   "word": "of",
+   "para": 5,
+   "start": 240.64,
+   "end": 240.74
+  },
+  {
+   "word": "what",
+   "para": 5,
+   "start": 240.74,
+   "end": 240.92
+  },
+  {
+   "word": "lay",
+   "para": 5,
+   "start": 240.92,
+   "end": 241.08
+  },
+  {
+   "word": "below.",
+   "para": 5,
+   "start": 241.08,
+   "end": 241.53
+  },
+  {
+   "word": "Earthquake",
+   "para": 5,
+   "start": 242.07,
+   "end": 242.45
+  },
+  {
+   "word": "waves",
+   "para": 5,
+   "start": 242.45,
+   "end": 242.76
+  },
+  {
+   "word": "changed",
+   "para": 5,
+   "start": 242.76,
+   "end": 243.11
+  },
+  {
+   "word": "speed",
+   "para": 5,
+   "start": 243.11,
+   "end": 243.52
+  },
+  {
+   "word": "at",
+   "para": 5,
+   "start": 243.52,
+   "end": 243.61
+  },
+  {
+   "word": "a",
+   "para": 5,
+   "start": 243.61,
+   "end": 243.65
+  },
+  {
+   "word": "certain",
+   "para": 5,
+   "start": 243.65,
+   "end": 244.0
+  },
+  {
+   "word": "depth.",
+   "para": 5,
+   "start": 244.0,
+   "end": 244.39
+  },
+  {
+   "word": "Many",
+   "para": 5,
+   "start": 245.04,
+   "end": 245.49
+  },
+  {
+   "word": "experts",
+   "para": 5,
+   "start": 245.49,
+   "end": 245.95
+  },
+  {
+   "word": "read",
+   "para": 5,
+   "start": 245.95,
+   "end": 246.15
+  },
+  {
+   "word": "that",
+   "para": 5,
+   "start": 246.15,
+   "end": 246.32
+  },
+  {
+   "word": "as",
+   "para": 5,
+   "start": 246.32,
+   "end": 246.45
+  },
+  {
+   "word": "a",
+   "para": 5,
+   "start": 246.45,
+   "end": 246.5
+  },
+  {
+   "word": "change",
+   "para": 5,
+   "start": 246.5,
+   "end": 246.95
+  },
+  {
+   "word": "of",
+   "para": 5,
+   "start": 246.95,
+   "end": 247.07
+  },
+  {
+   "word": "rock.",
+   "para": 5,
+   "start": 247.07,
+   "end": 247.72
+  },
+  {
+   "word": "They",
+   "para": 5,
+   "start": 247.72,
+   "end": 247.85
+  },
+  {
+   "word": "expected",
+   "para": 5,
+   "start": 247.85,
+   "end": 248.36
+  },
+  {
+   "word": "granite",
+   "para": 5,
+   "start": 248.36,
+   "end": 248.89
+  },
+  {
+   "word": "on",
+   "para": 5,
+   "start": 248.89,
+   "end": 249.02
+  },
+  {
+   "word": "top",
+   "para": 5,
+   "start": 249.02,
+   "end": 249.42
+  },
+  {
+   "word": "and",
+   "para": 5,
+   "start": 249.42,
+   "end": 249.84
+  },
+  {
+   "word": "basalt",
+   "para": 5,
+   "start": 249.84,
+   "end": 250.45
+  },
+  {
+   "word": "underneath.",
+   "para": 5,
+   "start": 250.45,
+   "end": 251.06
+  },
+  {
+   "word": "So",
+   "para": 5,
+   "start": 251.51,
+   "end": 251.75
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "start": 251.75,
+   "end": 251.85
+  },
+  {
+   "word": "drill",
+   "para": 5,
+   "start": 251.85,
+   "end": 252.21
+  },
+  {
+   "word": "reached",
+   "para": 5,
+   "start": 252.21,
+   "end": 252.53
+  },
+  {
+   "word": "that",
+   "para": 5,
+   "start": 252.53,
+   "end": 252.72
+  },
+  {
+   "word": "depth",
+   "para": 5,
+   "start": 252.72,
+   "end": 253.16
+  },
+  {
+   "word": "and",
+   "para": 5,
+   "start": 253.16,
+   "end": 253.55
+  },
+  {
+   "word": "kept",
+   "para": 5,
+   "start": 253.55,
+   "end": 253.77
+  },
+  {
+   "word": "going.",
+   "para": 5,
+   "start": 253.77,
+   "end": 254.16
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "start": 254.7,
+   "end": 254.77
+  },
+  {
+   "word": "basalt",
+   "para": 5,
+   "start": 254.77,
+   "end": 255.35
+  },
+  {
+   "word": "did",
+   "para": 5,
+   "start": 255.51,
+   "end": 255.65
+  },
+  {
+   "word": "not",
+   "para": 5,
+   "start": 255.65,
+   "end": 255.82
+  },
+  {
+   "word": "appear.",
+   "para": 5,
+   "start": 255.82,
+   "end": 256.27
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "start": 256.77,
+   "end": 256.83
+  },
+  {
+   "word": "rock",
+   "para": 5,
+   "start": 256.83,
+   "end": 257.13
+  },
+  {
+   "word": "was",
+   "para": 5,
+   "start": 257.13,
+   "end": 257.24
+  },
+  {
+   "word": "still",
+   "para": 5,
+   "start": 257.24,
+   "end": 257.68
+  },
+  {
+   "word": "broadly",
+   "para": 5,
+   "start": 257.68,
+   "end": 258.19
+  },
+  {
+   "word": "granite.",
+   "para": 5,
+   "start": 258.19,
+   "end": 258.73
+  },
+  {
+   "word": "Heat",
+   "para": 5,
+   "start": 259.13,
+   "end": 259.49
+  },
+  {
+   "word": "and",
+   "para": 5,
+   "start": 259.49,
+   "end": 259.61
+  },
+  {
+   "word": "pressure",
+   "para": 5,
+   "start": 259.61,
+   "end": 260.09
+  },
+  {
+   "word": "had",
+   "para": 5,
+   "start": 260.09,
+   "end": 260.3
+  },
+  {
+   "word": "changed",
+   "para": 5,
+   "start": 260.3,
+   "end": 260.88
+  },
+  {
+   "word": "it",
+   "para": 5,
+   "start": 260.88,
+   "end": 261.0
+  },
+  {
+   "word": "from",
+   "para": 5,
+   "start": 261.0,
+   "end": 261.19
+  },
+  {
+   "word": "within.",
+   "para": 5,
+   "start": 261.19,
+   "end": 261.61
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "start": 262.2,
+   "end": 262.26
+  },
+  {
+   "word": "signal",
+   "para": 5,
+   "start": 262.26,
+   "end": 262.63
+  },
+  {
+   "word": "was",
+   "para": 5,
+   "start": 262.63,
+   "end": 262.8
+  },
+  {
+   "word": "real,",
+   "para": 5,
+   "start": 262.8,
+   "end": 263.3
+  },
+  {
+   "word": "but",
+   "para": 5,
+   "start": 263.3,
+   "end": 263.48
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "start": 263.48,
+   "end": 263.65
+  },
+  {
+   "word": "guess",
+   "para": 5,
+   "start": 263.65,
+   "end": 264.05
+  },
+  {
+   "word": "was",
+   "para": 5,
+   "start": 264.05,
+   "end": 264.24
+  },
+  {
+   "word": "wrong.",
+   "para": 5,
+   "start": 264.24,
+   "end": 264.68
+  },
+  {
+   "word": "Then",
+   "para": 5,
+   "start": 265.51,
+   "end": 265.8
+  },
+  {
+   "word": "researchers",
+   "para": 5,
+   "start": 265.8,
+   "end": 266.36
+  },
+  {
+   "word": "reported",
+   "para": 5,
+   "start": 266.36,
+   "end": 266.73
+  },
+  {
+   "word": "something",
+   "para": 5,
+   "start": 266.73,
+   "end": 267.02
+  },
+  {
+   "word": "even",
+   "para": 5,
+   "start": 267.02,
+   "end": 267.29
+  },
+  {
+   "word": "stranger.",
+   "para": 5,
+   "start": 267.29,
+   "end": 267.99
+  },
+  {
+   "word": "There",
+   "para": 5,
+   "start": 268.27,
+   "end": 268.38
+  },
+  {
+   "word": "was",
+   "para": 5,
+   "start": 268.38,
+   "end": 268.54
+  },
+  {
+   "word": "water,",
+   "para": 5,
+   "start": 268.54,
+   "end": 269.17
+  },
+  {
+   "word": "kilometres",
+   "para": 5,
+   "start": 269.43,
+   "end": 270.12
+  },
+  {
+   "word": "down,",
+   "para": 5,
+   "start": 270.12,
+   "end": 270.44
+  },
+  {
+   "word": "inside",
+   "para": 5,
+   "start": 270.44,
+   "end": 270.96
+  },
+  {
+   "word": "cracked",
+   "para": 5,
+   "start": 270.96,
+   "end": 271.38
+  },
+  {
+   "word": "rock.",
+   "para": 5,
+   "start": 271.38,
+   "end": 271.8
+  },
+  {
+   "word": "A",
+   "para": 5,
+   "start": 272.2,
+   "end": 272.25
+  },
+  {
+   "word": "layer",
+   "para": 5,
+   "start": 272.25,
+   "end": 272.61
+  },
+  {
+   "word": "of",
+   "para": 5,
+   "start": 272.61,
+   "end": 272.68
+  },
+  {
+   "word": "tighter",
+   "para": 5,
+   "start": 272.68,
+   "end": 273.03
+  },
+  {
+   "word": "rock",
+   "para": 5,
+   "start": 273.03,
+   "end": 273.31
+  },
+  {
+   "word": "above",
+   "para": 5,
+   "start": 273.31,
+   "end": 273.71
+  },
+  {
+   "word": "had",
+   "para": 5,
+   "start": 273.71,
+   "end": 273.86
+  },
+  {
+   "word": "trapped",
+   "para": 5,
+   "start": 273.86,
+   "end": 274.21
+  },
+  {
+   "word": "it.",
+   "para": 5,
+   "start": 274.21,
+   "end": 274.37
+  },
+  {
+   "word": "They",
+   "para": 5,
+   "start": 274.87,
+   "end": 275.01
+  },
+  {
+   "word": "also",
+   "para": 5,
+   "start": 275.01,
+   "end": 275.28
+  },
+  {
+   "word": "reported",
+   "para": 5,
+   "start": 275.28,
+   "end": 275.73
+  },
+  {
+   "word": "tiny",
+   "para": 5,
+   "start": 275.73,
+   "end": 276.06
+  },
+  {
+   "word": "fossils",
+   "para": 5,
+   "start": 276.06,
+   "end": 276.69
+  },
+  {
+   "word": "from",
+   "para": 5,
+   "start": 276.69,
+   "end": 276.91
+  },
+  {
+   "word": "ancient",
+   "para": 5,
+   "start": 276.91,
+   "end": 277.24
+  },
+  {
+   "word": "sea",
+   "para": 5,
+   "start": 277.24,
+   "end": 277.48
+  },
+  {
+   "word": "life.",
+   "para": 5,
+   "start": 277.48,
+   "end": 277.83
+  },
+  {
+   "word": "Those",
+   "para": 5,
+   "start": 278.24,
+   "end": 278.44
+  },
+  {
+   "word": "were",
+   "para": 5,
+   "start": 278.44,
+   "end": 278.51
+  },
+  {
+   "word": "about",
+   "para": 5,
+   "start": 278.51,
+   "end": 278.75
+  },
+  {
+   "word": "two",
+   "para": 5,
+   "start": 278.75,
+   "end": 279.15
+  },
+  {
+   "word": "billion",
+   "para": 5,
+   "start": 279.15,
+   "end": 279.64
+  },
+  {
+   "word": "years",
+   "para": 5,
+   "start": 279.64,
+   "end": 279.92
+  },
+  {
+   "word": "old.",
+   "para": 5,
+   "start": 279.92,
+   "end": 280.24
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "start": 280.9,
+   "end": 280.96
+  },
+  {
+   "word": "hole",
+   "para": 5,
+   "start": 280.96,
+   "end": 281.29
+  },
+  {
+   "word": "was",
+   "para": 5,
+   "start": 281.29,
+   "end": 281.5
+  },
+  {
+   "word": "becoming",
+   "para": 5,
+   "start": 281.5,
+   "end": 281.83
+  },
+  {
+   "word": "a",
+   "para": 5,
+   "start": 281.83,
+   "end": 281.88
+  },
+  {
+   "word": "huge",
+   "para": 5,
+   "start": 281.88,
+   "end": 282.41
+  },
+  {
+   "word": "scientific",
+   "para": 5,
+   "start": 282.41,
+   "end": 282.97
+  },
+  {
+   "word": "success.",
+   "para": 5,
+   "start": 282.97,
+   "end": 283.49
+  },
+  {
+   "word": "By",
+   "para": 5,
+   "start": 283.82,
+   "end": 284.14
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "start": 284.14,
+   "end": 284.29
+  },
+  {
+   "word": "early",
+   "para": 5,
+   "start": 284.29,
+   "end": 284.56
+  },
+  {
+   "word": "1980s,",
+   "para": 5,
+   "start": 284.56,
+   "end": 285.3
+  },
+  {
+   "word": "it",
+   "para": 5,
+   "start": 285.3,
+   "end": 285.47
+  },
+  {
+   "word": "had",
+   "para": 5,
+   "start": 285.47,
+   "end": 285.62
+  },
+  {
+   "word": "passed",
+   "para": 5,
+   "start": 285.62,
+   "end": 285.96
+  },
+  {
+   "word": "twelve",
+   "para": 5,
+   "start": 285.96,
+   "end": 286.48
+  },
+  {
+   "word": "kilometres.",
+   "para": 5,
+   "start": 286.48,
+   "end": 287.12
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "start": 287.45,
+   "end": 287.56
+  },
+  {
+   "word": "target",
+   "para": 5,
+   "start": 287.56,
+   "end": 287.89
+  },
+  {
+   "word": "of",
+   "para": 5,
+   "start": 287.89,
+   "end": 287.96
+  },
+  {
+   "word": "fifteen",
+   "para": 5,
+   "start": 287.96,
+   "end": 288.83
+  },
+  {
+   "word": "looked",
+   "para": 5,
+   "start": 288.83,
+   "end": 289.07
+  },
+  {
+   "word": "possible.",
+   "para": 5,
+   "start": 289.07,
+   "end": 289.73
+  },
+  {
+   "word": "Then",
+   "para": 5,
+   "start": 290.29,
+   "end": 290.61
+  },
+  {
+   "word": "came",
+   "para": 5,
+   "start": 290.61,
+   "end": 290.8
+  },
+  {
+   "word": "September",
+   "para": 5,
+   "start": 290.8,
+   "end": 291.33
+  },
+  {
+   "word": "1984.",
+   "para": 5,
+   "start": 291.33,
+   "end": 292.34
+  },
+  {
+   "word": "Picture",
+   "para": 6,
+   "start": 293.51,
+   "end": 293.85
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 293.85,
+   "end": 293.95
+  },
+  {
+   "word": "drill",
+   "para": 6,
+   "start": 293.95,
+   "end": 294.25
+  },
+  {
+   "word": "string",
+   "para": 6,
+   "start": 294.25,
+   "end": 294.69
+  },
+  {
+   "word": "as",
+   "para": 6,
+   "start": 294.69,
+   "end": 294.96
+  },
+  {
+   "word": "a",
+   "para": 6,
+   "start": 294.96,
+   "end": 295.03
+  },
+  {
+   "word": "very",
+   "para": 6,
+   "start": 295.03,
+   "end": 295.55
+  },
+  {
+   "word": "long",
+   "para": 6,
+   "start": 295.55,
+   "end": 296.03
+  },
+  {
+   "word": "thread.",
+   "para": 6,
+   "start": 296.03,
+   "end": 296.59
+  },
+  {
+   "word": "The",
+   "para": 6,
+   "start": 297.0,
+   "end": 297.09
+  },
+  {
+   "word": "hole",
+   "para": 6,
+   "start": 297.09,
+   "end": 297.36
+  },
+  {
+   "word": "around",
+   "para": 6,
+   "start": 297.36,
+   "end": 297.7
+  },
+  {
+   "word": "it",
+   "para": 6,
+   "start": 297.7,
+   "end": 297.86
+  },
+  {
+   "word": "is",
+   "para": 6,
+   "start": 297.86,
+   "end": 298.04
+  },
+  {
+   "word": "not",
+   "para": 6,
+   "start": 298.04,
+   "end": 298.39
+  },
+  {
+   "word": "perfectly",
+   "para": 6,
+   "start": 298.39,
+   "end": 298.93
+  },
+  {
+   "word": "straight.",
+   "para": 6,
+   "start": 298.93,
+   "end": 299.44
+  },
+  {
+   "word": "A",
+   "para": 6,
+   "start": 299.78,
+   "end": 299.86
+  },
+  {
+   "word": "drill",
+   "para": 6,
+   "start": 299.86,
+   "end": 300.09
+  },
+  {
+   "word": "wanders",
+   "para": 6,
+   "start": 300.09,
+   "end": 300.73
+  },
+  {
+   "word": "as",
+   "para": 6,
+   "start": 300.73,
+   "end": 300.86
+  },
+  {
+   "word": "it",
+   "para": 6,
+   "start": 300.86,
+   "end": 300.92
+  },
+  {
+   "word": "moves",
+   "para": 6,
+   "start": 300.92,
+   "end": 301.21
+  },
+  {
+   "word": "through",
+   "para": 6,
+   "start": 301.21,
+   "end": 301.44
+  },
+  {
+   "word": "layered",
+   "para": 6,
+   "start": 301.44,
+   "end": 301.8
+  },
+  {
+   "word": "rock.",
+   "para": 6,
+   "start": 301.8,
+   "end": 302.52
+  },
+  {
+   "word": "Softer",
+   "para": 6,
+   "start": 302.52,
+   "end": 302.91
+  },
+  {
+   "word": "layers",
+   "para": 6,
+   "start": 302.91,
+   "end": 303.28
+  },
+  {
+   "word": "can",
+   "para": 6,
+   "start": 303.28,
+   "end": 303.44
+  },
+  {
+   "word": "push",
+   "para": 6,
+   "start": 303.44,
+   "end": 303.76
+  },
+  {
+   "word": "it",
+   "para": 6,
+   "start": 303.76,
+   "end": 303.82
+  },
+  {
+   "word": "off",
+   "para": 6,
+   "start": 303.82,
+   "end": 304.0
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "start": 304.0,
+   "end": 304.09
+  },
+  {
+   "word": "one",
+   "para": 6,
+   "start": 304.09,
+   "end": 304.31
+  },
+  {
+   "word": "side.",
+   "para": 6,
+   "start": 304.31,
+   "end": 304.75
+  },
+  {
+   "word": "Every",
+   "para": 6,
+   "start": 305.29,
+   "end": 305.65
+  },
+  {
+   "word": "bend",
+   "para": 6,
+   "start": 305.65,
+   "end": 306.25
+  },
+  {
+   "word": "makes",
+   "para": 6,
+   "start": 306.25,
+   "end": 306.47
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 306.47,
+   "end": 306.54
+  },
+  {
+   "word": "pipe",
+   "para": 6,
+   "start": 306.54,
+   "end": 306.9
+  },
+  {
+   "word": "rub",
+   "para": 6,
+   "start": 306.9,
+   "end": 307.11
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 307.11,
+   "end": 307.19
+  },
+  {
+   "word": "wall.",
+   "para": 6,
+   "start": 307.19,
+   "end": 307.61
+  },
+  {
+   "word": "Rubbing",
+   "para": 6,
+   "start": 308.15,
+   "end": 308.67
+  },
+  {
+   "word": "means",
+   "para": 6,
+   "start": 308.67,
+   "end": 309.02
+  },
+  {
+   "word": "more",
+   "para": 6,
+   "start": 309.02,
+   "end": 309.26
+  },
+  {
+   "word": "force",
+   "para": 6,
+   "start": 309.26,
+   "end": 309.77
+  },
+  {
+   "word": "is",
+   "para": 6,
+   "start": 309.77,
+   "end": 309.93
+  },
+  {
+   "word": "needed",
+   "para": 6,
+   "start": 309.93,
+   "end": 310.2
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "start": 310.2,
+   "end": 310.26
+  },
+  {
+   "word": "pull",
+   "para": 6,
+   "start": 310.26,
+   "end": 310.52
+  },
+  {
+   "word": "it.",
+   "para": 6,
+   "start": 310.52,
+   "end": 310.72
+  },
+  {
+   "word": "In",
+   "para": 6,
+   "start": 311.4,
+   "end": 311.51
+  },
+  {
+   "word": "1984,",
+   "para": 6,
+   "start": 311.51,
+   "end": 312.51
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 312.51,
+   "end": 312.66
+  },
+  {
+   "word": "pipe",
+   "para": 6,
+   "start": 312.66,
+   "end": 312.99
+  },
+  {
+   "word": "broke",
+   "para": 6,
+   "start": 312.99,
+   "end": 313.42
+  },
+  {
+   "word": "deep",
+   "para": 6,
+   "start": 313.42,
+   "end": 313.75
+  },
+  {
+   "word": "inside",
+   "para": 6,
+   "start": 313.75,
+   "end": 314.15
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 314.15,
+   "end": 314.22
+  },
+  {
+   "word": "hole.",
+   "para": 6,
+   "start": 314.22,
+   "end": 314.57
+  },
+  {
+   "word": "About",
+   "para": 6,
+   "start": 314.94,
+   "end": 315.15
+  },
+  {
+   "word": "five",
+   "para": 6,
+   "start": 315.15,
+   "end": 315.6
+  },
+  {
+   "word": "kilometres",
+   "para": 6,
+   "start": 315.6,
+   "end": 316.09
+  },
+  {
+   "word": "of",
+   "para": 6,
+   "start": 316.09,
+   "end": 316.15
+  },
+  {
+   "word": "pipe",
+   "para": 6,
+   "start": 316.15,
+   "end": 316.4
+  },
+  {
+   "word": "stayed",
+   "para": 6,
+   "start": 316.4,
+   "end": 316.67
+  },
+  {
+   "word": "down",
+   "para": 6,
+   "start": 316.67,
+   "end": 316.91
+  },
+  {
+   "word": "there.",
+   "para": 6,
+   "start": 316.91,
+   "end": 317.11
+  },
+  {
+   "word": "The",
+   "para": 6,
+   "start": 317.55,
+   "end": 317.61
+  },
+  {
+   "word": "motor",
+   "para": 6,
+   "start": 317.61,
+   "end": 318.12
+  },
+  {
+   "word": "and",
+   "para": 6,
+   "start": 318.12,
+   "end": 318.3
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 318.3,
+   "end": 318.36
+  },
+  {
+   "word": "bit",
+   "para": 6,
+   "start": 318.36,
+   "end": 318.65
+  },
+  {
+   "word": "stayed",
+   "para": 6,
+   "start": 318.65,
+   "end": 318.93
+  },
+  {
+   "word": "with",
+   "para": 6,
+   "start": 318.93,
+   "end": 319.14
+  },
+  {
+   "word": "it.",
+   "para": 6,
+   "start": 319.14,
+   "end": 319.29
+  },
+  {
+   "word": "You",
+   "para": 6,
+   "start": 319.88,
+   "end": 320.02
+  },
+  {
+   "word": "cannot",
+   "para": 6,
+   "start": 320.02,
+   "end": 320.4
+  },
+  {
+   "word": "send",
+   "para": 6,
+   "start": 320.4,
+   "end": 320.62
+  },
+  {
+   "word": "a",
+   "para": 6,
+   "start": 320.62,
+   "end": 320.66
+  },
+  {
+   "word": "person",
+   "para": 6,
+   "start": 320.66,
+   "end": 321.03
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "start": 321.03,
+   "end": 321.09
+  },
+  {
+   "word": "fetch",
+   "para": 6,
+   "start": 321.09,
+   "end": 321.4
+  },
+  {
+   "word": "them.",
+   "para": 6,
+   "start": 321.4,
+   "end": 321.58
+  },
+  {
+   "word": "You",
+   "para": 6,
+   "start": 321.88,
+   "end": 321.98
+  },
+  {
+   "word": "cannot",
+   "para": 6,
+   "start": 321.98,
+   "end": 322.33
+  },
+  {
+   "word": "even",
+   "para": 6,
+   "start": 322.33,
+   "end": 322.51
+  },
+  {
+   "word": "see",
+   "para": 6,
+   "start": 322.51,
+   "end": 322.86
+  },
+  {
+   "word": "them.",
+   "para": 6,
+   "start": 322.86,
+   "end": 323.1
+  },
+  {
+   "word": "So",
+   "para": 6,
+   "start": 323.6,
+   "end": 323.74
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 323.74,
+   "end": 323.89
+  },
+  {
+   "word": "engineers",
+   "para": 6,
+   "start": 323.89,
+   "end": 324.38
+  },
+  {
+   "word": "did",
+   "para": 6,
+   "start": 324.38,
+   "end": 324.52
+  },
+  {
+   "word": "something",
+   "para": 6,
+   "start": 324.52,
+   "end": 324.9
+  },
+  {
+   "word": "that",
+   "para": 6,
+   "start": 324.9,
+   "end": 325.09
+  },
+  {
+   "word": "sounds",
+   "para": 6,
+   "start": 325.09,
+   "end": 325.46
+  },
+  {
+   "word": "impossible.",
+   "para": 6,
+   "start": 325.46,
+   "end": 326.12
+  },
+  {
+   "word": "They",
+   "para": 6,
+   "start": 326.52,
+   "end": 326.63
+  },
+  {
+   "word": "gave",
+   "para": 6,
+   "start": 326.63,
+   "end": 327.01
+  },
+  {
+   "word": "up",
+   "para": 6,
+   "start": 327.01,
+   "end": 327.2
+  },
+  {
+   "word": "on",
+   "para": 6,
+   "start": 327.2,
+   "end": 327.38
+  },
+  {
+   "word": "that",
+   "para": 6,
+   "start": 327.38,
+   "end": 327.56
+  },
+  {
+   "word": "part",
+   "para": 6,
+   "start": 327.56,
+   "end": 327.78
+  },
+  {
+   "word": "of",
+   "para": 6,
+   "start": 327.78,
+   "end": 327.84
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 327.84,
+   "end": 327.9
+  },
+  {
+   "word": "hole.",
+   "para": 6,
+   "start": 327.9,
+   "end": 328.28
+  },
+  {
+   "word": "They",
+   "para": 6,
+   "start": 328.72,
+   "end": 328.82
+  },
+  {
+   "word": "went",
+   "para": 6,
+   "start": 328.82,
+   "end": 329.04
+  },
+  {
+   "word": "back",
+   "para": 6,
+   "start": 329.04,
+   "end": 329.31
+  },
+  {
+   "word": "up",
+   "para": 6,
+   "start": 329.31,
+   "end": 329.47
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "start": 329.47,
+   "end": 329.62
+  },
+  {
+   "word": "about",
+   "para": 6,
+   "start": 329.62,
+   "end": 329.83
+  },
+  {
+   "word": "seven",
+   "para": 6,
+   "start": 329.83,
+   "end": 330.21
+  },
+  {
+   "word": "kilometres.",
+   "para": 6,
+   "start": 330.21,
+   "end": 330.81
+  },
+  {
+   "word": "From",
+   "para": 6,
+   "start": 331.15,
+   "end": 331.38
+  },
+  {
+   "word": "there,",
+   "para": 6,
+   "start": 331.38,
+   "end": 331.86
+  },
+  {
+   "word": "they",
+   "para": 6,
+   "start": 331.86,
+   "end": 331.95
+  },
+  {
+   "word": "started",
+   "para": 6,
+   "start": 331.95,
+   "end": 332.34
+  },
+  {
+   "word": "a",
+   "para": 6,
+   "start": 332.34,
+   "end": 332.37
+  },
+  {
+   "word": "new",
+   "para": 6,
+   "start": 332.37,
+   "end": 332.56
+  },
+  {
+   "word": "branch.",
+   "para": 6,
+   "start": 332.56,
+   "end": 333.13
+  },
+  {
+   "word": "Years",
+   "para": 6,
+   "start": 333.6,
+   "end": 334.1
+  },
+  {
+   "word": "of",
+   "para": 6,
+   "start": 334.1,
+   "end": 334.2
+  },
+  {
+   "word": "depth",
+   "para": 6,
+   "start": 334.2,
+   "end": 334.5
+  },
+  {
+   "word": "had",
+   "para": 6,
+   "start": 334.5,
+   "end": 334.66
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "start": 334.66,
+   "end": 334.72
+  },
+  {
+   "word": "be",
+   "para": 6,
+   "start": 334.72,
+   "end": 334.83
+  },
+  {
+   "word": "drilled",
+   "para": 6,
+   "start": 334.83,
+   "end": 335.2
+  },
+  {
+   "word": "again.",
+   "para": 6,
+   "start": 335.2,
+   "end": 335.61
+  },
+  {
+   "word": "The",
+   "para": 6,
+   "start": 336.08,
+   "end": 336.15
+  },
+  {
+   "word": "drill",
+   "para": 6,
+   "start": 336.15,
+   "end": 336.46
+  },
+  {
+   "word": "slowly",
+   "para": 6,
+   "start": 336.46,
+   "end": 337.16
+  },
+  {
+   "word": "worked",
+   "para": 6,
+   "start": 337.16,
+   "end": 337.44
+  },
+  {
+   "word": "its",
+   "para": 6,
+   "start": 337.44,
+   "end": 337.57
+  },
+  {
+   "word": "way",
+   "para": 6,
+   "start": 337.57,
+   "end": 337.72
+  },
+  {
+   "word": "back",
+   "para": 6,
+   "start": 337.72,
+   "end": 337.94
+  },
+  {
+   "word": "down.",
+   "para": 6,
+   "start": 337.94,
+   "end": 338.26
+  },
+  {
+   "word": "By",
+   "para": 6,
+   "start": 338.69,
+   "end": 338.81
+  },
+  {
+   "word": "1990,",
+   "para": 6,
+   "start": 338.81,
+   "end": 339.63
+  },
+  {
+   "word": "it",
+   "para": 6,
+   "start": 339.63,
+   "end": 339.72
+  },
+  {
+   "word": "reached",
+   "para": 6,
+   "start": 339.72,
+   "end": 340.03
+  },
+  {
+   "word": "twelve",
+   "para": 6,
+   "start": 340.03,
+   "end": 340.39
+  },
+  {
+   "word": "thousand",
+   "para": 6,
+   "start": 340.39,
+   "end": 340.89
+  },
+  {
+   "word": "two",
+   "para": 6,
+   "start": 340.89,
+   "end": 341.12
+  },
+  {
+   "word": "hundred",
+   "para": 6,
+   "start": 341.12,
+   "end": 341.38
+  },
+  {
+   "word": "and",
+   "para": 6,
+   "start": 341.38,
+   "end": 341.48
+  },
+  {
+   "word": "sixty",
+   "para": 6,
+   "start": 341.48,
+   "end": 341.89
+  },
+  {
+   "word": "two",
+   "para": 6,
+   "start": 341.89,
+   "end": 342.06
+  },
+  {
+   "word": "metres.",
+   "para": 6,
+   "start": 342.06,
+   "end": 342.51
+  },
+  {
+   "word": "That",
+   "para": 6,
+   "start": 343.05,
+   "end": 343.19
+  },
+  {
+   "word": "was",
+   "para": 6,
+   "start": 343.19,
+   "end": 343.33
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "start": 343.33,
+   "end": 343.4
+  },
+  {
+   "word": "deepest",
+   "para": 6,
+   "start": 343.4,
+   "end": 343.91
+  },
+  {
+   "word": "it",
+   "para": 6,
+   "start": 343.91,
+   "end": 344.01
+  },
+  {
+   "word": "would",
+   "para": 6,
+   "start": 344.01,
+   "end": 344.24
+  },
+  {
+   "word": "ever",
+   "para": 6,
+   "start": 344.24,
+   "end": 344.49
+  },
+  {
+   "word": "go.",
+   "para": 6,
+   "start": 344.49,
+   "end": 344.8
+  },
+  {
+   "word": "The",
+   "para": 7,
+   "start": 345.46,
+   "end": 345.53
+  },
+  {
+   "word": "deeper",
+   "para": 7,
+   "start": 345.53,
+   "end": 345.89
+  },
+  {
+   "word": "you",
+   "para": 7,
+   "start": 345.89,
+   "end": 346.01
+  },
+  {
+   "word": "go,",
+   "para": 7,
+   "start": 346.01,
+   "end": 346.36
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 346.6,
+   "end": 346.66
+  },
+  {
+   "word": "hotter",
+   "para": 7,
+   "start": 346.66,
+   "end": 347.09
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 347.09,
+   "end": 347.19
+  },
+  {
+   "word": "rock",
+   "para": 7,
+   "start": 347.19,
+   "end": 347.49
+  },
+  {
+   "word": "gets.",
+   "para": 7,
+   "start": 347.49,
+   "end": 347.83
+  },
+  {
+   "word": "Everyone",
+   "para": 7,
+   "start": 348.32,
+   "end": 348.65
+  },
+  {
+   "word": "on",
+   "para": 7,
+   "start": 348.65,
+   "end": 348.73
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 348.73,
+   "end": 348.79
+  },
+  {
+   "word": "project",
+   "para": 7,
+   "start": 348.79,
+   "end": 349.21
+  },
+  {
+   "word": "knew",
+   "para": 7,
+   "start": 349.21,
+   "end": 349.38
+  },
+  {
+   "word": "that.",
+   "para": 7,
+   "start": 349.38,
+   "end": 349.71
+  },
+  {
+   "word": "They",
+   "para": 7,
+   "start": 350.0,
+   "end": 350.11
+  },
+  {
+   "word": "expected",
+   "para": 7,
+   "start": 350.11,
+   "end": 350.58
+  },
+  {
+   "word": "about",
+   "para": 7,
+   "start": 350.58,
+   "end": 350.8
+  },
+  {
+   "word": "one",
+   "para": 7,
+   "start": 350.8,
+   "end": 351.16
+  },
+  {
+   "word": "hundred",
+   "para": 7,
+   "start": 351.16,
+   "end": 351.5
+  },
+  {
+   "word": "degrees",
+   "para": 7,
+   "start": 351.5,
+   "end": 351.92
+  },
+  {
+   "word": "at",
+   "para": 7,
+   "start": 351.92,
+   "end": 351.98
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 351.98,
+   "end": 352.04
+  },
+  {
+   "word": "bottom.",
+   "para": 7,
+   "start": 352.04,
+   "end": 352.41
+  },
+  {
+   "word": "That",
+   "para": 7,
+   "start": 352.41,
+   "end": 352.78
+  },
+  {
+   "word": "is",
+   "para": 7,
+   "start": 352.78,
+   "end": 352.97
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 352.97,
+   "end": 353.05
+  },
+  {
+   "word": "temperature",
+   "para": 7,
+   "start": 353.05,
+   "end": 353.44
+  },
+  {
+   "word": "of",
+   "para": 7,
+   "start": 353.44,
+   "end": 353.51
+  },
+  {
+   "word": "boiling",
+   "para": 7,
+   "start": 353.51,
+   "end": 353.82
+  },
+  {
+   "word": "water.",
+   "para": 7,
+   "start": 353.82,
+   "end": 354.19
+  },
+  {
+   "word": "What",
+   "para": 7,
+   "start": 354.66,
+   "end": 354.76
+  },
+  {
+   "word": "they",
+   "para": 7,
+   "start": 354.76,
+   "end": 354.85
+  },
+  {
+   "word": "found",
+   "para": 7,
+   "start": 354.85,
+   "end": 355.52
+  },
+  {
+   "word": "was",
+   "para": 7,
+   "start": 355.52,
+   "end": 355.65
+  },
+  {
+   "word": "about",
+   "para": 7,
+   "start": 355.65,
+   "end": 355.85
+  },
+  {
+   "word": "one",
+   "para": 7,
+   "start": 355.85,
+   "end": 355.94
+  },
+  {
+   "word": "hundred",
+   "para": 7,
+   "start": 355.94,
+   "end": 356.27
+  },
+  {
+   "word": "and",
+   "para": 7,
+   "start": 356.27,
+   "end": 356.36
+  },
+  {
+   "word": "eighty.",
+   "para": 7,
+   "start": 356.36,
+   "end": 356.83
+  },
+  {
+   "word": "That",
+   "para": 7,
+   "start": 357.36,
+   "end": 357.55
+  },
+  {
+   "word": "is",
+   "para": 7,
+   "start": 357.55,
+   "end": 357.68
+  },
+  {
+   "word": "as",
+   "para": 7,
+   "start": 357.68,
+   "end": 357.78
+  },
+  {
+   "word": "hot",
+   "para": 7,
+   "start": 357.78,
+   "end": 358.1
+  },
+  {
+   "word": "as",
+   "para": 7,
+   "start": 358.1,
+   "end": 358.24
+  },
+  {
+   "word": "a",
+   "para": 7,
+   "start": 358.24,
+   "end": 358.28
+  },
+  {
+   "word": "baking",
+   "para": 7,
+   "start": 358.28,
+   "end": 358.72
+  },
+  {
+   "word": "oven.",
+   "para": 7,
+   "start": 358.72,
+   "end": 358.96
+  },
+  {
+   "word": "And",
+   "para": 7,
+   "start": 359.36,
+   "end": 359.47
+  },
+  {
+   "word": "fifteen",
+   "para": 7,
+   "start": 359.47,
+   "end": 359.93
+  },
+  {
+   "word": "kilometres",
+   "para": 7,
+   "start": 359.93,
+   "end": 360.43
+  },
+  {
+   "word": "would",
+   "para": 7,
+   "start": 360.43,
+   "end": 360.56
+  },
+  {
+   "word": "be",
+   "para": 7,
+   "start": 360.56,
+   "end": 360.68
+  },
+  {
+   "word": "much",
+   "para": 7,
+   "start": 360.68,
+   "end": 361.15
+  },
+  {
+   "word": "worse.",
+   "para": 7,
+   "start": 361.15,
+   "end": 361.59
+  },
+  {
+   "word": "Estimates",
+   "para": 7,
+   "start": 361.97,
+   "end": 362.4
+  },
+  {
+   "word": "there",
+   "para": 7,
+   "start": 362.4,
+   "end": 362.64
+  },
+  {
+   "word": "reached",
+   "para": 7,
+   "start": 362.64,
+   "end": 362.92
+  },
+  {
+   "word": "about",
+   "para": 7,
+   "start": 362.92,
+   "end": 363.13
+  },
+  {
+   "word": "three",
+   "para": 7,
+   "start": 363.13,
+   "end": 363.48
+  },
+  {
+   "word": "hundred",
+   "para": 7,
+   "start": 363.48,
+   "end": 363.85
+  },
+  {
+   "word": "degrees.",
+   "para": 7,
+   "start": 363.85,
+   "end": 364.38
+  },
+  {
+   "word": "Heat",
+   "para": 7,
+   "start": 364.92,
+   "end": 365.24
+  },
+  {
+   "word": "attacks",
+   "para": 7,
+   "start": 365.24,
+   "end": 365.59
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 365.59,
+   "end": 365.66
+  },
+  {
+   "word": "motor,",
+   "para": 7,
+   "start": 365.66,
+   "end": 366.22
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 366.22,
+   "end": 366.31
+  },
+  {
+   "word": "seals",
+   "para": 7,
+   "start": 366.31,
+   "end": 366.96
+  },
+  {
+   "word": "and",
+   "para": 7,
+   "start": 366.96,
+   "end": 367.21
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 367.21,
+   "end": 367.27
+  },
+  {
+   "word": "mud.",
+   "para": 7,
+   "start": 367.27,
+   "end": 367.62
+  },
+  {
+   "word": "It",
+   "para": 7,
+   "start": 368.13,
+   "end": 368.28
+  },
+  {
+   "word": "attacks",
+   "para": 7,
+   "start": 368.28,
+   "end": 368.79
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 368.79,
+   "end": 368.87
+  },
+  {
+   "word": "light",
+   "para": 7,
+   "start": 368.87,
+   "end": 369.2
+  },
+  {
+   "word": "metal",
+   "para": 7,
+   "start": 369.2,
+   "end": 369.52
+  },
+  {
+   "word": "of",
+   "para": 7,
+   "start": 369.52,
+   "end": 369.6
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 369.6,
+   "end": 369.68
+  },
+  {
+   "word": "pipe",
+   "para": 7,
+   "start": 369.68,
+   "end": 370.07
+  },
+  {
+   "word": "too.",
+   "para": 7,
+   "start": 370.07,
+   "end": 370.53
+  },
+  {
+   "word": "It",
+   "para": 7,
+   "start": 370.98,
+   "end": 371.1
+  },
+  {
+   "word": "also",
+   "para": 7,
+   "start": 371.1,
+   "end": 371.39
+  },
+  {
+   "word": "changes",
+   "para": 7,
+   "start": 371.39,
+   "end": 371.88
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 371.88,
+   "end": 371.96
+  },
+  {
+   "word": "rock",
+   "para": 7,
+   "start": 371.96,
+   "end": 372.28
+  },
+  {
+   "word": "itself.",
+   "para": 7,
+   "start": 372.28,
+   "end": 372.95
+  },
+  {
+   "word": "Under",
+   "para": 7,
+   "start": 373.26,
+   "end": 373.42
+  },
+  {
+   "word": "that",
+   "para": 7,
+   "start": 373.42,
+   "end": 373.64
+  },
+  {
+   "word": "heat",
+   "para": 7,
+   "start": 373.64,
+   "end": 373.97
+  },
+  {
+   "word": "and",
+   "para": 7,
+   "start": 373.97,
+   "end": 374.09
+  },
+  {
+   "word": "pressure,",
+   "para": 7,
+   "start": 374.09,
+   "end": 374.54
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 374.72,
+   "end": 374.79
+  },
+  {
+   "word": "rock",
+   "para": 7,
+   "start": 374.79,
+   "end": 375.08
+  },
+  {
+   "word": "behaved",
+   "para": 7,
+   "start": 375.08,
+   "end": 375.41
+  },
+  {
+   "word": "differently.",
+   "para": 7,
+   "start": 375.41,
+   "end": 375.97
+  },
+  {
+   "word": "It",
+   "para": 7,
+   "start": 376.22,
+   "end": 376.33
+  },
+  {
+   "word": "acted",
+   "para": 7,
+   "start": 376.33,
+   "end": 376.7
+  },
+  {
+   "word": "less",
+   "para": 7,
+   "start": 376.7,
+   "end": 377.11
+  },
+  {
+   "word": "like",
+   "para": 7,
+   "start": 377.11,
+   "end": 377.32
+  },
+  {
+   "word": "a",
+   "para": 7,
+   "start": 377.32,
+   "end": 377.37
+  },
+  {
+   "word": "brick",
+   "para": 7,
+   "start": 377.37,
+   "end": 377.66
+  },
+  {
+   "word": "wall.",
+   "para": 7,
+   "start": 377.66,
+   "end": 378.13
+  },
+  {
+   "word": "It",
+   "para": 7,
+   "start": 378.41,
+   "end": 378.49
+  },
+  {
+   "word": "acted",
+   "para": 7,
+   "start": 378.49,
+   "end": 378.85
+  },
+  {
+   "word": "more",
+   "para": 7,
+   "start": 378.85,
+   "end": 379.32
+  },
+  {
+   "word": "like",
+   "para": 7,
+   "start": 379.32,
+   "end": 379.59
+  },
+  {
+   "word": "very",
+   "para": 7,
+   "start": 379.59,
+   "end": 379.85
+  },
+  {
+   "word": "stiff",
+   "para": 7,
+   "start": 379.85,
+   "end": 380.24
+  },
+  {
+   "word": "putty.",
+   "para": 7,
+   "start": 380.24,
+   "end": 380.75
+  },
+  {
+   "word": "Drill",
+   "para": 7,
+   "start": 381.31,
+   "end": 381.59
+  },
+  {
+   "word": "a",
+   "para": 7,
+   "start": 381.59,
+   "end": 381.62
+  },
+  {
+   "word": "hole",
+   "para": 7,
+   "start": 381.62,
+   "end": 381.89
+  },
+  {
+   "word": "in",
+   "para": 7,
+   "start": 381.89,
+   "end": 381.99
+  },
+  {
+   "word": "putty",
+   "para": 7,
+   "start": 381.99,
+   "end": 382.4
+  },
+  {
+   "word": "and",
+   "para": 7,
+   "start": 382.4,
+   "end": 382.56
+  },
+  {
+   "word": "pull",
+   "para": 7,
+   "start": 382.56,
+   "end": 382.76
+  },
+  {
+   "word": "out",
+   "para": 7,
+   "start": 382.76,
+   "end": 382.87
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 382.87,
+   "end": 382.96
+  },
+  {
+   "word": "tool.",
+   "para": 7,
+   "start": 382.96,
+   "end": 383.36
+  },
+  {
+   "word": "The",
+   "para": 7,
+   "start": 383.68,
+   "end": 383.77
+  },
+  {
+   "word": "hole",
+   "para": 7,
+   "start": 383.77,
+   "end": 384.0
+  },
+  {
+   "word": "starts",
+   "para": 7,
+   "start": 384.0,
+   "end": 384.35
+  },
+  {
+   "word": "to",
+   "para": 7,
+   "start": 384.35,
+   "end": 384.42
+  },
+  {
+   "word": "close",
+   "para": 7,
+   "start": 384.42,
+   "end": 384.83
+  },
+  {
+   "word": "behind",
+   "para": 7,
+   "start": 384.83,
+   "end": 385.24
+  },
+  {
+   "word": "you.",
+   "para": 7,
+   "start": 385.24,
+   "end": 385.49
+  },
+  {
+   "word": "Every",
+   "para": 7,
+   "start": 386.1,
+   "end": 386.4
+  },
+  {
+   "word": "time",
+   "para": 7,
+   "start": 386.4,
+   "end": 386.67
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 386.67,
+   "end": 386.74
+  },
+  {
+   "word": "pipe",
+   "para": 7,
+   "start": 386.74,
+   "end": 387.01
+  },
+  {
+   "word": "came",
+   "para": 7,
+   "start": 387.01,
+   "end": 387.27
+  },
+  {
+   "word": "out,",
+   "para": 7,
+   "start": 387.27,
+   "end": 387.52
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 387.52,
+   "end": 387.72
+  },
+  {
+   "word": "bottom",
+   "para": 7,
+   "start": 387.72,
+   "end": 388.16
+  },
+  {
+   "word": "could",
+   "para": 7,
+   "start": 388.16,
+   "end": 388.34
+  },
+  {
+   "word": "shift.",
+   "para": 7,
+   "start": 388.34,
+   "end": 388.89
+  },
+  {
+   "word": "Now",
+   "para": 7,
+   "start": 389.54,
+   "end": 389.77
+  },
+  {
+   "word": "look",
+   "para": 7,
+   "start": 389.77,
+   "end": 389.96
+  },
+  {
+   "word": "at",
+   "para": 7,
+   "start": 389.96,
+   "end": 390.03
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 390.03,
+   "end": 390.1
+  },
+  {
+   "word": "whole",
+   "para": 7,
+   "start": 390.1,
+   "end": 390.3
+  },
+  {
+   "word": "chain",
+   "para": 7,
+   "start": 390.3,
+   "end": 390.57
+  },
+  {
+   "word": "together.",
+   "para": 7,
+   "start": 390.57,
+   "end": 391.02
+  },
+  {
+   "word": "A",
+   "para": 7,
+   "start": 391.5,
+   "end": 391.55
+  },
+  {
+   "word": "spinning",
+   "para": 7,
+   "start": 391.55,
+   "end": 391.99
+  },
+  {
+   "word": "pipe",
+   "para": 7,
+   "start": 391.99,
+   "end": 392.28
+  },
+  {
+   "word": "would",
+   "para": 7,
+   "start": 392.28,
+   "end": 392.41
+  },
+  {
+   "word": "snap,",
+   "para": 7,
+   "start": 392.41,
+   "end": 393.05
+  },
+  {
+   "word": "so",
+   "para": 7,
+   "start": 393.05,
+   "end": 393.21
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 393.21,
+   "end": 393.29
+  },
+  {
+   "word": "motor",
+   "para": 7,
+   "start": 393.29,
+   "end": 393.69
+  },
+  {
+   "word": "moved",
+   "para": 7,
+   "start": 393.69,
+   "end": 393.96
+  },
+  {
+   "word": "down.",
+   "para": 7,
+   "start": 393.96,
+   "end": 394.36
+  },
+  {
+   "word": "A",
+   "para": 7,
+   "start": 394.77,
+   "end": 394.85
+  },
+  {
+   "word": "steel",
+   "para": 7,
+   "start": 394.85,
+   "end": 395.17
+  },
+  {
+   "word": "pipe",
+   "para": 7,
+   "start": 395.17,
+   "end": 395.45
+  },
+  {
+   "word": "was",
+   "para": 7,
+   "start": 395.45,
+   "end": 395.6
+  },
+  {
+   "word": "too",
+   "para": 7,
+   "start": 395.6,
+   "end": 395.75
+  },
+  {
+   "word": "heavy,",
+   "para": 7,
+   "start": 395.75,
+   "end": 396.19
+  },
+  {
+   "word": "so",
+   "para": 7,
+   "start": 396.37,
+   "end": 396.53
+  },
+  {
+   "word": "it",
+   "para": 7,
+   "start": 396.53,
+   "end": 396.6
+  },
+  {
+   "word": "became",
+   "para": 7,
+   "start": 396.6,
+   "end": 396.96
+  },
+  {
+   "word": "aluminium.",
+   "para": 7,
+   "start": 396.96,
+   "end": 397.61
+  },
+  {
+   "word": "Worn",
+   "para": 7,
+   "start": 398.16,
+   "end": 398.52
+  },
+  {
+   "word": "bits",
+   "para": 7,
+   "start": 398.52,
+   "end": 398.79
+  },
+  {
+   "word": "meant",
+   "para": 7,
+   "start": 398.79,
+   "end": 399.03
+  },
+  {
+   "word": "pulling",
+   "para": 7,
+   "start": 399.03,
+   "end": 399.39
+  },
+  {
+   "word": "up",
+   "para": 7,
+   "start": 399.39,
+   "end": 399.55
+  },
+  {
+   "word": "everything.",
+   "para": 7,
+   "start": 399.55,
+   "end": 400.17
+  },
+  {
+   "word": "A",
+   "para": 7,
+   "start": 400.17,
+   "end": 400.25
+  },
+  {
+   "word": "wandering",
+   "para": 7,
+   "start": 400.75,
+   "end": 401.28
+  },
+  {
+   "word": "hole",
+   "para": 7,
+   "start": 401.28,
+   "end": 401.78
+  },
+  {
+   "word": "led",
+   "para": 7,
+   "start": 401.78,
+   "end": 401.97
+  },
+  {
+   "word": "to",
+   "para": 7,
+   "start": 401.97,
+   "end": 402.12
+  },
+  {
+   "word": "a",
+   "para": 7,
+   "start": 402.12,
+   "end": 402.15
+  },
+  {
+   "word": "broken",
+   "para": 7,
+   "start": 402.15,
+   "end": 402.52
+  },
+  {
+   "word": "pipe.",
+   "para": 7,
+   "start": 402.52,
+   "end": 402.93
+  },
+  {
+   "word": "And",
+   "para": 7,
+   "start": 403.35,
+   "end": 403.48
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "start": 403.48,
+   "end": 403.54
+  },
+  {
+   "word": "heat",
+   "para": 7,
+   "start": 403.54,
+   "end": 403.89
+  },
+  {
+   "word": "was",
+   "para": 7,
+   "start": 403.89,
+   "end": 404.08
+  },
+  {
+   "word": "rising",
+   "para": 7,
+   "start": 404.08,
+   "end": 404.7
+  },
+  {
+   "word": "with",
+   "para": 7,
+   "start": 404.7,
+   "end": 404.85
+  },
+  {
+   "word": "every",
+   "para": 7,
+   "start": 404.85,
+   "end": 405.16
+  },
+  {
+   "word": "metre.",
+   "para": 7,
+   "start": 405.16,
+   "end": 405.57
+  },
+  {
+   "word": "So",
+   "para": 8,
+   "start": 406.42,
+   "end": 406.62
+  },
+  {
+   "word": "was",
+   "para": 8,
+   "start": 406.62,
+   "end": 406.98
+  },
+  {
+   "word": "it",
+   "para": 8,
+   "start": 406.98,
+   "end": 407.06
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "start": 407.06,
+   "end": 407.15
+  },
+  {
+   "word": "heat",
+   "para": 8,
+   "start": 407.15,
+   "end": 407.38
+  },
+  {
+   "word": "that",
+   "para": 8,
+   "start": 407.38,
+   "end": 407.52
+  },
+  {
+   "word": "stopped",
+   "para": 8,
+   "start": 407.52,
+   "end": 407.81
+  },
+  {
+   "word": "them?",
+   "para": 8,
+   "start": 407.81,
+   "end": 407.98
+  },
+  {
+   "word": "Heat",
+   "para": 8,
+   "start": 408.78,
+   "end": 409.1
+  },
+  {
+   "word": "made",
+   "para": 8,
+   "start": 409.1,
+   "end": 409.33
+  },
+  {
+   "word": "going",
+   "para": 8,
+   "start": 409.33,
+   "end": 409.64
+  },
+  {
+   "word": "deeper",
+   "para": 8,
+   "start": 409.64,
+   "end": 409.97
+  },
+  {
+   "word": "look",
+   "para": 8,
+   "start": 409.97,
+   "end": 410.26
+  },
+  {
+   "word": "nearly",
+   "para": 8,
+   "start": 410.26,
+   "end": 410.65
+  },
+  {
+   "word": "hopeless.",
+   "para": 8,
+   "start": 410.65,
+   "end": 411.29
+  },
+  {
+   "word": "But",
+   "para": 8,
+   "start": 411.29,
+   "end": 411.66
+  },
+  {
+   "word": "there",
+   "para": 8,
+   "start": 411.66,
+   "end": 411.79
+  },
+  {
+   "word": "was",
+   "para": 8,
+   "start": 411.79,
+   "end": 411.96
+  },
+  {
+   "word": "one",
+   "para": 8,
+   "start": 411.96,
+   "end": 412.17
+  },
+  {
+   "word": "more",
+   "para": 8,
+   "start": 412.17,
+   "end": 412.36
+  },
+  {
+   "word": "problem.",
+   "para": 8,
+   "start": 412.36,
+   "end": 412.84
+  },
+  {
+   "word": "This",
+   "para": 8,
+   "start": 413.2,
+   "end": 413.4
+  },
+  {
+   "word": "one",
+   "para": 8,
+   "start": 413.4,
+   "end": 413.61
+  },
+  {
+   "word": "was",
+   "para": 8,
+   "start": 413.61,
+   "end": 413.79
+  },
+  {
+   "word": "above",
+   "para": 8,
+   "start": 413.79,
+   "end": 414.13
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "start": 414.13,
+   "end": 414.21
+  },
+  {
+   "word": "ground.",
+   "para": 8,
+   "start": 414.21,
+   "end": 414.61
+  },
+  {
+   "word": "The",
+   "para": 8,
+   "start": 415.15,
+   "end": 415.21
+  },
+  {
+   "word": "hole",
+   "para": 8,
+   "start": 415.21,
+   "end": 415.49
+  },
+  {
+   "word": "cost",
+   "para": 8,
+   "start": 415.49,
+   "end": 415.81
+  },
+  {
+   "word": "a",
+   "para": 8,
+   "start": 415.81,
+   "end": 415.85
+  },
+  {
+   "word": "great",
+   "para": 8,
+   "start": 415.85,
+   "end": 416.2
+  },
+  {
+   "word": "deal",
+   "para": 8,
+   "start": 416.2,
+   "end": 416.44
+  },
+  {
+   "word": "of",
+   "para": 8,
+   "start": 416.44,
+   "end": 416.54
+  },
+  {
+   "word": "money.",
+   "para": 8,
+   "start": 416.54,
+   "end": 416.95
+  },
+  {
+   "word": "It",
+   "para": 8,
+   "start": 417.24,
+   "end": 417.34
+  },
+  {
+   "word": "did",
+   "para": 8,
+   "start": 417.34,
+   "end": 417.48
+  },
+  {
+   "word": "not",
+   "para": 8,
+   "start": 417.48,
+   "end": 417.65
+  },
+  {
+   "word": "produce",
+   "para": 8,
+   "start": 417.65,
+   "end": 418.03
+  },
+  {
+   "word": "oil",
+   "para": 8,
+   "start": 418.03,
+   "end": 418.43
+  },
+  {
+   "word": "or",
+   "para": 8,
+   "start": 418.43,
+   "end": 418.62
+  },
+  {
+   "word": "gas.",
+   "para": 8,
+   "start": 418.62,
+   "end": 419.09
+  },
+  {
+   "word": "It",
+   "para": 8,
+   "start": 419.3,
+   "end": 419.4
+  },
+  {
+   "word": "produced",
+   "para": 8,
+   "start": 419.4,
+   "end": 419.73
+  },
+  {
+   "word": "rock",
+   "para": 8,
+   "start": 419.73,
+   "end": 420.04
+  },
+  {
+   "word": "samples",
+   "para": 8,
+   "start": 420.04,
+   "end": 420.5
+  },
+  {
+   "word": "and",
+   "para": 8,
+   "start": 420.5,
+   "end": 420.59
+  },
+  {
+   "word": "measurements.",
+   "para": 8,
+   "start": 420.59,
+   "end": 421.17
+  },
+  {
+   "word": "Then",
+   "para": 8,
+   "start": 421.89,
+   "end": 422.2
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "start": 422.2,
+   "end": 422.43
+  },
+  {
+   "word": "Soviet",
+   "para": 8,
+   "start": 422.43,
+   "end": 422.83
+  },
+  {
+   "word": "Union",
+   "para": 8,
+   "start": 422.83,
+   "end": 423.19
+  },
+  {
+   "word": "itself",
+   "para": 8,
+   "start": 423.19,
+   "end": 423.66
+  },
+  {
+   "word": "began",
+   "para": 8,
+   "start": 423.66,
+   "end": 423.94
+  },
+  {
+   "word": "to",
+   "para": 8,
+   "start": 423.94,
+   "end": 424.0
+  },
+  {
+   "word": "fall",
+   "para": 8,
+   "start": 424.0,
+   "end": 424.23
+  },
+  {
+   "word": "apart.",
+   "para": 8,
+   "start": 424.23,
+   "end": 424.62
+  },
+  {
+   "word": "In",
+   "para": 8,
+   "start": 425.12,
+   "end": 425.23
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "start": 425.23,
+   "end": 425.36
+  },
+  {
+   "word": "early",
+   "para": 8,
+   "start": 425.36,
+   "end": 425.64
+  },
+  {
+   "word": "1990s,",
+   "para": 8,
+   "start": 425.64,
+   "end": 426.53
+  },
+  {
+   "word": "drilling",
+   "para": 8,
+   "start": 426.53,
+   "end": 426.84
+  },
+  {
+   "word": "stopped.",
+   "para": 8,
+   "start": 426.84,
+   "end": 427.38
+  },
+  {
+   "word": "The",
+   "para": 8,
+   "start": 427.99,
+   "end": 428.05
+  },
+  {
+   "word": "site",
+   "para": 8,
+   "start": 428.05,
+   "end": 428.39
+  },
+  {
+   "word": "was",
+   "para": 8,
+   "start": 428.39,
+   "end": 428.58
+  },
+  {
+   "word": "later",
+   "para": 8,
+   "start": 428.58,
+   "end": 428.91
+  },
+  {
+   "word": "abandoned.",
+   "para": 8,
+   "start": 428.91,
+   "end": 429.44
+  },
+  {
+   "word": "The",
+   "para": 8,
+   "start": 429.92,
+   "end": 429.99
+  },
+  {
+   "word": "great",
+   "para": 8,
+   "start": 429.99,
+   "end": 430.26
+  },
+  {
+   "word": "drilling",
+   "para": 8,
+   "start": 430.26,
+   "end": 430.65
+  },
+  {
+   "word": "rig",
+   "para": 8,
+   "start": 430.65,
+   "end": 430.91
+  },
+  {
+   "word": "is",
+   "para": 8,
+   "start": 430.91,
+   "end": 431.04
+  },
+  {
+   "word": "gone.",
+   "para": 8,
+   "start": 431.04,
+   "end": 431.45
+  },
+  {
+   "word": "The",
+   "para": 8,
+   "start": 431.79,
+   "end": 431.86
+  },
+  {
+   "word": "buildings",
+   "para": 8,
+   "start": 431.86,
+   "end": 432.26
+  },
+  {
+   "word": "around",
+   "para": 8,
+   "start": 432.26,
+   "end": 432.57
+  },
+  {
+   "word": "it",
+   "para": 8,
+   "start": 432.57,
+   "end": 432.69
+  },
+  {
+   "word": "are",
+   "para": 8,
+   "start": 432.69,
+   "end": 432.84
+  },
+  {
+   "word": "in",
+   "para": 8,
+   "start": 432.84,
+   "end": 432.9
+  },
+  {
+   "word": "ruins.",
+   "para": 8,
+   "start": 432.9,
+   "end": 433.5
+  },
+  {
+   "word": "A",
+   "para": 8,
+   "start": 434.15,
+   "end": 434.18
+  },
+  {
+   "word": "metal",
+   "para": 8,
+   "start": 434.18,
+   "end": 434.44
+  },
+  {
+   "word": "cap",
+   "para": 8,
+   "start": 434.44,
+   "end": 434.89
+  },
+  {
+   "word": "was",
+   "para": 8,
+   "start": 434.89,
+   "end": 435.08
+  },
+  {
+   "word": "fixed",
+   "para": 8,
+   "start": 435.08,
+   "end": 435.43
+  },
+  {
+   "word": "over",
+   "para": 8,
+   "start": 435.43,
+   "end": 435.56
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "start": 435.56,
+   "end": 435.69
+  },
+  {
+   "word": "opening.",
+   "para": 8,
+   "start": 435.69,
+   "end": 436.13
+  },
+  {
+   "word": "You",
+   "para": 8,
+   "start": 436.98,
+   "end": 437.1
+  },
+  {
+   "word": "may",
+   "para": 8,
+   "start": 437.1,
+   "end": 437.25
+  },
+  {
+   "word": "have",
+   "para": 8,
+   "start": 437.25,
+   "end": 437.38
+  },
+  {
+   "word": "heard",
+   "para": 8,
+   "start": 437.38,
+   "end": 437.57
+  },
+  {
+   "word": "a",
+   "para": 8,
+   "start": 437.57,
+   "end": 437.6
+  },
+  {
+   "word": "story",
+   "para": 8,
+   "start": 437.6,
+   "end": 438.08
+  },
+  {
+   "word": "about",
+   "para": 8,
+   "start": 438.08,
+   "end": 438.27
+  },
+  {
+   "word": "a",
+   "para": 8,
+   "start": 438.27,
+   "end": 438.37
+  },
+  {
+   "word": "deep",
+   "para": 8,
+   "start": 438.47,
+   "end": 438.97
+  },
+  {
+   "word": "Russian",
+   "para": 8,
+   "start": 438.97,
+   "end": 439.38
+  },
+  {
+   "word": "hole.",
+   "para": 8,
+   "start": 439.38,
+   "end": 439.88
+  },
+  {
+   "word": "It",
+   "para": 8,
+   "start": 440.19,
+   "end": 440.28
+  },
+  {
+   "word": "says",
+   "para": 8,
+   "start": 440.28,
+   "end": 440.58
+  },
+  {
+   "word": "microphones",
+   "para": 8,
+   "start": 440.58,
+   "end": 441.24
+  },
+  {
+   "word": "recorded",
+   "para": 8,
+   "start": 441.24,
+   "end": 441.66
+  },
+  {
+   "word": "screams",
+   "para": 8,
+   "start": 441.66,
+   "end": 442.46
+  },
+  {
+   "word": "from",
+   "para": 8,
+   "start": 442.46,
+   "end": 442.6
+  },
+  {
+   "word": "hell.",
+   "para": 8,
+   "start": 442.6,
+   "end": 443.03
+  },
+  {
+   "word": "That",
+   "para": 8,
+   "start": 443.85,
+   "end": 444.01
+  },
+  {
+   "word": "story",
+   "para": 8,
+   "start": 444.01,
+   "end": 444.38
+  },
+  {
+   "word": "is",
+   "para": 8,
+   "start": 444.38,
+   "end": 444.5
+  },
+  {
+   "word": "a",
+   "para": 8,
+   "start": 444.5,
+   "end": 444.54
+  },
+  {
+   "word": "hoax.",
+   "para": 8,
+   "start": 444.54,
+   "end": 445.02
+  },
+  {
+   "word": "The",
+   "para": 8,
+   "start": 445.38,
+   "end": 445.45
+  },
+  {
+   "word": "real",
+   "para": 8,
+   "start": 445.45,
+   "end": 445.83
+  },
+  {
+   "word": "hole",
+   "para": 8,
+   "start": 445.83,
+   "end": 446.12
+  },
+  {
+   "word": "is",
+   "para": 8,
+   "start": 446.12,
+   "end": 446.19
+  },
+  {
+   "word": "strange",
+   "para": 8,
+   "start": 446.19,
+   "end": 446.6
+  },
+  {
+   "word": "enough",
+   "para": 8,
+   "start": 446.6,
+   "end": 446.84
+  },
+  {
+   "word": "without",
+   "para": 8,
+   "start": 446.84,
+   "end": 447.18
+  },
+  {
+   "word": "it.",
+   "para": 8,
+   "start": 447.18,
+   "end": 447.33
+  },
+  {
+   "word": "Twelve",
+   "para": 9,
+   "start": 448.08,
+   "end": 448.4
+  },
+  {
+   "word": "kilometres",
+   "para": 9,
+   "start": 448.4,
+   "end": 448.95
+  },
+  {
+   "word": "sounds",
+   "para": 9,
+   "start": 448.95,
+   "end": 449.4
+  },
+  {
+   "word": "like",
+   "para": 9,
+   "start": 449.4,
+   "end": 449.6
+  },
+  {
+   "word": "an",
+   "para": 9,
+   "start": 449.6,
+   "end": 449.82
+  },
+  {
+   "word": "enormous",
+   "para": 9,
+   "start": 449.82,
+   "end": 450.54
+  },
+  {
+   "word": "distance.",
+   "para": 9,
+   "start": 450.54,
+   "end": 451.02
+  },
+  {
+   "word": "You",
+   "para": 9,
+   "start": 451.4,
+   "end": 451.51
+  },
+  {
+   "word": "could",
+   "para": 9,
+   "start": 451.51,
+   "end": 451.62
+  },
+  {
+   "word": "drive",
+   "para": 9,
+   "start": 451.62,
+   "end": 451.98
+  },
+  {
+   "word": "it",
+   "para": 9,
+   "start": 451.98,
+   "end": 452.08
+  },
+  {
+   "word": "in",
+   "para": 9,
+   "start": 452.08,
+   "end": 452.15
+  },
+  {
+   "word": "a",
+   "para": 9,
+   "start": 452.15,
+   "end": 452.19
+  },
+  {
+   "word": "few",
+   "para": 9,
+   "start": 452.19,
+   "end": 452.39
+  },
+  {
+   "word": "minutes.",
+   "para": 9,
+   "start": 452.39,
+   "end": 452.85
+  },
+  {
+   "word": "The",
+   "para": 9,
+   "start": 453.57,
+   "end": 453.64
+  },
+  {
+   "word": "centre",
+   "para": 9,
+   "start": 453.64,
+   "end": 453.99
+  },
+  {
+   "word": "of",
+   "para": 9,
+   "start": 453.99,
+   "end": 454.05
+  },
+  {
+   "word": "the",
+   "para": 9,
+   "start": 454.05,
+   "end": 454.23
+  },
+  {
+   "word": "Earth",
+   "para": 9,
+   "start": 454.23,
+   "end": 454.6
+  },
+  {
+   "word": "is",
+   "para": 9,
+   "start": 454.6,
+   "end": 454.82
+  },
+  {
+   "word": "over",
+   "para": 9,
+   "start": 454.82,
+   "end": 455.02
+  },
+  {
+   "word": "six",
+   "para": 9,
+   "start": 455.02,
+   "end": 455.42
+  },
+  {
+   "word": "thousand",
+   "para": 9,
+   "start": 455.42,
+   "end": 455.96
+  },
+  {
+   "word": "kilometres",
+   "para": 9,
+   "start": 455.96,
+   "end": 456.53
+  },
+  {
+   "word": "down.",
+   "para": 9,
+   "start": 456.53,
+   "end": 456.9
+  },
+  {
+   "word": "All",
+   "para": 9,
+   "start": 457.66,
+   "end": 457.91
+  },
+  {
+   "word": "that",
+   "para": 9,
+   "start": 457.91,
+   "end": 458.13
+  },
+  {
+   "word": "work",
+   "para": 9,
+   "start": 458.13,
+   "end": 458.53
+  },
+  {
+   "word": "covered",
+   "para": 9,
+   "start": 458.53,
+   "end": 458.82
+  },
+  {
+   "word": "less",
+   "para": 9,
+   "start": 458.82,
+   "end": 459.04
+  },
+  {
+   "word": "than",
+   "para": 9,
+   "start": 459.04,
+   "end": 459.17
+  },
+  {
+   "word": "one",
+   "para": 9,
+   "start": 459.17,
+   "end": 459.48
+  },
+  {
+   "word": "fifth",
+   "para": 9,
+   "start": 459.48,
+   "end": 459.85
+  },
+  {
+   "word": "of",
+   "para": 9,
+   "start": 459.85,
+   "end": 460.01
+  },
+  {
+   "word": "one",
+   "para": 9,
+   "start": 460.01,
+   "end": 460.35
+  },
+  {
+   "word": "percent.",
+   "para": 9,
+   "start": 460.35,
+   "end": 461.0
+  },
+  {
+   "word": "If",
+   "para": 9,
+   "start": 461.54,
+   "end": 461.66
+  },
+  {
+   "word": "the",
+   "para": 9,
+   "start": 461.66,
+   "end": 461.83
+  },
+  {
+   "word": "Earth",
+   "para": 9,
+   "start": 461.83,
+   "end": 462.05
+  },
+  {
+   "word": "were",
+   "para": 9,
+   "start": 462.05,
+   "end": 462.18
+  },
+  {
+   "word": "an",
+   "para": 9,
+   "start": 462.18,
+   "end": 462.26
+  },
+  {
+   "word": "apple,",
+   "para": 9,
+   "start": 462.26,
+   "end": 462.69
+  },
+  {
+   "word": "the",
+   "para": 9,
+   "start": 463.04,
+   "end": 463.13
+  },
+  {
+   "word": "skin",
+   "para": 9,
+   "start": 463.13,
+   "end": 463.62
+  },
+  {
+   "word": "is",
+   "para": 9,
+   "start": 463.62,
+   "end": 463.85
+  },
+  {
+   "word": "unbroken.",
+   "para": 9,
+   "start": 463.85,
+   "end": 464.49
+  },
+  {
+   "word": "We",
+   "para": 9,
+   "start": 465.36,
+   "end": 465.49
+  },
+  {
+   "word": "have",
+   "para": 9,
+   "start": 465.49,
+   "end": 465.58
+  },
+  {
+   "word": "sent",
+   "para": 9,
+   "start": 465.58,
+   "end": 465.81
+  },
+  {
+   "word": "machines",
+   "para": 9,
+   "start": 465.81,
+   "end": 466.26
+  },
+  {
+   "word": "far",
+   "para": 9,
+   "start": 466.26,
+   "end": 466.69
+  },
+  {
+   "word": "past",
+   "para": 9,
+   "start": 466.69,
+   "end": 467.01
+  },
+  {
+   "word": "the",
+   "para": 9,
+   "start": 467.01,
+   "end": 467.08
+  },
+  {
+   "word": "planets.",
+   "para": 9,
+   "start": 467.08,
+   "end": 467.63
+  },
+  {
+   "word": "Yet",
+   "para": 9,
+   "start": 468.21,
+   "end": 468.37
+  },
+  {
+   "word": "the",
+   "para": 9,
+   "start": 468.37,
+   "end": 468.44
+  },
+  {
+   "word": "deepest",
+   "para": 9,
+   "start": 468.44,
+   "end": 468.92
+  },
+  {
+   "word": "we",
+   "para": 9,
+   "start": 468.92,
+   "end": 469.04
+  },
+  {
+   "word": "have",
+   "para": 9,
+   "start": 469.04,
+   "end": 469.14
+  },
+  {
+   "word": "drilled",
+   "para": 9,
+   "start": 469.14,
+   "end": 469.46
+  },
+  {
+   "word": "straight",
+   "para": 9,
+   "start": 469.46,
+   "end": 469.9
+  },
+  {
+   "word": "down",
+   "para": 9,
+   "start": 469.9,
+   "end": 470.29
+  },
+  {
+   "word": "is",
+   "para": 9,
+   "start": 470.54,
+   "end": 470.67
+  },
+  {
+   "word": "here.",
+   "para": 9,
+   "start": 470.67,
+   "end": 471.06
+  },
+  {
+   "word": "It",
+   "para": 9,
+   "start": 471.58,
+   "end": 471.73
+  },
+  {
+   "word": "sits",
+   "para": 9,
+   "start": 471.73,
+   "end": 472.05
+  },
+  {
+   "word": "under",
+   "para": 9,
+   "start": 472.05,
+   "end": 472.27
+  },
+  {
+   "word": "a",
+   "para": 9,
+   "start": 472.27,
+   "end": 472.3
+  },
+  {
+   "word": "cap",
+   "para": 9,
+   "start": 472.3,
+   "end": 472.69
+  },
+  {
+   "word": "you",
+   "para": 9,
+   "start": 472.69,
+   "end": 472.79
+  },
+  {
+   "word": "could",
+   "para": 9,
+   "start": 472.79,
+   "end": 472.93
+  },
+  {
+   "word": "step",
+   "para": 9,
+   "start": 472.93,
+   "end": 473.24
+  },
+  {
+   "word": "over.",
+   "para": 9,
+   "start": 473.24,
+   "end": 473.64
+  }
+ ],
+ "beats": [
+  {
+   "para": 0,
+   "start": 0.0,
+   "end": 5.88,
+   "text": "In the far north of Russia, there is a rusty metal cap. It is bolted to the ground among broken concrete."
+  },
+  {
+   "para": 0,
+   "start": 6.24,
+   "end": 10.8,
+   "text": "You could step over it without looking down. Under that cap is a hole in the Earth."
+  },
+  {
+   "para": 0,
+   "start": 11.19,
+   "end": 16.64,
+   "text": "It is only about twenty three centimetres wide. That is narrower than a school ruler is long."
+  },
+  {
+   "para": 0,
+   "start": 16.64,
+   "end": 22.4,
+   "text": "And it goes down more than twelve kilometres. Drop the tallest mountain on Earth into it."
+  },
+  {
+   "para": 0,
+   "start": 22.63,
+   "end": 27.46,
+   "text": "The summit would still be far below your feet. The people who drilled it wanted to go further."
+  },
+  {
+   "para": 0,
+   "start": 27.76,
+   "end": 33.67,
+   "text": "They had years of time and a whole government behind them. So what can stop a drill in solid rock?"
+  },
+  {
+   "para": 0,
+   "start": 34.16,
+   "end": 39.3,
+   "text": "The answer is not one thing. It is a chain of problems. Each fix created the next one."
+  },
+  {
+   "para": 1,
+   "start": 40.22,
+   "end": 44.48,
+   "text": "Look at the Earth as if it were cut in half. The part we live on is the crust."
+  },
+  {
+   "para": 1,
+   "start": 44.89,
+   "end": 50.13,
+   "text": "Under it sits the mantle, and then the core. Almost everything we know about them comes from signals."
+  },
+  {
+   "para": 1,
+   "start": 50.45,
+   "end": 55.92,
+   "text": "Earthquakes send waves right through the planet. Scientists time those waves and guess what they passed through."
+  },
+  {
+   "para": 1,
+   "start": 56.52,
+   "end": 60.37,
+   "text": "It is a bit like knocking on a wall. You can learn a lot from the sound."
+  },
+  {
+   "para": 1,
+   "start": 60.37,
+   "end": 63.08,
+   "text": "But you never actually see inside the wall."
+  },
+  {
+   "para": 1,
+   "start": 63.71,
+   "end": 67.26,
+   "text": "So in 1970, Soviet engineers started to drill."
+  },
+  {
+   "para": 1,
+   "start": 67.7,
+   "end": 72.75,
+   "text": "They chose the Kola Peninsula, above the Arctic Circle. The rock there is extremely old."
+  },
+  {
+   "para": 1,
+   "start": 73.33,
+   "end": 77.39,
+   "text": "The goal was about fifteen kilometres. The mantle was far deeper than that."
+  },
+  {
+   "para": 1,
+   "start": 77.39,
+   "end": 83.66,
+   "text": "Even this target was only a scratch in the crust. Still, nobody had a machine that could do it. So they had to build one."
+  },
+  {
+   "para": 2,
+   "start": 85.01,
+   "end": 89.15,
+   "text": "A hand drill is easy to understand. You spin the top, and the bottom spins too."
+  },
+  {
+   "para": 2,
+   "start": 89.71,
+   "end": 96.31,
+   "text": "Many oil rigs work in much the same way. A motor at the surface turned the whole pipe. The pipe turned the bit at the bottom."
+  },
+  {
+   "para": 2,
+   "start": 97.12,
+   "end": 102.04,
+   "text": "Now stretch that pipe to twelve kilometres. It rubs against the rock all the way down."
+  },
+  {
+   "para": 2,
+   "start": 102.31,
+   "end": 106.91,
+   "text": "It twists like a long wet towel. You turn the top, and the bottom barely moves."
+  },
+  {
+   "para": 2,
+   "start": 107.38,
+   "end": 112.56,
+   "text": "Turn harder, and the pipe can simply snap. So the engineers stopped spinning the pipe."
+  },
+  {
+   "para": 2,
+   "start": 112.56,
+   "end": 117.71,
+   "text": "They moved the motor to the bottom. Watch the mud, because it does the work."
+  },
+  {
+   "para": 2,
+   "start": 118.26,
+   "end": 124.36,
+   "text": "Pumps push thick mud down the inside of the pipe. Near the bit, the mud rushes through a turbine."
+  },
+  {
+   "para": 2,
+   "start": 124.36,
+   "end": 130.28,
+   "text": "It works like water turning a mill wheel. The turbine spins, and only the bit turns with it."
+  },
+  {
+   "para": 2,
+   "start": 130.69,
+   "end": 135.16,
+   "text": "The long pipe above stays almost still. This is called a turbodrill."
+  },
+  {
+   "para": 2,
+   "start": 135.93,
+   "end": 142.37,
+   "text": "The mud then climbs back up outside the pipe. It carries the broken rock to the surface. It also cools the bit on the way."
+  },
+  {
+   "para": 2,
+   "start": 143.24,
+   "end": 146.0,
+   "text": "One problem was solved, and a bigger one appeared."
+  },
+  {
+   "para": 3,
+   "start": 146.82,
+   "end": 152.7,
+   "text": "The pipe no longer had to turn. But it still had to hang there. Every metre added more weight above."
+  },
+  {
+   "para": 3,
+   "start": 153.19,
+   "end": 158.09,
+   "text": "The top of the pipe holds everything below it. Think of a chain of people hanging from a ledge."
+  },
+  {
+   "para": 3,
+   "start": 158.63,
+   "end": 163.12,
+   "text": "The person at the top holds everyone else. Add enough people, and their grip fails."
+  },
+  {
+   "para": 3,
+   "start": 163.88,
+   "end": 169.8,
+   "text": "Steel is strong, but steel is also heavy. At these depths, a long steel pipe nears its limit."
+  },
+  {
+   "para": 3,
+   "start": 170.08,
+   "end": 175.31,
+   "text": "It can start to tear under its own weight. Making the pipe thicker sounds like the answer."
+  },
+  {
+   "para": 3,
+   "start": 175.31,
+   "end": 180.63,
+   "text": "But a thicker pipe is an even heavier pipe. So the engineers changed the metal instead."
+  },
+  {
+   "para": 3,
+   "start": 181.34,
+   "end": 186.6,
+   "text": "They used pipes made from aluminium alloys. Aluminium is about one third the weight of steel."
+  },
+  {
+   "para": 3,
+   "start": 187.04,
+   "end": 192.0,
+   "text": "Aircraft are built from similar kinds of metal. Lighter pipe meant less pull at the top."
+  },
+  {
+   "para": 3,
+   "start": 192.6,
+   "end": 197.3,
+   "text": "Now the drill could keep going down. Then the bit at the bottom wore out."
+  },
+  {
+   "para": 4,
+   "start": 198.06,
+   "end": 202.42,
+   "text": "A drill bit is grinding some very hard rock. Sooner or later, its teeth are gone."
+  },
+  {
+   "para": 4,
+   "start": 203.12,
+   "end": 208.47,
+   "text": "On your workbench, you swap the bit in seconds. Here the bit is kilometres under your feet."
+  },
+  {
+   "para": 4,
+   "start": 208.98,
+   "end": 212.92,
+   "text": "There is only one way to reach it. You have to pull out the entire pipe."
+  },
+  {
+   "para": 4,
+   "start": 213.58,
+   "end": 219.41,
+   "text": "A crane lifts the top section out of the hole. Workers unscrew it and set it aside. Then they lift the next one."
+  },
+  {
+   "para": 4,
+   "start": 219.93,
+   "end": 224.9,
+   "text": "They repeat this again and again, all the way down. The new bit goes on at the bottom."
+  },
+  {
+   "para": 4,
+   "start": 225.25,
+   "end": 229.84,
+   "text": "Then every section has to go back in. The deeper the hole, the longer this takes."
+  },
+  {
+   "para": 4,
+   "start": 230.67,
+   "end": 235.45,
+   "text": "More and more time went into moving pipe. Less and less time went into drilling rock."
+  },
+  {
+   "para": 4,
+   "start": 235.93,
+   "end": 238.47,
+   "text": "And the rock coming up was surprising everyone."
+  },
+  {
+   "para": 5,
+   "start": 239.28,
+   "end": 244.39,
+   "text": "The scientists had a picture of what lay below. Earthquake waves changed speed at a certain depth."
+  },
+  {
+   "para": 5,
+   "start": 245.04,
+   "end": 251.06,
+   "text": "Many experts read that as a change of rock. They expected granite on top and basalt underneath."
+  },
+  {
+   "para": 5,
+   "start": 251.51,
+   "end": 256.27,
+   "text": "So the drill reached that depth and kept going. The basalt did not appear."
+  },
+  {
+   "para": 5,
+   "start": 256.77,
+   "end": 261.61,
+   "text": "The rock was still broadly granite. Heat and pressure had changed it from within."
+  },
+  {
+   "para": 5,
+   "start": 262.2,
+   "end": 267.99,
+   "text": "The signal was real, but the guess was wrong. Then researchers reported something even stranger."
+  },
+  {
+   "para": 5,
+   "start": 268.27,
+   "end": 271.8,
+   "text": "There was water, kilometres down, inside cracked rock."
+  },
+  {
+   "para": 5,
+   "start": 272.2,
+   "end": 277.83,
+   "text": "A layer of tighter rock above had trapped it. They also reported tiny fossils from ancient sea life."
+  },
+  {
+   "para": 5,
+   "start": 278.24,
+   "end": 283.49,
+   "text": "Those were about two billion years old. The hole was becoming a huge scientific success."
+  },
+  {
+   "para": 5,
+   "start": 283.82,
+   "end": 287.12,
+   "text": "By the early 1980s, it had passed twelve kilometres."
+  },
+  {
+   "para": 5,
+   "start": 287.45,
+   "end": 292.34,
+   "text": "The target of fifteen looked possible. Then came September 1984."
+  },
+  {
+   "para": 6,
+   "start": 293.51,
+   "end": 299.44,
+   "text": "Picture the drill string as a very long thread. The hole around it is not perfectly straight."
+  },
+  {
+   "para": 6,
+   "start": 299.78,
+   "end": 304.75,
+   "text": "A drill wanders as it moves through layered rock. Softer layers can push it off to one side."
+  },
+  {
+   "para": 6,
+   "start": 305.29,
+   "end": 310.72,
+   "text": "Every bend makes the pipe rub the wall. Rubbing means more force is needed to pull it."
+  },
+  {
+   "para": 6,
+   "start": 311.4,
+   "end": 317.11,
+   "text": "In 1984, the pipe broke deep inside the hole. About five kilometres of pipe stayed down there."
+  },
+  {
+   "para": 6,
+   "start": 317.55,
+   "end": 323.1,
+   "text": "The motor and the bit stayed with it. You cannot send a person to fetch them. You cannot even see them."
+  },
+  {
+   "para": 6,
+   "start": 323.6,
+   "end": 328.28,
+   "text": "So the engineers did something that sounds impossible. They gave up on that part of the hole."
+  },
+  {
+   "para": 6,
+   "start": 328.72,
+   "end": 333.13,
+   "text": "They went back up to about seven kilometres. From there, they started a new branch."
+  },
+  {
+   "para": 6,
+   "start": 333.6,
+   "end": 338.26,
+   "text": "Years of depth had to be drilled again. The drill slowly worked its way back down."
+  },
+  {
+   "para": 6,
+   "start": 338.69,
+   "end": 344.8,
+   "text": "By 1990, it reached twelve thousand two hundred and sixty two metres. That was the deepest it would ever go."
+  },
+  {
+   "para": 7,
+   "start": 345.46,
+   "end": 349.71,
+   "text": "The deeper you go, the hotter the rock gets. Everyone on the project knew that."
+  },
+  {
+   "para": 7,
+   "start": 350.0,
+   "end": 354.19,
+   "text": "They expected about one hundred degrees at the bottom. That is the temperature of boiling water."
+  },
+  {
+   "para": 7,
+   "start": 354.66,
+   "end": 358.96,
+   "text": "What they found was about one hundred and eighty. That is as hot as a baking oven."
+  },
+  {
+   "para": 7,
+   "start": 359.36,
+   "end": 364.38,
+   "text": "And fifteen kilometres would be much worse. Estimates there reached about three hundred degrees."
+  },
+  {
+   "para": 7,
+   "start": 364.92,
+   "end": 370.53,
+   "text": "Heat attacks the motor, the seals and the mud. It attacks the light metal of the pipe too."
+  },
+  {
+   "para": 7,
+   "start": 370.98,
+   "end": 375.97,
+   "text": "It also changes the rock itself. Under that heat and pressure, the rock behaved differently."
+  },
+  {
+   "para": 7,
+   "start": 376.22,
+   "end": 380.75,
+   "text": "It acted less like a brick wall. It acted more like very stiff putty."
+  },
+  {
+   "para": 7,
+   "start": 381.31,
+   "end": 385.49,
+   "text": "Drill a hole in putty and pull out the tool. The hole starts to close behind you."
+  },
+  {
+   "para": 7,
+   "start": 386.1,
+   "end": 391.02,
+   "text": "Every time the pipe came out, the bottom could shift. Now look at the whole chain together."
+  },
+  {
+   "para": 7,
+   "start": 391.5,
+   "end": 397.61,
+   "text": "A spinning pipe would snap, so the motor moved down. A steel pipe was too heavy, so it became aluminium."
+  },
+  {
+   "para": 7,
+   "start": 398.16,
+   "end": 402.93,
+   "text": "Worn bits meant pulling up everything. A wandering hole led to a broken pipe."
+  },
+  {
+   "para": 7,
+   "start": 403.35,
+   "end": 405.57,
+   "text": "And the heat was rising with every metre."
+  },
+  {
+   "para": 8,
+   "start": 406.42,
+   "end": 412.84,
+   "text": "So was it the heat that stopped them? Heat made going deeper look nearly hopeless. But there was one more problem."
+  },
+  {
+   "para": 8,
+   "start": 413.2,
+   "end": 419.09,
+   "text": "This one was above the ground. The hole cost a great deal of money. It did not produce oil or gas."
+  },
+  {
+   "para": 8,
+   "start": 419.3,
+   "end": 424.62,
+   "text": "It produced rock samples and measurements. Then the Soviet Union itself began to fall apart."
+  },
+  {
+   "para": 8,
+   "start": 425.12,
+   "end": 431.45,
+   "text": "In the early 1990s, drilling stopped. The site was later abandoned. The great drilling rig is gone."
+  },
+  {
+   "para": 8,
+   "start": 431.79,
+   "end": 436.13,
+   "text": "The buildings around it are in ruins. A metal cap was fixed over the opening."
+  },
+  {
+   "para": 8,
+   "start": 436.98,
+   "end": 443.03,
+   "text": "You may have heard a story about a deep Russian hole. It says microphones recorded screams from hell."
+  },
+  {
+   "para": 8,
+   "start": 443.85,
+   "end": 447.33,
+   "text": "That story is a hoax. The real hole is strange enough without it."
+  },
+  {
+   "para": 9,
+   "start": 448.08,
+   "end": 452.85,
+   "text": "Twelve kilometres sounds like an enormous distance. You could drive it in a few minutes."
+  },
+  {
+   "para": 9,
+   "start": 453.57,
+   "end": 456.9,
+   "text": "The centre of the Earth is over six thousand kilometres down."
+  },
+  {
+   "para": 9,
+   "start": 457.66,
+   "end": 461.0,
+   "text": "All that work covered less than one fifth of one percent."
+  },
+  {
+   "para": 9,
+   "start": 461.54,
+   "end": 467.63,
+   "text": "If the Earth were an apple, the skin is unbroken. We have sent machines far past the planets."
+  },
+  {
+   "para": 9,
+   "start": 468.21,
+   "end": 473.64,
+   "text": "Yet the deepest we have drilled straight down is here. It sits under a cap you could step over."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "file": "ice_crackle_03.wav",
+ "sha256": "d4da0cd472c1dac8801210bb236c4a9d268897cfc8462ae237f843659ba4ebae",
+ "source": {
+  "type": "procedural",
+  "recipe": "shaker",
+  "params": {
+   "seconds": 0.9,
+   "beans": 40,
+   "res": 5200.0
+  },
+  "seed": 3,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

@@ -1,0 +1,403 @@
+{
+ "project": "004-train-brakes",
+ "status": "draft_v1",
+ "format": {
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_liam",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "id": "S01_hook",
+   "beat": "hook",
+   "narration": "If an air hose snaps on a mile-long freight train, the brakes just fail, right? Wrong, they slam on at every car at once. So how does losing air stop a train?",
+   "emphasis": [
+    "snaps",
+    "fail",
+    "slam"
+   ],
+   "views": [
+    "wide",
+    "hose",
+    "trainfront",
+    "top",
+    "wheel"
+   ],
+   "overlays": [
+    {
+     "on": "mile-long",
+     "kind": "pill",
+     "text": "1 MILE",
+     "anchor": "train"
+    },
+    {
+     "on": "slam",
+     "kind": "flash",
+     "text": ""
+    },
+    {
+     "on": "snaps",
+     "kind": "arrow",
+     "text": "HOSE SNAPS",
+     "anchor": "hose"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S02_myth",
+   "beat": "myth",
+   "narration": "Most people picture a bicycle pump. The engineer pushes air down a pipe, it fills a cylinder under each car, and the cylinder shoves brake shoes onto the wheels. That is a straight air brake, and the first air brakes worked this way. But when the hose snaps, the air escapes, nothing pushes, and the brakes let go.",
+   "emphasis": [
+    "pump",
+    "straight",
+    "snaps",
+    "let"
+   ],
+   "views": [
+    "trainfront",
+    "under",
+    "pipe",
+    "cyl",
+    "shoe",
+    "hose",
+    "under",
+    "wide"
+   ],
+   "overlays": [
+    {
+     "on": "straight",
+     "kind": "sticker",
+     "text": "STRAIGHT AIR BRAKE",
+     "anchor": "pipe",
+     "color": "orange"
+    },
+    {
+     "on": "snaps",
+     "kind": "x",
+     "text": ""
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S03_flip",
+   "beat": "flip",
+   "narration": "So George Westinghouse flipped the logic. In his automatic brake, a pipe full of air means brakes off. Air does not push the brakes on, it holds them off. That pipe runs the whole train, and it is called the brake pipe, held at around ninety pounds per square inch.",
+   "emphasis": [
+    "flipped",
+    "off",
+    "holds"
+   ],
+   "views": [
+    "portrait",
+    "pipe",
+    "under",
+    "pipe",
+    "top",
+    "pipe"
+   ],
+   "overlays": [
+    {
+     "on": "called",
+     "kind": "sticker",
+     "text": "BRAKE PIPE",
+     "anchor": "pipe",
+     "color": "blue"
+    },
+    {
+     "on": "ninety",
+     "kind": "pill",
+     "text": "90 PSI",
+     "anchor": "pipe"
+    },
+    {
+     "on": "off",
+     "kind": "sticker",
+     "text": "AIR IN = BRAKES OFF",
+     "anchor": "cyl",
+     "color": "green"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S04_parts",
+   "beat": "parts",
+   "narration": "Under every car sits its own tank of stored air, the reservoir, and between the tank and the pipe sits the control valve. While the pipe is full, the valve seals the tank and tops it up. Think of the valve as a referee, watching the pipe on one side and the tank on the other.",
+   "emphasis": [
+    "reservoir",
+    "control",
+    "referee"
+   ],
+   "views": [
+    "under",
+    "tank",
+    "valve",
+    "valve",
+    "tank",
+    "pipe"
+   ],
+   "overlays": [
+    {
+     "on": "reservoir",
+     "kind": "sticker",
+     "text": "RESERVOIR",
+     "anchor": "tank",
+     "color": "orange"
+    },
+    {
+     "on": "control",
+     "kind": "sticker",
+     "text": "CONTROL VALVE",
+     "anchor": "valve",
+     "color": "blue"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S05_snap",
+   "beat": "snap",
+   "narration": "Now the hose snaps and the pipe pressure falls. The tank is suddenly stronger than the pipe, so the referee flips. Stored air rushes into the brake cylinder, the piston shoves out, and the shoes clamp the wheels. No power, no signal, no driver needed. Losing air is the signal.",
+   "emphasis": [
+    "snaps",
+    "flips",
+    "clamp",
+    "signal"
+   ],
+   "views": [
+    "hose",
+    "valve",
+    "tank",
+    "cyl",
+    "shoe",
+    "wheel",
+    "wide"
+   ],
+   "overlays": [
+    {
+     "on": "pressure",
+     "kind": "gauge",
+     "text": "PSI"
+    },
+    {
+     "on": "clamp",
+     "kind": "flash",
+     "text": ""
+    },
+    {
+     "on": "driver",
+     "kind": "x",
+     "text": ""
+    },
+    {
+     "on": "snaps",
+     "kind": "arrow",
+     "text": "HOSE SNAPS",
+     "anchor": "hose"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S06_wave",
+   "beat": "wave",
+   "narration": "And it happens on every car at once, because every car shares the pipe. Pressure drops along the train from front to back and each valve responds in turn. Drop it slowly and you get a gentle stop. Drop it fast, and the valves go to emergency, dumping the whole tank into the cylinder.",
+   "emphasis": [
+    "every",
+    "slowly",
+    "emergency"
+   ],
+   "views": [
+    "top",
+    "wide",
+    "under",
+    "trainfront",
+    "tank",
+    "cyl"
+   ],
+   "overlays": [
+    {
+     "on": "slowly",
+     "kind": "sticker",
+     "text": "SERVICE BRAKING",
+     "anchor": "train",
+     "color": "green"
+    },
+    {
+     "on": "emergency",
+     "kind": "sticker",
+     "text": "EMERGENCY",
+     "anchor": "train",
+     "color": "red"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S07_rules",
+   "beat": "rules",
+   "narration": "Federal rules say an emergency must be irretrievable, so once it starts it cannot be undone until the train stops, and a train line that pulls apart must trigger one. That is why a train that breaks in two does not run away. The hoses tear loose, and both halves clamp down by themselves.",
+   "emphasis": [
+    "irretrievable",
+    "breaks",
+    "both"
+   ],
+   "views": [
+    "portrait",
+    "top",
+    "split",
+    "hose",
+    "split",
+    "wide"
+   ],
+   "overlays": [
+    {
+     "on": "irretrievable",
+     "kind": "sticker",
+     "text": "NO UNDO",
+     "anchor": "train",
+     "color": "red"
+    },
+    {
+     "on": "tear",
+     "kind": "flash",
+     "text": ""
+    },
+    {
+     "on": "tear",
+     "kind": "arrow",
+     "text": "HOSES TEAR APART",
+     "anchor": "hose"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S08_history",
+   "beat": "history",
+   "narration": "Before this, brakemen ran along car roofs turning hand wheels, one car at a time. Westinghouse patented his air brake in eighteen sixty nine, and Congress made air brakes mandatory in eighteen ninety three.",
+   "emphasis": [
+    "brakemen",
+    "mandatory"
+   ],
+   "views": [
+    "roof",
+    "roof",
+    "wide",
+    "trainfront"
+   ],
+   "overlays": [
+    {
+     "on": "eighteen",
+     "kind": "pill",
+     "text": "1869",
+     "anchor": "train"
+    },
+    {
+     "on": "mandatory",
+     "kind": "pill",
+     "text": "1893",
+     "anchor": "train"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S09_catch",
+   "beat": "catch",
+   "narration": "There is a catch. Releasing the brakes means refilling every tank, and that takes time. A driver who brakes again and again can drain the tanks faster than they recharge, and the brakes fade, so engineers plan stops long before they need them.",
+   "emphasis": [
+    "catch",
+    "drain",
+    "fade"
+   ],
+   "views": [
+    "tank",
+    "valve",
+    "gaugeview",
+    "wheel",
+    "wide"
+   ],
+   "overlays": [
+    {
+     "on": "drain",
+     "kind": "gauge",
+     "text": "PSI"
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  },
+  {
+   "id": "S10_payoff",
+   "beat": "payoff",
+   "narration": "So the trick was never stronger brakes, it was flipping the question. Instead of asking air to stop the train, the system asks air to let the train go. Lose the air, lose permission. Follow for more on how things work.",
+   "emphasis": [
+    "flipping",
+    "permission",
+    "Follow"
+   ],
+   "views": [
+    "portrait",
+    "pipe",
+    "wide",
+    "phone"
+   ],
+   "overlays": [
+    {
+     "on": "permission",
+     "kind": "sticker",
+     "text": "NO AIR = NO GO",
+     "anchor": "train",
+     "color": "red"
+    },
+    {
+     "on": "Follow",
+     "kind": "phone",
+     "text": ""
+    }
+   ],
+   "shots": [],
+   "sfx": []
+  }
+ ],
+ "youtube": {
+  "title": "Why Train Brakes Lock When the Air Line Snaps",
+  "description": "",
+  "tags": [
+   "train brakes",
+   "air brake",
+   "how it works",
+   "Westinghouse",
+   "freight train"
+  ]
+ },
+ "sources_checked": [
+  "Railway air brake (Wikipedia): brake-pipe pressure drop applies brakes; reservoir and control (triple) valve on each car; faster reduction = emergency",
+  "49 CFR 232 (eCFR/GovInfo): emergency application is irretrievable; unintentional parting of the train line initiates one (2006 text); minimum 90 psi brake pipe for road locomotives",
+  "EBSCO Research Starters: Westinghouse patents his air brake (patent 88,929, 13 April 1869)",
+  "Linda Hall Library: couplers and brakes on 19th century railroads (brakemen on roofs, hand brakes)",
+  "Safety Appliance Act 1893 (Wikipedia): air brakes and automatic couplers mandatory"
+ ],
+ "unverified": [
+  "Exact propagation speed of the emergency wave not used (not verified)",
+  "Brake fade from repeated applications is stated in general terms only (simplification, not sourced to a number)",
+  "Claim that the first air brakes were straight air: from general knowledge of the 1869 design, check before publishing"
+ ]
+}

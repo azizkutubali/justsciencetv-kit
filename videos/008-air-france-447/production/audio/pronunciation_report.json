@@ -1,0 +1,1277 @@
+[
+ {
+  "scene": "C03",
+  "sentence": "The nose went up.",
+  "score": 0.0,
+  "unheard": [
+   "nose",
+   "went"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "Now the idea you need.",
+  "score": 0.0,
+  "unheard": [
+   "idea",
+   "need"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "The lift collapses. That is called a stall.",
+  "heard": [
+   "the lift collapses that is",
+   "all those goal"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "Nothing changed. Over the next minutes, that alarm sounded again and again.",
+  "heard": [
+   "nothing changed",
+   "over the next minutes that alarm sounded again and again"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "It never recovers. The recorders stop at 2:14 and 28 seconds.",
+  "heard": [
+   "it never recovers",
+   "the recorder stop it to fourteen and twenty eight seconds"
+  ]
+ },
+ {
+  "scene": "C08",
+  "sentence": "So what changed? By the eleventh of June, Air France had replaced the old tubes on all its long-haul Airbus planes.",
+  "heard": [
+   "so what changed",
+   "by the eleventh of june air france and replace the old tubes on all its long haul airbus planes"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "Tilt it too steeply, and the air breaks away.",
+  "score": 0.25,
+  "unheard": [
+   "tilt",
+   "steeply",
+   "breaks"
+  ]
+ },
+ {
+  "scene": "C02",
+  "sentence": "Now here is the twist.",
+  "score": 0.5,
+  "unheard": [
+   "twist"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "Tilt it too far, and the wind just tumbles over it, and your hand drops.",
+  "score": 0.5,
+  "unheard": [
+   "tilt",
+   "wind",
+   "just",
+   "tumbles"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "There were two seats and two sticks.",
+  "score": 0.5,
+  "unheard": [
+   "seats",
+   "sticks"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "So the guesses started.",
+  "score": 0.5,
+  "unheard": [
+   "guesses"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "It listed a chain.",
+  "score": 0.5,
+  "unheard": [
+   "chain"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "The plane switched mode, and lost its stall protection.",
+  "score": 0.5,
+  "unheard": [
+   "plane",
+   "switched",
+   "stall"
+  ]
+ },
+ {
+  "scene": "C09",
+  "sentence": "Remember how it began.",
+  "score": 0.5,
+  "unheard": [
+   "began"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "At fifty-one seconds past ten, a synthetic voice said \"stall\", and a loud alarm sounded.",
+  "score": 0.6,
+  "unheard": [
+   "past",
+   "said",
+   "stall",
+   "loud"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "That is the cruel part of a deep stall.",
+  "score": 0.6,
+  "unheard": [
+   "deep",
+   "stall"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "They had spent almost two years under the sea.",
+  "score": 0.6,
+  "unheard": [
+   "they",
+   "spent"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "The final report did not blame one part or one pilot.",
+  "score": 0.6,
+  "unheard": [
+   "part",
+   "pilot"
+  ]
+ },
+ {
+  "scene": "C08",
+  "sentence": "In August, European regulators ordered a further change of tube type.",
+  "score": 0.62,
+  "unheard": [
+   "ordered",
+   "tube",
+   "type"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "Up front sit three pilots.",
+  "score": 0.67,
+  "unheard": [
+   "front"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "Two co-pilots stay in charge.",
+  "score": 0.67,
+  "unheard": [
+   "pilots"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "Tilt it a little, and it rises.",
+  "score": 0.67,
+  "unheard": [
+   "tilt"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "The plane did warn them.",
+  "score": 0.67,
+  "unheard": [
+   "plane"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "But here is the strange part.",
+  "score": 0.67,
+  "unheard": [
+   "part"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "On the ground, nobody knew yet.",
+  "score": 0.67,
+  "unheard": [
+   "ground"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "In a few minutes, a part the size of a thumb will start everything.",
+  "score": 0.71,
+  "unheard": [
+   "part",
+   "thumb"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "The engines worked normally, and answered every command, until the end.",
+  "score": 0.71,
+  "unheard": [
+   "worked",
+   "answered"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "It found the startle effect, and teamwork that fell apart.",
+  "score": 0.71,
+  "unheard": [
+   "startle",
+   "effect"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "Remove any one link, and the story could have ended differently.",
+  "score": 0.71,
+  "unheard": [
+   "could",
+   "have"
+  ]
+ },
+ {
+  "scene": "C00",
+  "sentence": "The storm did not tear the plane apart.",
+  "score": 0.75,
+  "unheard": [
+   "tear"
+  ]
+ },
+ {
+  "scene": "C02",
+  "sentence": "At that height the air is far below freezing.",
+  "score": 0.75,
+  "unheard": [
+   "height"
+  ]
+ },
+ {
+  "scene": "C02",
+  "sentence": "Tiny ice crystals blocked the tubes on flight four forty-seven.",
+  "score": 0.75,
+  "unheard": [
+   "blocked",
+   "four"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "A push of the stick, nose down.",
+  "score": 0.75,
+  "unheard": [
+   "push"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "When the nose went up, the readings failed, and the alarm fell silent.",
+  "score": 0.75,
+  "unheard": [
+   "when",
+   "went"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "Why would trained pilots miss it?",
+  "score": 0.75,
+  "unheard": [
+   "trained"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "A storm, a bomb, a break in the structure.",
+  "score": 0.75,
+  "unheard": [
+   "bomb"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "The recorders were the only witness.",
+  "score": 0.75,
+  "unheard": [
+   "were"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "The wreck lay in a mountain range under the sea.",
+  "score": 0.75,
+  "unheard": [
+   "wreck"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "It was nearly four kilometres down.",
+  "score": 0.75,
+  "unheard": [
+   "kilometres"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "A fourth phase found the wreck on the second of April, two thousand eleven.",
+  "score": 0.75,
+  "unheard": [
+   "phase",
+   "wreck"
+  ]
+ },
+ {
+  "scene": "C09",
+  "sentence": "A plane with nothing broken.",
+  "score": 0.75,
+  "unheard": [
+   "broken"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "Two hundred and twenty-eight people are on board.",
+  "score": 0.8,
+  "unheard": [
+   "board"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "Two hundred and sixteen are passengers, and twelve are crew.",
+  "score": 0.8,
+  "unheard": [
+   "sixteen"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "That is normal on a long night flight.",
+  "score": 0.8,
+  "unheard": [
+   "flight"
+  ]
+ },
+ {
+  "scene": "C02",
+  "sentence": "Now imagine that tube fills with ice.",
+  "score": 0.8,
+  "unheard": [
+   "fills"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "The alarm depended on a reading of how steeply the wing met the air.",
+  "score": 0.8,
+  "unheard": [
+   "steeply"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "Now add a dark sky, a storm, and several alarms at once.",
+  "score": 0.8,
+  "unheard": [
+   "once"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "The report calls this the startle effect.",
+  "score": 0.8,
+  "unheard": [
+   "effect"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "Nose down, and let the air find the wings again.",
+  "score": 0.8,
+  "unheard": [
+   "nose"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "At 2:14 and 17 seconds, the ground warning says \"sink rate\", and then \"pull up\".",
+  "score": 0.8,
+  "unheard": [
+   "sink",
+   "rate"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "They told the airline something was wrong.",
+  "score": 0.8,
+  "unheard": [
+   "airline"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "The crew never sent a distress call.",
+  "score": 0.8,
+  "unheard": [
+   "sent"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "Hours later, the flight did not arrive in Paris.",
+  "score": 0.8,
+  "unheard": [
+   "arrive"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "When the nose came down, the readings became valid again, and the alarm came back.",
+  "score": 0.82,
+  "unheard": [
+   "when",
+   "valid"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "The captain re-entered the cockpit at 2:11 and 42 seconds, a little under two minutes after the autopilot cut out.",
+  "score": 0.82,
+  "unheard": [
+   "entered",
+   "cockpit"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "The report says the crew made no inputs that would have made recovery possible.",
+  "score": 0.82,
+  "unheard": [
+   "would",
+   "have"
+  ]
+ },
+ {
+  "scene": "C06",
+  "sentence": "But in those four minutes, the plane had sent twenty-four automatic messages to its maintenance base.",
+  "score": 0.82,
+  "unheard": [
+   "automatic",
+   "messages"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "The route crosses the open Atlantic, far from any airport.",
+  "score": 0.83,
+  "unheard": [
+   "airport"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "In normal flight, that computer is also a guardian.",
+  "score": 0.83,
+  "unheard": [
+   "flight"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "So when it stops guarding, the change is easy to miss.",
+  "score": 0.83,
+  "unheard": [
+   "miss"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "It says they apparently did not realise the plane had stalled.",
+  "score": 0.83,
+  "unheard": [
+   "realise"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "When a plane is stalled, the nose must go down.",
+  "score": 0.83,
+  "unheard": [
+   "when"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "At ten past two, the speed readings fail, and the autopilot lets go.",
+  "score": 0.83,
+  "unheard": [
+   "lets"
+  ]
+ },
+ {
+  "scene": "C09",
+  "sentence": "They only needed the air to meet them again.",
+  "score": 0.83,
+  "unheard": [
+   "again"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "The report says that at this moment, only one thing would have brought it back within its limits.",
+  "score": 0.85,
+  "unheard": [
+   "would",
+   "have"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "Then the plane approaches a line of storms near the equator.",
+  "score": 0.86,
+  "unheard": [
+   "approaches"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "He moves a small stick, and a computer decides how to move the wings.",
+  "score": 0.86,
+  "unheard": [
+   "stick"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "A wing only lifts when air flows smoothly over it.",
+  "score": 0.86,
+  "unheard": [
+   "wing"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "The report describes a crew whose teamwork broke down.",
+  "score": 0.86,
+  "unheard": [
+   "whose"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "The recorders were brought up from the seabed on the first and second of May.",
+  "score": 0.86,
+  "unheard": [
+   "seabed"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "Only then did the last four minutes make sense.",
+  "score": 0.86,
+  "unheard": [
+   "make"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "Control inputs that made the flight path unstable.",
+  "score": 0.86,
+  "unheard": [
+   "unstable"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "A crew that did not link the lost speed to the right procedure.",
+  "score": 0.86,
+  "unheard": [
+   "lost"
+  ]
+ },
+ {
+  "scene": "C01",
+  "sentence": "Air France flight four forty-seven has left Rio de Janeiro for Paris.",
+  "score": 0.88,
+  "unheard": [
+   "four"
+  ]
+ },
+ {
+  "scene": "C03",
+  "sentence": "When the speed readings failed, the plane switched to a different mode.",
+  "score": 0.88,
+  "unheard": [
+   "switched"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "When one pilot pulls, the other pilot gets little sign of it.",
+  "score": 0.88,
+  "unheard": [
+   "when"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "A crew that did not recognise the approach to the stall, or diagnose it once it happened.",
+  "score": 0.88,
+  "unheard": [
+   "recognise"
+  ]
+ },
+ {
+  "scene": "C02",
+  "sentence": "It measures speed with small tubes on the outside, called pitot tubes.",
+  "score": 0.89,
+  "unheard": [
+   "peetoh"
+  ]
+ },
+ {
+  "scene": "C04",
+  "sentence": "The report says the pilot flying pulled the nose up on at least two such occasions.",
+  "score": 0.89,
+  "unheard": [
+   "pulled"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "Seconds before the captain came in, the second co-pilot tried to take over.",
+  "score": 0.89,
+  "unheard": [
+   "tried"
+  ]
+ },
+ {
+  "scene": "C05",
+  "sentence": "The report says that by then, it was doubtless already too late to recover control.",
+  "score": 0.89,
+  "unheard": [
+   "doubtless"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "Behind that chain, it found training that had not prepared crews for this.",
+  "score": 0.89,
+  "unheard": [
+   "crews"
+  ]
+ },
+ {
+  "scene": "C08",
+  "sentence": "It asked regulators to prepare crews for surprise, and for the loss of teamwork that follows.",
+  "score": 0.89,
+  "unheard": [
+   "crews"
+  ]
+ },
+ {
+  "scene": "C00",
+  "sentence": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+  "score": 0.91,
+  "unheard": [
+   "plane's"
+  ]
+ },
+ {
+  "scene": "C07",
+  "sentence": "That summer, one hundred and four more of the people on board were brought up from the wreck.",
+  "score": 0.91,
+  "unheard": [
+   "wreck"
+  ]
+ },
+ {
+  "scene": "C00",
+  "sentence": "Four minutes later, two hundred and twenty-eight people were gone.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C00",
+  "sentence": "Here is what makes it hard to believe.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C00",
+  "sentence": "No engine failed, and no wing broke.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C00",
+  "sentence": "So how does a plane that is not broken fall out of the sky?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C00",
+  "sentence": "The answer sits inside four minutes and twenty-three seconds.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C00",
+  "sentence": "We will go through every one of them.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C00",
+  "sentence": "But first, we have to see the night before it started.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C01",
+  "sentence": "It is the evening of May the thirty-first, two thousand nine.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C01",
+  "sentence": "It is an Airbus A330, a modern jet.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C01",
+  "sentence": "A captain, and two younger co-pilots.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C01",
+  "sentence": "For hours, the plane has done most of the flying itself.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C01",
+  "sentence": "About three and a half hours in, the captain leaves for his rest break.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C01",
+  "sentence": "It is dark, and the sea below is invisible.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "A plane has no speedometer wheel.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "Air rushes into the tube.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The harder it pushes, the faster the plane is moving.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "Think of holding your hand out of a car window.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The faster the car, the harder the wind pushes your palm.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "This had happened before.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "In the year before the accident, other planes had briefly lost their speed readings in the same way.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "Air France had decided to replace those tubes.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The first new ones had reached the airline only six days earlier.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "This plane still had the old ones.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The computer lost its speed, and it could no longer trust what it was told.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "So it did something sensible.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "It handed control back to the pilots.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The captain was still on his break.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "This was not yet a disaster.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The false readings lasted about half a minute.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "The engines were fine, and the wings were fine.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C02",
+  "sentence": "So why did it fall?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "The pilot flying was thirty-two years old.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "When the autopilot dropped out, the plane rolled a little.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "The report says his control inputs made the flight path less stable.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "He moved the stick sideways, and he pulled it back.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "The plane climbed from thirty-five thousand feet to about thirty-eight thousand.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "At that height, the air is so thin that the engines could not keep the plane climbing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "To understand this, you need to know how an Airbus is flown.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "The pilot does not move the wings directly.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "It protects the plane from stalling.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "It is called alternate law.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "In that mode, the protection against a stall no longer worked.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "So the plane would now let him do it.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "It is not the engine stopping.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "It is the wing losing its grip on the air.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "Go back to your hand out of the car window.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C03",
+  "sentence": "That is what the wings were doing now.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "The plane was still climbing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "For one stretch, it sounded for fifty-four seconds without stopping.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "You would expect that to settle it.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "By design, when the measured speed falls below sixty knots, the plane treats that reading as invalid.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "And when the reading is invalid, the alarm stops.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "So the right move was met with noise, and the wrong move with silence.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "The report says the pilots made no reference to the warning.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "So the crew never put together the picture the wings were showing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "That difference in understanding cost the most.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "Think about the last time an alarm went off in the middle of the night.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "Your heart races, and your thinking narrows.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "It also found that the crew had never trained for manual flying at that height.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "And the cockpit did not show clearly that the speed readings disagreed.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C04",
+  "sentence": "So the simplest rule was lost.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "They do not move together.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The pilot flying took the controls straight back, without a word.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "He walked into a cockpit full of alarms.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "He had missed everything that came before.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "As he came in, all the speed readings failed again, and the alarm fell silent.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The plane was falling at almost eleven thousand feet a minute.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "Its nose was pointed up, but it was dropping like an elevator.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The instruments can look like a plane that is climbing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The wings are not flying at all.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "They could not help.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The thing that could help was almost the opposite of instinct.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The moment that mattered came early, in the first seconds of the alarm.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "Let us put it on a clock.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "In the next minute, the nose goes up, and the plane climbs.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "The captain walks in at about eleven forty-two past two.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C05",
+  "sentence": "For almost three more minutes, the plane keeps falling, with its nose still up.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "They were short lines of code, listing faults and warnings.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "They were the last words from the plane.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "They did not say what was happening in the cockpit.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "In the days after, ships and aircraft found pieces of the plane and some of the people on board.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "But the black boxes were missing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "Without them, nobody could explain what happened.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C06",
+  "sentence": "And the ocean there was very deep.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C07",
+  "sentence": "Underwater searches in two thousand nine and two thousand ten found nothing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C07",
+  "sentence": "Ice in the tubes.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C07",
+  "sentence": "It found a cockpit that did not show the speed disagreement clearly.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C08",
+  "sentence": "The report also made recommendations on how pilots are trained.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C08",
+  "sentence": "It also asked European and American regulators to look at showing the angle of the wing against the air, directly to the pilots.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C08",
+  "sentence": "That one number tells you what the wing is doing, whatever the speed says.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C08",
+  "sentence": "The biggest lesson was simple.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C08",
+  "sentence": "When everything else is confusing, check what the wings are doing.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C09",
+  "sentence": "Every engine ran until the end.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "C09",
+  "sentence": "The wings were ready to fly.",
+  "score": 1.0,
+  "unheard": []
+ }
+]

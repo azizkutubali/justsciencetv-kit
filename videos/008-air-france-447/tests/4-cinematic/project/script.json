@@ -1,0 +1,52 @@
+{
+ "title": "Air France 447 test",
+ "takes": [
+  {
+   "take": "T01",
+   "lines": [
+    {
+     "id": 1,
+     "text": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+     "spoken": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+     "hero": "clock 02:10 UTC",
+     "typed": "02:10 UTC"
+    },
+    {
+     "id": 2,
+     "text": "Four minutes later, two hundred and twenty-eight people were gone.",
+     "spoken": "Four minutes later, two hundred and twenty-eight people were gone.",
+     "hero": "counters 4 and 228",
+     "typed": "4 MIN / 228"
+    },
+    {
+     "id": 3,
+     "text": "Here is what makes it hard to believe.",
+     "spoken": "Here is what makes it hard to believe.",
+     "hero": "card HARD TO BELIEVE",
+     "typed": "HARD TO BELIEVE"
+    },
+    {
+     "id": 4,
+     "text": "No engine failed, and no wing broke.",
+     "spoken": "No engine failed, and no wing broke.",
+     "hero": "cards ENGINES and WINGS",
+     "typed": "ENGINES / WINGS"
+    },
+    {
+     "id": 5,
+     "text": "The storm did not tear the plane apart.",
+     "spoken": "The storm did not tear the plane apart.",
+     "hero": "stamp NOT TORN APART",
+     "typed": "NOT TORN APART"
+    },
+    {
+     "id": 6,
+     "text": "So how does a plane that is not broken fall out of the sky?",
+     "spoken": "So how does a plane that is not broken fall out of the sky?",
+     "hero": "big HOW?",
+     "typed": "HOW?"
+    }
+   ]
+  }
+ ]
+}

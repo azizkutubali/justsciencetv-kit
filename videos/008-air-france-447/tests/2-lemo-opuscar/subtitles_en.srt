@@ -1,0 +1,27 @@
+1
+00:00:00,200 --> 00:00:03,270
+At ten past two in the morning, by the plane’s own clock,
+
+2
+00:00:03,270 --> 00:00:06,640
+over the Atlantic, a working airliner lost its speed readings.
+
+3
+00:00:06,640 --> 00:00:09,920
+Four minutes later, 228 people were gone.
+
+4
+00:00:09,920 --> 00:00:12,180
+Here is what makes it hard to believe.
+
+5
+00:00:12,180 --> 00:00:14,710
+No engine failed, and no wing broke.
+
+6
+00:00:14,710 --> 00:00:17,120
+The storm did not tear the plane apart.
+
+7
+00:00:17,120 --> 00:00:20,300
+So how does a plane that is not broken fall out of the sky?

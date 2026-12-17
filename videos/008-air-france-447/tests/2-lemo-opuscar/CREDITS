@@ -1,0 +1,7 @@
+test2_lemo.mp4 - third-party material
+
+Voice: the channel's shared voice track (tests/shared/audio/voiceover.mp3), Kokoro am_liam, made by the owner's pipeline, not in this folder's build.
+Picture code libraries: three.js r170 (MIT); Lemo-Opuscar core/lib.js and render tools (MIT, https://github.com/lemomo-ai/lemo-opuscar); style rules followed: Radar Sweep Documentary STYLE.md (CC BY-NC 4.0, followed with the owner permission noted in the skill).
+Sound effects: procedural whoosh from Lemo-Opuscar core/audio/sfx.py (MIT), synthesised, no recordings.
+Fonts: Segoe UI Light / Semilight and Consolas, Windows system fonts on this machine (Microsoft), used as stand-ins for the style's IBM Plex Sans and JetBrains Mono, which are not installed and could not be downloaded.
+Images: none. Everything is drawn in code (generic airliner, ocean, clouds, instruments). No photos, logos or livery.

@@ -1,0 +1,19 @@
+{
+ "file": "wind_rush_01.wav",
+ "sha256": "a2f6c5cb70c66d6f59dec7841bde86c608154592b98c6ea57fe8f8f0097e20e8",
+ "source": {
+  "type": "procedural",
+  "recipe": "wind",
+  "params": {
+   "seconds": 6.0,
+   "strength": 0.6
+  },
+  "seed": 1,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

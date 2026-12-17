@@ -1,0 +1,4210 @@
+{
+    "project": "004-train-brakes",
+    "status": "draft_v1",
+    "format": {
+        "aspect": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "target_length_sec": 138.7
+    },
+    "voice": {
+        "engine": "kokoro",
+        "voice": "am_liam",
+        "speed": 1.0
+    },
+    "scenes": [
+        {
+            "id": "S01_hook",
+            "beat": "hook",
+            "narration": "If an air hose snaps on a mile-long freight train, the brakes just fail, right? Wrong, they slam on at every car at once. So how does losing air stop a train?",
+            "emphasis": [
+                "snaps",
+                "fail",
+                "slam"
+            ],
+            "views": [
+                "wide",
+                "hose",
+                "trainfront",
+                "top",
+                "wheel"
+            ],
+            "overlays": [
+                {
+                    "on": "mile-long",
+                    "kind": "pill",
+                    "text": "1 MILE",
+                    "anchor": "train"
+                },
+                {
+                    "on": "slam",
+                    "kind": "flash",
+                    "text": ""
+                },
+                {
+                    "on": "snaps",
+                    "kind": "arrow",
+                    "text": "HOSE SNAPS",
+                    "anchor": "hose"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "If",
+                    "t": 0.2,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                },
+                {
+                    "on": "mile-long",
+                    "t": 1.495,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "the",
+                    "t": 2.673,
+                    "picture": "hose",
+                    "view": "hose",
+                    "join": "cut"
+                },
+                {
+                    "on": "they",
+                    "t": 4.792,
+                    "picture": "trainfront",
+                    "view": "trainfront",
+                    "join": "cut"
+                },
+                {
+                    "on": "So",
+                    "t": 6.926,
+                    "picture": "top",
+                    "view": "top",
+                    "join": "whip"
+                }
+            ],
+            "sfx": [],
+            "start": 0.2,
+            "duration": 9.185,
+            "end": 9.385,
+            "word_count": 32,
+            "captions": [
+                {
+                    "word": "If",
+                    "start": 0.2,
+                    "end": 0.357,
+                    "bold": false
+                },
+                {
+                    "word": "an",
+                    "start": 0.357,
+                    "end": 0.514,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 0.514,
+                    "end": 0.71,
+                    "bold": false
+                },
+                {
+                    "word": "hose",
+                    "start": 0.71,
+                    "end": 0.946,
+                    "bold": false
+                },
+                {
+                    "word": "snaps",
+                    "start": 0.946,
+                    "end": 1.22,
+                    "bold": true
+                },
+                {
+                    "word": "on",
+                    "start": 1.22,
+                    "end": 1.377,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 1.377,
+                    "end": 1.495,
+                    "bold": false
+                },
+                {
+                    "word": "mile-long",
+                    "start": 1.495,
+                    "end": 1.888,
+                    "bold": false
+                },
+                {
+                    "word": "freight",
+                    "start": 1.888,
+                    "end": 2.241,
+                    "bold": false
+                },
+                {
+                    "word": "train,",
+                    "start": 2.241,
+                    "end": 2.673,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 2.673,
+                    "end": 2.869,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 2.869,
+                    "end": 3.183,
+                    "bold": false
+                },
+                {
+                    "word": "just",
+                    "start": 3.183,
+                    "end": 3.418,
+                    "bold": false
+                },
+                {
+                    "word": "fail,",
+                    "start": 3.418,
+                    "end": 3.811,
+                    "bold": true
+                },
+                {
+                    "word": "right?",
+                    "start": 3.811,
+                    "end": 4.086,
+                    "bold": false
+                },
+                {
+                    "word": "Wrong,",
+                    "start": 4.286,
+                    "end": 4.792,
+                    "bold": false
+                },
+                {
+                    "word": "they",
+                    "start": 4.792,
+                    "end": 5.068,
+                    "bold": false
+                },
+                {
+                    "word": "slam",
+                    "start": 5.068,
+                    "end": 5.345,
+                    "bold": true
+                },
+                {
+                    "word": "on",
+                    "start": 5.345,
+                    "end": 5.529,
+                    "bold": false
+                },
+                {
+                    "word": "at",
+                    "start": 5.529,
+                    "end": 5.713,
+                    "bold": false
+                },
+                {
+                    "word": "every",
+                    "start": 5.713,
+                    "end": 6.035,
+                    "bold": false
+                },
+                {
+                    "word": "car",
+                    "start": 6.035,
+                    "end": 6.266,
+                    "bold": false
+                },
+                {
+                    "word": "at",
+                    "start": 6.266,
+                    "end": 6.45,
+                    "bold": false
+                },
+                {
+                    "word": "once.",
+                    "start": 6.45,
+                    "end": 6.726,
+                    "bold": false
+                },
+                {
+                    "word": "So",
+                    "start": 6.926,
+                    "end": 7.122,
+                    "bold": false
+                },
+                {
+                    "word": "how",
+                    "start": 7.122,
+                    "end": 7.368,
+                    "bold": false
+                },
+                {
+                    "word": "does",
+                    "start": 7.368,
+                    "end": 7.662,
+                    "bold": false
+                },
+                {
+                    "word": "losing",
+                    "start": 7.662,
+                    "end": 8.055,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 8.055,
+                    "end": 8.3,
+                    "bold": false
+                },
+                {
+                    "word": "stop",
+                    "start": 8.3,
+                    "end": 8.595,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 8.595,
+                    "end": 8.742,
+                    "bold": false
+                },
+                {
+                    "word": "train?",
+                    "start": 8.742,
+                    "end": 9.085,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S02_myth",
+            "beat": "myth",
+            "narration": "Most people picture a bicycle pump. The engineer pushes air down a pipe, it fills a cylinder under each car, and the cylinder shoves brake shoes onto the wheels. That is a straight air brake, and the first air brakes worked this way. But when the hose snaps, the air escapes, nothing pushes, and the brakes let go.",
+            "emphasis": [
+                "pump",
+                "straight",
+                "snaps",
+                "let"
+            ],
+            "views": [
+                "trainfront",
+                "under",
+                "pipe",
+                "cyl",
+                "shoe",
+                "hose",
+                "under",
+                "wide"
+            ],
+            "overlays": [
+                {
+                    "on": "straight",
+                    "kind": "sticker",
+                    "text": "STRAIGHT AIR BRAKE",
+                    "anchor": "pipe",
+                    "color": "orange"
+                },
+                {
+                    "on": "snaps",
+                    "kind": "x",
+                    "text": ""
+                }
+            ],
+            "shots": [
+                {
+                    "on": "Most",
+                    "t": 9.385,
+                    "picture": "trainfront",
+                    "view": "trainfront",
+                    "join": "whip"
+                },
+                {
+                    "on": "The",
+                    "t": 11.674,
+                    "picture": "under",
+                    "view": "under",
+                    "join": "whip"
+                },
+                {
+                    "on": "it",
+                    "t": 13.629,
+                    "picture": "pipe",
+                    "view": "pipe",
+                    "join": "cut"
+                },
+                {
+                    "on": "and",
+                    "t": 15.541,
+                    "picture": "cyl",
+                    "view": "cyl",
+                    "join": "cut"
+                },
+                {
+                    "on": "wheels.",
+                    "t": 17.746,
+                    "picture": "shoe",
+                    "view": "shoe",
+                    "join": "cut"
+                },
+                {
+                    "on": "straight",
+                    "t": 18.793,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "and",
+                    "t": 19.823,
+                    "picture": "hose",
+                    "view": "hose",
+                    "join": "cut"
+                },
+                {
+                    "on": "But",
+                    "t": 21.963,
+                    "picture": "under",
+                    "view": "under",
+                    "join": "whip"
+                },
+                {
+                    "on": "nothing",
+                    "t": 23.981,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                }
+            ],
+            "sfx": [],
+            "start": 9.385,
+            "duration": 16.626,
+            "end": 26.011,
+            "word_count": 58,
+            "captions": [
+                {
+                    "word": "Most",
+                    "start": 9.385,
+                    "end": 9.691,
+                    "bold": false
+                },
+                {
+                    "word": "people",
+                    "start": 9.691,
+                    "end": 10.099,
+                    "bold": false
+                },
+                {
+                    "word": "picture",
+                    "start": 10.099,
+                    "end": 10.557,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 10.557,
+                    "end": 10.71,
+                    "bold": false
+                },
+                {
+                    "word": "bicycle",
+                    "start": 10.71,
+                    "end": 11.168,
+                    "bold": false
+                },
+                {
+                    "word": "pump.",
+                    "start": 11.168,
+                    "end": 11.474,
+                    "bold": true
+                },
+                {
+                    "word": "The",
+                    "start": 11.674,
+                    "end": 11.882,
+                    "bold": false
+                },
+                {
+                    "word": "engineer",
+                    "start": 11.882,
+                    "end": 12.298,
+                    "bold": false
+                },
+                {
+                    "word": "pushes",
+                    "start": 12.298,
+                    "end": 12.63,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 12.63,
+                    "end": 12.838,
+                    "bold": false
+                },
+                {
+                    "word": "down",
+                    "start": 12.838,
+                    "end": 13.088,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 13.088,
+                    "end": 13.213,
+                    "bold": false
+                },
+                {
+                    "word": "pipe,",
+                    "start": 13.213,
+                    "end": 13.629,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 13.629,
+                    "end": 13.795,
+                    "bold": false
+                },
+                {
+                    "word": "fills",
+                    "start": 13.795,
+                    "end": 14.086,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 14.086,
+                    "end": 14.211,
+                    "bold": false
+                },
+                {
+                    "word": "cylinder",
+                    "start": 14.211,
+                    "end": 14.627,
+                    "bold": false
+                },
+                {
+                    "word": "under",
+                    "start": 14.627,
+                    "end": 14.918,
+                    "bold": false
+                },
+                {
+                    "word": "each",
+                    "start": 14.918,
+                    "end": 15.167,
+                    "bold": false
+                },
+                {
+                    "word": "car,",
+                    "start": 15.167,
+                    "end": 15.541,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 15.541,
+                    "end": 15.749,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 15.749,
+                    "end": 15.957,
+                    "bold": false
+                },
+                {
+                    "word": "cylinder",
+                    "start": 15.957,
+                    "end": 16.373,
+                    "bold": false
+                },
+                {
+                    "word": "shoves",
+                    "start": 16.373,
+                    "end": 16.706,
+                    "bold": false
+                },
+                {
+                    "word": "brake",
+                    "start": 16.706,
+                    "end": 16.997,
+                    "bold": false
+                },
+                {
+                    "word": "shoes",
+                    "start": 16.997,
+                    "end": 17.288,
+                    "bold": false
+                },
+                {
+                    "word": "onto",
+                    "start": 17.288,
+                    "end": 17.538,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 17.538,
+                    "end": 17.746,
+                    "bold": false
+                },
+                {
+                    "word": "wheels.",
+                    "start": 17.746,
+                    "end": 18.078,
+                    "bold": false
+                },
+                {
+                    "word": "That",
+                    "start": 18.278,
+                    "end": 18.516,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 18.516,
+                    "end": 18.674,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 18.674,
+                    "end": 18.793,
+                    "bold": false
+                },
+                {
+                    "word": "straight",
+                    "start": 18.793,
+                    "end": 19.189,
+                    "bold": true
+                },
+                {
+                    "word": "air",
+                    "start": 19.189,
+                    "end": 19.387,
+                    "bold": false
+                },
+                {
+                    "word": "brake,",
+                    "start": 19.387,
+                    "end": 19.823,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 19.823,
+                    "end": 20.021,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 20.021,
+                    "end": 20.219,
+                    "bold": false
+                },
+                {
+                    "word": "first",
+                    "start": 20.219,
+                    "end": 20.496,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 20.496,
+                    "end": 20.694,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 20.694,
+                    "end": 21.011,
+                    "bold": false
+                },
+                {
+                    "word": "worked",
+                    "start": 21.011,
+                    "end": 21.327,
+                    "bold": false
+                },
+                {
+                    "word": "this",
+                    "start": 21.327,
+                    "end": 21.565,
+                    "bold": false
+                },
+                {
+                    "word": "way.",
+                    "start": 21.565,
+                    "end": 21.763,
+                    "bold": false
+                },
+                {
+                    "word": "But",
+                    "start": 21.963,
+                    "end": 22.143,
+                    "bold": false
+                },
+                {
+                    "word": "when",
+                    "start": 22.143,
+                    "end": 22.36,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 22.36,
+                    "end": 22.54,
+                    "bold": false
+                },
+                {
+                    "word": "hose",
+                    "start": 22.54,
+                    "end": 22.756,
+                    "bold": false
+                },
+                {
+                    "word": "snaps,",
+                    "start": 22.756,
+                    "end": 23.152,
+                    "bold": true
+                },
+                {
+                    "word": "the",
+                    "start": 23.152,
+                    "end": 23.333,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 23.333,
+                    "end": 23.513,
+                    "bold": false
+                },
+                {
+                    "word": "escapes,",
+                    "start": 23.513,
+                    "end": 23.981,
+                    "bold": false
+                },
+                {
+                    "word": "nothing",
+                    "start": 23.981,
+                    "end": 24.306,
+                    "bold": false
+                },
+                {
+                    "word": "pushes,",
+                    "start": 24.306,
+                    "end": 24.738,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 24.738,
+                    "end": 24.918,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 24.918,
+                    "end": 25.098,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 25.098,
+                    "end": 25.387,
+                    "bold": false
+                },
+                {
+                    "word": "let",
+                    "start": 25.387,
+                    "end": 25.567,
+                    "bold": true
+                },
+                {
+                    "word": "go.",
+                    "start": 25.567,
+                    "end": 25.711,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S03_flip",
+            "beat": "flip",
+            "narration": "So George Westinghouse flipped the logic. In his automatic brake, a pipe full of air means brakes off. Air does not push the brakes on, it holds them off. That pipe runs the whole train, and it is called the brake pipe, held at around ninety pounds per square inch.",
+            "emphasis": [
+                "flipped",
+                "off",
+                "holds"
+            ],
+            "views": [
+                "portrait",
+                "pipe",
+                "under",
+                "pipe",
+                "top",
+                "pipe"
+            ],
+            "overlays": [
+                {
+                    "on": "called",
+                    "kind": "sticker",
+                    "text": "BRAKE PIPE",
+                    "anchor": "pipe",
+                    "color": "blue"
+                },
+                {
+                    "on": "ninety",
+                    "kind": "pill",
+                    "text": "90 PSI",
+                    "anchor": "pipe"
+                },
+                {
+                    "on": "off",
+                    "kind": "sticker",
+                    "text": "AIR IN = BRAKES OFF",
+                    "anchor": "cyl",
+                    "color": "green"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "So",
+                    "t": 26.011,
+                    "picture": "portrait",
+                    "view": "portrait",
+                    "join": "whip"
+                },
+                {
+                    "on": "In",
+                    "t": 28.521,
+                    "picture": "pipe",
+                    "view": "pipe",
+                    "join": "whip"
+                },
+                {
+                    "on": "air",
+                    "t": 30.601,
+                    "picture": "under",
+                    "view": "under",
+                    "join": "cut"
+                },
+                {
+                    "on": "off.",
+                    "t": 31.433,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "the",
+                    "t": 32.724,
+                    "picture": "pipe",
+                    "view": "pipe",
+                    "join": "cut"
+                },
+                {
+                    "on": "That",
+                    "t": 34.651,
+                    "picture": "top",
+                    "view": "top",
+                    "join": "whip"
+                },
+                {
+                    "on": "called",
+                    "t": 36.696,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "brake",
+                    "t": 37.188,
+                    "picture": "pipe",
+                    "view": "pipe",
+                    "join": "cut"
+                },
+                {
+                    "on": "ninety",
+                    "t": 38.514,
+                    "picture": "portrait",
+                    "view": "portrait",
+                    "join": "cut"
+                },
+                {
+                    "on": "ninety",
+                    "t": 38.514,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                }
+            ],
+            "sfx": [],
+            "start": 26.011,
+            "duration": 14.128,
+            "end": 40.139,
+            "word_count": 50,
+            "captions": [
+                {
+                    "word": "So",
+                    "start": 26.011,
+                    "end": 26.208,
+                    "bold": false
+                },
+                {
+                    "word": "George",
+                    "start": 26.208,
+                    "end": 26.601,
+                    "bold": false
+                },
+                {
+                    "word": "Westinghouse",
+                    "start": 26.601,
+                    "end": 27.289,
+                    "bold": false
+                },
+                {
+                    "word": "flipped",
+                    "start": 27.289,
+                    "end": 27.731,
+                    "bold": true
+                },
+                {
+                    "word": "the",
+                    "start": 27.731,
+                    "end": 27.977,
+                    "bold": false
+                },
+                {
+                    "word": "logic.",
+                    "start": 27.977,
+                    "end": 28.321,
+                    "bold": false
+                },
+                {
+                    "word": "In",
+                    "start": 28.521,
+                    "end": 28.688,
+                    "bold": false
+                },
+                {
+                    "word": "his",
+                    "start": 28.688,
+                    "end": 28.896,
+                    "bold": false
+                },
+                {
+                    "word": "automatic",
+                    "start": 28.896,
+                    "end": 29.353,
+                    "bold": false
+                },
+                {
+                    "word": "brake,",
+                    "start": 29.353,
+                    "end": 29.811,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 29.811,
+                    "end": 29.936,
+                    "bold": false
+                },
+                {
+                    "word": "pipe",
+                    "start": 29.936,
+                    "end": 30.185,
+                    "bold": false
+                },
+                {
+                    "word": "full",
+                    "start": 30.185,
+                    "end": 30.435,
+                    "bold": false
+                },
+                {
+                    "word": "of",
+                    "start": 30.435,
+                    "end": 30.601,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 30.601,
+                    "end": 30.809,
+                    "bold": false
+                },
+                {
+                    "word": "means",
+                    "start": 30.809,
+                    "end": 31.1,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 31.1,
+                    "end": 31.433,
+                    "bold": false
+                },
+                {
+                    "word": "off.",
+                    "start": 31.433,
+                    "end": 31.641,
+                    "bold": true
+                },
+                {
+                    "word": "Air",
+                    "start": 31.841,
+                    "end": 32.042,
+                    "bold": false
+                },
+                {
+                    "word": "does",
+                    "start": 32.042,
+                    "end": 32.283,
+                    "bold": false
+                },
+                {
+                    "word": "not",
+                    "start": 32.283,
+                    "end": 32.484,
+                    "bold": false
+                },
+                {
+                    "word": "push",
+                    "start": 32.484,
+                    "end": 32.724,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 32.724,
+                    "end": 32.925,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 32.925,
+                    "end": 33.246,
+                    "bold": false
+                },
+                {
+                    "word": "on,",
+                    "start": 33.246,
+                    "end": 33.568,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 33.568,
+                    "end": 33.728,
+                    "bold": false
+                },
+                {
+                    "word": "holds",
+                    "start": 33.728,
+                    "end": 34.009,
+                    "bold": true
+                },
+                {
+                    "word": "them",
+                    "start": 34.009,
+                    "end": 34.25,
+                    "bold": false
+                },
+                {
+                    "word": "off.",
+                    "start": 34.25,
+                    "end": 34.451,
+                    "bold": true
+                },
+                {
+                    "word": "That",
+                    "start": 34.651,
+                    "end": 34.878,
+                    "bold": false
+                },
+                {
+                    "word": "pipe",
+                    "start": 34.878,
+                    "end": 35.106,
+                    "bold": false
+                },
+                {
+                    "word": "runs",
+                    "start": 35.106,
+                    "end": 35.333,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 35.333,
+                    "end": 35.522,
+                    "bold": false
+                },
+                {
+                    "word": "whole",
+                    "start": 35.522,
+                    "end": 35.787,
+                    "bold": false
+                },
+                {
+                    "word": "train,",
+                    "start": 35.787,
+                    "end": 36.204,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 36.204,
+                    "end": 36.393,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 36.393,
+                    "end": 36.545,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 36.545,
+                    "end": 36.696,
+                    "bold": false
+                },
+                {
+                    "word": "called",
+                    "start": 36.696,
+                    "end": 36.999,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 36.999,
+                    "end": 37.188,
+                    "bold": false
+                },
+                {
+                    "word": "brake",
+                    "start": 37.188,
+                    "end": 37.453,
+                    "bold": false
+                },
+                {
+                    "word": "pipe,",
+                    "start": 37.453,
+                    "end": 37.832,
+                    "bold": false
+                },
+                {
+                    "word": "held",
+                    "start": 37.832,
+                    "end": 38.059,
+                    "bold": false
+                },
+                {
+                    "word": "at",
+                    "start": 38.059,
+                    "end": 38.211,
+                    "bold": false
+                },
+                {
+                    "word": "around",
+                    "start": 38.211,
+                    "end": 38.514,
+                    "bold": false
+                },
+                {
+                    "word": "ninety",
+                    "start": 38.514,
+                    "end": 38.817,
+                    "bold": false
+                },
+                {
+                    "word": "pounds",
+                    "start": 38.817,
+                    "end": 39.12,
+                    "bold": false
+                },
+                {
+                    "word": "per",
+                    "start": 39.12,
+                    "end": 39.309,
+                    "bold": false
+                },
+                {
+                    "word": "square",
+                    "start": 39.309,
+                    "end": 39.612,
+                    "bold": false
+                },
+                {
+                    "word": "inch.",
+                    "start": 39.612,
+                    "end": 39.839,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S04_parts",
+            "beat": "parts",
+            "narration": "Under every car sits its own tank of stored air, the reservoir, and between the tank and the pipe sits the control valve. While the pipe is full, the valve seals the tank and tops it up. Think of the valve as a referee, watching the pipe on one side and the tank on the other.",
+            "emphasis": [
+                "reservoir",
+                "control",
+                "referee"
+            ],
+            "views": [
+                "under",
+                "tank",
+                "valve",
+                "valve",
+                "tank",
+                "pipe"
+            ],
+            "overlays": [
+                {
+                    "on": "reservoir",
+                    "kind": "sticker",
+                    "text": "RESERVOIR",
+                    "anchor": "tank",
+                    "color": "orange"
+                },
+                {
+                    "on": "control",
+                    "kind": "sticker",
+                    "text": "CONTROL VALVE",
+                    "anchor": "valve",
+                    "color": "blue"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "Under",
+                    "t": 40.139,
+                    "picture": "under",
+                    "view": "under",
+                    "join": "whip"
+                },
+                {
+                    "on": "air,",
+                    "t": 42.37,
+                    "picture": "tank",
+                    "view": "tank",
+                    "join": "cut"
+                },
+                {
+                    "on": "reservoir,",
+                    "t": 42.96,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "pipe",
+                    "t": 45.065,
+                    "picture": "valve",
+                    "view": "valve",
+                    "join": "cut"
+                },
+                {
+                    "on": "control",
+                    "t": 45.78,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "is",
+                    "t": 47.327,
+                    "picture": "valve",
+                    "view": "valve",
+                    "join": "cut"
+                },
+                {
+                    "on": "it",
+                    "t": 49.385,
+                    "picture": "tank",
+                    "view": "tank",
+                    "join": "cut"
+                },
+                {
+                    "on": "watching",
+                    "t": 51.634,
+                    "picture": "pipe",
+                    "view": "pipe",
+                    "join": "cut"
+                },
+                {
+                    "on": "and",
+                    "t": 53.099,
+                    "picture": "under",
+                    "view": "under",
+                    "join": "cut"
+                }
+            ],
+            "sfx": [],
+            "start": 40.139,
+            "duration": 14.562,
+            "end": 54.701,
+            "word_count": 56,
+            "captions": [
+                {
+                    "word": "Under",
+                    "start": 40.139,
+                    "end": 40.434,
+                    "bold": false
+                },
+                {
+                    "word": "every",
+                    "start": 40.434,
+                    "end": 40.728,
+                    "bold": false
+                },
+                {
+                    "word": "car",
+                    "start": 40.728,
+                    "end": 40.939,
+                    "bold": false
+                },
+                {
+                    "word": "sits",
+                    "start": 40.939,
+                    "end": 41.192,
+                    "bold": false
+                },
+                {
+                    "word": "its",
+                    "start": 41.192,
+                    "end": 41.402,
+                    "bold": false
+                },
+                {
+                    "word": "own",
+                    "start": 41.402,
+                    "end": 41.613,
+                    "bold": false
+                },
+                {
+                    "word": "tank",
+                    "start": 41.613,
+                    "end": 41.865,
+                    "bold": false
+                },
+                {
+                    "word": "of",
+                    "start": 41.865,
+                    "end": 42.034,
+                    "bold": false
+                },
+                {
+                    "word": "stored",
+                    "start": 42.034,
+                    "end": 42.37,
+                    "bold": false
+                },
+                {
+                    "word": "air,",
+                    "start": 42.37,
+                    "end": 42.749,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 42.749,
+                    "end": 42.96,
+                    "bold": false
+                },
+                {
+                    "word": "reservoir,",
+                    "start": 42.96,
+                    "end": 43.591,
+                    "bold": true
+                },
+                {
+                    "word": "and",
+                    "start": 43.591,
+                    "end": 43.802,
+                    "bold": false
+                },
+                {
+                    "word": "between",
+                    "start": 43.802,
+                    "end": 44.181,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 44.181,
+                    "end": 44.391,
+                    "bold": false
+                },
+                {
+                    "word": "tank",
+                    "start": 44.391,
+                    "end": 44.644,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 44.644,
+                    "end": 44.854,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 44.854,
+                    "end": 45.065,
+                    "bold": false
+                },
+                {
+                    "word": "pipe",
+                    "start": 45.065,
+                    "end": 45.317,
+                    "bold": false
+                },
+                {
+                    "word": "sits",
+                    "start": 45.317,
+                    "end": 45.57,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 45.57,
+                    "end": 45.78,
+                    "bold": false
+                },
+                {
+                    "word": "control",
+                    "start": 45.78,
+                    "end": 46.159,
+                    "bold": true
+                },
+                {
+                    "word": "valve.",
+                    "start": 46.159,
+                    "end": 46.454,
+                    "bold": false
+                },
+                {
+                    "word": "While",
+                    "start": 46.654,
+                    "end": 46.916,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 46.916,
+                    "end": 47.103,
+                    "bold": false
+                },
+                {
+                    "word": "pipe",
+                    "start": 47.103,
+                    "end": 47.327,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 47.327,
+                    "end": 47.477,
+                    "bold": false
+                },
+                {
+                    "word": "full,",
+                    "start": 47.477,
+                    "end": 47.851,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 47.851,
+                    "end": 48.038,
+                    "bold": false
+                },
+                {
+                    "word": "valve",
+                    "start": 48.038,
+                    "end": 48.3,
+                    "bold": false
+                },
+                {
+                    "word": "seals",
+                    "start": 48.3,
+                    "end": 48.562,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 48.562,
+                    "end": 48.749,
+                    "bold": false
+                },
+                {
+                    "word": "tank",
+                    "start": 48.749,
+                    "end": 48.973,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 48.973,
+                    "end": 49.16,
+                    "bold": false
+                },
+                {
+                    "word": "tops",
+                    "start": 49.16,
+                    "end": 49.385,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 49.385,
+                    "end": 49.534,
+                    "bold": false
+                },
+                {
+                    "word": "up.",
+                    "start": 49.534,
+                    "end": 49.684,
+                    "bold": false
+                },
+                {
+                    "word": "Think",
+                    "start": 49.884,
+                    "end": 50.169,
+                    "bold": false
+                },
+                {
+                    "word": "of",
+                    "start": 50.169,
+                    "end": 50.331,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 50.331,
+                    "end": 50.535,
+                    "bold": false
+                },
+                {
+                    "word": "valve",
+                    "start": 50.535,
+                    "end": 50.82,
+                    "bold": false
+                },
+                {
+                    "word": "as",
+                    "start": 50.82,
+                    "end": 50.983,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 50.983,
+                    "end": 51.105,
+                    "bold": false
+                },
+                {
+                    "word": "referee,",
+                    "start": 51.105,
+                    "end": 51.634,
+                    "bold": true
+                },
+                {
+                    "word": "watching",
+                    "start": 51.634,
+                    "end": 52.041,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 52.041,
+                    "end": 52.244,
+                    "bold": false
+                },
+                {
+                    "word": "pipe",
+                    "start": 52.244,
+                    "end": 52.489,
+                    "bold": false
+                },
+                {
+                    "word": "on",
+                    "start": 52.489,
+                    "end": 52.651,
+                    "bold": false
+                },
+                {
+                    "word": "one",
+                    "start": 52.651,
+                    "end": 52.855,
+                    "bold": false
+                },
+                {
+                    "word": "side",
+                    "start": 52.855,
+                    "end": 53.099,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 53.099,
+                    "end": 53.303,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 53.303,
+                    "end": 53.506,
+                    "bold": false
+                },
+                {
+                    "word": "tank",
+                    "start": 53.506,
+                    "end": 53.75,
+                    "bold": false
+                },
+                {
+                    "word": "on",
+                    "start": 53.75,
+                    "end": 53.913,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 53.913,
+                    "end": 54.117,
+                    "bold": false
+                },
+                {
+                    "word": "other.",
+                    "start": 54.117,
+                    "end": 54.401,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S05_snap",
+            "beat": "snap",
+            "narration": "Now the hose snaps and the pipe pressure falls. The tank is suddenly stronger than the pipe, so the referee flips. Stored air rushes into the brake cylinder, the piston shoves out, and the shoes clamp the wheels. No power, no signal, no driver needed. Losing air is the signal.",
+            "emphasis": [
+                "snaps",
+                "flips",
+                "clamp",
+                "signal"
+            ],
+            "views": [
+                "hose",
+                "valve",
+                "tank",
+                "cyl",
+                "shoe",
+                "wheel",
+                "wide"
+            ],
+            "overlays": [
+                {
+                    "on": "pressure",
+                    "kind": "gauge",
+                    "text": "PSI"
+                },
+                {
+                    "on": "clamp",
+                    "kind": "flash",
+                    "text": ""
+                },
+                {
+                    "on": "driver",
+                    "kind": "x",
+                    "text": ""
+                },
+                {
+                    "on": "snaps",
+                    "kind": "arrow",
+                    "text": "HOSE SNAPS",
+                    "anchor": "hose"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "Now",
+                    "t": 54.701,
+                    "picture": "hose",
+                    "view": "hose",
+                    "join": "whip"
+                },
+                {
+                    "on": "pressure",
+                    "t": 56.397,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "falls.",
+                    "t": 56.831,
+                    "picture": "valve",
+                    "view": "valve",
+                    "join": "cut"
+                },
+                {
+                    "on": "pipe,",
+                    "t": 59.202,
+                    "picture": "tank",
+                    "view": "tank",
+                    "join": "cut"
+                },
+                {
+                    "on": "rushes",
+                    "t": 61.332,
+                    "picture": "cyl",
+                    "view": "cyl",
+                    "join": "cut"
+                },
+                {
+                    "on": "shoves",
+                    "t": 63.41,
+                    "picture": "shoe",
+                    "view": "shoe",
+                    "join": "cut"
+                },
+                {
+                    "on": "No",
+                    "t": 65.727,
+                    "picture": "wheel",
+                    "view": "wheel",
+                    "join": "whip"
+                },
+                {
+                    "on": "Losing",
+                    "t": 68.326,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "whip"
+                }
+            ],
+            "sfx": [],
+            "start": 54.701,
+            "duration": 15.618,
+            "end": 70.319,
+            "word_count": 50,
+            "captions": [
+                {
+                    "word": "Now",
+                    "start": 54.701,
+                    "end": 54.919,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 54.919,
+                    "end": 55.136,
+                    "bold": false
+                },
+                {
+                    "word": "hose",
+                    "start": 55.136,
+                    "end": 55.397,
+                    "bold": false
+                },
+                {
+                    "word": "snaps",
+                    "start": 55.397,
+                    "end": 55.701,
+                    "bold": true
+                },
+                {
+                    "word": "and",
+                    "start": 55.701,
+                    "end": 55.919,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 55.919,
+                    "end": 56.136,
+                    "bold": false
+                },
+                {
+                    "word": "pipe",
+                    "start": 56.136,
+                    "end": 56.397,
+                    "bold": false
+                },
+                {
+                    "word": "pressure",
+                    "start": 56.397,
+                    "end": 56.831,
+                    "bold": false
+                },
+                {
+                    "word": "falls.",
+                    "start": 56.831,
+                    "end": 57.136,
+                    "bold": false
+                },
+                {
+                    "word": "The",
+                    "start": 57.336,
+                    "end": 57.538,
+                    "bold": false
+                },
+                {
+                    "word": "tank",
+                    "start": 57.538,
+                    "end": 57.782,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 57.782,
+                    "end": 57.944,
+                    "bold": false
+                },
+                {
+                    "word": "suddenly",
+                    "start": 57.944,
+                    "end": 58.35,
+                    "bold": false
+                },
+                {
+                    "word": "stronger",
+                    "start": 58.35,
+                    "end": 58.756,
+                    "bold": false
+                },
+                {
+                    "word": "than",
+                    "start": 58.756,
+                    "end": 58.999,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 58.999,
+                    "end": 59.202,
+                    "bold": false
+                },
+                {
+                    "word": "pipe,",
+                    "start": 59.202,
+                    "end": 59.608,
+                    "bold": false
+                },
+                {
+                    "word": "so",
+                    "start": 59.608,
+                    "end": 59.77,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 59.77,
+                    "end": 59.973,
+                    "bold": false
+                },
+                {
+                    "word": "referee",
+                    "start": 59.973,
+                    "end": 60.338,
+                    "bold": false
+                },
+                {
+                    "word": "flips.",
+                    "start": 60.338,
+                    "end": 60.622,
+                    "bold": true
+                },
+                {
+                    "word": "Stored",
+                    "start": 60.822,
+                    "end": 61.136,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 61.136,
+                    "end": 61.332,
+                    "bold": false
+                },
+                {
+                    "word": "rushes",
+                    "start": 61.332,
+                    "end": 61.646,
+                    "bold": false
+                },
+                {
+                    "word": "into",
+                    "start": 61.646,
+                    "end": 61.881,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 61.881,
+                    "end": 62.077,
+                    "bold": false
+                },
+                {
+                    "word": "brake",
+                    "start": 62.077,
+                    "end": 62.351,
+                    "bold": false
+                },
+                {
+                    "word": "cylinder,",
+                    "start": 62.351,
+                    "end": 62.9,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 62.9,
+                    "end": 63.096,
+                    "bold": false
+                },
+                {
+                    "word": "piston",
+                    "start": 63.096,
+                    "end": 63.41,
+                    "bold": false
+                },
+                {
+                    "word": "shoves",
+                    "start": 63.41,
+                    "end": 63.724,
+                    "bold": false
+                },
+                {
+                    "word": "out,",
+                    "start": 63.724,
+                    "end": 64.077,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 64.077,
+                    "end": 64.273,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 64.273,
+                    "end": 64.469,
+                    "bold": false
+                },
+                {
+                    "word": "shoes",
+                    "start": 64.469,
+                    "end": 64.743,
+                    "bold": false
+                },
+                {
+                    "word": "clamp",
+                    "start": 64.743,
+                    "end": 65.018,
+                    "bold": true
+                },
+                {
+                    "word": "the",
+                    "start": 65.018,
+                    "end": 65.214,
+                    "bold": false
+                },
+                {
+                    "word": "wheels.",
+                    "start": 65.214,
+                    "end": 65.527,
+                    "bold": false
+                },
+                {
+                    "word": "No",
+                    "start": 65.727,
+                    "end": 65.916,
+                    "bold": false
+                },
+                {
+                    "word": "power,",
+                    "start": 65.916,
+                    "end": 66.433,
+                    "bold": false
+                },
+                {
+                    "word": "no",
+                    "start": 66.433,
+                    "end": 66.621,
+                    "bold": false
+                },
+                {
+                    "word": "signal,",
+                    "start": 66.621,
+                    "end": 67.185,
+                    "bold": true
+                },
+                {
+                    "word": "no",
+                    "start": 67.185,
+                    "end": 67.373,
+                    "bold": false
+                },
+                {
+                    "word": "driver",
+                    "start": 67.373,
+                    "end": 67.75,
+                    "bold": false
+                },
+                {
+                    "word": "needed.",
+                    "start": 67.75,
+                    "end": 68.126,
+                    "bold": false
+                },
+                {
+                    "word": "Losing",
+                    "start": 68.326,
+                    "end": 68.777,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 68.777,
+                    "end": 69.06,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 69.06,
+                    "end": 69.285,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 69.285,
+                    "end": 69.568,
+                    "bold": false
+                },
+                {
+                    "word": "signal.",
+                    "start": 69.568,
+                    "end": 70.019,
+                    "bold": true
+                }
+            ]
+        },
+        {
+            "id": "S06_wave",
+            "beat": "wave",
+            "narration": "And it happens on every car at once, because every car shares the pipe. Pressure drops along the train from front to back and each valve responds in turn. Drop it slowly and you get a gentle stop. Drop it fast, and the valves go to emergency, dumping the whole tank into the cylinder.",
+            "emphasis": [
+                "every",
+                "slowly",
+                "emergency"
+            ],
+            "views": [
+                "top",
+                "wide",
+                "under",
+                "trainfront",
+                "tank",
+                "cyl"
+            ],
+            "overlays": [
+                {
+                    "on": "slowly",
+                    "kind": "sticker",
+                    "text": "SERVICE BRAKING",
+                    "anchor": "train",
+                    "color": "green"
+                },
+                {
+                    "on": "emergency",
+                    "kind": "sticker",
+                    "text": "EMERGENCY",
+                    "anchor": "train",
+                    "color": "red"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "And",
+                    "t": 70.319,
+                    "picture": "top",
+                    "view": "top",
+                    "join": "whip"
+                },
+                {
+                    "on": "because",
+                    "t": 72.358,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                },
+                {
+                    "on": "Pressure",
+                    "t": 74.256,
+                    "picture": "under",
+                    "view": "under",
+                    "join": "whip"
+                },
+                {
+                    "on": "to",
+                    "t": 76.42,
+                    "picture": "trainfront",
+                    "view": "trainfront",
+                    "join": "cut"
+                },
+                {
+                    "on": "Drop",
+                    "t": 78.739,
+                    "picture": "tank",
+                    "view": "tank",
+                    "join": "whip"
+                },
+                {
+                    "on": "slowly",
+                    "t": 79.196,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "a",
+                    "t": 80.248,
+                    "picture": "cyl",
+                    "view": "cyl",
+                    "join": "cut"
+                },
+                {
+                    "on": "fast,",
+                    "t": 81.649,
+                    "picture": "top",
+                    "view": "top",
+                    "join": "cut"
+                },
+                {
+                    "on": "emergency,",
+                    "t": 83.171,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "dumping",
+                    "t": 83.805,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                }
+            ],
+            "sfx": [],
+            "start": 70.319,
+            "duration": 15.815,
+            "end": 86.134,
+            "word_count": 54,
+            "captions": [
+                {
+                    "word": "And",
+                    "start": 70.319,
+                    "end": 70.532,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 70.532,
+                    "end": 70.702,
+                    "bold": false
+                },
+                {
+                    "word": "happens",
+                    "start": 70.702,
+                    "end": 71.084,
+                    "bold": false
+                },
+                {
+                    "word": "on",
+                    "start": 71.084,
+                    "end": 71.254,
+                    "bold": false
+                },
+                {
+                    "word": "every",
+                    "start": 71.254,
+                    "end": 71.551,
+                    "bold": true
+                },
+                {
+                    "word": "car",
+                    "start": 71.551,
+                    "end": 71.763,
+                    "bold": false
+                },
+                {
+                    "word": "at",
+                    "start": 71.763,
+                    "end": 71.933,
+                    "bold": false
+                },
+                {
+                    "word": "once,",
+                    "start": 71.933,
+                    "end": 72.358,
+                    "bold": false
+                },
+                {
+                    "word": "because",
+                    "start": 72.358,
+                    "end": 72.74,
+                    "bold": false
+                },
+                {
+                    "word": "every",
+                    "start": 72.74,
+                    "end": 73.037,
+                    "bold": true
+                },
+                {
+                    "word": "car",
+                    "start": 73.037,
+                    "end": 73.25,
+                    "bold": false
+                },
+                {
+                    "word": "shares",
+                    "start": 73.25,
+                    "end": 73.589,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 73.589,
+                    "end": 73.802,
+                    "bold": false
+                },
+                {
+                    "word": "pipe.",
+                    "start": 73.802,
+                    "end": 74.056,
+                    "bold": false
+                },
+                {
+                    "word": "Pressure",
+                    "start": 74.256,
+                    "end": 74.698,
+                    "bold": false
+                },
+                {
+                    "word": "drops",
+                    "start": 74.698,
+                    "end": 75.007,
+                    "bold": false
+                },
+                {
+                    "word": "along",
+                    "start": 75.007,
+                    "end": 75.316,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 75.316,
+                    "end": 75.537,
+                    "bold": false
+                },
+                {
+                    "word": "train",
+                    "start": 75.537,
+                    "end": 75.846,
+                    "bold": false
+                },
+                {
+                    "word": "from",
+                    "start": 75.846,
+                    "end": 76.111,
+                    "bold": false
+                },
+                {
+                    "word": "front",
+                    "start": 76.111,
+                    "end": 76.42,
+                    "bold": false
+                },
+                {
+                    "word": "to",
+                    "start": 76.42,
+                    "end": 76.596,
+                    "bold": false
+                },
+                {
+                    "word": "back",
+                    "start": 76.596,
+                    "end": 76.861,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 76.861,
+                    "end": 77.082,
+                    "bold": false
+                },
+                {
+                    "word": "each",
+                    "start": 77.082,
+                    "end": 77.347,
+                    "bold": false
+                },
+                {
+                    "word": "valve",
+                    "start": 77.347,
+                    "end": 77.656,
+                    "bold": false
+                },
+                {
+                    "word": "responds",
+                    "start": 77.656,
+                    "end": 78.097,
+                    "bold": false
+                },
+                {
+                    "word": "in",
+                    "start": 78.097,
+                    "end": 78.274,
+                    "bold": false
+                },
+                {
+                    "word": "turn.",
+                    "start": 78.274,
+                    "end": 78.539,
+                    "bold": false
+                },
+                {
+                    "word": "Drop",
+                    "start": 78.739,
+                    "end": 79.013,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 79.013,
+                    "end": 79.196,
+                    "bold": false
+                },
+                {
+                    "word": "slowly",
+                    "start": 79.196,
+                    "end": 79.562,
+                    "bold": true
+                },
+                {
+                    "word": "and",
+                    "start": 79.562,
+                    "end": 79.791,
+                    "bold": false
+                },
+                {
+                    "word": "you",
+                    "start": 79.791,
+                    "end": 80.02,
+                    "bold": false
+                },
+                {
+                    "word": "get",
+                    "start": 80.02,
+                    "end": 80.248,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 80.248,
+                    "end": 80.385,
+                    "bold": false
+                },
+                {
+                    "word": "gentle",
+                    "start": 80.385,
+                    "end": 80.751,
+                    "bold": false
+                },
+                {
+                    "word": "stop.",
+                    "start": 80.751,
+                    "end": 81.026,
+                    "bold": false
+                },
+                {
+                    "word": "Drop",
+                    "start": 81.226,
+                    "end": 81.48,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 81.48,
+                    "end": 81.649,
+                    "bold": false
+                },
+                {
+                    "word": "fast,",
+                    "start": 81.649,
+                    "end": 82.071,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 82.071,
+                    "end": 82.283,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 82.283,
+                    "end": 82.494,
+                    "bold": false
+                },
+                {
+                    "word": "valves",
+                    "start": 82.494,
+                    "end": 82.832,
+                    "bold": false
+                },
+                {
+                    "word": "go",
+                    "start": 82.832,
+                    "end": 83.001,
+                    "bold": false
+                },
+                {
+                    "word": "to",
+                    "start": 83.001,
+                    "end": 83.171,
+                    "bold": false
+                },
+                {
+                    "word": "emergency,",
+                    "start": 83.171,
+                    "end": 83.805,
+                    "bold": true
+                },
+                {
+                    "word": "dumping",
+                    "start": 83.805,
+                    "end": 84.185,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 84.185,
+                    "end": 84.397,
+                    "bold": false
+                },
+                {
+                    "word": "whole",
+                    "start": 84.397,
+                    "end": 84.692,
+                    "bold": false
+                },
+                {
+                    "word": "tank",
+                    "start": 84.692,
+                    "end": 84.946,
+                    "bold": false
+                },
+                {
+                    "word": "into",
+                    "start": 84.946,
+                    "end": 85.2,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 85.2,
+                    "end": 85.411,
+                    "bold": false
+                },
+                {
+                    "word": "cylinder.",
+                    "start": 85.411,
+                    "end": 85.834,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S07_rules",
+            "beat": "rules",
+            "narration": "Federal rules say an emergency must be irretrievable, so once it starts it cannot be undone until the train stops, and a train line that pulls apart must trigger one. That is why a train that breaks in two does not run away. The hoses tear loose, and both halves clamp down by themselves.",
+            "emphasis": [
+                "irretrievable",
+                "breaks",
+                "both"
+            ],
+            "views": [
+                "portrait",
+                "top",
+                "split",
+                "hose",
+                "split",
+                "wide"
+            ],
+            "overlays": [
+                {
+                    "on": "irretrievable",
+                    "kind": "sticker",
+                    "text": "NO UNDO",
+                    "anchor": "train",
+                    "color": "red"
+                },
+                {
+                    "on": "tear",
+                    "kind": "flash",
+                    "text": ""
+                },
+                {
+                    "on": "tear",
+                    "kind": "arrow",
+                    "text": "HOSES TEAR APART",
+                    "anchor": "hose"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "Federal",
+                    "t": 86.134,
+                    "picture": "portrait",
+                    "view": "portrait",
+                    "join": "whip"
+                },
+                {
+                    "on": "irretrievable,",
+                    "t": 88.126,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "so",
+                    "t": 88.948,
+                    "picture": "top",
+                    "view": "top",
+                    "join": "cut"
+                },
+                {
+                    "on": "the",
+                    "t": 91.243,
+                    "picture": "split",
+                    "view": "split",
+                    "join": "cut"
+                },
+                {
+                    "on": "pulls",
+                    "t": 93.408,
+                    "picture": "hose",
+                    "view": "hose",
+                    "join": "cut"
+                },
+                {
+                    "on": "why",
+                    "t": 95.492,
+                    "picture": "split",
+                    "view": "split",
+                    "join": "cut"
+                },
+                {
+                    "on": "away.",
+                    "t": 97.715,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                },
+                {
+                    "on": "halves",
+                    "t": 99.864,
+                    "picture": "portrait",
+                    "view": "portrait",
+                    "join": "cut"
+                }
+            ],
+            "sfx": [],
+            "start": 86.134,
+            "duration": 15.605,
+            "end": 101.739,
+            "word_count": 54,
+            "captions": [
+                {
+                    "word": "Federal",
+                    "start": 86.134,
+                    "end": 86.524,
+                    "bold": false
+                },
+                {
+                    "word": "rules",
+                    "start": 86.524,
+                    "end": 86.827,
+                    "bold": false
+                },
+                {
+                    "word": "say",
+                    "start": 86.827,
+                    "end": 87.043,
+                    "bold": false
+                },
+                {
+                    "word": "an",
+                    "start": 87.043,
+                    "end": 87.216,
+                    "bold": false
+                },
+                {
+                    "word": "emergency",
+                    "start": 87.216,
+                    "end": 87.693,
+                    "bold": false
+                },
+                {
+                    "word": "must",
+                    "start": 87.693,
+                    "end": 87.952,
+                    "bold": false
+                },
+                {
+                    "word": "be",
+                    "start": 87.952,
+                    "end": 88.126,
+                    "bold": false
+                },
+                {
+                    "word": "irretrievable,",
+                    "start": 88.126,
+                    "end": 88.948,
+                    "bold": true
+                },
+                {
+                    "word": "so",
+                    "start": 88.948,
+                    "end": 89.121,
+                    "bold": false
+                },
+                {
+                    "word": "once",
+                    "start": 89.121,
+                    "end": 89.381,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 89.381,
+                    "end": 89.554,
+                    "bold": false
+                },
+                {
+                    "word": "starts",
+                    "start": 89.554,
+                    "end": 89.901,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 89.901,
+                    "end": 90.074,
+                    "bold": false
+                },
+                {
+                    "word": "cannot",
+                    "start": 90.074,
+                    "end": 90.42,
+                    "bold": false
+                },
+                {
+                    "word": "be",
+                    "start": 90.42,
+                    "end": 90.594,
+                    "bold": false
+                },
+                {
+                    "word": "undone",
+                    "start": 90.594,
+                    "end": 90.94,
+                    "bold": false
+                },
+                {
+                    "word": "until",
+                    "start": 90.94,
+                    "end": 91.243,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 91.243,
+                    "end": 91.459,
+                    "bold": false
+                },
+                {
+                    "word": "train",
+                    "start": 91.459,
+                    "end": 91.763,
+                    "bold": false
+                },
+                {
+                    "word": "stops,",
+                    "start": 91.763,
+                    "end": 92.239,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 92.239,
+                    "end": 92.455,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 92.455,
+                    "end": 92.585,
+                    "bold": false
+                },
+                {
+                    "word": "train",
+                    "start": 92.585,
+                    "end": 92.888,
+                    "bold": false
+                },
+                {
+                    "word": "line",
+                    "start": 92.888,
+                    "end": 93.148,
+                    "bold": false
+                },
+                {
+                    "word": "that",
+                    "start": 93.148,
+                    "end": 93.408,
+                    "bold": false
+                },
+                {
+                    "word": "pulls",
+                    "start": 93.408,
+                    "end": 93.711,
+                    "bold": false
+                },
+                {
+                    "word": "apart",
+                    "start": 93.711,
+                    "end": 94.014,
+                    "bold": false
+                },
+                {
+                    "word": "must",
+                    "start": 94.014,
+                    "end": 94.274,
+                    "bold": false
+                },
+                {
+                    "word": "trigger",
+                    "start": 94.274,
+                    "end": 94.663,
+                    "bold": false
+                },
+                {
+                    "word": "one.",
+                    "start": 94.663,
+                    "end": 94.88,
+                    "bold": false
+                },
+                {
+                    "word": "That",
+                    "start": 95.08,
+                    "end": 95.327,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 95.327,
+                    "end": 95.492,
+                    "bold": false
+                },
+                {
+                    "word": "why",
+                    "start": 95.492,
+                    "end": 95.698,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 95.698,
+                    "end": 95.821,
+                    "bold": false
+                },
+                {
+                    "word": "train",
+                    "start": 95.821,
+                    "end": 96.109,
+                    "bold": false
+                },
+                {
+                    "word": "that",
+                    "start": 96.109,
+                    "end": 96.356,
+                    "bold": false
+                },
+                {
+                    "word": "breaks",
+                    "start": 96.356,
+                    "end": 96.686,
+                    "bold": true
+                },
+                {
+                    "word": "in",
+                    "start": 96.686,
+                    "end": 96.85,
+                    "bold": false
+                },
+                {
+                    "word": "two",
+                    "start": 96.85,
+                    "end": 97.056,
+                    "bold": false
+                },
+                {
+                    "word": "does",
+                    "start": 97.056,
+                    "end": 97.303,
+                    "bold": false
+                },
+                {
+                    "word": "not",
+                    "start": 97.303,
+                    "end": 97.509,
+                    "bold": false
+                },
+                {
+                    "word": "run",
+                    "start": 97.509,
+                    "end": 97.715,
+                    "bold": false
+                },
+                {
+                    "word": "away.",
+                    "start": 97.715,
+                    "end": 97.962,
+                    "bold": false
+                },
+                {
+                    "word": "The",
+                    "start": 98.162,
+                    "end": 98.375,
+                    "bold": false
+                },
+                {
+                    "word": "hoses",
+                    "start": 98.375,
+                    "end": 98.673,
+                    "bold": false
+                },
+                {
+                    "word": "tear",
+                    "start": 98.673,
+                    "end": 98.928,
+                    "bold": false
+                },
+                {
+                    "word": "loose,",
+                    "start": 98.928,
+                    "end": 99.396,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 99.396,
+                    "end": 99.609,
+                    "bold": false
+                },
+                {
+                    "word": "both",
+                    "start": 99.609,
+                    "end": 99.864,
+                    "bold": true
+                },
+                {
+                    "word": "halves",
+                    "start": 99.864,
+                    "end": 100.205,
+                    "bold": false
+                },
+                {
+                    "word": "clamp",
+                    "start": 100.205,
+                    "end": 100.503,
+                    "bold": false
+                },
+                {
+                    "word": "down",
+                    "start": 100.503,
+                    "end": 100.758,
+                    "bold": false
+                },
+                {
+                    "word": "by",
+                    "start": 100.758,
+                    "end": 100.928,
+                    "bold": false
+                },
+                {
+                    "word": "themselves.",
+                    "start": 100.928,
+                    "end": 101.439,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S08_history",
+            "beat": "history",
+            "narration": "Before this, brakemen ran along car roofs turning hand wheels, one car at a time. Westinghouse patented his air brake in eighteen sixty nine, and Congress made air brakes mandatory in eighteen ninety three.",
+            "emphasis": [
+                "brakemen",
+                "mandatory"
+            ],
+            "views": [
+                "roof",
+                "roof",
+                "wide",
+                "trainfront"
+            ],
+            "overlays": [
+                {
+                    "on": "eighteen",
+                    "kind": "pill",
+                    "text": "1869",
+                    "anchor": "train"
+                },
+                {
+                    "on": "mandatory",
+                    "kind": "pill",
+                    "text": "1893",
+                    "anchor": "train"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "Before",
+                    "t": 101.739,
+                    "picture": "roof",
+                    "view": "roof",
+                    "join": "whip"
+                },
+                {
+                    "on": "turning",
+                    "t": 103.947,
+                    "picture": "roof",
+                    "view": "roof",
+                    "join": "cut"
+                },
+                {
+                    "on": "Westinghouse",
+                    "t": 106.27,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "whip"
+                },
+                {
+                    "on": "eighteen",
+                    "t": 108.266,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "sixty",
+                    "t": 108.709,
+                    "picture": "trainfront",
+                    "view": "trainfront",
+                    "join": "cut"
+                },
+                {
+                    "on": "mandatory",
+                    "t": 110.971,
+                    "picture": "roof",
+                    "view": "roof",
+                    "join": "cut"
+                },
+                {
+                    "on": "mandatory",
+                    "t": 110.971,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                }
+            ],
+            "sfx": [],
+            "start": 101.739,
+            "duration": 11.306,
+            "end": 113.045,
+            "word_count": 34,
+            "captions": [
+                {
+                    "word": "Before",
+                    "start": 101.739,
+                    "end": 102.079,
+                    "bold": false
+                },
+                {
+                    "word": "this,",
+                    "start": 102.079,
+                    "end": 102.503,
+                    "bold": false
+                },
+                {
+                    "word": "brakemen",
+                    "start": 102.503,
+                    "end": 102.928,
+                    "bold": true
+                },
+                {
+                    "word": "ran",
+                    "start": 102.928,
+                    "end": 103.14,
+                    "bold": false
+                },
+                {
+                    "word": "along",
+                    "start": 103.14,
+                    "end": 103.438,
+                    "bold": false
+                },
+                {
+                    "word": "car",
+                    "start": 103.438,
+                    "end": 103.65,
+                    "bold": false
+                },
+                {
+                    "word": "roofs",
+                    "start": 103.65,
+                    "end": 103.947,
+                    "bold": false
+                },
+                {
+                    "word": "turning",
+                    "start": 103.947,
+                    "end": 104.329,
+                    "bold": false
+                },
+                {
+                    "word": "hand",
+                    "start": 104.329,
+                    "end": 104.584,
+                    "bold": false
+                },
+                {
+                    "word": "wheels,",
+                    "start": 104.584,
+                    "end": 105.093,
+                    "bold": false
+                },
+                {
+                    "word": "one",
+                    "start": 105.093,
+                    "end": 105.306,
+                    "bold": false
+                },
+                {
+                    "word": "car",
+                    "start": 105.306,
+                    "end": 105.518,
+                    "bold": false
+                },
+                {
+                    "word": "at",
+                    "start": 105.518,
+                    "end": 105.688,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 105.688,
+                    "end": 105.815,
+                    "bold": false
+                },
+                {
+                    "word": "time.",
+                    "start": 105.815,
+                    "end": 106.07,
+                    "bold": false
+                },
+                {
+                    "word": "Westinghouse",
+                    "start": 106.27,
+                    "end": 106.891,
+                    "bold": false
+                },
+                {
+                    "word": "patented",
+                    "start": 106.891,
+                    "end": 107.334,
+                    "bold": false
+                },
+                {
+                    "word": "his",
+                    "start": 107.334,
+                    "end": 107.556,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 107.556,
+                    "end": 107.778,
+                    "bold": false
+                },
+                {
+                    "word": "brake",
+                    "start": 107.778,
+                    "end": 108.088,
+                    "bold": false
+                },
+                {
+                    "word": "in",
+                    "start": 108.088,
+                    "end": 108.266,
+                    "bold": false
+                },
+                {
+                    "word": "eighteen",
+                    "start": 108.266,
+                    "end": 108.709,
+                    "bold": false
+                },
+                {
+                    "word": "sixty",
+                    "start": 108.709,
+                    "end": 109.02,
+                    "bold": false
+                },
+                {
+                    "word": "nine,",
+                    "start": 109.02,
+                    "end": 109.463,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 109.463,
+                    "end": 109.685,
+                    "bold": false
+                },
+                {
+                    "word": "Congress",
+                    "start": 109.685,
+                    "end": 110.128,
+                    "bold": false
+                },
+                {
+                    "word": "made",
+                    "start": 110.128,
+                    "end": 110.394,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 110.394,
+                    "end": 110.616,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 110.616,
+                    "end": 110.971,
+                    "bold": false
+                },
+                {
+                    "word": "mandatory",
+                    "start": 110.971,
+                    "end": 111.459,
+                    "bold": true
+                },
+                {
+                    "word": "in",
+                    "start": 111.459,
+                    "end": 111.636,
+                    "bold": false
+                },
+                {
+                    "word": "eighteen",
+                    "start": 111.636,
+                    "end": 112.079,
+                    "bold": false
+                },
+                {
+                    "word": "ninety",
+                    "start": 112.079,
+                    "end": 112.434,
+                    "bold": false
+                },
+                {
+                    "word": "three.",
+                    "start": 112.434,
+                    "end": 112.745,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S09_catch",
+            "beat": "catch",
+            "narration": "There is a catch. Releasing the brakes means refilling every tank, and that takes time. A driver who brakes again and again can drain the tanks faster than they recharge, and the brakes fade, so engineers plan stops long before they need them.",
+            "emphasis": [
+                "catch",
+                "drain",
+                "fade"
+            ],
+            "views": [
+                "tank",
+                "valve",
+                "gaugeview",
+                "wheel",
+                "wide"
+            ],
+            "overlays": [
+                {
+                    "on": "drain",
+                    "kind": "gauge",
+                    "text": "PSI"
+                }
+            ],
+            "shots": [
+                {
+                    "on": "There",
+                    "t": 113.045,
+                    "picture": "tank",
+                    "view": "tank",
+                    "join": "whip"
+                },
+                {
+                    "on": "means",
+                    "t": 115.402,
+                    "picture": "valve",
+                    "view": "valve",
+                    "join": "cut"
+                },
+                {
+                    "on": "time.",
+                    "t": 117.68,
+                    "picture": "gaugeview",
+                    "view": "gaugeview",
+                    "join": "cut"
+                },
+                {
+                    "on": "can",
+                    "t": 120.007,
+                    "picture": "wheel",
+                    "view": "wheel",
+                    "join": "cut"
+                },
+                {
+                    "on": "drain",
+                    "t": 120.224,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                },
+                {
+                    "on": "and",
+                    "t": 122.527,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                },
+                {
+                    "on": "stops",
+                    "t": 124.657,
+                    "picture": "tank",
+                    "view": "tank",
+                    "join": "cut"
+                }
+            ],
+            "sfx": [],
+            "start": 113.045,
+            "duration": 13.607,
+            "end": 126.652,
+            "word_count": 43,
+            "captions": [
+                {
+                    "word": "There",
+                    "start": 113.045,
+                    "end": 113.42,
+                    "bold": false
+                },
+                {
+                    "word": "is",
+                    "start": 113.42,
+                    "end": 113.634,
+                    "bold": false
+                },
+                {
+                    "word": "a",
+                    "start": 113.634,
+                    "end": 113.795,
+                    "bold": false
+                },
+                {
+                    "word": "catch.",
+                    "start": 113.795,
+                    "end": 114.17,
+                    "bold": true
+                },
+                {
+                    "word": "Releasing",
+                    "start": 114.37,
+                    "end": 114.843,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 114.843,
+                    "end": 115.058,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 115.058,
+                    "end": 115.402,
+                    "bold": false
+                },
+                {
+                    "word": "means",
+                    "start": 115.402,
+                    "end": 115.703,
+                    "bold": false
+                },
+                {
+                    "word": "refilling",
+                    "start": 115.703,
+                    "end": 116.176,
+                    "bold": false
+                },
+                {
+                    "word": "every",
+                    "start": 116.176,
+                    "end": 116.476,
+                    "bold": false
+                },
+                {
+                    "word": "tank,",
+                    "start": 116.476,
+                    "end": 116.906,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 116.906,
+                    "end": 117.121,
+                    "bold": false
+                },
+                {
+                    "word": "that",
+                    "start": 117.121,
+                    "end": 117.379,
+                    "bold": false
+                },
+                {
+                    "word": "takes",
+                    "start": 117.379,
+                    "end": 117.68,
+                    "bold": false
+                },
+                {
+                    "word": "time.",
+                    "start": 117.68,
+                    "end": 117.938,
+                    "bold": false
+                },
+                {
+                    "word": "A",
+                    "start": 118.138,
+                    "end": 118.268,
+                    "bold": false
+                },
+                {
+                    "word": "driver",
+                    "start": 118.268,
+                    "end": 118.616,
+                    "bold": false
+                },
+                {
+                    "word": "who",
+                    "start": 118.616,
+                    "end": 118.833,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 118.833,
+                    "end": 119.181,
+                    "bold": false
+                },
+                {
+                    "word": "again",
+                    "start": 119.181,
+                    "end": 119.485,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 119.485,
+                    "end": 119.702,
+                    "bold": false
+                },
+                {
+                    "word": "again",
+                    "start": 119.702,
+                    "end": 120.007,
+                    "bold": false
+                },
+                {
+                    "word": "can",
+                    "start": 120.007,
+                    "end": 120.224,
+                    "bold": false
+                },
+                {
+                    "word": "drain",
+                    "start": 120.224,
+                    "end": 120.528,
+                    "bold": true
+                },
+                {
+                    "word": "the",
+                    "start": 120.528,
+                    "end": 120.745,
+                    "bold": false
+                },
+                {
+                    "word": "tanks",
+                    "start": 120.745,
+                    "end": 121.05,
+                    "bold": false
+                },
+                {
+                    "word": "faster",
+                    "start": 121.05,
+                    "end": 121.397,
+                    "bold": false
+                },
+                {
+                    "word": "than",
+                    "start": 121.397,
+                    "end": 121.658,
+                    "bold": false
+                },
+                {
+                    "word": "they",
+                    "start": 121.658,
+                    "end": 121.919,
+                    "bold": false
+                },
+                {
+                    "word": "recharge,",
+                    "start": 121.919,
+                    "end": 122.527,
+                    "bold": false
+                },
+                {
+                    "word": "and",
+                    "start": 122.527,
+                    "end": 122.744,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 122.744,
+                    "end": 122.962,
+                    "bold": false
+                },
+                {
+                    "word": "brakes",
+                    "start": 122.962,
+                    "end": 123.309,
+                    "bold": false
+                },
+                {
+                    "word": "fade,",
+                    "start": 123.309,
+                    "end": 123.744,
+                    "bold": true
+                },
+                {
+                    "word": "so",
+                    "start": 123.744,
+                    "end": 123.918,
+                    "bold": false
+                },
+                {
+                    "word": "engineers",
+                    "start": 123.918,
+                    "end": 124.396,
+                    "bold": false
+                },
+                {
+                    "word": "plan",
+                    "start": 124.396,
+                    "end": 124.657,
+                    "bold": false
+                },
+                {
+                    "word": "stops",
+                    "start": 124.657,
+                    "end": 124.961,
+                    "bold": false
+                },
+                {
+                    "word": "long",
+                    "start": 124.961,
+                    "end": 125.222,
+                    "bold": false
+                },
+                {
+                    "word": "before",
+                    "start": 125.222,
+                    "end": 125.569,
+                    "bold": false
+                },
+                {
+                    "word": "they",
+                    "start": 125.569,
+                    "end": 125.83,
+                    "bold": false
+                },
+                {
+                    "word": "need",
+                    "start": 125.83,
+                    "end": 126.091,
+                    "bold": false
+                },
+                {
+                    "word": "them.",
+                    "start": 126.091,
+                    "end": 126.352,
+                    "bold": false
+                }
+            ]
+        },
+        {
+            "id": "S10_payoff",
+            "beat": "payoff",
+            "narration": "So the trick was never stronger brakes, it was flipping the question. Instead of asking air to stop the train, the system asks air to let the train go. Lose the air, lose permission. Follow for more on how things work.",
+            "emphasis": [
+                "flipping",
+                "permission",
+                "Follow"
+            ],
+            "views": [
+                "portrait",
+                "pipe",
+                "wide",
+                "phone"
+            ],
+            "overlays": [
+                {
+                    "on": "permission",
+                    "kind": "sticker",
+                    "text": "NO AIR = NO GO",
+                    "anchor": "train",
+                    "color": "red"
+                },
+                {
+                    "on": "Follow",
+                    "kind": "phone",
+                    "text": ""
+                }
+            ],
+            "shots": [
+                {
+                    "on": "So",
+                    "t": 126.652,
+                    "picture": "portrait",
+                    "view": "portrait",
+                    "join": "whip"
+                },
+                {
+                    "on": "it",
+                    "t": 128.568,
+                    "picture": "pipe",
+                    "view": "pipe",
+                    "join": "cut"
+                },
+                {
+                    "on": "air",
+                    "t": 130.941,
+                    "picture": "wide",
+                    "view": "wide",
+                    "join": "cut"
+                },
+                {
+                    "on": "let",
+                    "t": 133.387,
+                    "picture": "phone",
+                    "view": "phone",
+                    "join": "cut"
+                },
+                {
+                    "on": "permission.",
+                    "t": 135.641,
+                    "picture": "portrait",
+                    "view": "portrait",
+                    "join": "cut"
+                },
+                {
+                    "on": "permission.",
+                    "t": 135.641,
+                    "picture": "label/counter reveal",
+                    "cut": false,
+                    "reveal": true
+                }
+            ],
+            "sfx": [],
+            "start": 126.652,
+            "duration": 12.05,
+            "end": 138.701,
+            "word_count": 41,
+            "captions": [
+                {
+                    "word": "So",
+                    "start": 126.652,
+                    "end": 126.805,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 126.805,
+                    "end": 126.996,
+                    "bold": false
+                },
+                {
+                    "word": "trick",
+                    "start": 126.996,
+                    "end": 127.265,
+                    "bold": false
+                },
+                {
+                    "word": "was",
+                    "start": 127.265,
+                    "end": 127.456,
+                    "bold": false
+                },
+                {
+                    "word": "never",
+                    "start": 127.456,
+                    "end": 127.725,
+                    "bold": false
+                },
+                {
+                    "word": "stronger",
+                    "start": 127.725,
+                    "end": 128.108,
+                    "bold": false
+                },
+                {
+                    "word": "brakes,",
+                    "start": 128.108,
+                    "end": 128.568,
+                    "bold": false
+                },
+                {
+                    "word": "it",
+                    "start": 128.568,
+                    "end": 128.721,
+                    "bold": false
+                },
+                {
+                    "word": "was",
+                    "start": 128.721,
+                    "end": 128.913,
+                    "bold": false
+                },
+                {
+                    "word": "flipping",
+                    "start": 128.913,
+                    "end": 129.296,
+                    "bold": true
+                },
+                {
+                    "word": "the",
+                    "start": 129.296,
+                    "end": 129.487,
+                    "bold": false
+                },
+                {
+                    "word": "question.",
+                    "start": 129.487,
+                    "end": 129.871,
+                    "bold": false
+                },
+                {
+                    "word": "Instead",
+                    "start": 130.071,
+                    "end": 130.444,
+                    "bold": false
+                },
+                {
+                    "word": "of",
+                    "start": 130.444,
+                    "end": 130.61,
+                    "bold": false
+                },
+                {
+                    "word": "asking",
+                    "start": 130.61,
+                    "end": 130.941,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 130.941,
+                    "end": 131.149,
+                    "bold": false
+                },
+                {
+                    "word": "to",
+                    "start": 131.149,
+                    "end": 131.314,
+                    "bold": false
+                },
+                {
+                    "word": "stop",
+                    "start": 131.314,
+                    "end": 131.563,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 131.563,
+                    "end": 131.771,
+                    "bold": false
+                },
+                {
+                    "word": "train,",
+                    "start": 131.771,
+                    "end": 132.227,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 132.227,
+                    "end": 132.434,
+                    "bold": false
+                },
+                {
+                    "word": "system",
+                    "start": 132.434,
+                    "end": 132.766,
+                    "bold": false
+                },
+                {
+                    "word": "asks",
+                    "start": 132.766,
+                    "end": 133.014,
+                    "bold": false
+                },
+                {
+                    "word": "air",
+                    "start": 133.014,
+                    "end": 133.222,
+                    "bold": false
+                },
+                {
+                    "word": "to",
+                    "start": 133.222,
+                    "end": 133.387,
+                    "bold": false
+                },
+                {
+                    "word": "let",
+                    "start": 133.387,
+                    "end": 133.595,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 133.595,
+                    "end": 133.802,
+                    "bold": false
+                },
+                {
+                    "word": "train",
+                    "start": 133.802,
+                    "end": 134.092,
+                    "bold": false
+                },
+                {
+                    "word": "go.",
+                    "start": 134.092,
+                    "end": 134.258,
+                    "bold": false
+                },
+                {
+                    "word": "Lose",
+                    "start": 134.458,
+                    "end": 134.731,
+                    "bold": false
+                },
+                {
+                    "word": "the",
+                    "start": 134.731,
+                    "end": 134.959,
+                    "bold": false
+                },
+                {
+                    "word": "air,",
+                    "start": 134.959,
+                    "end": 135.368,
+                    "bold": false
+                },
+                {
+                    "word": "lose",
+                    "start": 135.368,
+                    "end": 135.641,
+                    "bold": false
+                },
+                {
+                    "word": "permission.",
+                    "start": 135.641,
+                    "end": 136.188,
+                    "bold": true
+                },
+                {
+                    "word": "Follow",
+                    "start": 136.388,
+                    "end": 136.771,
+                    "bold": true
+                },
+                {
+                    "word": "for",
+                    "start": 136.771,
+                    "end": 137.011,
+                    "bold": false
+                },
+                {
+                    "word": "more",
+                    "start": 137.011,
+                    "end": 137.298,
+                    "bold": false
+                },
+                {
+                    "word": "on",
+                    "start": 137.298,
+                    "end": 137.49,
+                    "bold": false
+                },
+                {
+                    "word": "how",
+                    "start": 137.49,
+                    "end": 137.73,
+                    "bold": false
+                },
+                {
+                    "word": "things",
+                    "start": 137.73,
+                    "end": 138.114,
+                    "bold": false
+                },
+                {
+                    "word": "work.",
+                    "start": 138.114,
+                    "end": 138.401,
+                    "bold": false
+                }
+            ]
+        }
+    ],
+    "youtube": {
+        "title": "Why Train Brakes Lock When the Air Line Snaps",
+        "description": "",
+        "tags": [
+            "train brakes",
+            "air brake",
+            "how it works",
+            "Westinghouse",
+            "freight train"
+        ]
+    },
+    "sources_checked": [
+        "Railway air brake (Wikipedia): brake-pipe pressure drop applies brakes; reservoir and control (triple) valve on each car; faster reduction = emergency",
+        "49 CFR 232 (eCFR/GovInfo): emergency application is irretrievable; unintentional parting of the train line initiates one (2006 text); minimum 90 psi brake pipe for road locomotives",
+        "EBSCO Research Starters: Westinghouse patents his air brake (patent 88,929, 13 April 1869)",
+        "Linda Hall Library: couplers and brakes on 19th century railroads (brakemen on roofs, hand brakes)",
+        "Safety Appliance Act 1893 (Wikipedia): air brakes and automatic couplers mandatory"
+    ],
+    "unverified": [
+        "Exact propagation speed of the emergency wave not used (not verified)",
+        "Brake fade from repeated applications is stated in general terms only (simplification, not sourced to a number)",
+        "Claim that the first air brakes were straight air: from general knowledge of the 1869 design, check before publishing"
+    ],
+    "sync_note": "Timings come from the generated voiceover. Sentence timings exact; word times estimated by word length.",
+    "sfx_cues": [
+        {
+            "at": 1.395,
+            "hit": 1.495,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S01_hook reveal 'mile-long'",
+            "frame": 42,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 6.076,
+            "hit": 6.926,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S01_hook whip on 'So'",
+            "frame": 182,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 8.535,
+            "hit": 9.385,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S02_myth whip on 'Most'",
+            "frame": 256,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 10.824,
+            "hit": 11.674,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S02_myth whip on 'The'",
+            "frame": 325,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 18.693,
+            "hit": 18.793,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S02_myth reveal 'straight'",
+            "frame": 561,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 21.113,
+            "hit": 21.963,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S02_myth whip on 'But'",
+            "frame": 633,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 25.161,
+            "hit": 26.011,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S03_flip whip on 'So'",
+            "frame": 755,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 27.671,
+            "hit": 28.521,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S03_flip whip on 'In'",
+            "frame": 830,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 31.333,
+            "hit": 31.433,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S03_flip reveal 'off.'",
+            "frame": 940,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 33.801,
+            "hit": 34.651,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S03_flip whip on 'That'",
+            "frame": 1014,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 39.289,
+            "hit": 40.139,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S04_parts whip on 'Under'",
+            "frame": 1179,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 42.86,
+            "hit": 42.96,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S04_parts reveal 'reservoir,'",
+            "frame": 1286,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 53.851,
+            "hit": 54.701,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S05_snap whip on 'Now'",
+            "frame": 1616,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 56.297,
+            "hit": 56.397,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S05_snap reveal 'pressure'",
+            "frame": 1689,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 64.877,
+            "hit": 65.727,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S05_snap whip on 'No'",
+            "frame": 1946,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 67.476,
+            "hit": 68.326,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S05_snap whip on 'Losing'",
+            "frame": 2024,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 69.469,
+            "hit": 70.319,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S06_wave whip on 'And'",
+            "frame": 2084,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 73.406,
+            "hit": 74.256,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S06_wave whip on 'Pressure'",
+            "frame": 2202,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 77.889,
+            "hit": 78.739,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S06_wave whip on 'Drop'",
+            "frame": 2337,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 79.096,
+            "hit": 79.196,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S06_wave reveal 'slowly'",
+            "frame": 2373,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 85.284,
+            "hit": 86.134,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S07_rules whip on 'Federal'",
+            "frame": 2559,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 88.026,
+            "hit": 88.126,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S07_rules reveal 'irretrievable,'",
+            "frame": 2641,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 100.889,
+            "hit": 101.739,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S08_history whip on 'Before'",
+            "frame": 3027,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 105.42,
+            "hit": 106.27,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S08_history whip on 'Westinghouse'",
+            "frame": 3163,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 108.166,
+            "hit": 108.266,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S08_history reveal 'eighteen'",
+            "frame": 3245,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 112.195,
+            "hit": 113.045,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S09_catch whip on 'There'",
+            "frame": 3366,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 120.124,
+            "hit": 120.224,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S09_catch reveal 'drain'",
+            "frame": 3604,
+            "from_frame": 0,
+            "frames": 33
+        },
+        {
+            "at": 125.802,
+            "hit": 126.652,
+            "sound": "whoosh",
+            "from": 0.0,
+            "duration": 1.4,
+            "volume": 0.3,
+            "label": "S10_payoff whip on 'So'",
+            "frame": 3774,
+            "from_frame": 0,
+            "frames": 42
+        },
+        {
+            "at": 135.541,
+            "hit": 135.641,
+            "sound": "ding",
+            "from": 0.0,
+            "duration": 1.1,
+            "volume": 0.25,
+            "label": "S10_payoff reveal 'permission.'",
+            "frame": 4066,
+            "from_frame": 0,
+            "frames": 33
+        }
+    ]
+}

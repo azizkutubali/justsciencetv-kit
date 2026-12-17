@@ -1,0 +1,88 @@
+{
+ "photos": [
+  {
+   "id": "P01",
+   "kind": "photo",
+   "commons": "File:2008-02-21 14-49-16 F-GZCP.jpg",
+   "file": "P01_2008_02_21_14_49_16_F_GZCP.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-02-21_14-49-16_F-GZCP.jpg",
+   "credit": "Hansueli Krapf  This   file was uploaded  with Commonist.",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-02-21 14:49:16",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "kind": "photo",
+   "commons": "File:NESDIS Atlantic Ocean 1 June 0000-0600.png",
+   "file": "P02_NESDIS_Atlantic_Ocean_1_June_0000_0600.png",
+   "source": "https://commons.wikimedia.org/wiki/File:NESDIS_Atlantic_Ocean_1_June_0000-0600.png",
+   "credit": "NOAA",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "2009-06-01",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "kind": "photo",
+   "commons": "File:A320neo Pitot Tube.jpg",
+   "file": "P03_A320neo_Pitot_Tube.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:A320neo_Pitot_Tube.jpg",
+   "credit": "Gabriel Resende Veiga",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-11-01 10:01:00",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "kind": "photo",
+   "commons": "File:Airbus A330-200 flight deck forward displays.jpg",
+   "file": "P04_Airbus_A330_200_flight_deck_forward_displays.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Airbus_A330-200_flight_deck_forward_displays.jpg",
+   "credit": "Burt Lum from Honolulu, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-06-01 12:14",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "kind": "photo",
+   "commons": "File:Airbus A330-243 Voyager (36253058546).jpg",
+   "file": "P05_Airbus_A330_243_Voyager_36253058546_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Airbus_A330-243_Voyager_(36253058546).jpg",
+   "credit": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-07-15 15:13",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "kind": "photo",
+   "commons": "File:The wing of a jet in flight - 1297.jpg",
+   "file": "P06_The_wing_of_a_jet_in_flight_1297.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:The_wing_of_a_jet_in_flight_-_1297.jpg",
+   "credit": "Jorge Royan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "kind": "photo",
+   "commons": "File:Cumulonimbus from an airplane at 32000ft, pic1.JPG",
+   "file": "P07_Cumulonimbus_from_an_airplane_at_32000ft_pic1.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_from_an_airplane_at_32000ft,_pic1.JPG",
+   "credit": "Alf van Beem",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-06-07 18:56:05",
+   "license_ok": true
+  }
+ ]
+}

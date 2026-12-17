@@ -1,0 +1,343 @@
+1
+00:00:00,200 --> 00:00:01,475
+If an air hose snaps on a
+
+2
+00:00:01,495 --> 00:00:03,163
+mile-long freight train, the brakes
+
+3
+00:00:03,183 --> 00:00:04,266
+just fail, right?
+
+4
+00:00:04,286 --> 00:00:06,246
+Wrong, they slam on at every car
+
+5
+00:00:06,266 --> 00:00:06,906
+at once.
+
+6
+00:00:06,926 --> 00:00:08,722
+So how does losing air stop a
+
+7
+00:00:08,742 --> 00:00:09,365
+train?
+
+8
+00:00:09,385 --> 00:00:11,654
+Most people picture a bicycle pump.
+
+9
+00:00:11,674 --> 00:00:13,609
+The engineer pushes air down a pipe,
+
+10
+00:00:13,629 --> 00:00:15,521
+it fills a cylinder under each car,
+
+11
+00:00:15,541 --> 00:00:17,268
+and the cylinder shoves brake shoes
+
+12
+00:00:17,288 --> 00:00:18,258
+onto the wheels.
+
+13
+00:00:18,278 --> 00:00:20,001
+That is a straight air brake, and
+
+14
+00:00:20,021 --> 00:00:21,943
+the first air brakes worked this way.
+
+15
+00:00:21,963 --> 00:00:23,493
+But when the hose snaps, the air
+
+16
+00:00:23,513 --> 00:00:25,367
+escapes, nothing pushes, and the brakes
+
+17
+00:00:25,387 --> 00:00:25,991
+let go.
+
+18
+00:00:26,011 --> 00:00:27,957
+So George Westinghouse flipped the
+
+19
+00:00:27,977 --> 00:00:28,501
+logic.
+
+20
+00:00:28,521 --> 00:00:30,415
+In his automatic brake, a pipe full
+
+21
+00:00:30,435 --> 00:00:31,821
+of air means brakes off.
+
+22
+00:00:31,841 --> 00:00:33,548
+Air does not push the brakes on,
+
+23
+00:00:33,568 --> 00:00:34,631
+it holds them off.
+
+24
+00:00:34,651 --> 00:00:36,373
+That pipe runs the whole train, and
+
+25
+00:00:36,393 --> 00:00:38,039
+it is called the brake pipe, held
+
+26
+00:00:38,059 --> 00:00:39,592
+at around ninety pounds per square
+
+27
+00:00:39,612 --> 00:00:40,119
+inch.
+
+28
+00:00:40,139 --> 00:00:41,845
+Under every car sits its own tank
+
+29
+00:00:41,865 --> 00:00:44,161
+of stored air, the reservoir, and between
+
+30
+00:00:44,181 --> 00:00:45,760
+the tank and the pipe sits the
+
+31
+00:00:45,780 --> 00:00:46,634
+control valve.
+
+32
+00:00:46,654 --> 00:00:48,280
+While the pipe is full, the valve
+
+33
+00:00:48,300 --> 00:00:49,864
+seals the tank and tops it up.
+
+34
+00:00:49,884 --> 00:00:51,614
+Think of the valve as a referee,
+
+35
+00:00:51,634 --> 00:00:53,283
+watching the pipe on one side and
+
+36
+00:00:53,303 --> 00:00:54,681
+the tank on the other.
+
+37
+00:00:54,701 --> 00:00:56,377
+Now the hose snaps and the pipe
+
+38
+00:00:56,397 --> 00:00:57,316
+pressure falls.
+
+39
+00:00:57,336 --> 00:00:58,979
+The tank is suddenly stronger than
+
+40
+00:00:58,999 --> 00:01:00,802
+the pipe, so the referee flips.
+
+41
+00:01:00,822 --> 00:01:02,880
+Stored air rushes into the brake cylinder,
+
+42
+00:01:02,900 --> 00:01:04,723
+the piston shoves out, and the shoes
+
+43
+00:01:04,743 --> 00:01:05,707
+clamp the wheels.
+
+44
+00:01:05,727 --> 00:01:08,306
+No power, no signal, no driver needed.
+
+45
+00:01:08,326 --> 00:01:10,299
+Losing air is the signal.
+
+46
+00:01:10,319 --> 00:01:11,913
+And it happens on every car at
+
+47
+00:01:11,933 --> 00:01:13,782
+once, because every car shares the
+
+48
+00:01:13,802 --> 00:01:14,236
+pipe.
+
+49
+00:01:14,256 --> 00:01:16,091
+Pressure drops along the train from
+
+50
+00:01:16,111 --> 00:01:18,077
+front to back and each valve responds
+
+51
+00:01:18,097 --> 00:01:18,719
+in turn.
+
+52
+00:01:18,739 --> 00:01:20,365
+Drop it slowly and you get a
+
+53
+00:01:20,385 --> 00:01:21,206
+gentle stop.
+
+54
+00:01:21,226 --> 00:01:22,981
+Drop it fast, and the valves go
+
+55
+00:01:23,001 --> 00:01:24,926
+to emergency, dumping the whole tank
+
+56
+00:01:24,946 --> 00:01:26,114
+into the cylinder.
+
+57
+00:01:26,134 --> 00:01:27,932
+Federal rules say an emergency must
+
+58
+00:01:27,952 --> 00:01:29,881
+be irretrievable, so once it starts
+
+59
+00:01:29,901 --> 00:01:31,743
+it cannot be undone until the train
+
+60
+00:01:31,763 --> 00:01:33,691
+stops, and a train line that pulls
+
+61
+00:01:33,711 --> 00:01:35,060
+apart must trigger one.
+
+62
+00:01:35,080 --> 00:01:36,666
+That is why a train that breaks
+
+63
+00:01:36,686 --> 00:01:38,142
+in two does not run away.
+
+64
+00:01:38,162 --> 00:01:40,185
+The hoses tear loose, and both halves
+
+65
+00:01:40,205 --> 00:01:41,719
+clamp down by themselves.
+
+66
+00:01:41,739 --> 00:01:43,630
+Before this, brakemen ran along car
+
+67
+00:01:43,650 --> 00:01:45,498
+roofs turning hand wheels, one car
+
+68
+00:01:45,518 --> 00:01:46,250
+at a time.
+
+69
+00:01:46,270 --> 00:01:48,068
+Westinghouse patented his air brake
+
+70
+00:01:48,088 --> 00:01:50,108
+in eighteen sixty nine, and Congress
+
+71
+00:01:50,128 --> 00:01:52,059
+made air brakes mandatory in eighteen
+
+72
+00:01:52,079 --> 00:01:53,025
+ninety three.
+
+73
+00:01:53,045 --> 00:01:54,350
+There is a catch.
+
+74
+00:01:54,370 --> 00:01:56,156
+Releasing the brakes means refilling
+
+75
+00:01:56,176 --> 00:01:58,118
+every tank, and that takes time.
+
+76
+00:01:58,138 --> 00:01:59,987
+A driver who brakes again and again
+
+77
+00:02:00,007 --> 00:02:01,899
+can drain the tanks faster than they
+
+78
+00:02:01,919 --> 00:02:04,376
+recharge, and the brakes fade, so engineers
+
+79
+00:02:04,396 --> 00:02:06,632
+plan stops long before they need them.
+
+80
+00:02:06,652 --> 00:02:08,548
+So the trick was never stronger brakes,
+
+81
+00:02:08,568 --> 00:02:10,051
+it was flipping the question.
+
+82
+00:02:10,071 --> 00:02:11,751
+Instead of asking air to stop the
+
+83
+00:02:11,771 --> 00:02:13,575
+train, the system asks air to let
+
+84
+00:02:13,595 --> 00:02:14,438
+the train go.
+
+85
+00:02:14,458 --> 00:02:16,368
+Lose the air, lose permission.
+
+86
+00:02:16,388 --> 00:02:18,781
+Follow for more on how things work.

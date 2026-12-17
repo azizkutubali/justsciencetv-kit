@@ -1,0 +1,19 @@
+{
+ "file": "wind_strong_01.wav",
+ "sha256": "baa26131a661f5e85814b70251d66b1f97e71a70d86d47c2578fd5bcb0138e94",
+ "source": {
+  "type": "procedural",
+  "recipe": "wind",
+  "params": {
+   "seconds": 10.0,
+   "strength": 0.8
+  },
+  "seed": 1,
+  "licence": "procedural",
+  "tool": "sfxwright 0.17.0",
+  "date": "2026-12-16",
+  "ai_generated": false
+ },
+ "processing": [],
+ "parents": []
+}

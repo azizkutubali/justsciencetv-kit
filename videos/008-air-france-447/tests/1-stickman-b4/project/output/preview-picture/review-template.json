@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "scope": "picture only",
+  "delivery_ready": false,
+  "author_id": "claude-author-8-test",
+  "reviewer": {
+    "id": "",
+    "kind": "agent",
+    "method": "",
+    "independent": false
+  },
+  "output_sha256": "b77758f410634385ea942bea964e9194e03b3dfb4d52f8dead145a530f2bc794",
+  "evidence_sha256": "ca5b2d80706d60d378f1f2d4cc67b5780766e9f62fd61f817ce9d53bc4e9fa47",
+  "full_playback": {
+    "status": "unknown",
+    "viewed_ranges": [],
+    "observations": []
+  },
+  "shots": [
+    {
+      "shot": 0,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 3,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 4,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 5,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 6,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 7,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "shot": 8,
+      "checks": {
+        "semantic_motion": {
+          "status": "unknown",
+          "observations": []
+        },
+        "anatomy_contact": {
+          "status": "unknown",
+          "observations": []
+        },
+        "continuity": {
+          "status": "unknown",
+          "observations": []
+        },
+        "repetition_pacing": {
+          "status": "unknown",
+          "observations": []
+        },
+        "story_asset_origin": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    }
+  ],
+  "blocking_issues": [],
+  "evidence_ids": [
+    "source-video",
+    "shot-0-before",
+    "shot-0-mid",
+    "shot-0-after",
+    "shot-0-hold",
+    "shot-0-continuous",
+    "shot-1-before",
+    "shot-1-mid",
+    "shot-1-after",
+    "shot-1-hold",
+    "shot-1-continuous",
+    "shot-2-before",
+    "shot-2-mid",
+    "shot-2-after",
+    "shot-2-hold",
+    "shot-2-continuous",
+    "shot-3-before",
+    "shot-3-mid",
+    "shot-3-after",
+    "shot-3-hold",
+    "shot-3-continuous",
+    "shot-4-before",
+    "shot-4-mid",
+    "shot-4-after",
+    "shot-4-hold",
+    "shot-4-continuous",
+    "shot-5-before",
+    "shot-5-mid",
+    "shot-5-after",
+    "shot-5-hold",
+    "shot-5-continuous",
+    "shot-6-before",
+    "shot-6-mid",
+    "shot-6-after",
+    "shot-6-hold",
+    "shot-6-continuous",
+    "shot-7-before",
+    "shot-7-mid",
+    "shot-7-after",
+    "shot-7-hold",
+    "shot-7-continuous",
+    "shot-8-before",
+    "shot-8-mid",
+    "shot-8-after",
+    "shot-8-hold",
+    "shot-8-continuous"
+  ],
+  "limits": [
+    "B4 shots have a hard three-second maximum, including motivated holds. Cuts, crops, captions and decorative motion do not establish a new principal-picture state; review continuous state duration across shot boundaries.",
+    "Pixel diagnostics establish visible local picture change and current-media provenance, not meaningful acting or aesthetic quality.",
+    "Real repetition, narrative causality, coherent anatomy/contact and long-form pacing require independent complete playback.",
+    "Known reference bytes and close whole-image copies are blocked. story_asset_origin independently checks each visible scene against the current story, including crops/composites and old scene or character reuse; a clean hash check does not prove originality.",
+    "Reviewer identity, independence, actual playback and judgment are declarations, not authenticated facts.",
+    "This is picture-only review. Typography, captions, sound, reference matching and user acceptance remain separate gates.",
+    "Tool or model limitations may be disclosed; they do not waive formal B4 requirements."
+  ]
+}

@@ -1,0 +1,1467 @@
+{
+  "schema": 1,
+  "status": "pending_independent_review",
+  "output": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview.mp4",
+  "output_sha256": "b77758f410634385ea942bea964e9194e03b3dfb4d52f8dead145a530f2bc794",
+  "project_fingerprint": "0dd956f1eb945d115762009121c496cacd4c66b7fb2bf2cac82ed68d0d2553d4",
+  "plan_sha256": "2c858b3b58a68a5e4dba845d63cc7a6a72df1813231c58f2880b8edff5a2b15f",
+  "scope": {
+    "start": 0,
+    "end": 20.3
+  },
+  "metadata": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration": 20.3
+  },
+  "diagnostic": {
+    "status": "file_diagnostic_pass",
+    "frames_checked": 609,
+    "max_mean": 0.006581063907045517,
+    "paint": [
+      {
+        "id": "opening-hook",
+        "ink": {
+          "mean": 0.0614661436690798,
+          "fraction": 0.11737307871448532
+        },
+        "entry_mid": {
+          "mean": 0.04142259605285989,
+          "fraction": 0.09472519795062878
+        },
+        "mid_settled": {
+          "mean": 0.01656171706378574,
+          "fraction": 0.05164182580344667
+        },
+        "visible": {
+          "mean": 0.06259174528373668,
+          "fraction": 0.11935258500232883
+        },
+        "members": [
+          {
+            "id": "hook-setup",
+            "ink": {
+              "mean": 0.022616144734559085,
+              "fraction": 0.029517931998136935
+            },
+            "visible": {
+              "mean": 0.022956565020046206,
+              "fraction": 0.030041918956683743
+            }
+          },
+          {
+            "id": "hook-payoff",
+            "ink": {
+              "mean": 0.038849998934522005,
+              "fraction": 0.08785514671634839
+            },
+            "visible": {
+              "mean": 0.03963518026369059,
+              "fraction": 0.08931066604564508
+            }
+          }
+        ]
+      },
+      {
+        "id": "caption-0",
+        "ink": {
+          "mean": 0.0332817970099917,
+          "fraction": 0.06321839080459771
+        },
+        "entry_mid": {
+          "mean": 0.007772518969273655,
+          "fraction": 0.04459770114942529
+        },
+        "mid_settled": {
+          "mean": 0.031375854556382025,
+          "fraction": 0.07551724137931035
+        },
+        "visible": {
+          "mean": 0.03188070017278947,
+          "fraction": 0.06
+        },
+        "members": []
+      },
+      {
+        "id": "caption-1",
+        "ink": {
+          "mean": 0.02724017729697242,
+          "fraction": 0.051149425287356325
+        },
+        "entry_mid": {
+          "mean": 0.00754654045526264,
+          "fraction": 0.04977011494252873
+        },
+        "mid_settled": {
+          "mean": 0.02232634663060631,
+          "fraction": 0.057816091954022986
+        },
+        "visible": {
+          "mean": 0.026040718202990015,
+          "fraction": 0.04885057471264368
+        },
+        "members": []
+      },
+      {
+        "id": "caption-2",
+        "ink": {
+          "mean": 0.018742844264142404,
+          "fraction": 0.03620689655172414
+        },
+        "entry_mid": {
+          "mean": 0.006420404176996501,
+          "fraction": 0.03218390804597701
+        },
+        "mid_settled": {
+          "mean": 0.013333633836676477,
+          "fraction": 0.03436781609195402
+        },
+        "visible": {
+          "mean": 0.017223649613101993,
+          "fraction": 0.03597701149425287
+        },
+        "members": []
+      },
+      {
+        "id": "caption-3",
+        "ink": {
+          "mean": 0.04625708061002174,
+          "fraction": 0.09183908045977011
+        },
+        "entry_mid": {
+          "mean": 0.011765907895725498,
+          "fraction": 0.0735632183908046
+        },
+        "mid_settled": {
+          "mean": 0.04132747351814294,
+          "fraction": 0.10540229885057471
+        },
+        "visible": {
+          "mean": 0.042602659454586495,
+          "fraction": 0.0896551724137931
+        },
+        "members": []
+      },
+      {
+        "id": "caption-4",
+        "ink": {
+          "mean": 0.020679888813763026,
+          "fraction": 0.04011494252873563
+        },
+        "entry_mid": {
+          "mean": 0.007090376380437282,
+          "fraction": 0.03666666666666667
+        },
+        "mid_settled": {
+          "mean": 0.014929006085192736,
+          "fraction": 0.039425287356321836
+        },
+        "visible": {
+          "mean": 0.019018255578093394,
+          "fraction": 0.0367816091954023
+        },
+        "members": []
+      },
+      {
+        "id": "caption-5",
+        "ink": {
+          "mean": 0.05718368266846965,
+          "fraction": 0.10954022988505747
+        },
+        "entry_mid": {
+          "mean": 0.013446172338667517,
+          "fraction": 0.07862068965517241
+        },
+        "mid_settled": {
+          "mean": 0.05346405228758179,
+          "fraction": 0.12747126436781608
+        },
+        "visible": {
+          "mean": 0.052539102997521125,
+          "fraction": 0.09839080459770115
+        },
+        "members": []
+      },
+      {
+        "id": "caption-6",
+        "ink": {
+          "mean": 0.041284050785065,
+          "fraction": 0.07839080459770115
+        },
+        "entry_mid": {
+          "mean": 0.011210727969348827,
+          "fraction": 0.07298850574712644
+        },
+        "mid_settled": {
+          "mean": 0.033983622567801235,
+          "fraction": 0.08942528735632184
+        },
+        "visible": {
+          "mean": 0.035328375028172106,
+          "fraction": 0.07091954022988506
+        },
+        "members": []
+      },
+      {
+        "id": "caption-7",
+        "ink": {
+          "mean": 0.019639395988280343,
+          "fraction": 0.03885057471264368
+        },
+        "entry_mid": {
+          "mean": 0.006505296371422184,
+          "fraction": 0.03574712643678161
+        },
+        "mid_settled": {
+          "mean": 0.014474344527082903,
+          "fraction": 0.0367816091954023
+        },
+        "visible": {
+          "mean": 0.01806415746375185,
+          "fraction": 0.03735632183908046
+        },
+        "members": []
+      },
+      {
+        "id": "caption-8",
+        "ink": {
+          "mean": 0.020989106753812613,
+          "fraction": 0.03977011494252874
+        },
+        "entry_mid": {
+          "mean": 0.006736984448952043,
+          "fraction": 0.035402298850574714
+        },
+        "mid_settled": {
+          "mean": 0.01503358124859143,
+          "fraction": 0.039310344827586205
+        },
+        "visible": {
+          "mean": 0.019245736608819813,
+          "fraction": 0.03896551724137931
+        },
+        "members": []
+      },
+      {
+        "id": "caption-9",
+        "ink": {
+          "mean": 0.041561114867402896,
+          "fraction": 0.08298850574712643
+        },
+        "entry_mid": {
+          "mean": 0.013999849748328573,
+          "fraction": 0.07804597701149425
+        },
+        "mid_settled": {
+          "mean": 0.031091127638795044,
+          "fraction": 0.08126436781609195
+        },
+        "visible": {
+          "mean": 0.03694463225903389,
+          "fraction": 0.08275862068965517
+        },
+        "members": []
+      },
+      {
+        "id": "caption-10",
+        "ink": {
+          "mean": 0.04229163849447824,
+          "fraction": 0.08080459770114942
+        },
+        "entry_mid": {
+          "mean": 0.01165412065209242,
+          "fraction": 0.07862068965517241
+        },
+        "mid_settled": {
+          "mean": 0.034984148448651595,
+          "fraction": 0.09264367816091953
+        },
+        "visible": {
+          "mean": 0.0384901209525958,
+          "fraction": 0.08022988505747126
+        },
+        "members": []
+      },
+      {
+        "id": "caption-11",
+        "ink": {
+          "mean": 0.019875892119299788,
+          "fraction": 0.03908045977011494
+        },
+        "entry_mid": {
+          "mean": 0.005691082563293555,
+          "fraction": 0.036551724137931035
+        },
+        "mid_settled": {
+          "mean": 0.01632619637893471,
+          "fraction": 0.04298850574712643
+        },
+        "visible": {
+          "mean": 0.018112388250319328,
+          "fraction": 0.03954022988505747
+        },
+        "members": []
+      }
+    ],
+    "phase_matches": [
+      {
+        "id": "opening-hook",
+        "phase": "entry",
+        "current_error": 0.0037463530715694296,
+        "alternative_error": 0.44324319919154376
+      },
+      {
+        "id": "opening-hook",
+        "phase": "mid",
+        "current_error": 0.021759068817893003,
+        "alternative_error": 0.3248426954309328
+      },
+      {
+        "id": "caption-0",
+        "phase": "entry",
+        "current_error": 0.005873544386307963,
+        "alternative_error": 0.16839842855381223
+      },
+      {
+        "id": "caption-0",
+        "phase": "mid",
+        "current_error": 0.006926460311587924,
+        "alternative_error": 0.42509968347926086
+      },
+      {
+        "id": "caption-1",
+        "phase": "entry",
+        "current_error": 0.007107237956911136,
+        "alternative_error": 0.15424513838457296
+      },
+      {
+        "id": "caption-1",
+        "phase": "mid",
+        "current_error": 0.008579431772709055,
+        "alternative_error": 0.39406962785114236
+      },
+      {
+        "id": "caption-2",
+        "phase": "entry",
+        "current_error": 0.008912655971479473,
+        "alternative_error": 0.1970148544266199
+      },
+      {
+        "id": "caption-2",
+        "phase": "mid",
+        "current_error": 0.010065814943863693,
+        "alternative_error": 0.398824895811984
+      },
+      {
+        "id": "caption-3",
+        "phase": "entry",
+        "current_error": 0.007775599128540279,
+        "alternative_error": 0.15938997821350792
+      },
+      {
+        "id": "caption-3",
+        "phase": "mid",
+        "current_error": 0.00915032679738559,
+        "alternative_error": 0.40317185697808794
+      },
+      {
+        "id": "caption-4",
+        "phase": "entry",
+        "current_error": 0.011034716917069823,
+        "alternative_error": 0.1957389016212554
+      },
+      {
+        "id": "caption-4",
+        "phase": "mid",
+        "current_error": 0.006747704273817501,
+        "alternative_error": 0.3987620385641286
+      },
+      {
+        "id": "caption-5",
+        "phase": "entry",
+        "current_error": 0.005019373018668528,
+        "alternative_error": 0.16226175100778875
+      },
+      {
+        "id": "caption-5",
+        "phase": "mid",
+        "current_error": 0.005954839220559282,
+        "alternative_error": 0.42931491329057947
+      },
+      {
+        "id": "caption-6",
+        "phase": "entry",
+        "current_error": 0.007078554692317154,
+        "alternative_error": 0.15797710736667675
+      },
+      {
+        "id": "caption-6",
+        "phase": "mid",
+        "current_error": 0.009272331154684064,
+        "alternative_error": 0.3918047930283256
+      },
+      {
+        "id": "caption-7",
+        "phase": "entry",
+        "current_error": 0.007647286556899158,
+        "alternative_error": 0.18872719819635264
+      },
+      {
+        "id": "caption-7",
+        "phase": "mid",
+        "current_error": 0.008616159642151407,
+        "alternative_error": 0.4119601328903651
+      },
+      {
+        "id": "caption-8",
+        "phase": "entry",
+        "current_error": 0.007669999567155755,
+        "alternative_error": 0.18845604466952404
+      },
+      {
+        "id": "caption-8",
+        "phase": "mid",
+        "current_error": 0.008097998109096862,
+        "alternative_error": 0.4050561104945122
+      },
+      {
+        "id": "caption-9",
+        "phase": "entry",
+        "current_error": 0.008861236802413245,
+        "alternative_error": 0.18610273169096853
+      },
+      {
+        "id": "caption-9",
+        "phase": "mid",
+        "current_error": 0.00872237784002487,
+        "alternative_error": 0.3980255991285417
+      },
+      {
+        "id": "caption-10",
+        "phase": "entry",
+        "current_error": 0.008342016355656566,
+        "alternative_error": 0.1531853535831957
+      },
+      {
+        "id": "caption-10",
+        "phase": "mid",
+        "current_error": 0.010270293063461909,
+        "alternative_error": 0.3896959730128631
+      },
+      {
+        "id": "caption-11",
+        "phase": "entry",
+        "current_error": 0.008429581878413438,
+        "alternative_error": 0.1596248545080142
+      },
+      {
+        "id": "caption-11",
+        "phase": "mid",
+        "current_error": 0.00807747935775615,
+        "alternative_error": 0.39353362259936814
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "opening-hook-entry",
+      "moment": "opening-hook",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 4,
+      "crop": [
+        42,
+        126,
+        608,
+        449
+      ],
+      "file": "opening-hook-entry.png",
+      "sha256": "a526862a300b9e51232b9bd0715d0769a109708d2d7c40d7282b8a3be3d8a6a3"
+    },
+    {
+      "id": "opening-hook-mid",
+      "moment": "opening-hook",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 20,
+      "crop": [
+        42,
+        126,
+        608,
+        449
+      ],
+      "file": "opening-hook-mid.png",
+      "sha256": "b2c748c128a4a9c33edca6746fa0d201e5450bf0fea55c16e777902351f1c114"
+    },
+    {
+      "id": "opening-hook-settled",
+      "moment": "opening-hook",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 26,
+      "crop": [
+        42,
+        126,
+        608,
+        449
+      ],
+      "file": "opening-hook-settled.png",
+      "sha256": "8e0098f0ecf506bb0cb5048d39b57fbdce6af878233764267924c0539f00a770"
+    },
+    {
+      "id": "opening-hook-hold",
+      "moment": "opening-hook",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 89,
+      "crop": [
+        42,
+        126,
+        608,
+        449
+      ],
+      "file": "opening-hook-hold.png",
+      "sha256": "f6dbd2bef38a8ae34d6a86ba6c7294bd2e89553d78400213fefbbc979e47d448"
+    },
+    {
+      "id": "opening-hook-continuous",
+      "moment": "opening-hook",
+      "type": "clip",
+      "start_frame": 0,
+      "end_frame": 90,
+      "crop": [
+        42,
+        126,
+        608,
+        449
+      ],
+      "audio": "none",
+      "file": "opening-hook-continuous.mp4",
+      "sha256": "cfaaa045e120c568e68e532fc71caa6ec29adb12b28a745dfb47222be7a22c7f"
+    },
+    {
+      "id": "caption-0-entry",
+      "moment": "caption-0",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 6,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-0-entry.png",
+      "sha256": "8454f2dabfecc4fcac64b213d72b64b4e986078938fa024d4dca5cadeee23b71"
+    },
+    {
+      "id": "caption-0-mid",
+      "moment": "caption-0",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 7,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-0-mid.png",
+      "sha256": "8c8edeb2dec4a00472421234238686f32a7d3aadad9ad2682df4a99b4985d3ee"
+    },
+    {
+      "id": "caption-0-settled",
+      "moment": "caption-0",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 11,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-0-settled.png",
+      "sha256": "695818379501ec05d52f072759603c298e3c39f4a1d689dd70fc2180f29a378f"
+    },
+    {
+      "id": "caption-0-hold",
+      "moment": "caption-0",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 57,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-0-hold.png",
+      "sha256": "5ea7be9de6ddef99cba724ed396fb776543a4acd0947dde500dd99e4a95caea9"
+    },
+    {
+      "id": "caption-0-continuous",
+      "moment": "caption-0",
+      "type": "clip",
+      "start_frame": 6,
+      "end_frame": 58,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-0-continuous.mp4",
+      "sha256": "226cf4b74b04cb8f6cbdaaa8d471ee88867aa5d5f76eac900bf813ea426eed31"
+    },
+    {
+      "id": "caption-1-entry",
+      "moment": "caption-1",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 58,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-1-entry.png",
+      "sha256": "904a5ea77e00a0557e1f54c32588b881491555591ac794c38b3f1e3fae15f3da"
+    },
+    {
+      "id": "caption-1-mid",
+      "moment": "caption-1",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 59,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-1-mid.png",
+      "sha256": "3ee994aa4261c5de16771b7cf0d0a3ad2f42757de44163fdc173bfdd7c8be1f1"
+    },
+    {
+      "id": "caption-1-settled",
+      "moment": "caption-1",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 63,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-1-settled.png",
+      "sha256": "c7d02dd7a8916bdaf321bef187ec9b8e631d16f88ab0078b3a7adda4790aded9"
+    },
+    {
+      "id": "caption-1-hold",
+      "moment": "caption-1",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 98,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-1-hold.png",
+      "sha256": "11e70230e87e454e09b3de91ebee8981907162d58d366227b940276902dc32f3"
+    },
+    {
+      "id": "caption-1-continuous",
+      "moment": "caption-1",
+      "type": "clip",
+      "start_frame": 58,
+      "end_frame": 99,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-1-continuous.mp4",
+      "sha256": "fa0619615d970fe895de3c2da20e072b2bfdbd6affa0ec4f876d630aff5978f7"
+    },
+    {
+      "id": "caption-2-entry",
+      "moment": "caption-2",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 99,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-2-entry.png",
+      "sha256": "edc1efcba349b2b5862d741adcd1941582b57f33d134e8bcb858de91502ab680"
+    },
+    {
+      "id": "caption-2-mid",
+      "moment": "caption-2",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 100,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-2-mid.png",
+      "sha256": "a746c0cfd2f5b3663728f27dd0b88e5d3ab1ebcaccc4f2384d0aefe2928c8cc8"
+    },
+    {
+      "id": "caption-2-settled",
+      "moment": "caption-2",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 104,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-2-settled.png",
+      "sha256": "ddbc4723a228d1469a38601e5292c1eb12efd30b96c4cc892e280768bba477d2"
+    },
+    {
+      "id": "caption-2-hold",
+      "moment": "caption-2",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 128,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-2-hold.png",
+      "sha256": "f80b241a01a481c995b66ebb606a3ea9c105c700376f6724ff600fce463caf63"
+    },
+    {
+      "id": "caption-2-continuous",
+      "moment": "caption-2",
+      "type": "clip",
+      "start_frame": 99,
+      "end_frame": 129,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-2-continuous.mp4",
+      "sha256": "0b5ba939a6f79d54714f756fdd2c42953934a6f32e924b3c84394168d906f1f9"
+    },
+    {
+      "id": "caption-3-entry",
+      "moment": "caption-3",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 129,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-3-entry.png",
+      "sha256": "a8c22a6c815deacfb856b021bf6d9d6f3c0f89af82b18c2389cbb9562ae2d18c"
+    },
+    {
+      "id": "caption-3-mid",
+      "moment": "caption-3",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 130,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-3-mid.png",
+      "sha256": "cd16a399b58c12e21b9b6086d6fb5d58d71b332ace76ea8d838c5fea543a405c"
+    },
+    {
+      "id": "caption-3-settled",
+      "moment": "caption-3",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 134,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-3-settled.png",
+      "sha256": "c0351c852729aa40e81ed8910e73ce1735e0733b741f8f3f079889db9d8252e7"
+    },
+    {
+      "id": "caption-3-hold",
+      "moment": "caption-3",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 190,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-3-hold.png",
+      "sha256": "645dfed10cd8c2fcffcb587e59ad4f6b5453724b1f53c597513692a6e0d5e85e"
+    },
+    {
+      "id": "caption-3-continuous",
+      "moment": "caption-3",
+      "type": "clip",
+      "start_frame": 129,
+      "end_frame": 191,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-3-continuous.mp4",
+      "sha256": "29b143b7507540f4e0fda347d505a7003d564b46f17a838989dbdef911640367"
+    },
+    {
+      "id": "caption-4-entry",
+      "moment": "caption-4",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 200,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-4-entry.png",
+      "sha256": "74c92fcbe7a8688fb1f4e2ef9c50c1e3edd82adec4d7d7f58e4ce32e620435cd"
+    },
+    {
+      "id": "caption-4-mid",
+      "moment": "caption-4",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 201,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-4-mid.png",
+      "sha256": "1d86b3d7f3d9df423913e53113c32ff63e096c2ab2489429143201c32659e942"
+    },
+    {
+      "id": "caption-4-settled",
+      "moment": "caption-4",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 205,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-4-settled.png",
+      "sha256": "361b865bffae330a76c6786725e132c06da7767dd382e37f4dfd566e7e1ff912"
+    },
+    {
+      "id": "caption-4-hold",
+      "moment": "caption-4",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 228,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-4-hold.png",
+      "sha256": "aa6bcc65a9c94940421032143761db4c8a77994b79806da4cf3a71e7fd6c2232"
+    },
+    {
+      "id": "caption-4-continuous",
+      "moment": "caption-4",
+      "type": "clip",
+      "start_frame": 200,
+      "end_frame": 229,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-4-continuous.mp4",
+      "sha256": "bdbeddb9db72dfb6fdd423383e2a87f4321e57ed5e370eae2af7579c34d31e04"
+    },
+    {
+      "id": "caption-5-entry",
+      "moment": "caption-5",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 229,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-5-entry.png",
+      "sha256": "e40a32d71b850fac6a633470eb49d94482d52b37932ad403b24ec01d4df3e10f"
+    },
+    {
+      "id": "caption-5-mid",
+      "moment": "caption-5",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 230,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-5-mid.png",
+      "sha256": "2c3585eb7919e762bdb9d2eff87b4befccdb16941764ba861cb983eb78a45e4c"
+    },
+    {
+      "id": "caption-5-settled",
+      "moment": "caption-5",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 234,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-5-settled.png",
+      "sha256": "df10e5c4f291bc804aa01b845860f271e9012c2a2f5d9f49d182a472fd823806"
+    },
+    {
+      "id": "caption-5-hold",
+      "moment": "caption-5",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 288,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-5-hold.png",
+      "sha256": "10010d0c93a576458e7836f3380720be513c88b29ebd2f520f1c70331431797a"
+    },
+    {
+      "id": "caption-5-continuous",
+      "moment": "caption-5",
+      "type": "clip",
+      "start_frame": 229,
+      "end_frame": 289,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-5-continuous.mp4",
+      "sha256": "b96f64873721c0c779808452bf226987749f42515bc53cabd8428d2d271b365a"
+    },
+    {
+      "id": "caption-6-entry",
+      "moment": "caption-6",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 298,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-6-entry.png",
+      "sha256": "fd3910e75d31cb1fd3643d1ce5be97fcf739aaec469727d883aff4f7ccd9d7ba"
+    },
+    {
+      "id": "caption-6-mid",
+      "moment": "caption-6",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 299,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-6-mid.png",
+      "sha256": "457374116fc09e7c40356ce355628f7a39eea7adfe75624221accff8bac61063"
+    },
+    {
+      "id": "caption-6-settled",
+      "moment": "caption-6",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 303,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-6-settled.png",
+      "sha256": "4456f9d022e90ba6b6c844ac4692d98c92c44491a4bf6936fcdace55de2d7cc0"
+    },
+    {
+      "id": "caption-6-hold",
+      "moment": "caption-6",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 356,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-6-hold.png",
+      "sha256": "871686e0f8ba75c685830c6ac17411de1e9ccaa6bab6f5495c3e34a453fb3e7e"
+    },
+    {
+      "id": "caption-6-continuous",
+      "moment": "caption-6",
+      "type": "clip",
+      "start_frame": 298,
+      "end_frame": 357,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-6-continuous.mp4",
+      "sha256": "fe9d0663edaf3a6ab92a70cca8125a9e34f31d5c234853c0eb8bfd023c2747e7"
+    },
+    {
+      "id": "caption-7-entry",
+      "moment": "caption-7",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 366,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-7-entry.png",
+      "sha256": "6178968ee22ebb9a323fa6861af03de8cf94238b5c5b382f634dd3e972d0d052"
+    },
+    {
+      "id": "caption-7-mid",
+      "moment": "caption-7",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 367,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-7-mid.png",
+      "sha256": "697c20a24cba7a6edfcdc4b8494500bc2cdaf6427ebde1b898d2341e3d4ad75e"
+    },
+    {
+      "id": "caption-7-settled",
+      "moment": "caption-7",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 371,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-7-settled.png",
+      "sha256": "5b9702cb30b50d0b4eb3edf54faaaad185c74c1ad1b64437cfd1271cee7c7f83"
+    },
+    {
+      "id": "caption-7-hold",
+      "moment": "caption-7",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 400,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-7-hold.png",
+      "sha256": "2752617de4abe92a3eee1677a486265474348e82e55fbe9e00ef609a90432cce"
+    },
+    {
+      "id": "caption-7-continuous",
+      "moment": "caption-7",
+      "type": "clip",
+      "start_frame": 366,
+      "end_frame": 401,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-7-continuous.mp4",
+      "sha256": "ed0742bdc272924afd1c7fdae81525a587bf25d9ac82fece3eb08a4168401d04"
+    },
+    {
+      "id": "caption-8-entry",
+      "moment": "caption-8",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 401,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-8-entry.png",
+      "sha256": "528f9437002fac6a22ef3680a3e92d3351a331a6d375d5cdc3fc5d2452570e41"
+    },
+    {
+      "id": "caption-8-mid",
+      "moment": "caption-8",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 402,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-8-mid.png",
+      "sha256": "7a3ec25d6f4bb85153faef095e72b14c2b9432bb8a32990281dc4728db3c23f4"
+    },
+    {
+      "id": "caption-8-settled",
+      "moment": "caption-8",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 406,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-8-settled.png",
+      "sha256": "cb536c8409f694d4893ef1abd52127ecba6885516da89bc125f6db8ecf52465c"
+    },
+    {
+      "id": "caption-8-hold",
+      "moment": "caption-8",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 432,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-8-hold.png",
+      "sha256": "657007b0c2bda09978aff4adb212bc5c597b8f72e89f801e84f00263d8085946"
+    },
+    {
+      "id": "caption-8-continuous",
+      "moment": "caption-8",
+      "type": "clip",
+      "start_frame": 401,
+      "end_frame": 433,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-8-continuous.mp4",
+      "sha256": "b216fbf685a037210ca2d75a1014ebc1ae60fd14749f49e959779f83065928e2"
+    },
+    {
+      "id": "caption-9-entry",
+      "moment": "caption-9",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 442,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-9-entry.png",
+      "sha256": "3e97efbe64c85e24e4655702acfc15c95660f5a0b32261943aa2bba43931f504"
+    },
+    {
+      "id": "caption-9-mid",
+      "moment": "caption-9",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 443,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-9-mid.png",
+      "sha256": "cdfda73406f422c42a8917b8076dffd38002b5e89c61a6d01de9ed0a7481e4e1"
+    },
+    {
+      "id": "caption-9-settled",
+      "moment": "caption-9",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 447,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-9-settled.png",
+      "sha256": "65ec38b051ae75dff510ca4971d88cc499ba20da0bdb778edf751f73d2f3cd9f"
+    },
+    {
+      "id": "caption-9-hold",
+      "moment": "caption-9",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 504,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-9-hold.png",
+      "sha256": "c9a02fd9d87f370a73f8cd3f05c5554432ed0ad1c5b5157c5990b630b167d1c6"
+    },
+    {
+      "id": "caption-9-continuous",
+      "moment": "caption-9",
+      "type": "clip",
+      "start_frame": 442,
+      "end_frame": 505,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-9-continuous.mp4",
+      "sha256": "fa753dd8c2cbe0518633cceb1ade1ce7d1b8452557e7b3259db0c0ba8e640c4f"
+    },
+    {
+      "id": "caption-10-entry",
+      "moment": "caption-10",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 514,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-10-entry.png",
+      "sha256": "a3182de1700c890fe1e896ef04d096d8826e3010ea30ff9a75c7811f3122368a"
+    },
+    {
+      "id": "caption-10-mid",
+      "moment": "caption-10",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 515,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-10-mid.png",
+      "sha256": "fda06faa85c3c31666d1d500b73e62befeb533473af8a9cce3d38cb2f3fac634"
+    },
+    {
+      "id": "caption-10-settled",
+      "moment": "caption-10",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 519,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-10-settled.png",
+      "sha256": "1bccd0d552215c0398119949362196fb157a40f6bf87aff679e21113d812b44b"
+    },
+    {
+      "id": "caption-10-hold",
+      "moment": "caption-10",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 570,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-10-hold.png",
+      "sha256": "8bd9a6d408abb8c006d1619ec11d4cf19a4f504b44783043fe8738bdb695b3d6"
+    },
+    {
+      "id": "caption-10-continuous",
+      "moment": "caption-10",
+      "type": "clip",
+      "start_frame": 514,
+      "end_frame": 571,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-10-continuous.mp4",
+      "sha256": "ccb8a342644f588db27d5d60ca7dbf1e7f815bbfe8f5404c45262e36828f19dc"
+    },
+    {
+      "id": "caption-11-entry",
+      "moment": "caption-11",
+      "type": "png",
+      "phase": "entry",
+      "frame_index": 571,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-11-entry.png",
+      "sha256": "c3acf6e7df885be15d0171c7c0475ecdd03c3afc25027f3208f5e7794c789214"
+    },
+    {
+      "id": "caption-11-mid",
+      "moment": "caption-11",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 572,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-11-mid.png",
+      "sha256": "3119bb38af4c68737cf9d9103985bbd0cca6bdb3f3be6daa135684216be4fc86"
+    },
+    {
+      "id": "caption-11-settled",
+      "moment": "caption-11",
+      "type": "png",
+      "phase": "settled",
+      "frame_index": 576,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-11-settled.png",
+      "sha256": "34067be456e39d0fb6c857078ea4dba0e662502e3c0efc5d94458c393869cd1f"
+    },
+    {
+      "id": "caption-11-hold",
+      "moment": "caption-11",
+      "type": "png",
+      "phase": "hold",
+      "frame_index": 600,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "file": "caption-11-hold.png",
+      "sha256": "a68cad101ce97e4a3101e1476a80097f9bfb7aad3bf1bdace197dc98de6e869b"
+    },
+    {
+      "id": "caption-11-continuous",
+      "moment": "caption-11",
+      "type": "clip",
+      "start_frame": 571,
+      "end_frame": 601,
+      "crop": [
+        60,
+        602,
+        1160,
+        118
+      ],
+      "audio": "source_if_present",
+      "file": "caption-11-continuous.mp4",
+      "sha256": "034d50c25a7e0cde79d0e798b595280003d950672150a47abdf340a5d0c3be58"
+    }
+  ],
+  "evidence_dir": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-typography",
+  "ledger_file": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-typography\\evidence.json",
+  "template_file": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-typography\\review-template.json",
+  "limits": [
+    "Pixel diagnostics establish local change and current-media provenance, not aesthetic quality.",
+    "Reviewer identity, independence, actual playback and judgment are declared, not authenticated.",
+    "Image-embedded text must be declared; this gate does not certify that undeclared text was detected.",
+    "Image-layer pixel change does not itself prove embedded glyph motion; the reviewer must inspect the glyphs.",
+    "Environment marking classification is reviewed, not authenticated; titles, rules and warnings retain principal-text requirements.",
+    "Independent agent review is not human or user acceptance; user acceptance is not inferred."
+  ]
+}

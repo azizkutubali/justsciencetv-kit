@@ -1,0 +1,472 @@
+{
+  "schema": 1,
+  "author_id": null,
+  "reviewer": {
+    "id": "",
+    "kind": "agent",
+    "method": "",
+    "independent": false
+  },
+  "output_sha256": "b77758f410634385ea942bea964e9194e03b3dfb4d52f8dead145a530f2bc794",
+  "evidence_sha256": "2e7e6421ab4a16e9be43c93c4a5283aa003d3593ce2abfd52b6089351fc2ddbe",
+  "full_playback": {
+    "status": "unknown",
+    "viewed_ranges": [],
+    "observations": []
+  },
+  "moments": [
+    {
+      "id": "opening-hook",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-0",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-1",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-2",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-3",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-4",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-5",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-6",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-7",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-8",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-9",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-10",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "caption-11",
+      "checks": {
+        "story_fit": {
+          "status": "unknown",
+          "observations": []
+        },
+        "hierarchy": {
+          "status": "unknown",
+          "observations": []
+        },
+        "material_finish": {
+          "status": "unknown",
+          "observations": []
+        },
+        "micro_animation": {
+          "status": "unknown",
+          "observations": []
+        },
+        "readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "timing": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    }
+  ],
+  "blocking_issues": [],
+  "evidence_ids": [
+    "opening-hook-entry",
+    "opening-hook-mid",
+    "opening-hook-settled",
+    "opening-hook-hold",
+    "opening-hook-continuous",
+    "caption-0-entry",
+    "caption-0-mid",
+    "caption-0-settled",
+    "caption-0-hold",
+    "caption-0-continuous",
+    "caption-1-entry",
+    "caption-1-mid",
+    "caption-1-settled",
+    "caption-1-hold",
+    "caption-1-continuous",
+    "caption-2-entry",
+    "caption-2-mid",
+    "caption-2-settled",
+    "caption-2-hold",
+    "caption-2-continuous",
+    "caption-3-entry",
+    "caption-3-mid",
+    "caption-3-settled",
+    "caption-3-hold",
+    "caption-3-continuous",
+    "caption-4-entry",
+    "caption-4-mid",
+    "caption-4-settled",
+    "caption-4-hold",
+    "caption-4-continuous",
+    "caption-5-entry",
+    "caption-5-mid",
+    "caption-5-settled",
+    "caption-5-hold",
+    "caption-5-continuous",
+    "caption-6-entry",
+    "caption-6-mid",
+    "caption-6-settled",
+    "caption-6-hold",
+    "caption-6-continuous",
+    "caption-7-entry",
+    "caption-7-mid",
+    "caption-7-settled",
+    "caption-7-hold",
+    "caption-7-continuous",
+    "caption-8-entry",
+    "caption-8-mid",
+    "caption-8-settled",
+    "caption-8-hold",
+    "caption-8-continuous",
+    "caption-9-entry",
+    "caption-9-mid",
+    "caption-9-settled",
+    "caption-9-hold",
+    "caption-9-continuous",
+    "caption-10-entry",
+    "caption-10-mid",
+    "caption-10-settled",
+    "caption-10-hold",
+    "caption-10-continuous",
+    "caption-11-entry",
+    "caption-11-mid",
+    "caption-11-settled",
+    "caption-11-hold",
+    "caption-11-continuous"
+  ],
+  "limits": [
+    "Pixel diagnostics establish local change and current-media provenance, not aesthetic quality.",
+    "Reviewer identity, independence, actual playback and judgment are declared, not authenticated.",
+    "Image-embedded text must be declared; this gate does not certify that undeclared text was detected.",
+    "Image-layer pixel change does not itself prove embedded glyph motion; the reviewer must inspect the glyphs.",
+    "Environment marking classification is reviewed, not authenticated; titles, rules and warnings retain principal-text requirements.",
+    "Independent agent review is not human or user acceptance; user acceptance is not inferred."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "setup": "AT 2:10 AM",
+  "payoff": "SPEED LOST.",
+  "before": "art/s1_before.png",
+  "after": "art/s1_after.png",
+  "meaning": "The airspeed gauge drops to zero and the SPD flag lights red; the pilot's face turns worried",
+  "width": 1280,
+  "height": 720,
+  "duration": 3,
+  "region": {"x": 740, "y": 360, "w": 330, "h": 300}
+}

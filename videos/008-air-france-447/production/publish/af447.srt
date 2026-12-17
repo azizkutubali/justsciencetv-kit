@@ -1,0 +1,1119 @@
+1
+00:00:00,000 --> 00:00:01,480
+At ten past two in the morning,
+
+2
+00:00:01,480 --> 00:00:02,620
+by the plane's own clock,
+
+3
+00:00:02,620 --> 00:00:03,960
+over the Atlantic,
+
+4
+00:00:03,960 --> 00:00:06,520
+a working airliner lost its speed readings.
+
+5
+00:00:06,520 --> 00:00:07,500
+Four minutes later,
+
+6
+00:00:07,500 --> 00:00:09,760
+228 people were gone.
+
+7
+00:00:09,760 --> 00:00:11,950
+Here is what makes it hard to believe.
+
+8
+00:00:12,000 --> 00:00:14,330
+No engine failed, and no wing broke.
+
+9
+00:00:14,360 --> 00:00:16,610
+The storm did not tear the plane apart.
+
+10
+00:00:16,620 --> 00:00:18,260
+So how does a plane that is not broken
+
+11
+00:00:18,260 --> 00:00:19,700
+fall out of the sky?
+
+12
+00:00:19,700 --> 00:00:20,840
+The answer sits inside
+
+13
+00:00:20,840 --> 00:00:22,910
+four minutes and 23 seconds.
+
+14
+00:00:22,960 --> 00:00:24,880
+We will go through every one of them.
+
+15
+00:00:24,880 --> 00:00:26,080
+But first, we have to see
+
+16
+00:00:26,080 --> 00:00:27,750
+the night before it started.
+
+17
+00:00:27,780 --> 00:00:30,630
+It is the evening of May 31, 2009.
+
+18
+00:00:31,120 --> 00:00:32,620
+Air France flight 447
+
+19
+00:00:32,620 --> 00:00:35,280
+has left Rio de Janeiro for Paris.
+
+20
+00:00:35,280 --> 00:00:37,910
+It is an Airbus A330, a modern jet.
+
+21
+00:00:38,040 --> 00:00:40,720
+228 people are on board.
+
+22
+00:00:40,720 --> 00:00:42,400
+216 are passengers,
+
+23
+00:00:42,400 --> 00:00:44,220
+and 12 are crew.
+
+24
+00:00:44,220 --> 00:00:45,890
+Up front sit three pilots.
+
+25
+00:00:46,060 --> 00:00:48,340
+A captain, and two younger co-pilots.
+
+26
+00:00:48,340 --> 00:00:50,360
+The route crosses the open Atlantic,
+
+27
+00:00:50,360 --> 00:00:51,720
+far from any airport.
+
+28
+00:00:51,720 --> 00:00:53,200
+For hours, the plane has done
+
+29
+00:00:53,200 --> 00:00:54,850
+most of the flying itself.
+
+30
+00:00:54,940 --> 00:00:56,560
+About three and a half hours in,
+
+31
+00:00:56,560 --> 00:00:58,100
+the captain leaves for his rest break.
+
+32
+00:00:58,100 --> 00:01:00,970
+That is normal on a long night flight.
+
+33
+00:01:01,000 --> 00:01:03,010
+Two co-pilots stay in charge.
+
+34
+00:01:03,180 --> 00:01:04,020
+Then the plane approaches
+
+35
+00:01:04,020 --> 00:01:06,260
+a line of storms near the equator.
+
+36
+00:01:06,260 --> 00:01:08,860
+It is dark, and the sea below is invisible.
+
+37
+00:01:08,860 --> 00:01:10,820
+In a few minutes, a part the size of a thumb
+
+38
+00:01:10,820 --> 00:01:12,283
+will start everything.
+
+39
+00:01:12,360 --> 00:01:14,310
+A plane has no speedometer wheel.
+
+40
+00:01:14,520 --> 00:01:17,100
+It measures speed with small tubes on the outside,
+
+41
+00:01:17,100 --> 00:01:18,370
+called pitot tubes.
+
+42
+00:01:18,500 --> 00:01:20,230
+Air rushes into the tube.
+
+43
+00:01:20,400 --> 00:01:21,440
+The harder it pushes,
+
+44
+00:01:21,440 --> 00:01:23,160
+the faster the plane is moving.
+
+45
+00:01:23,160 --> 00:01:25,530
+Think of holding your hand out of a car window.
+
+46
+00:01:25,620 --> 00:01:26,600
+The faster the car,
+
+47
+00:01:26,600 --> 00:01:28,720
+the harder the wind pushes your palm.
+
+48
+00:01:28,720 --> 00:01:31,020
+Now imagine that tube fills with ice.
+
+49
+00:01:31,020 --> 00:01:33,450
+At that height the air is far below freezing.
+
+50
+00:01:33,560 --> 00:01:35,000
+Tiny ice crystals blocked the
+
+51
+00:01:35,000 --> 00:01:36,290
+tubes on flight 447.
+
+52
+00:01:37,020 --> 00:01:38,470
+This had happened before.
+
+53
+00:01:38,680 --> 00:01:40,560
+In the year before the accident, other
+
+54
+00:01:40,560 --> 00:01:42,280
+planes had briefly lost their speed
+
+55
+00:01:42,280 --> 00:01:43,800
+readings in the same way.
+
+56
+00:01:43,800 --> 00:01:46,450
+Air France had decided to replace those tubes.
+
+57
+00:01:46,600 --> 00:01:47,980
+The first new ones had reached the
+
+58
+00:01:47,980 --> 00:01:50,060
+airline only 6 days earlier.
+
+59
+00:01:50,060 --> 00:01:52,160
+This plane still had the old ones.
+
+60
+00:01:52,160 --> 00:01:53,940
+The computer lost its speed,
+
+61
+00:01:53,940 --> 00:01:56,280
+and it could no longer trust what it was told.
+
+62
+00:01:56,280 --> 00:01:57,730
+So it did something sensible.
+
+63
+00:01:58,240 --> 00:02:00,450
+It handed control back to the pilots.
+
+64
+00:02:00,560 --> 00:02:02,580
+The captain was still on his break.
+
+65
+00:02:02,580 --> 00:02:04,220
+Now here is the twist.
+
+66
+00:02:04,220 --> 00:02:06,270
+This was not yet a disaster.
+
+67
+00:02:06,480 --> 00:02:09,040
+The false readings lasted about half a minute.
+
+68
+00:02:09,040 --> 00:02:11,650
+The engines were fine, and the wings were fine.
+
+69
+00:02:11,800 --> 00:02:13,150
+So why did it fall?
+
+70
+00:02:13,440 --> 00:02:15,980
+The pilot flying was 32 years old.
+
+71
+00:02:15,980 --> 00:02:17,600
+When the autopilot dropped out,
+
+72
+00:02:17,600 --> 00:02:18,820
+the plane rolled a little.
+
+73
+00:02:18,820 --> 00:02:20,740
+The report says his control inputs made
+
+74
+00:02:20,740 --> 00:02:22,370
+the flight path less stable.
+
+75
+00:02:22,460 --> 00:02:23,420
+He moved the stick sideways,
+
+76
+00:02:23,420 --> 00:02:25,040
+and he pulled it back.
+
+77
+00:02:25,040 --> 00:02:26,480
+The nose went up.
+
+78
+00:02:26,480 --> 00:02:28,400
+The plane climbed from 35,000
+
+79
+00:02:28,400 --> 00:02:30,540
+feet to about 38,000.
+
+80
+00:02:30,540 --> 00:02:32,580
+At that height, the air is so thin that the
+
+81
+00:02:32,580 --> 00:02:34,580
+engines could not keep the plane climbing.
+
+82
+00:02:34,580 --> 00:02:35,740
+To understand this,
+
+83
+00:02:35,740 --> 00:02:37,840
+you need to know how an Airbus is flown.
+
+84
+00:02:37,840 --> 00:02:40,070
+The pilot does not move the wings directly.
+
+85
+00:02:40,360 --> 00:02:41,440
+He moves a small stick,
+
+86
+00:02:41,440 --> 00:02:44,160
+and a computer decides how to move the wings.
+
+87
+00:02:44,160 --> 00:02:45,140
+In normal flight,
+
+88
+00:02:45,140 --> 00:02:47,140
+that computer is also a guardian.
+
+89
+00:02:47,140 --> 00:02:49,050
+It protects the plane from stalling.
+
+90
+00:02:49,120 --> 00:02:50,480
+So when it stops guarding,
+
+91
+00:02:50,480 --> 00:02:52,160
+the change is easy to miss.
+
+92
+00:02:52,160 --> 00:02:53,580
+When the speed readings failed,
+
+93
+00:02:53,580 --> 00:02:55,420
+the plane switched to a different mode.
+
+94
+00:02:55,420 --> 00:02:57,360
+It is called alternate law.
+
+95
+00:02:57,360 --> 00:02:58,100
+In that mode,
+
+96
+00:02:58,100 --> 00:03:00,700
+the protection against a stall no longer worked.
+
+97
+00:03:00,700 --> 00:03:02,580
+So the plane would now let him do it.
+
+98
+00:03:02,580 --> 00:03:04,320
+Now the idea you need.
+
+99
+00:03:04,320 --> 00:03:05,740
+A wing only lifts when air
+
+100
+00:03:05,740 --> 00:03:07,340
+flows smoothly over it.
+
+101
+00:03:07,340 --> 00:03:10,040
+Tilt it too steeply, and the air breaks away.
+
+102
+00:03:10,040 --> 00:03:12,440
+The lift collapses. That is called a stall.
+
+103
+00:03:12,440 --> 00:03:14,090
+It is not the engine stopping.
+
+104
+00:03:14,420 --> 00:03:16,860
+It is the wing losing its grip on the air.
+
+105
+00:03:16,860 --> 00:03:19,160
+Go back to your hand out of the car window.
+
+106
+00:03:19,160 --> 00:03:20,810
+Tilt it a little, and it rises.
+
+107
+00:03:21,120 --> 00:03:23,440
+Tilt it too far, and the wind just tumbles over it,
+
+108
+00:03:23,440 --> 00:03:24,670
+and your hand drops.
+
+109
+00:03:24,780 --> 00:03:26,513
+That is what the wings were doing now.
+
+110
+00:03:26,560 --> 00:03:28,780
+The plane did warn them.
+
+111
+00:03:28,780 --> 00:03:32,040
+At fifty-one seconds past ten, a synthetic voice said stall,
+
+112
+00:03:32,040 --> 00:03:33,970
+and a loud alarm sounded.
+
+113
+00:03:34,060 --> 00:03:35,770
+The plane was still climbing.
+
+114
+00:03:35,920 --> 00:03:37,840
+The report says that at this moment,
+
+115
+00:03:37,840 --> 00:03:39,260
+only one thing would have brought it
+
+116
+00:03:39,260 --> 00:03:40,660
+back within its limits.
+
+117
+00:03:40,660 --> 00:03:42,390
+A push of the stick, nose down.
+
+118
+00:03:42,660 --> 00:03:44,580
+Nothing changed. Over the next minutes,
+
+119
+00:03:44,580 --> 00:03:46,500
+that alarm sounded again and again.
+
+120
+00:03:46,500 --> 00:03:47,160
+For one stretch,
+
+121
+00:03:47,160 --> 00:03:49,790
+it sounded for 54 seconds without stopping.
+
+122
+00:03:49,940 --> 00:03:51,860
+You would expect that to settle it.
+
+123
+00:03:51,860 --> 00:03:53,550
+But here is the strange part.
+
+124
+00:03:53,840 --> 00:03:55,660
+The alarm depended on a reading of how
+
+125
+00:03:55,660 --> 00:03:57,460
+steeply the wing met the air.
+
+126
+00:03:57,460 --> 00:03:58,900
+By design, when the measured speed
+
+127
+00:03:58,900 --> 00:04:01,320
+falls below 60 knots, the plane treats
+
+128
+00:04:01,320 --> 00:04:02,930
+that reading as invalid.
+
+129
+00:04:03,020 --> 00:04:04,460
+And when the reading is invalid,
+
+130
+00:04:04,460 --> 00:04:05,390
+the alarm stops.
+
+131
+00:04:05,760 --> 00:04:07,620
+When the nose came down, the readings became
+
+132
+00:04:07,620 --> 00:04:10,140
+valid again, and the alarm came back.
+
+133
+00:04:10,140 --> 00:04:11,060
+When the nose went up,
+
+134
+00:04:11,060 --> 00:04:13,570
+the readings failed, and the alarm fell silent.
+
+135
+00:04:13,720 --> 00:04:15,720
+The report says the pilot flying pulled the
+
+136
+00:04:15,720 --> 00:04:17,830
+nose up on at least two such occasions.
+
+137
+00:04:17,940 --> 00:04:19,440
+So the right move was met with noise,
+
+138
+00:04:19,440 --> 00:04:21,650
+and the wrong move with silence.
+
+139
+00:04:21,760 --> 00:04:23,520
+The report says the pilots made no
+
+140
+00:04:23,520 --> 00:04:24,900
+reference to the warning.
+
+141
+00:04:24,900 --> 00:04:26,580
+It says they apparently did not
+
+142
+00:04:26,580 --> 00:04:28,090
+realise the plane had stalled.
+
+143
+00:04:28,120 --> 00:04:29,540
+So the crew never put together the
+
+144
+00:04:29,540 --> 00:04:31,400
+picture the wings were showing.
+
+145
+00:04:31,400 --> 00:04:33,980
+That difference in understanding cost the most.
+
+146
+00:04:33,980 --> 00:04:35,880
+Why would trained pilots miss it?
+
+147
+00:04:35,880 --> 00:04:37,820
+Think about the last time an alarm went
+
+148
+00:04:37,820 --> 00:04:39,300
+off in the middle of the night.
+
+149
+00:04:39,300 --> 00:04:41,510
+Your heart races, and your thinking narrows.
+
+150
+00:04:41,800 --> 00:04:42,940
+Now add a dark sky,
+
+151
+00:04:42,940 --> 00:04:45,200
+a storm, and several alarms at once.
+
+152
+00:04:45,200 --> 00:04:47,080
+The report calls this the startle effect.
+
+153
+00:04:47,080 --> 00:04:49,640
+It also found that the crew had never trained
+
+154
+00:04:49,640 --> 00:04:51,680
+for manual flying at that height.
+
+155
+00:04:51,680 --> 00:04:53,500
+And the cockpit did not show clearly that
+
+156
+00:04:53,500 --> 00:04:55,090
+the speed readings disagreed.
+
+157
+00:04:55,340 --> 00:04:57,270
+So the simplest rule was lost.
+
+158
+00:04:57,420 --> 00:05:00,047
+When a plane is stalled, the nose must go down.
+
+159
+00:05:00,100 --> 00:05:02,130
+There were two seats and two sticks.
+
+160
+00:05:02,200 --> 00:05:04,000
+They do not move together.
+
+161
+00:05:04,000 --> 00:05:05,240
+When one pilot pulls,
+
+162
+00:05:05,240 --> 00:05:07,280
+the other pilot gets little sign of it.
+
+163
+00:05:07,280 --> 00:05:09,240
+Seconds before the captain came in,
+
+164
+00:05:09,240 --> 00:05:11,520
+the second co-pilot tried to take over.
+
+165
+00:05:11,520 --> 00:05:13,820
+The pilot flying took the controls straight back,
+
+166
+00:05:13,820 --> 00:05:15,020
+without a word.
+
+167
+00:05:15,020 --> 00:05:17,200
+The captain re-entered the cockpit at 2:11
+
+168
+00:05:17,200 --> 00:05:19,740
+and 42 seconds, a little under two minutes
+
+169
+00:05:19,740 --> 00:05:21,720
+after the autopilot cut out.
+
+170
+00:05:21,720 --> 00:05:23,970
+He walked into a cockpit full of alarms.
+
+171
+00:05:24,140 --> 00:05:26,310
+He had missed everything that came before.
+
+172
+00:05:26,500 --> 00:05:28,940
+As he came in, all the speed readings failed again,
+
+173
+00:05:28,940 --> 00:05:30,510
+and the alarm fell silent.
+
+174
+00:05:30,700 --> 00:05:32,840
+The report says that by then, it was doubtless
+
+175
+00:05:32,840 --> 00:05:35,150
+already too late to recover control.
+
+176
+00:05:35,300 --> 00:05:36,940
+The report describes a crew whose
+
+177
+00:05:36,940 --> 00:05:38,300
+teamwork broke down.
+
+178
+00:05:38,300 --> 00:05:40,190
+The plane was falling at almost
+
+179
+00:05:40,840 --> 00:05:41,760
+11,000 feet a minute.
+
+180
+00:05:41,760 --> 00:05:43,200
+Its nose was pointed up,
+
+181
+00:05:43,200 --> 00:05:45,230
+but it was dropping like an elevator.
+
+182
+00:05:45,280 --> 00:05:47,510
+That is the cruel part of a deep stall.
+
+183
+00:05:47,640 --> 00:05:48,860
+The instruments can look like a
+
+184
+00:05:48,860 --> 00:05:50,390
+plane that is climbing.
+
+185
+00:05:50,460 --> 00:05:52,540
+The wings are not flying at all.
+
+186
+00:05:52,540 --> 00:05:53,720
+The engines worked normally,
+
+187
+00:05:53,720 --> 00:05:56,440
+and answered every command, until the end.
+
+188
+00:05:56,440 --> 00:05:57,620
+They could not help.
+
+189
+00:05:57,620 --> 00:05:59,320
+The thing that could help was almost
+
+190
+00:05:59,320 --> 00:06:00,970
+the opposite of instinct.
+
+191
+00:06:01,140 --> 00:06:03,460
+The report says the crew made no inputs that
+
+192
+00:06:03,460 --> 00:06:04,760
+would have made recovery possible.
+
+193
+00:06:04,760 --> 00:06:07,900
+Nose down, and let the air find the wings again.
+
+194
+00:06:07,900 --> 00:06:09,380
+The moment that mattered came early,
+
+195
+00:06:09,380 --> 00:06:11,580
+in the first seconds of the alarm.
+
+196
+00:06:11,580 --> 00:06:13,150
+Let us put it on a clock.
+
+197
+00:06:13,280 --> 00:06:14,280
+At ten past two,
+
+198
+00:06:14,280 --> 00:06:17,120
+the speed readings fail, and the autopilot lets go.
+
+199
+00:06:17,120 --> 00:06:17,800
+In the next minute,
+
+200
+00:06:17,800 --> 00:06:19,950
+the nose goes up, and the plane climbs.
+
+201
+00:06:20,180 --> 00:06:23,360
+The captain walks in at about eleven forty-two past two.
+
+202
+00:06:23,360 --> 00:06:24,520
+For almost three more minutes,
+
+203
+00:06:24,520 --> 00:06:27,300
+the plane keeps falling, with its nose still up.
+
+204
+00:06:27,300 --> 00:06:29,000
+At 2:14 and 17 seconds,
+
+205
+00:06:29,000 --> 00:06:31,780
+the ground warning says sink rate, and then pull up.
+
+206
+00:06:31,780 --> 00:06:33,250
+It never recovers.
+
+207
+00:06:33,460 --> 00:06:36,310
+The recorders stop at 2:14 and 28 seconds.
+
+208
+00:06:36,320 --> 00:06:38,000
+On the ground, nobody knew yet.
+
+209
+00:06:38,000 --> 00:06:41,120
+But in those four minutes, the plane had sent 24
+
+210
+00:06:41,120 --> 00:06:43,430
+automatic messages to its maintenance base.
+
+211
+00:06:43,680 --> 00:06:44,780
+They were short lines of code,
+
+212
+00:06:44,780 --> 00:06:46,660
+listing faults and warnings.
+
+213
+00:06:46,660 --> 00:06:48,860
+They were the last words from the plane.
+
+214
+00:06:48,860 --> 00:06:51,260
+They told the airline something was wrong.
+
+215
+00:06:51,260 --> 00:06:52,460
+They did not say what was
+
+216
+00:06:52,460 --> 00:06:53,970
+happening in the cockpit.
+
+217
+00:06:54,060 --> 00:06:55,880
+The crew never sent a distress call.
+
+218
+00:06:55,880 --> 00:06:58,950
+Hours later, the flight did not arrive in Paris.
+
+219
+00:06:59,100 --> 00:07:01,560
+In the days after, ships and aircraft found pieces of
+
+220
+00:07:01,560 --> 00:07:04,060
+the plane and some of the people on board.
+
+221
+00:07:04,060 --> 00:07:05,950
+But the black boxes were missing.
+
+222
+00:07:06,220 --> 00:07:08,660
+Without them, nobody could explain what happened.
+
+223
+00:07:08,660 --> 00:07:09,910
+So the guesses started.
+
+224
+00:07:10,360 --> 00:07:12,710
+A storm, a bomb, a break in the structure.
+
+225
+00:07:12,800 --> 00:07:14,710
+The recorders were the only witness.
+
+226
+00:07:14,920 --> 00:07:16,810
+And the ocean there was very deep.
+
+227
+00:07:17,040 --> 00:07:19,740
+The wreck lay in a mountain range under the sea.
+
+228
+00:07:19,740 --> 00:07:21,440
+It was nearly four kilometres down.
+
+229
+00:07:21,440 --> 00:07:24,430
+Underwater searches in 2009 and
+
+230
+00:07:24,920 --> 00:07:25,940
+2010 found nothing.
+
+231
+00:07:25,940 --> 00:07:27,360
+A fourth phase found the wreck on
+
+232
+00:07:27,360 --> 00:07:29,620
+the second of April, 2011.
+
+233
+00:07:29,620 --> 00:07:31,100
+The recorders were brought up from the
+
+234
+00:07:31,100 --> 00:07:33,200
+seabed on the first and second of May.
+
+235
+00:07:33,200 --> 00:07:35,580
+They had spent almost two years under the sea.
+
+236
+00:07:35,580 --> 00:07:38,200
+Only then did the last four minutes make sense.
+
+237
+00:07:38,200 --> 00:07:41,100
+That summer, 104 more of the people on board
+
+238
+00:07:41,100 --> 00:07:42,580
+were brought up from the wreck.
+
+239
+00:07:42,580 --> 00:07:44,040
+The final report did not blame
+
+240
+00:07:44,040 --> 00:07:45,810
+one part or one pilot.
+
+241
+00:07:46,000 --> 00:07:48,380
+It listed a chain. Ice in the tubes.
+
+242
+00:07:48,380 --> 00:07:49,940
+The plane switched mode,
+
+243
+00:07:49,940 --> 00:07:51,850
+and lost its stall protection.
+
+244
+00:07:51,920 --> 00:07:53,280
+Control inputs that made the
+
+245
+00:07:53,280 --> 00:07:54,570
+flight path unstable.
+
+246
+00:07:54,920 --> 00:07:56,260
+A crew that did not link the lost
+
+247
+00:07:56,260 --> 00:07:58,010
+speed to the right procedure.
+
+248
+00:07:58,180 --> 00:08:00,380
+A crew that did not recognise the approach to the
+
+249
+00:08:00,380 --> 00:08:03,000
+stall, or diagnose it once it happened.
+
+250
+00:08:03,000 --> 00:08:04,960
+Behind that chain, it found training that
+
+251
+00:08:04,960 --> 00:08:06,760
+had not prepared crews for this.
+
+252
+00:08:06,760 --> 00:08:08,620
+It found a cockpit that did not show the
+
+253
+00:08:08,620 --> 00:08:10,010
+speed disagreement clearly.
+
+254
+00:08:10,340 --> 00:08:11,360
+It found the startle effect,
+
+255
+00:08:11,360 --> 00:08:13,190
+and teamwork that fell apart.
+
+256
+00:08:13,320 --> 00:08:14,260
+Remove any one link,
+
+257
+00:08:14,260 --> 00:08:16,510
+and the story could have ended differently.
+
+258
+00:08:16,740 --> 00:08:17,690
+So what changed?
+
+259
+00:08:17,720 --> 00:08:19,360
+By the eleventh of June, Air France
+
+260
+00:08:19,360 --> 00:08:21,600
+had replaced the old tubes on all its
+
+261
+00:08:21,600 --> 00:08:22,660
+long-haul Airbus planes.
+
+262
+00:08:22,660 --> 00:08:24,880
+In August, European regulators ordered a
+
+263
+00:08:24,880 --> 00:08:26,560
+further change of tube type.
+
+264
+00:08:26,560 --> 00:08:28,120
+The report also made recommendations
+
+265
+00:08:28,120 --> 00:08:30,310
+on how pilots are trained.
+
+266
+00:08:30,360 --> 00:08:32,780
+It asked regulators to prepare crews for surprise,
+
+267
+00:08:32,780 --> 00:08:35,450
+and for the loss of teamwork that follows.
+
+268
+00:08:35,620 --> 00:08:37,900
+It also asked European and American regulators
+
+269
+00:08:37,900 --> 00:08:40,220
+to look at showing the angle of the wing against
+
+270
+00:08:40,220 --> 00:08:41,940
+the air, directly to the pilots.
+
+271
+00:08:41,940 --> 00:08:44,840
+That one number tells you what the wing is doing,
+
+272
+00:08:44,840 --> 00:08:46,380
+whatever the speed says.
+
+273
+00:08:46,380 --> 00:08:48,190
+The biggest lesson was simple.
+
+274
+00:08:48,360 --> 00:08:50,000
+When everything else is confusing,
+
+275
+00:08:50,000 --> 00:08:51,680
+check what the wings are doing.
+
+276
+00:08:51,680 --> 00:08:53,230
+Remember how it began.
+
+277
+00:08:53,440 --> 00:08:55,250
+A plane with nothing broken.
+
+278
+00:08:55,360 --> 00:08:57,700
+Every engine ran until the end.
+
+279
+00:08:57,700 --> 00:08:59,430
+The wings were ready to fly.
+
+280
+00:08:59,640 --> 00:09:01,990
+They only needed the air to meet them again.

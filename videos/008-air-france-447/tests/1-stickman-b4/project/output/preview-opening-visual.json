@@ -1,0 +1,260 @@
+{
+  "status": "diagnostic_pass",
+  "region": {
+    "x": 790,
+    "y": 350,
+    "w": 250,
+    "h": 235
+  },
+  "meaning": "The airspeed gauge drops to zero and the SPD flag lights red; the pilot's face turns worried",
+  "preset": "b4-hook-v1",
+  "font_sha256": "e67d3588b1bcf9879f814de3696f44d52153a573bf8e41d3be37837e9295ec82",
+  "times": {
+    "setup": 0.16666666666666666,
+    "emphasis": 0.6666666666666666,
+    "payoff": 0.9666666666666667,
+    "before": 0.9333333333333333,
+    "transition": 1.2,
+    "after": 1.4333333333333333,
+    "hold": 1.7333333333333334
+  },
+  "end": 3,
+  "layer_ids": [
+    "hook-shadow",
+    "hook-setup",
+    "hook-payoff",
+    "hook-before",
+    "hook-after"
+  ],
+  "title_regions": [
+    {
+      "id": "hook-setup",
+      "x": 60,
+      "y": 144,
+      "w": 550,
+      "h": 180
+    },
+    {
+      "id": "hook-payoff",
+      "x": 48,
+      "y": 312,
+      "w": 574,
+      "h": 250.79999999999998
+    }
+  ],
+  "metrics": {
+    "picture_change": {
+      "mean": 0.1238699671594514,
+      "changed_fraction": 0.5718972115910333
+    },
+    "held_change": {
+      "mean": 0.1238699671594514,
+      "changed_fraction": 0.5718972115910333
+    },
+    "outside_change": {
+      "mean": 0.0004828473477807074,
+      "changed_fraction": 0.001112305809944014
+    },
+    "composite_change": {
+      "mean": 0.1238699671594514,
+      "changed_fraction": 0.5718972115910333
+    },
+    "transition_from_before": {
+      "mean": 0.061334991441448806,
+      "changed_fraction": 0.19956260251503555
+    },
+    "transition_from_after": {
+      "mean": 0.06253497571801134,
+      "changed_fraction": 0.19983597594313832
+    }
+  },
+  "title_ink": [
+    {
+      "id": "hook-setup",
+      "mean": 0.06349467967541282,
+      "changed_fraction": 0.08115942028985507
+    },
+    {
+      "id": "hook-payoff",
+      "mean": 0.07507607981464182,
+      "changed_fraction": 0.16159611992945327
+    }
+  ],
+  "settle_reference": {
+    "mean": 0.03210669041279068,
+    "changed_fraction": 0.09226190476190477
+  },
+  "human_review": "required: copy meaning, fear/acting, readability, coherent art/anatomy and audio/visual sync are not established by pixel checks",
+  "output_sha256": "b77758f410634385ea942bea964e9194e03b3dfb4d52f8dead145a530f2bc794",
+  "samples": [
+    {
+      "phase": "setup",
+      "time": 0.16666666666666666,
+      "difference": {
+        "mean": 0.0049467819535230625,
+        "changed_fraction": 0
+      },
+      "regional": {
+        "mean": 0.006158585176370509,
+        "changed_fraction": 0
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.005011945733741681,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.0043645030028474936,
+          "changed_fraction": 0
+        }
+      ]
+    },
+    {
+      "phase": "emphasis",
+      "time": 0.6666666666666666,
+      "difference": {
+        "mean": 0.00548127723311622,
+        "changed_fraction": 0.00026041666666666666
+      },
+      "regional": {
+        "mean": 0.006156798421938465,
+        "changed_fraction": 0
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.005011735236230814,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.007280031354106317,
+          "changed_fraction": 0.0016534391534391533
+        }
+      ]
+    },
+    {
+      "phase": "payoff",
+      "time": 0.9666666666666667,
+      "difference": {
+        "mean": 0.005410153413218003,
+        "changed_fraction": 0.00001736111111111111
+      },
+      "regional": {
+        "mean": 0.0061482220006646516,
+        "changed_fraction": 0
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.005006893793480875,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.006804532512594326,
+          "changed_fraction": 0.00011022927689594356
+        }
+      ]
+    },
+    {
+      "phase": "before",
+      "time": 0.9333333333333333,
+      "difference": {
+        "mean": 0.005410720769790262,
+        "changed_fraction": 0.00001736111111111111
+      },
+      "regional": {
+        "mean": 0.0061482220006646516,
+        "changed_fraction": 0
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.005010261753654746,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.006804676603152359,
+          "changed_fraction": 0.00011022927689594356
+        }
+      ]
+    },
+    {
+      "phase": "transition",
+      "time": 1.2,
+      "difference": {
+        "mean": 0.005321464233842663,
+        "changed_fraction": 0.00001736111111111111
+      },
+      "regional": {
+        "mean": 0.006248280248859136,
+        "changed_fraction": 0
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.004893646132634465,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.0067502103722155244,
+          "changed_fraction": 0.00011022927689594356
+        }
+      ]
+    },
+    {
+      "phase": "after",
+      "time": 1.4333333333333333,
+      "difference": {
+        "mean": 0.005485384894699615,
+        "changed_fraction": 0.00003472222222222222
+      },
+      "regional": {
+        "mean": 0.008256592230476999,
+        "changed_fraction": 0.0002733734281027884
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.004934903644764383,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.006764043065786787,
+          "changed_fraction": 0.00011022927689594356
+        }
+      ]
+    },
+    {
+      "phase": "hold",
+      "time": 1.7333333333333334,
+      "difference": {
+        "mean": 0.005522490014525311,
+        "changed_fraction": 0.00003472222222222222
+      },
+      "regional": {
+        "mean": 0.008465642499026189,
+        "changed_fraction": 0.0002733734281027884
+      },
+      "title": [
+        {
+          "id": "hook-setup",
+          "mean": 0.004950480460568537,
+          "changed_fraction": 0
+        },
+        {
+          "id": "hook-payoff",
+          "mean": 0.0067712475936884875,
+          "changed_fraction": 0.00011022927689594356
+        }
+      ]
+    }
+  ],
+  "contact_sheet": "E:\\Claude Just Science TV\\justsciencetv-kit\\videos\\008-air-france-447\\tests\\1-stickman-b4\\project\\output\\preview-opening-contact-sheet.png"
+}

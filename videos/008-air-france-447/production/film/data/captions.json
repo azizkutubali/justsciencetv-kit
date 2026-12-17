@@ -1,0 +1,1682 @@
+[
+ {
+  "t0": 0.0,
+  "t1": 1.48,
+  "text": "At ten past two in the morning,",
+  "ch": "c00"
+ },
+ {
+  "t0": 1.48,
+  "t1": 2.62,
+  "text": "by the plane's own clock,",
+  "ch": "c00"
+ },
+ {
+  "t0": 2.62,
+  "t1": 3.96,
+  "text": "over the Atlantic,",
+  "ch": "c00"
+ },
+ {
+  "t0": 3.96,
+  "t1": 6.52,
+  "text": "a working airliner lost its speed readings.",
+  "ch": "c00"
+ },
+ {
+  "t0": 6.52,
+  "t1": 7.5,
+  "text": "Four minutes later,",
+  "ch": "c00"
+ },
+ {
+  "t0": 7.5,
+  "t1": 9.76,
+  "text": "228 people were gone.",
+  "ch": "c00"
+ },
+ {
+  "t0": 9.76,
+  "t1": 11.95,
+  "text": "Here is what makes it hard to believe.",
+  "ch": "c00"
+ },
+ {
+  "t0": 12.0,
+  "t1": 14.33,
+  "text": "No engine failed, and no wing broke.",
+  "ch": "c00"
+ },
+ {
+  "t0": 14.36,
+  "t1": 16.61,
+  "text": "The storm did not tear the plane apart.",
+  "ch": "c00"
+ },
+ {
+  "t0": 16.62,
+  "t1": 18.26,
+  "text": "So how does a plane that is not broken",
+  "ch": "c00"
+ },
+ {
+  "t0": 18.26,
+  "t1": 19.7,
+  "text": "fall out of the sky?",
+  "ch": "c00"
+ },
+ {
+  "t0": 19.7,
+  "t1": 20.84,
+  "text": "The answer sits inside",
+  "ch": "c00"
+ },
+ {
+  "t0": 20.84,
+  "t1": 22.91,
+  "text": "four minutes and 23 seconds.",
+  "ch": "c00"
+ },
+ {
+  "t0": 22.96,
+  "t1": 24.88,
+  "text": "We will go through every one of them.",
+  "ch": "c00"
+ },
+ {
+  "t0": 24.88,
+  "t1": 26.08,
+  "text": "But first, we have to see",
+  "ch": "c00"
+ },
+ {
+  "t0": 26.08,
+  "t1": 27.75,
+  "text": "the night before it started.",
+  "ch": "c00"
+ },
+ {
+  "t0": 27.78,
+  "t1": 30.63,
+  "text": "It is the evening of May 31, 2009.",
+  "ch": "c01"
+ },
+ {
+  "t0": 31.12,
+  "t1": 32.62,
+  "text": "Air France flight 447",
+  "ch": "c01"
+ },
+ {
+  "t0": 32.62,
+  "t1": 35.28,
+  "text": "has left Rio de Janeiro for Paris.",
+  "ch": "c01"
+ },
+ {
+  "t0": 35.28,
+  "t1": 37.91,
+  "text": "It is an Airbus A330, a modern jet.",
+  "ch": "c01"
+ },
+ {
+  "t0": 38.04,
+  "t1": 40.72,
+  "text": "228 people are on board.",
+  "ch": "c01"
+ },
+ {
+  "t0": 40.72,
+  "t1": 42.4,
+  "text": "216 are passengers,",
+  "ch": "c01"
+ },
+ {
+  "t0": 42.4,
+  "t1": 44.22,
+  "text": "and 12 are crew.",
+  "ch": "c01"
+ },
+ {
+  "t0": 44.22,
+  "t1": 45.89,
+  "text": "Up front sit three pilots.",
+  "ch": "c01"
+ },
+ {
+  "t0": 46.06,
+  "t1": 48.34,
+  "text": "A captain, and two younger co-pilots.",
+  "ch": "c01"
+ },
+ {
+  "t0": 48.34,
+  "t1": 50.36,
+  "text": "The route crosses the open Atlantic,",
+  "ch": "c01"
+ },
+ {
+  "t0": 50.36,
+  "t1": 51.72,
+  "text": "far from any airport.",
+  "ch": "c01"
+ },
+ {
+  "t0": 51.72,
+  "t1": 53.2,
+  "text": "For hours, the plane has done",
+  "ch": "c01"
+ },
+ {
+  "t0": 53.2,
+  "t1": 54.85,
+  "text": "most of the flying itself.",
+  "ch": "c01"
+ },
+ {
+  "t0": 54.94,
+  "t1": 56.56,
+  "text": "About three and a half hours in,",
+  "ch": "c01"
+ },
+ {
+  "t0": 56.56,
+  "t1": 58.1,
+  "text": "the captain leaves for his rest break.",
+  "ch": "c01"
+ },
+ {
+  "t0": 58.1,
+  "t1": 60.97,
+  "text": "That is normal on a long night flight.",
+  "ch": "c01"
+ },
+ {
+  "t0": 61.0,
+  "t1": 63.01,
+  "text": "Two co-pilots stay in charge.",
+  "ch": "c01"
+ },
+ {
+  "t0": 63.18,
+  "t1": 64.02,
+  "text": "Then the plane approaches",
+  "ch": "c01"
+ },
+ {
+  "t0": 64.02,
+  "t1": 66.26,
+  "text": "a line of storms near the equator.",
+  "ch": "c01"
+ },
+ {
+  "t0": 66.26,
+  "t1": 68.86,
+  "text": "It is dark, and the sea below is invisible.",
+  "ch": "c01"
+ },
+ {
+  "t0": 68.86,
+  "t1": 70.82,
+  "text": "In a few minutes, a part the size of a thumb",
+  "ch": "c01"
+ },
+ {
+  "t0": 70.82,
+  "t1": 72.283,
+  "text": "will start everything.",
+  "ch": "c01"
+ },
+ {
+  "t0": 72.36,
+  "t1": 74.31,
+  "text": "A plane has no speedometer wheel.",
+  "ch": "c02"
+ },
+ {
+  "t0": 74.52,
+  "t1": 77.1,
+  "text": "It measures speed with small tubes on the outside,",
+  "ch": "c02"
+ },
+ {
+  "t0": 77.1,
+  "t1": 78.37,
+  "text": "called pitot tubes.",
+  "ch": "c02"
+ },
+ {
+  "t0": 78.5,
+  "t1": 80.23,
+  "text": "Air rushes into the tube.",
+  "ch": "c02"
+ },
+ {
+  "t0": 80.4,
+  "t1": 81.44,
+  "text": "The harder it pushes,",
+  "ch": "c02"
+ },
+ {
+  "t0": 81.44,
+  "t1": 83.16,
+  "text": "the faster the plane is moving.",
+  "ch": "c02"
+ },
+ {
+  "t0": 83.16,
+  "t1": 85.53,
+  "text": "Think of holding your hand out of a car window.",
+  "ch": "c02"
+ },
+ {
+  "t0": 85.62,
+  "t1": 86.6,
+  "text": "The faster the car,",
+  "ch": "c02"
+ },
+ {
+  "t0": 86.6,
+  "t1": 88.72,
+  "text": "the harder the wind pushes your palm.",
+  "ch": "c02"
+ },
+ {
+  "t0": 88.72,
+  "t1": 91.02,
+  "text": "Now imagine that tube fills with ice.",
+  "ch": "c02"
+ },
+ {
+  "t0": 91.02,
+  "t1": 93.45,
+  "text": "At that height the air is far below freezing.",
+  "ch": "c02"
+ },
+ {
+  "t0": 93.56,
+  "t1": 95.0,
+  "text": "Tiny ice crystals blocked the",
+  "ch": "c02"
+ },
+ {
+  "t0": 95.0,
+  "t1": 96.29,
+  "text": "tubes on flight 447.",
+  "ch": "c02"
+ },
+ {
+  "t0": 97.02,
+  "t1": 98.47,
+  "text": "This had happened before.",
+  "ch": "c02"
+ },
+ {
+  "t0": 98.68,
+  "t1": 100.56,
+  "text": "In the year before the accident, other",
+  "ch": "c02"
+ },
+ {
+  "t0": 100.56,
+  "t1": 102.28,
+  "text": "planes had briefly lost their speed",
+  "ch": "c02"
+ },
+ {
+  "t0": 102.28,
+  "t1": 103.8,
+  "text": "readings in the same way.",
+  "ch": "c02"
+ },
+ {
+  "t0": 103.8,
+  "t1": 106.45,
+  "text": "Air France had decided to replace those tubes.",
+  "ch": "c02"
+ },
+ {
+  "t0": 106.6,
+  "t1": 107.98,
+  "text": "The first new ones had reached the",
+  "ch": "c02"
+ },
+ {
+  "t0": 107.98,
+  "t1": 110.06,
+  "text": "airline only 6 days earlier.",
+  "ch": "c02"
+ },
+ {
+  "t0": 110.06,
+  "t1": 112.16,
+  "text": "This plane still had the old ones.",
+  "ch": "c02"
+ },
+ {
+  "t0": 112.16,
+  "t1": 113.94,
+  "text": "The computer lost its speed,",
+  "ch": "c02"
+ },
+ {
+  "t0": 113.94,
+  "t1": 116.28,
+  "text": "and it could no longer trust what it was told.",
+  "ch": "c02"
+ },
+ {
+  "t0": 116.28,
+  "t1": 117.73,
+  "text": "So it did something sensible.",
+  "ch": "c02"
+ },
+ {
+  "t0": 118.24,
+  "t1": 120.45,
+  "text": "It handed control back to the pilots.",
+  "ch": "c02"
+ },
+ {
+  "t0": 120.56,
+  "t1": 122.58,
+  "text": "The captain was still on his break.",
+  "ch": "c02"
+ },
+ {
+  "t0": 122.58,
+  "t1": 124.22,
+  "text": "Now here is the twist.",
+  "ch": "c02"
+ },
+ {
+  "t0": 124.22,
+  "t1": 126.27,
+  "text": "This was not yet a disaster.",
+  "ch": "c02"
+ },
+ {
+  "t0": 126.48,
+  "t1": 129.04,
+  "text": "The false readings lasted about half a minute.",
+  "ch": "c02"
+ },
+ {
+  "t0": 129.04,
+  "t1": 131.65,
+  "text": "The engines were fine, and the wings were fine.",
+  "ch": "c02"
+ },
+ {
+  "t0": 131.8,
+  "t1": 133.15,
+  "text": "So why did it fall?",
+  "ch": "c02"
+ },
+ {
+  "t0": 133.44,
+  "t1": 135.98,
+  "text": "The pilot flying was 32 years old.",
+  "ch": "c03"
+ },
+ {
+  "t0": 135.98,
+  "t1": 137.6,
+  "text": "When the autopilot dropped out,",
+  "ch": "c03"
+ },
+ {
+  "t0": 137.6,
+  "t1": 138.82,
+  "text": "the plane rolled a little.",
+  "ch": "c03"
+ },
+ {
+  "t0": 138.82,
+  "t1": 140.74,
+  "text": "The report says his control inputs made",
+  "ch": "c03"
+ },
+ {
+  "t0": 140.74,
+  "t1": 142.37,
+  "text": "the flight path less stable.",
+  "ch": "c03"
+ },
+ {
+  "t0": 142.46,
+  "t1": 143.42,
+  "text": "He moved the stick sideways,",
+  "ch": "c03"
+ },
+ {
+  "t0": 143.42,
+  "t1": 145.04,
+  "text": "and he pulled it back.",
+  "ch": "c03"
+ },
+ {
+  "t0": 145.04,
+  "t1": 146.48,
+  "text": "The nose went up.",
+  "ch": "c03"
+ },
+ {
+  "t0": 146.48,
+  "t1": 148.4,
+  "text": "The plane climbed from 35,000",
+  "ch": "c03"
+ },
+ {
+  "t0": 148.4,
+  "t1": 150.54,
+  "text": "feet to about 38,000.",
+  "ch": "c03"
+ },
+ {
+  "t0": 150.54,
+  "t1": 152.58,
+  "text": "At that height, the air is so thin that the",
+  "ch": "c03"
+ },
+ {
+  "t0": 152.58,
+  "t1": 154.58,
+  "text": "engines could not keep the plane climbing.",
+  "ch": "c03"
+ },
+ {
+  "t0": 154.58,
+  "t1": 155.74,
+  "text": "To understand this,",
+  "ch": "c03"
+ },
+ {
+  "t0": 155.74,
+  "t1": 157.84,
+  "text": "you need to know how an Airbus is flown.",
+  "ch": "c03"
+ },
+ {
+  "t0": 157.84,
+  "t1": 160.07,
+  "text": "The pilot does not move the wings directly.",
+  "ch": "c03"
+ },
+ {
+  "t0": 160.36,
+  "t1": 161.44,
+  "text": "He moves a small stick,",
+  "ch": "c03"
+ },
+ {
+  "t0": 161.44,
+  "t1": 164.16,
+  "text": "and a computer decides how to move the wings.",
+  "ch": "c03"
+ },
+ {
+  "t0": 164.16,
+  "t1": 165.14,
+  "text": "In normal flight,",
+  "ch": "c03"
+ },
+ {
+  "t0": 165.14,
+  "t1": 167.14,
+  "text": "that computer is also a guardian.",
+  "ch": "c03"
+ },
+ {
+  "t0": 167.14,
+  "t1": 169.05,
+  "text": "It protects the plane from stalling.",
+  "ch": "c03"
+ },
+ {
+  "t0": 169.12,
+  "t1": 170.48,
+  "text": "So when it stops guarding,",
+  "ch": "c03"
+ },
+ {
+  "t0": 170.48,
+  "t1": 172.16,
+  "text": "the change is easy to miss.",
+  "ch": "c03"
+ },
+ {
+  "t0": 172.16,
+  "t1": 173.58,
+  "text": "When the speed readings failed,",
+  "ch": "c03"
+ },
+ {
+  "t0": 173.58,
+  "t1": 175.42,
+  "text": "the plane switched to a different mode.",
+  "ch": "c03"
+ },
+ {
+  "t0": 175.42,
+  "t1": 177.36,
+  "text": "It is called alternate law.",
+  "ch": "c03"
+ },
+ {
+  "t0": 177.36,
+  "t1": 178.1,
+  "text": "In that mode,",
+  "ch": "c03"
+ },
+ {
+  "t0": 178.1,
+  "t1": 180.7,
+  "text": "the protection against a stall no longer worked.",
+  "ch": "c03"
+ },
+ {
+  "t0": 180.7,
+  "t1": 182.58,
+  "text": "So the plane would now let him do it.",
+  "ch": "c03"
+ },
+ {
+  "t0": 182.58,
+  "t1": 184.32,
+  "text": "Now the idea you need.",
+  "ch": "c03"
+ },
+ {
+  "t0": 184.32,
+  "t1": 185.74,
+  "text": "A wing only lifts when air",
+  "ch": "c03"
+ },
+ {
+  "t0": 185.74,
+  "t1": 187.34,
+  "text": "flows smoothly over it.",
+  "ch": "c03"
+ },
+ {
+  "t0": 187.34,
+  "t1": 190.04,
+  "text": "Tilt it too steeply, and the air breaks away.",
+  "ch": "c03"
+ },
+ {
+  "t0": 190.04,
+  "t1": 192.44,
+  "text": "The lift collapses. That is called a stall.",
+  "ch": "c03"
+ },
+ {
+  "t0": 192.44,
+  "t1": 194.09,
+  "text": "It is not the engine stopping.",
+  "ch": "c03"
+ },
+ {
+  "t0": 194.42,
+  "t1": 196.86,
+  "text": "It is the wing losing its grip on the air.",
+  "ch": "c03"
+ },
+ {
+  "t0": 196.86,
+  "t1": 199.16,
+  "text": "Go back to your hand out of the car window.",
+  "ch": "c03"
+ },
+ {
+  "t0": 199.16,
+  "t1": 200.81,
+  "text": "Tilt it a little, and it rises.",
+  "ch": "c03"
+ },
+ {
+  "t0": 201.12,
+  "t1": 203.44,
+  "text": "Tilt it too far, and the wind just tumbles over it,",
+  "ch": "c03"
+ },
+ {
+  "t0": 203.44,
+  "t1": 204.67,
+  "text": "and your hand drops.",
+  "ch": "c03"
+ },
+ {
+  "t0": 204.78,
+  "t1": 206.513,
+  "text": "That is what the wings were doing now.",
+  "ch": "c03"
+ },
+ {
+  "t0": 206.56,
+  "t1": 208.78,
+  "text": "The plane did warn them.",
+  "ch": "c04"
+ },
+ {
+  "t0": 208.78,
+  "t1": 212.04,
+  "text": "At fifty-one seconds past ten, a synthetic voice said stall,",
+  "ch": "c04"
+ },
+ {
+  "t0": 212.04,
+  "t1": 213.97,
+  "text": "and a loud alarm sounded.",
+  "ch": "c04"
+ },
+ {
+  "t0": 214.06,
+  "t1": 215.77,
+  "text": "The plane was still climbing.",
+  "ch": "c04"
+ },
+ {
+  "t0": 215.92,
+  "t1": 217.84,
+  "text": "The report says that at this moment,",
+  "ch": "c04"
+ },
+ {
+  "t0": 217.84,
+  "t1": 219.26,
+  "text": "only one thing would have brought it",
+  "ch": "c04"
+ },
+ {
+  "t0": 219.26,
+  "t1": 220.66,
+  "text": "back within its limits.",
+  "ch": "c04"
+ },
+ {
+  "t0": 220.66,
+  "t1": 222.39,
+  "text": "A push of the stick, nose down.",
+  "ch": "c04"
+ },
+ {
+  "t0": 222.66,
+  "t1": 224.58,
+  "text": "Nothing changed. Over the next minutes,",
+  "ch": "c04"
+ },
+ {
+  "t0": 224.58,
+  "t1": 226.5,
+  "text": "that alarm sounded again and again.",
+  "ch": "c04"
+ },
+ {
+  "t0": 226.5,
+  "t1": 227.16,
+  "text": "For one stretch,",
+  "ch": "c04"
+ },
+ {
+  "t0": 227.16,
+  "t1": 229.79,
+  "text": "it sounded for 54 seconds without stopping.",
+  "ch": "c04"
+ },
+ {
+  "t0": 229.94,
+  "t1": 231.86,
+  "text": "You would expect that to settle it.",
+  "ch": "c04"
+ },
+ {
+  "t0": 231.86,
+  "t1": 233.55,
+  "text": "But here is the strange part.",
+  "ch": "c04"
+ },
+ {
+  "t0": 233.84,
+  "t1": 235.66,
+  "text": "The alarm depended on a reading of how",
+  "ch": "c04"
+ },
+ {
+  "t0": 235.66,
+  "t1": 237.46,
+  "text": "steeply the wing met the air.",
+  "ch": "c04"
+ },
+ {
+  "t0": 237.46,
+  "t1": 238.9,
+  "text": "By design, when the measured speed",
+  "ch": "c04"
+ },
+ {
+  "t0": 238.9,
+  "t1": 241.32,
+  "text": "falls below 60 knots, the plane treats",
+  "ch": "c04"
+ },
+ {
+  "t0": 241.32,
+  "t1": 242.93,
+  "text": "that reading as invalid.",
+  "ch": "c04"
+ },
+ {
+  "t0": 243.02,
+  "t1": 244.46,
+  "text": "And when the reading is invalid,",
+  "ch": "c04"
+ },
+ {
+  "t0": 244.46,
+  "t1": 245.39,
+  "text": "the alarm stops.",
+  "ch": "c04"
+ },
+ {
+  "t0": 245.76,
+  "t1": 247.62,
+  "text": "When the nose came down, the readings became",
+  "ch": "c04"
+ },
+ {
+  "t0": 247.62,
+  "t1": 250.14,
+  "text": "valid again, and the alarm came back.",
+  "ch": "c04"
+ },
+ {
+  "t0": 250.14,
+  "t1": 251.06,
+  "text": "When the nose went up,",
+  "ch": "c04"
+ },
+ {
+  "t0": 251.06,
+  "t1": 253.57,
+  "text": "the readings failed, and the alarm fell silent.",
+  "ch": "c04"
+ },
+ {
+  "t0": 253.72,
+  "t1": 255.72,
+  "text": "The report says the pilot flying pulled the",
+  "ch": "c04"
+ },
+ {
+  "t0": 255.72,
+  "t1": 257.83,
+  "text": "nose up on at least two such occasions.",
+  "ch": "c04"
+ },
+ {
+  "t0": 257.94,
+  "t1": 259.44,
+  "text": "So the right move was met with noise,",
+  "ch": "c04"
+ },
+ {
+  "t0": 259.44,
+  "t1": 261.65,
+  "text": "and the wrong move with silence.",
+  "ch": "c04"
+ },
+ {
+  "t0": 261.76,
+  "t1": 263.52,
+  "text": "The report says the pilots made no",
+  "ch": "c04"
+ },
+ {
+  "t0": 263.52,
+  "t1": 264.9,
+  "text": "reference to the warning.",
+  "ch": "c04"
+ },
+ {
+  "t0": 264.9,
+  "t1": 266.58,
+  "text": "It says they apparently did not",
+  "ch": "c04"
+ },
+ {
+  "t0": 266.58,
+  "t1": 268.09,
+  "text": "realise the plane had stalled.",
+  "ch": "c04"
+ },
+ {
+  "t0": 268.12,
+  "t1": 269.54,
+  "text": "So the crew never put together the",
+  "ch": "c04"
+ },
+ {
+  "t0": 269.54,
+  "t1": 271.4,
+  "text": "picture the wings were showing.",
+  "ch": "c04"
+ },
+ {
+  "t0": 271.4,
+  "t1": 273.98,
+  "text": "That difference in understanding cost the most.",
+  "ch": "c04"
+ },
+ {
+  "t0": 273.98,
+  "t1": 275.88,
+  "text": "Why would trained pilots miss it?",
+  "ch": "c04"
+ },
+ {
+  "t0": 275.88,
+  "t1": 277.82,
+  "text": "Think about the last time an alarm went",
+  "ch": "c04"
+ },
+ {
+  "t0": 277.82,
+  "t1": 279.3,
+  "text": "off in the middle of the night.",
+  "ch": "c04"
+ },
+ {
+  "t0": 279.3,
+  "t1": 281.51,
+  "text": "Your heart races, and your thinking narrows.",
+  "ch": "c04"
+ },
+ {
+  "t0": 281.8,
+  "t1": 282.94,
+  "text": "Now add a dark sky,",
+  "ch": "c04"
+ },
+ {
+  "t0": 282.94,
+  "t1": 285.2,
+  "text": "a storm, and several alarms at once.",
+  "ch": "c04"
+ },
+ {
+  "t0": 285.2,
+  "t1": 287.08,
+  "text": "The report calls this the startle effect.",
+  "ch": "c04"
+ },
+ {
+  "t0": 287.08,
+  "t1": 289.64,
+  "text": "It also found that the crew had never trained",
+  "ch": "c04"
+ },
+ {
+  "t0": 289.64,
+  "t1": 291.68,
+  "text": "for manual flying at that height.",
+  "ch": "c04"
+ },
+ {
+  "t0": 291.68,
+  "t1": 293.5,
+  "text": "And the cockpit did not show clearly that",
+  "ch": "c04"
+ },
+ {
+  "t0": 293.5,
+  "t1": 295.09,
+  "text": "the speed readings disagreed.",
+  "ch": "c04"
+ },
+ {
+  "t0": 295.34,
+  "t1": 297.27,
+  "text": "So the simplest rule was lost.",
+  "ch": "c04"
+ },
+ {
+  "t0": 297.42,
+  "t1": 300.047,
+  "text": "When a plane is stalled, the nose must go down.",
+  "ch": "c04"
+ },
+ {
+  "t0": 300.1,
+  "t1": 302.13,
+  "text": "There were two seats and two sticks.",
+  "ch": "c05"
+ },
+ {
+  "t0": 302.2,
+  "t1": 304.0,
+  "text": "They do not move together.",
+  "ch": "c05"
+ },
+ {
+  "t0": 304.0,
+  "t1": 305.24,
+  "text": "When one pilot pulls,",
+  "ch": "c05"
+ },
+ {
+  "t0": 305.24,
+  "t1": 307.28,
+  "text": "the other pilot gets little sign of it.",
+  "ch": "c05"
+ },
+ {
+  "t0": 307.28,
+  "t1": 309.24,
+  "text": "Seconds before the captain came in,",
+  "ch": "c05"
+ },
+ {
+  "t0": 309.24,
+  "t1": 311.52,
+  "text": "the second co-pilot tried to take over.",
+  "ch": "c05"
+ },
+ {
+  "t0": 311.52,
+  "t1": 313.82,
+  "text": "The pilot flying took the controls straight back,",
+  "ch": "c05"
+ },
+ {
+  "t0": 313.82,
+  "t1": 315.02,
+  "text": "without a word.",
+  "ch": "c05"
+ },
+ {
+  "t0": 315.02,
+  "t1": 317.2,
+  "text": "The captain re-entered the cockpit at 2:11",
+  "ch": "c05"
+ },
+ {
+  "t0": 317.2,
+  "t1": 319.74,
+  "text": "and 42 seconds, a little under two minutes",
+  "ch": "c05"
+ },
+ {
+  "t0": 319.74,
+  "t1": 321.72,
+  "text": "after the autopilot cut out.",
+  "ch": "c05"
+ },
+ {
+  "t0": 321.72,
+  "t1": 323.97,
+  "text": "He walked into a cockpit full of alarms.",
+  "ch": "c05"
+ },
+ {
+  "t0": 324.14,
+  "t1": 326.31,
+  "text": "He had missed everything that came before.",
+  "ch": "c05"
+ },
+ {
+  "t0": 326.5,
+  "t1": 328.94,
+  "text": "As he came in, all the speed readings failed again,",
+  "ch": "c05"
+ },
+ {
+  "t0": 328.94,
+  "t1": 330.51,
+  "text": "and the alarm fell silent.",
+  "ch": "c05"
+ },
+ {
+  "t0": 330.7,
+  "t1": 332.84,
+  "text": "The report says that by then, it was doubtless",
+  "ch": "c05"
+ },
+ {
+  "t0": 332.84,
+  "t1": 335.15,
+  "text": "already too late to recover control.",
+  "ch": "c05"
+ },
+ {
+  "t0": 335.3,
+  "t1": 336.94,
+  "text": "The report describes a crew whose",
+  "ch": "c05"
+ },
+ {
+  "t0": 336.94,
+  "t1": 338.3,
+  "text": "teamwork broke down.",
+  "ch": "c05"
+ },
+ {
+  "t0": 338.3,
+  "t1": 340.19,
+  "text": "The plane was falling at almost",
+  "ch": "c05"
+ },
+ {
+  "t0": 340.84,
+  "t1": 341.76,
+  "text": "11,000 feet a minute.",
+  "ch": "c05"
+ },
+ {
+  "t0": 341.76,
+  "t1": 343.2,
+  "text": "Its nose was pointed up,",
+  "ch": "c05"
+ },
+ {
+  "t0": 343.2,
+  "t1": 345.23,
+  "text": "but it was dropping like an elevator.",
+  "ch": "c05"
+ },
+ {
+  "t0": 345.28,
+  "t1": 347.51,
+  "text": "That is the cruel part of a deep stall.",
+  "ch": "c05"
+ },
+ {
+  "t0": 347.64,
+  "t1": 348.86,
+  "text": "The instruments can look like a",
+  "ch": "c05"
+ },
+ {
+  "t0": 348.86,
+  "t1": 350.39,
+  "text": "plane that is climbing.",
+  "ch": "c05"
+ },
+ {
+  "t0": 350.46,
+  "t1": 352.54,
+  "text": "The wings are not flying at all.",
+  "ch": "c05"
+ },
+ {
+  "t0": 352.54,
+  "t1": 353.72,
+  "text": "The engines worked normally,",
+  "ch": "c05"
+ },
+ {
+  "t0": 353.72,
+  "t1": 356.44,
+  "text": "and answered every command, until the end.",
+  "ch": "c05"
+ },
+ {
+  "t0": 356.44,
+  "t1": 357.62,
+  "text": "They could not help.",
+  "ch": "c05"
+ },
+ {
+  "t0": 357.62,
+  "t1": 359.32,
+  "text": "The thing that could help was almost",
+  "ch": "c05"
+ },
+ {
+  "t0": 359.32,
+  "t1": 360.97,
+  "text": "the opposite of instinct.",
+  "ch": "c05"
+ },
+ {
+  "t0": 361.14,
+  "t1": 363.46,
+  "text": "The report says the crew made no inputs that",
+  "ch": "c05"
+ },
+ {
+  "t0": 363.46,
+  "t1": 364.76,
+  "text": "would have made recovery possible.",
+  "ch": "c05"
+ },
+ {
+  "t0": 364.76,
+  "t1": 367.9,
+  "text": "Nose down, and let the air find the wings again.",
+  "ch": "c05"
+ },
+ {
+  "t0": 367.9,
+  "t1": 369.38,
+  "text": "The moment that mattered came early,",
+  "ch": "c05"
+ },
+ {
+  "t0": 369.38,
+  "t1": 371.58,
+  "text": "in the first seconds of the alarm.",
+  "ch": "c05"
+ },
+ {
+  "t0": 371.58,
+  "t1": 373.15,
+  "text": "Let us put it on a clock.",
+  "ch": "c05"
+ },
+ {
+  "t0": 373.28,
+  "t1": 374.28,
+  "text": "At ten past two,",
+  "ch": "c05"
+ },
+ {
+  "t0": 374.28,
+  "t1": 377.12,
+  "text": "the speed readings fail, and the autopilot lets go.",
+  "ch": "c05"
+ },
+ {
+  "t0": 377.12,
+  "t1": 377.8,
+  "text": "In the next minute,",
+  "ch": "c05"
+ },
+ {
+  "t0": 377.8,
+  "t1": 379.95,
+  "text": "the nose goes up, and the plane climbs.",
+  "ch": "c05"
+ },
+ {
+  "t0": 380.18,
+  "t1": 383.36,
+  "text": "The captain walks in at about eleven forty-two past two.",
+  "ch": "c05"
+ },
+ {
+  "t0": 383.36,
+  "t1": 384.52,
+  "text": "For almost three more minutes,",
+  "ch": "c05"
+ },
+ {
+  "t0": 384.52,
+  "t1": 387.3,
+  "text": "the plane keeps falling, with its nose still up.",
+  "ch": "c05"
+ },
+ {
+  "t0": 387.3,
+  "t1": 389.0,
+  "text": "At 2:14 and 17 seconds,",
+  "ch": "c05"
+ },
+ {
+  "t0": 389.0,
+  "t1": 391.78,
+  "text": "the ground warning says sink rate, and then pull up.",
+  "ch": "c05"
+ },
+ {
+  "t0": 391.78,
+  "t1": 393.25,
+  "text": "It never recovers.",
+  "ch": "c05"
+ },
+ {
+  "t0": 393.46,
+  "t1": 396.31,
+  "text": "The recorders stop at 2:14 and 28 seconds.",
+  "ch": "c05"
+ },
+ {
+  "t0": 396.32,
+  "t1": 398.0,
+  "text": "On the ground, nobody knew yet.",
+  "ch": "c06"
+ },
+ {
+  "t0": 398.0,
+  "t1": 401.12,
+  "text": "But in those four minutes, the plane had sent 24",
+  "ch": "c06"
+ },
+ {
+  "t0": 401.12,
+  "t1": 403.43,
+  "text": "automatic messages to its maintenance base.",
+  "ch": "c06"
+ },
+ {
+  "t0": 403.68,
+  "t1": 404.78,
+  "text": "They were short lines of code,",
+  "ch": "c06"
+ },
+ {
+  "t0": 404.78,
+  "t1": 406.66,
+  "text": "listing faults and warnings.",
+  "ch": "c06"
+ },
+ {
+  "t0": 406.66,
+  "t1": 408.86,
+  "text": "They were the last words from the plane.",
+  "ch": "c06"
+ },
+ {
+  "t0": 408.86,
+  "t1": 411.26,
+  "text": "They told the airline something was wrong.",
+  "ch": "c06"
+ },
+ {
+  "t0": 411.26,
+  "t1": 412.46,
+  "text": "They did not say what was",
+  "ch": "c06"
+ },
+ {
+  "t0": 412.46,
+  "t1": 413.97,
+  "text": "happening in the cockpit.",
+  "ch": "c06"
+ },
+ {
+  "t0": 414.06,
+  "t1": 415.88,
+  "text": "The crew never sent a distress call.",
+  "ch": "c06"
+ },
+ {
+  "t0": 415.88,
+  "t1": 418.95,
+  "text": "Hours later, the flight did not arrive in Paris.",
+  "ch": "c06"
+ },
+ {
+  "t0": 419.1,
+  "t1": 421.56,
+  "text": "In the days after, ships and aircraft found pieces of",
+  "ch": "c06"
+ },
+ {
+  "t0": 421.56,
+  "t1": 424.06,
+  "text": "the plane and some of the people on board.",
+  "ch": "c06"
+ },
+ {
+  "t0": 424.06,
+  "t1": 425.95,
+  "text": "But the black boxes were missing.",
+  "ch": "c06"
+ },
+ {
+  "t0": 426.22,
+  "t1": 428.66,
+  "text": "Without them, nobody could explain what happened.",
+  "ch": "c06"
+ },
+ {
+  "t0": 428.66,
+  "t1": 429.91,
+  "text": "So the guesses started.",
+  "ch": "c06"
+ },
+ {
+  "t0": 430.36,
+  "t1": 432.71,
+  "text": "A storm, a bomb, a break in the structure.",
+  "ch": "c06"
+ },
+ {
+  "t0": 432.8,
+  "t1": 434.71,
+  "text": "The recorders were the only witness.",
+  "ch": "c06"
+ },
+ {
+  "t0": 434.92,
+  "t1": 436.81,
+  "text": "And the ocean there was very deep.",
+  "ch": "c06"
+ },
+ {
+  "t0": 437.04,
+  "t1": 439.74,
+  "text": "The wreck lay in a mountain range under the sea.",
+  "ch": "c07"
+ },
+ {
+  "t0": 439.74,
+  "t1": 441.44,
+  "text": "It was nearly four kilometres down.",
+  "ch": "c07"
+ },
+ {
+  "t0": 441.44,
+  "t1": 444.43,
+  "text": "Underwater searches in 2009 and",
+  "ch": "c07"
+ },
+ {
+  "t0": 444.92,
+  "t1": 445.94,
+  "text": "2010 found nothing.",
+  "ch": "c07"
+ },
+ {
+  "t0": 445.94,
+  "t1": 447.36,
+  "text": "A fourth phase found the wreck on",
+  "ch": "c07"
+ },
+ {
+  "t0": 447.36,
+  "t1": 449.62,
+  "text": "the second of April, 2011.",
+  "ch": "c07"
+ },
+ {
+  "t0": 449.62,
+  "t1": 451.1,
+  "text": "The recorders were brought up from the",
+  "ch": "c07"
+ },
+ {
+  "t0": 451.1,
+  "t1": 453.2,
+  "text": "seabed on the first and second of May.",
+  "ch": "c07"
+ },
+ {
+  "t0": 453.2,
+  "t1": 455.58,
+  "text": "They had spent almost two years under the sea.",
+  "ch": "c07"
+ },
+ {
+  "t0": 455.58,
+  "t1": 458.2,
+  "text": "Only then did the last four minutes make sense.",
+  "ch": "c07"
+ },
+ {
+  "t0": 458.2,
+  "t1": 461.1,
+  "text": "That summer, 104 more of the people on board",
+  "ch": "c07"
+ },
+ {
+  "t0": 461.1,
+  "t1": 462.58,
+  "text": "were brought up from the wreck.",
+  "ch": "c07"
+ },
+ {
+  "t0": 462.58,
+  "t1": 464.04,
+  "text": "The final report did not blame",
+  "ch": "c07"
+ },
+ {
+  "t0": 464.04,
+  "t1": 465.81,
+  "text": "one part or one pilot.",
+  "ch": "c07"
+ },
+ {
+  "t0": 466.0,
+  "t1": 468.38,
+  "text": "It listed a chain. Ice in the tubes.",
+  "ch": "c07"
+ },
+ {
+  "t0": 468.38,
+  "t1": 469.94,
+  "text": "The plane switched mode,",
+  "ch": "c07"
+ },
+ {
+  "t0": 469.94,
+  "t1": 471.85,
+  "text": "and lost its stall protection.",
+  "ch": "c07"
+ },
+ {
+  "t0": 471.92,
+  "t1": 473.28,
+  "text": "Control inputs that made the",
+  "ch": "c07"
+ },
+ {
+  "t0": 473.28,
+  "t1": 474.57,
+  "text": "flight path unstable.",
+  "ch": "c07"
+ },
+ {
+  "t0": 474.92,
+  "t1": 476.26,
+  "text": "A crew that did not link the lost",
+  "ch": "c07"
+ },
+ {
+  "t0": 476.26,
+  "t1": 478.01,
+  "text": "speed to the right procedure.",
+  "ch": "c07"
+ },
+ {
+  "t0": 478.18,
+  "t1": 480.38,
+  "text": "A crew that did not recognise the approach to the",
+  "ch": "c07"
+ },
+ {
+  "t0": 480.38,
+  "t1": 483.0,
+  "text": "stall, or diagnose it once it happened.",
+  "ch": "c07"
+ },
+ {
+  "t0": 483.0,
+  "t1": 484.96,
+  "text": "Behind that chain, it found training that",
+  "ch": "c07"
+ },
+ {
+  "t0": 484.96,
+  "t1": 486.76,
+  "text": "had not prepared crews for this.",
+  "ch": "c07"
+ },
+ {
+  "t0": 486.76,
+  "t1": 488.62,
+  "text": "It found a cockpit that did not show the",
+  "ch": "c07"
+ },
+ {
+  "t0": 488.62,
+  "t1": 490.01,
+  "text": "speed disagreement clearly.",
+  "ch": "c07"
+ },
+ {
+  "t0": 490.34,
+  "t1": 491.36,
+  "text": "It found the startle effect,",
+  "ch": "c07"
+ },
+ {
+  "t0": 491.36,
+  "t1": 493.19,
+  "text": "and teamwork that fell apart.",
+  "ch": "c07"
+ },
+ {
+  "t0": 493.32,
+  "t1": 494.26,
+  "text": "Remove any one link,",
+  "ch": "c07"
+ },
+ {
+  "t0": 494.26,
+  "t1": 496.51,
+  "text": "and the story could have ended differently.",
+  "ch": "c07"
+ },
+ {
+  "t0": 496.74,
+  "t1": 497.69,
+  "text": "So what changed?",
+  "ch": "c08"
+ },
+ {
+  "t0": 497.72,
+  "t1": 499.36,
+  "text": "By the eleventh of June, Air France",
+  "ch": "c08"
+ },
+ {
+  "t0": 499.36,
+  "t1": 501.6,
+  "text": "had replaced the old tubes on all its",
+  "ch": "c08"
+ },
+ {
+  "t0": 501.6,
+  "t1": 502.66,
+  "text": "long-haul Airbus planes.",
+  "ch": "c08"
+ },
+ {
+  "t0": 502.66,
+  "t1": 504.88,
+  "text": "In August, European regulators ordered a",
+  "ch": "c08"
+ },
+ {
+  "t0": 504.88,
+  "t1": 506.56,
+  "text": "further change of tube type.",
+  "ch": "c08"
+ },
+ {
+  "t0": 506.56,
+  "t1": 508.12,
+  "text": "The report also made recommendations",
+  "ch": "c08"
+ },
+ {
+  "t0": 508.12,
+  "t1": 510.31,
+  "text": "on how pilots are trained.",
+  "ch": "c08"
+ },
+ {
+  "t0": 510.36,
+  "t1": 512.78,
+  "text": "It asked regulators to prepare crews for surprise,",
+  "ch": "c08"
+ },
+ {
+  "t0": 512.78,
+  "t1": 515.45,
+  "text": "and for the loss of teamwork that follows.",
+  "ch": "c08"
+ },
+ {
+  "t0": 515.62,
+  "t1": 517.9,
+  "text": "It also asked European and American regulators",
+  "ch": "c08"
+ },
+ {
+  "t0": 517.9,
+  "t1": 520.22,
+  "text": "to look at showing the angle of the wing against",
+  "ch": "c08"
+ },
+ {
+  "t0": 520.22,
+  "t1": 521.94,
+  "text": "the air, directly to the pilots.",
+  "ch": "c08"
+ },
+ {
+  "t0": 521.94,
+  "t1": 524.84,
+  "text": "That one number tells you what the wing is doing,",
+  "ch": "c08"
+ },
+ {
+  "t0": 524.84,
+  "t1": 526.38,
+  "text": "whatever the speed says.",
+  "ch": "c08"
+ },
+ {
+  "t0": 526.38,
+  "t1": 528.19,
+  "text": "The biggest lesson was simple.",
+  "ch": "c08"
+ },
+ {
+  "t0": 528.36,
+  "t1": 530.0,
+  "text": "When everything else is confusing,",
+  "ch": "c08"
+ },
+ {
+  "t0": 530.0,
+  "t1": 531.68,
+  "text": "check what the wings are doing.",
+  "ch": "c08"
+ },
+ {
+  "t0": 531.68,
+  "t1": 533.23,
+  "text": "Remember how it began.",
+  "ch": "c09"
+ },
+ {
+  "t0": 533.44,
+  "t1": 535.25,
+  "text": "A plane with nothing broken.",
+  "ch": "c09"
+ },
+ {
+  "t0": 535.36,
+  "t1": 537.7,
+  "text": "Every engine ran until the end.",
+  "ch": "c09"
+ },
+ {
+  "t0": 537.7,
+  "t1": 539.43,
+  "text": "The wings were ready to fly.",
+  "ch": "c09"
+ },
+ {
+  "t0": 539.64,
+  "t1": 541.99,
+  "text": "They only needed the air to meet them again.",
+  "ch": "c09"
+ }
+]

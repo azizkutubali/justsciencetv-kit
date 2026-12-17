@@ -1,0 +1,42 @@
+[
+ {
+  "scene": "S05",
+  "sentence": "The storm did not tear the plane apart.",
+  "score": 0.75,
+  "unheard": [
+   "tear"
+  ]
+ },
+ {
+  "scene": "S01",
+  "sentence": "At ten past two in the morning, by the plane's own clock, over the Atlantic, a working airliner lost its speed readings.",
+  "score": 0.91,
+  "unheard": [
+   "plane's"
+  ]
+ },
+ {
+  "scene": "S02",
+  "sentence": "Four minutes later, two hundred and twenty-eight people were gone.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03",
+  "sentence": "Here is what makes it hard to believe.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S04",
+  "sentence": "No engine failed, and no wing broke.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S06",
+  "sentence": "So how does a plane that is not broken fall out of the sky?",
+  "score": 1.0,
+  "unheard": []
+ }
+]
