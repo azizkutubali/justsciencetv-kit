@@ -35,7 +35,7 @@ export const WhipIn: React.FC<{ from?: "up" | "down" | "left" | "right"; childre
 };
 
 // Rule I5: tools/place_sfx.py writes sfx_cues (start frame, offset into the file, length, volume) so each
-// whoosh or ding peaks exactly on its word. This track only plays them; edit shots, not frames.
+// sound peaks exactly on its word. This track only plays them; edit shots, not frames.
 type Cue = { frame: number; from_frame: number; frames: number; sound: string; volume: number };
 const CUES: Cue[] = ((spec as { sfx_cues?: Cue[] }).sfx_cues ?? []);
 const SfxTrack: React.FC = () => (

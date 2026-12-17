@@ -14,3 +14,9 @@ videos/*/remotion/out/
 
 # Reference frame grids (rebuildable from the downloaded source)
 references/*/grid_*.png
+
+# Render caches and logs (rebuildable)
+.waveform-cache/
+.hyperframes/
+*.log
+*.m4a
