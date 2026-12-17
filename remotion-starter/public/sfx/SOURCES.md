@@ -44,3 +44,8 @@ Files live in `videos/008-air-france-447/production/film/sfx/raw/` (made locally
 | waves.wav | earshot waves/rocks (20 s loop) | calm sea where pieces were found (AF447 ch. 6) | earshot, from public-domain recordings; free, commercial, no credit |
 | underwater.wav | earshot underwater/deep (20 s loop) | the deep sea (AF447 ch. 6-7) | earshot, from public-domain recordings; free, commercial, no credit |
 | motor_hum_01.wav | sfxwright `synth` recipe motor | search robot and simulator (AF447 ch. 7-8) | procedural, sfxwright (MIT); no third-party rights |
+| train-rumble.mp3 | earshot train/pass (trimmed 0.8–4.0 s) | 009: the freight train rolling toward the fork | earshot, from public-domain recordings; free, commercial, no credit |
+| switch-clunk.mp3 | earshot gate/metal (first 1.6 s) | 009: point machine moving the switch points | earshot, from public-domain recordings; free, commercial, no credit |
+| wheel-clack.mp3 | earshot train/pass (trimmed 1.0–3.4 s) | 009: wheels running over the switch | earshot, from public-domain recordings; free, commercial, no credit |
+| flange-squeal.mp3 | earshot subway/arrive (trimmed 1.4–3.8 s, the high squeal) | 009: train curving through the turnout | earshot, from public-domain recordings; free, commercial, no credit |
+| lock-click.mp3 | earshot lock/latch | 009: facing point lock seating | earshot, from public-domain recordings; free, commercial, no credit |

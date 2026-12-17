@@ -1,0 +1,195 @@
+1
+00:00:00,700 --> 00:00:02,376
+A five-thousand-tonne freight train
+
+2
+00:00:02,396 --> 00:00:03,941
+is racing toward a fork.
+
+3
+00:00:03,961 --> 00:00:06,006
+The driver has no steering wheel.
+
+4
+00:00:06,026 --> 00:00:08,205
+So what decides which way it goes?
+
+5
+00:00:08,225 --> 00:00:10,116
+Three answers sound right.
+
+6
+00:00:10,136 --> 00:00:12,177
+Answer one: the driver steers it.
+
+7
+00:00:12,197 --> 00:00:13,835
+But there's nothing in the cab to
+
+8
+00:00:13,855 --> 00:00:14,284
+turn.
+
+9
+00:00:14,304 --> 00:00:15,988
+Each pair of wheels is fixed to
+
+10
+00:00:16,008 --> 00:00:17,910
+one solid axle, so they can't turn
+
+11
+00:00:17,930 --> 00:00:19,214
+like a car's wheels.
+
+12
+00:00:19,234 --> 00:00:21,426
+Answer two: the track itself moves.
+
+13
+00:00:21,446 --> 00:00:23,320
+Closer, but not the whole track.
+
+14
+00:00:23,340 --> 00:00:25,389
+Shoving rails, ties and gravel across
+
+15
+00:00:25,409 --> 00:00:27,369
+before every train would take far too
+
+16
+00:00:27,389 --> 00:00:27,933
+long.
+
+17
+00:00:27,953 --> 00:00:29,989
+Answer three is the real one.
+
+18
+00:00:30,009 --> 00:00:32,226
+Just before the fork, two thin, tapered
+
+19
+00:00:32,246 --> 00:00:34,240
+rails called switch points can slide.
+
+20
+00:00:34,260 --> 00:00:36,044
+A motor beside the track pushes them
+
+21
+00:00:36,064 --> 00:00:37,931
+about twelve centimetres, roughly the
+
+22
+00:00:37,951 --> 00:00:39,074
+width of your hand.
+
+23
+00:00:39,094 --> 00:00:40,809
+One point presses tight against the
+
+24
+00:00:40,829 --> 00:00:43,092
+outer rail, and the other swings open.
+
+25
+00:00:43,112 --> 00:00:44,533
+Now look at the wheel.
+
+26
+00:00:44,553 --> 00:00:46,134
+On its inside edge is a lip
+
+27
+00:00:46,154 --> 00:00:48,695
+called a flange, only about three centimetres
+
+28
+00:00:48,715 --> 00:00:49,169
+tall.
+
+29
+00:00:49,189 --> 00:00:51,031
+The closed point catches that lip and
+
+30
+00:00:51,051 --> 00:00:52,596
+leads it onto the new rail.
+
+31
+00:00:52,616 --> 00:00:54,243
+The open point leaves a gap for
+
+32
+00:00:54,263 --> 00:00:55,880
+the wheel on the other side.
+
+33
+00:00:55,900 --> 00:00:57,954
+One wheelset follows, then the next,
+
+34
+00:00:57,974 --> 00:01:00,112
+until all forty loaded cars have turned,
+
+35
+00:01:00,132 --> 00:01:01,343
+and nobody steered.
+
+36
+00:01:01,363 --> 00:01:02,969
+So the dangerous part is not the
+
+37
+00:01:02,989 --> 00:01:04,186
+move, it's the gap.
+
+38
+00:01:04,206 --> 00:01:05,890
+If a point stops a few millimetres
+
+39
+00:01:05,910 --> 00:01:08,000
+short, about a pencil's width, a flange
+
+40
+00:01:08,020 --> 00:01:09,704
+can slip into that crack and split
+
+41
+00:01:09,724 --> 00:01:11,283
+the train across both tracks.
+
+42
+00:01:11,303 --> 00:01:13,124
+That's why the switch only locks, and
+
+43
+00:01:13,144 --> 00:01:15,003
+the signal only turns green, when the
+
+44
+00:01:15,023 --> 00:01:16,595
+point is pressed fully home.
+
+45
+00:01:16,615 --> 00:01:18,280
+Feel a quick sideways jolt on a
+
+46
+00:01:18,300 --> 00:01:19,517
+train at a junction?
+
+47
+00:01:19,537 --> 00:01:20,992
+That's a blade the width of your
+
+48
+00:01:21,012 --> 00:01:22,693
+hand, handing your wheels to a new
+
+49
+00:01:22,713 --> 00:01:23,320
+rail.

@@ -1,0 +1,65 @@
+
+  922 videos across 34 channels, outliers at 2.0x or better
+
+    4545.45x  5,000,000  vs     1,100 median   Railway Gazette Intern Swiss variable gauge train switches from 1 000 mm to
+            Unclassified
+    653.85x  1,700,000  vs     2,600 median   Awesome Gyan           What actually happens to the old clothes you trade f
+            The Question
+    618.18x  1,700,000  vs     2,750 median   Kalamazoo Manufacturin Moving Handcar Over Track Switch
+            Unclassified
+    615.38x  1,600,000  vs     2,600 median   Awesome Gyan           Why Do Railway Tracks Never Get Stolen?
+            The Question
+    185.84x     63,000  vs       339 median   KCSLines               Railroad Switch in Action
+            Unclassified
+    132.65x  6,500,000  vs    49,000 median   WorkingsgotAnimated.   How trains actually Turn ? | on curved rail track.
+            The Question
+    124.53x     99,000  vs       795 median   DBP ENGINEERING        How Railroad Crossings Know a Train Is Coming
+            The Question
+    114.29x  2,400,000  vs    21,000 median   Thornapple River Rail  TRRS 547: Railroad Rail Replacement
+            Unclassified
+    105.33x    237,000  vs     2,250 median   Rohit curve vlogs      “छोटा डब्बा, बड़ा काम! 🚂 Rail Lubricator Explained”
+            Unclassified
+    103.64x    114,000  vs     1,100 median   Railway Gazette Intern GoldenPass Express train bogies change gauge
+            Unclassified
+    103.57x  2,900,000  vs    28,000 median   DAILY TRAVEL HACK      She Had a Confirmed 2AC Ticket… Still Fined ₹2650 😳 
+            Unclassified
+    98.85x    257,000  vs     2,600 median   Awesome Gyan           What Happens If Both Train Drivers Fall Asleep?
+            The Question
+    98.49x     88,000  vs       893 median   How it Works?          How Zipper Works | How do Zippers Work Animation
+            The Question
+    86.96x     73,000  vs       839 median   BT Seb                 TGV inOui Interior
+            Unclassified
+    71.43x     10,000  vs       140 median   Better in Seconds      Car Jacking Points Explained Where to Safely Lift Yo
+            Unclassified
+    66.67x     53,000  vs       795 median   DBP ENGINEERING        Why Are Two Locomotives Coupled Back-to-Back in the 
+            The Question
+    61.90x  1,300,000  vs    21,000 median   Thornapple River Rail  BNSF's Metra Racetrack: A Railroad Superhighway
+            Unclassified
+    57.14x  1,200,000  vs    21,000 median   Thornapple River Rail  BNSF's Marias Pass: A Railroad Superhighway
+            Unclassified
+    54.83x    318,000  vs     5,800 median   Network Rail           Automatic tech to reduce the risk of flooding?
+            The Question
+    46.54x     37,000  vs       795 median   DBP ENGINEERING        How Railroad Signals Prevent Collisions on Single Tr
+            The Question
+    46.46x     39,000  vs       839 median   BT Seb                 Frankfurt Airport Long-Distance Station(Germany)
+            Unclassified
+    45.41x    361,000  vs     7,950 median   Simple Things - Surpri Where Did the Word 'Car' Come From?
+            The Question
+    42.25x     18,000  vs       426 median   Alec Capps             Correctly Throwing Railroad Switch Target
+            Unclassified
+    38.46x    100,000  vs     2,600 median   Awesome Gyan           Why Don't They Use Petrol in Airplanes? Why Only Ker
+            The Question
+    35.56x     80,000  vs     2,250 median   Rohit curve vlogs      भारतीय रेलवे ! ट्रैक की रिपेयरिंग का असली सच | CMS X
+            Unclassified
+
+  formulas among the outliers
+    139x  Unclassified
+    82x  The Question
+    10x  The Comparison
+     4x  The List
+     2x  The Statistic
+     1x  The Insider
+     1x  The Stack
+     1x  The Superlative
+     1x  The Warning
+

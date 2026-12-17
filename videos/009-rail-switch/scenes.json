@@ -1,0 +1,319 @@
+{
+  "project": "009_rail_switch",
+  "status": "draft_v1",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "palette": "rail-yard green + signal red on warm grey ballast; objects in natural colours",
+  "renderer": "Remotion or HyperFrames, drawn in code (no Google Flow, owner 2026-12-17)",
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "A five-thousand-tonne freight train is racing toward a fork. The driver has no steering wheel. So what decides which way it goes? Three answers sound right.",
+      "emphasis": [],
+      "visual": "Low side view: long freight train (dark green locos, rust-brown hoppers) thunders right to left on ballast",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "A",
+          "picture": "Low side view: long freight train (dark green locos, rust-brown hoppers) thunders right to left on ballast",
+          "motion": "train rolls, wheels spin, ties stream past, dust kicks up",
+          "join": "cut"
+        },
+        {
+          "on": "toward",
+          "picture": "Top-down: the track ahead splits in a Y, two signal-red route arrows flicker left/right",
+          "motion": "train's nose slides up the frame toward the fork",
+          "join": "whip"
+        },
+        {
+          "on": "driver",
+          "picture": "Cab interior: throttle and brake handle, empty space where a wheel would be",
+          "motion": "driver's hand rests on throttle, a ghost steering wheel fades in then pops away",
+          "join": "cut"
+        },
+        {
+          "on": "So",
+          "picture": "Fork close-up from rail level, train headlight growing behind",
+          "motion": "headlight grows, rails vibrate, '?' over the fork",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "A",
+          "sound": "train-rumble"
+        }
+      ]
+    },
+    {
+      "id": "S02_wrong1",
+      "beat": "answer_one",
+      "narration": "Answer one: the driver steers it. But there's nothing in the cab to turn. Each pair of wheels is fixed to one solid axle, so they can't turn like a car's wheels.",
+      "emphasis": [],
+      "visual": "Card-free: a big '1' chalked on a sleeper, cab window above",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Answer",
+          "picture": "Card-free: a big '1' chalked on a sleeper, cab window above",
+          "motion": "the 1 draws itself on",
+          "join": "cut"
+        },
+        {
+          "on": "nothing",
+          "picture": "Cab dashboard, hand pats an empty spot, red X stamps over it",
+          "join": "cut"
+        },
+        {
+          "on": "Each",
+          "picture": "Cutaway: one wheelset, two wheels on one axle, spinning together",
+          "motion": "wheelset spins, axle glints as it turns",
+          "join": "whip"
+        },
+        {
+          "on": "so",
+          "picture": "Split screen: a car's front wheels swivel left and right; the train wheelset stays locked straight",
+          "motion": "car wheels swivel, train wheels refuse",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S03_wrong2",
+      "beat": "answer_two",
+      "narration": "Answer two: the track itself moves. Closer, but not the whole track. Shoving rails, ties and gravel across before every train would take far too long.",
+      "emphasis": [],
+      "visual": "A '2' on a sleeper; the whole track section starts sliding sideways like a gate",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Answer",
+          "picture": "A '2' on a sleeper; the whole track section starts sliding sideways like a gate",
+          "motion": "whole section creeps sideways, gravel spills",
+          "join": "cut"
+        },
+        {
+          "on": "Closer",
+          "picture": "Green tick half-appears then shrinks to a small 'almost'",
+          "join": "cut"
+        },
+        {
+          "on": "Shoving",
+          "picture": "Tiny workers and a crane strain against a huge track panel, a clock spins fast",
+          "motion": "panel barely moves while the clock hands whirl",
+          "join": "cut"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "S04_points",
+      "beat": "answer_three",
+      "narration": "Answer three is the real one. Just before the fork, two thin, tapered rails called switch points can slide. A motor beside the track pushes them about twelve centimetres, roughly the width of your hand. One point presses tight against the outer rail, and the other swings open.",
+      "emphasis": [],
+      "visual": "A '3' on a sleeper, camera swoops low to the fork",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Answer",
+          "picture": "A '3' on a sleeper, camera swoops low to the fork",
+          "motion": "swoop down to rail level",
+          "join": "whip"
+        },
+        {
+          "on": "two",
+          "picture": "Top-down macro: the two tapered switch points glow signal red, everything else fades grey",
+          "motion": "points pulse, outline traces their taper",
+          "join": "cut"
+        },
+        {
+          "on": "motor",
+          "picture": "Point machine box beside the track, rod to the points",
+          "motion": "rod pushes, both points slide across together",
+          "join": "cut"
+        },
+        {
+          "on": "twelve",
+          "picture": "A hand lays flat in the gap; a 12 cm measure line draws across",
+          "join": "cut"
+        },
+        {
+          "on": "One",
+          "picture": "Points close: left one slams against the stock rail, right one opens a gap",
+          "motion": "points slide, contact flash at the closed point, the gap opens",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "motor",
+          "sound": "switch-clunk"
+        }
+      ]
+    },
+    {
+      "id": "S05_flange",
+      "beat": "flange",
+      "narration": "Now look at the wheel. On its inside edge is a lip called a flange, only about three centimetres tall. The closed point catches that lip and leads it onto the new rail. The open point leaves a gap for the wheel on the other side. One wheelset follows, then the next, until all forty loaded cars have turned, and nobody steered.",
+      "emphasis": [],
+      "visual": "Huge cross-section of a wheel on the rail, inside edge toward camera",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Now",
+          "picture": "Huge cross-section of a wheel on the rail, inside edge toward camera",
+          "motion": "wheel rolls slowly toward camera",
+          "join": "cut"
+        },
+        {
+          "on": "flange",
+          "picture": "The flange lip highlights; a 3 cm height bar grows beside it",
+          "motion": "height bar grows, lip glows",
+          "join": "cut"
+        },
+        {
+          "on": "closed",
+          "picture": "Top-down: flange rides along the closed point's edge and is led onto the curve",
+          "motion": "flange slides along the blade, a bright trail marks its path",
+          "join": "whip"
+        },
+        {
+          "on": "open",
+          "picture": "Other side: the far wheel's flange passes cleanly through the open gap",
+          "motion": "flange drops through the gap, gap glows",
+          "join": "cut"
+        },
+        {
+          "on": "One",
+          "picture": "Drone view: the whole train snakes through the fork, car counter ticks 1 to 40",
+          "motion": "cars peel onto the new track one by one, counter climbs",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "closed",
+          "sound": "wheel-clack"
+        },
+        {
+          "on": "One",
+          "sound": "flange-squeal"
+        }
+      ]
+    },
+    {
+      "id": "S06_danger",
+      "beat": "danger",
+      "narration": "So the dangerous part is not the move, it's the gap. If a point stops a few millimetres short, about a pencil's width, a flange can slip into that crack and split the train across both tracks. That's why the switch only locks, and the signal only turns green, when the point is pressed fully home.",
+      "emphasis": [],
+      "visual": "Wide: point slides across and stops just short of the rail",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "So",
+          "picture": "Wide: point slides across and stops just short of the rail",
+          "motion": "point slides then halts with a judder",
+          "join": "cut"
+        },
+        {
+          "on": "If",
+          "picture": "Macro: a hairline crack of light between point and rail",
+          "motion": "the crack widens a little, light flickers through it",
+          "join": "cut"
+        },
+        {
+          "on": "pencil's",
+          "picture": "A pencil slides into the crack, fits exactly",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "flange",
+          "picture": "What-if (marked with a red frame): a flange wedges into the crack, the wheelset splits across both routes",
+          "motion": "wheels drift apart onto both tracks, then the shot freezes and rewinds",
+          "join": "whip"
+        },
+        {
+          "on": "That's",
+          "picture": "Lock bar slides home through the point and clicks",
+          "motion": "lock bar slides and seats",
+          "join": "cut"
+        },
+        {
+          "on": "signal",
+          "picture": "Signal head beside the track flips from red to green",
+          "motion": "lamp fades red to green, train headlight appears behind",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "That's",
+          "sound": "lock-click"
+        }
+      ]
+    },
+    {
+      "id": "S07_end",
+      "beat": "ending",
+      "narration": "Feel a quick sideways jolt on a train at a junction? That's a blade the width of your hand, handing your wheels to a new rail.",
+      "emphasis": [],
+      "visual": "Passenger view: coffee cup on a tray table sways as the window scene shifts sideways",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Feel",
+          "picture": "Passenger view: coffee cup on a tray table sways as the window scene shifts sideways",
+          "motion": "cup sways, landscape slides across the window",
+          "join": "cut"
+        },
+        {
+          "on": "That's",
+          "picture": "Under the floor, x-ray: wheels pass over the closed point at full speed",
+          "motion": "wheels roll through, blade glows red for a beat, then all fades",
+          "join": "whip"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "Feel",
+          "sound": "wheel-clack"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Train Switch: 12 cm Steers 5,000 Tonnes",
+    "description": "",
+    "tags": []
+  },
+  "sfx_to_make": [
+    "train-rumble",
+    "switch-clunk",
+    "wheel-clack",
+    "flange-squeal",
+    "lock-click"
+  ],
+  "sources_checked": [
+    "see research_notes.md"
+  ],
+  "unverified": []
+}

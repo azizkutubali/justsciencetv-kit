@@ -1,0 +1,184 @@
+[
+ {
+  "scene": "S05_flange",
+  "sentence": "The closed point catches that lip and leads it onto the new rail.",
+  "score": 0.43,
+  "unheard": [
+   "closed",
+   "catches",
+   "leads",
+   "onto"
+  ]
+ },
+ {
+  "scene": "S05_flange",
+  "sentence": "Now look at the wheel.",
+  "score": 0.5,
+  "unheard": [
+   "wheel"
+  ]
+ },
+ {
+  "scene": "S06_danger",
+  "sentence": "If a point stops a few millimetres short, about a pencil's width, a flange can slip into that crack and split the train across both tracks.",
+  "score": 0.65,
+  "unheard": [
+   "point",
+   "stops",
+   "millimetres",
+   "about",
+   "pencil's",
+   "width"
+  ]
+ },
+ {
+  "scene": "S05_flange",
+  "sentence": "On its inside edge is a lip called a flange, only about three centimetres tall.",
+  "score": 0.67,
+  "unheard": [
+   "edge",
+   "called",
+   "centimetres"
+  ]
+ },
+ {
+  "scene": "S05_flange",
+  "sentence": "One wheelset follows, then the next, until all forty loaded cars have turned, and nobody steered.",
+  "score": 0.75,
+  "unheard": [
+   "wheelset",
+   "have",
+   "steered"
+  ]
+ },
+ {
+  "scene": "S06_danger",
+  "sentence": "So the dangerous part is not the move, it's the gap.",
+  "score": 0.75,
+  "unheard": [
+   "move"
+  ]
+ },
+ {
+  "scene": "S07_end",
+  "sentence": "That's a blade the width of your hand, handing your wheels to a new rail.",
+  "score": 0.78,
+  "unheard": [
+   "width",
+   "hand"
+  ]
+ },
+ {
+  "scene": "S04_points",
+  "sentence": "A motor beside the track pushes them about twelve centimetres, roughly the width of your hand.",
+  "score": 0.83,
+  "unheard": [
+   "motor",
+   "centimetres"
+  ]
+ },
+ {
+  "scene": "S07_end",
+  "sentence": "Feel a quick sideways jolt on a train at a junction?",
+  "score": 0.83,
+  "unheard": [
+   "feel"
+  ]
+ },
+ {
+  "scene": "S04_points",
+  "sentence": "One point presses tight against the outer rail, and the other swings open.",
+  "score": 0.89,
+  "unheard": [
+   "rail"
+  ]
+ },
+ {
+  "scene": "S02_wrong1",
+  "sentence": "Each pair of wheels is fixed to one solid axle, so they can't turn like a car's wheels.",
+  "score": 0.92,
+  "unheard": [
+   "can't"
+  ]
+ },
+ {
+  "scene": "S06_danger",
+  "sentence": "That's why the switch only locks, and the signal only turns green, when the point is pressed fully home.",
+  "score": 0.92,
+  "unheard": [
+   "switch"
+  ]
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "A five-thousand-tonne freight train is racing toward a fork.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "The driver has no steering wheel.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "So what decides which way it goes?",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S01_hook",
+  "sentence": "Three answers sound right.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_wrong1",
+  "sentence": "Answer one: the driver steers it.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S02_wrong1",
+  "sentence": "But there's nothing in the cab to turn.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_wrong2",
+  "sentence": "Answer two: the track itself moves.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_wrong2",
+  "sentence": "Closer, but not the whole track.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S03_wrong2",
+  "sentence": "Shoving rails, ties and gravel across before every train would take far too long.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S04_points",
+  "sentence": "Answer three is the real one.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S04_points",
+  "sentence": "Just before the fork, two thin, tapered rails called switch points can slide.",
+  "score": 1.0,
+  "unheard": []
+ },
+ {
+  "scene": "S05_flange",
+  "sentence": "The open point leaves a gap for the wheel on the other side.",
+  "score": 1.0,
+  "unheard": []
+ }
+]

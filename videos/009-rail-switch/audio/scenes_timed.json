@@ -1,0 +1,2417 @@
+{
+  "project": "009_rail_switch",
+  "status": "draft_v1",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_length_sec": 82.7
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_liam",
+    "speed": 1.0
+  },
+  "palette": "rail-yard green + signal red on warm grey ballast; objects in natural colours",
+  "renderer": "Remotion or HyperFrames, drawn in code (no Google Flow, owner 2026-12-17)",
+  "scenes": [
+    {
+      "id": "S01_hook",
+      "beat": "hook",
+      "narration": "A five-thousand-tonne freight train is racing toward a fork. The driver has no steering wheel. So what decides which way it goes? Three answers sound right.",
+      "emphasis": [],
+      "visual": "Low side view: long freight train (dark green locos, rust-brown hoppers) thunders right to left on ballast",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "A",
+          "picture": "Low side view: long freight train (dark green locos, rust-brown hoppers) thunders right to left on ballast",
+          "motion": "train rolls, wheels spin, ties stream past, dust kicks up",
+          "join": "cut"
+        },
+        {
+          "on": "toward",
+          "picture": "Top-down: the track ahead splits in a Y, two signal-red route arrows flicker left/right",
+          "motion": "train's nose slides up the frame toward the fork",
+          "join": "whip"
+        },
+        {
+          "on": "driver",
+          "picture": "Cab interior: throttle and brake handle, empty space where a wheel would be",
+          "motion": "driver's hand rests on throttle, a ghost steering wheel fades in then pops away",
+          "join": "cut"
+        },
+        {
+          "on": "So",
+          "picture": "Fork close-up from rail level, train headlight growing behind",
+          "motion": "headlight grows, rails vibrate, '?' over the fork",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "A",
+          "sound": "train-rumble"
+        }
+      ],
+      "start": 0.2,
+      "duration": 9.436,
+      "end": 9.636,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "A",
+          "start": 0.2,
+          "end": 0.341,
+          "bold": false
+        },
+        {
+          "word": "five-thousand-tonne",
+          "start": 0.341,
+          "end": 1.142,
+          "bold": false
+        },
+        {
+          "word": "freight",
+          "start": 1.142,
+          "end": 1.566,
+          "bold": false
+        },
+        {
+          "word": "train",
+          "start": 1.566,
+          "end": 1.896,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 1.896,
+          "end": 2.084,
+          "bold": false
+        },
+        {
+          "word": "racing",
+          "start": 2.084,
+          "end": 2.461,
+          "bold": false
+        },
+        {
+          "word": "toward",
+          "start": 2.461,
+          "end": 2.838,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 2.838,
+          "end": 2.979,
+          "bold": false
+        },
+        {
+          "word": "fork.",
+          "start": 2.979,
+          "end": 3.261,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 3.461,
+          "end": 3.701,
+          "bold": false
+        },
+        {
+          "word": "driver",
+          "start": 3.701,
+          "end": 4.083,
+          "bold": false
+        },
+        {
+          "word": "has",
+          "start": 4.083,
+          "end": 4.322,
+          "bold": false
+        },
+        {
+          "word": "no",
+          "start": 4.322,
+          "end": 4.513,
+          "bold": false
+        },
+        {
+          "word": "steering",
+          "start": 4.513,
+          "end": 4.991,
+          "bold": false
+        },
+        {
+          "word": "wheel.",
+          "start": 4.991,
+          "end": 5.326,
+          "bold": false
+        },
+        {
+          "word": "So",
+          "start": 5.526,
+          "end": 5.721,
+          "bold": false
+        },
+        {
+          "word": "what",
+          "start": 5.721,
+          "end": 6.014,
+          "bold": false
+        },
+        {
+          "word": "decides",
+          "start": 6.014,
+          "end": 6.453,
+          "bold": false
+        },
+        {
+          "word": "which",
+          "start": 6.453,
+          "end": 6.794,
+          "bold": false
+        },
+        {
+          "word": "way",
+          "start": 6.794,
+          "end": 7.038,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 7.038,
+          "end": 7.233,
+          "bold": false
+        },
+        {
+          "word": "goes?",
+          "start": 7.233,
+          "end": 7.525,
+          "bold": false
+        },
+        {
+          "word": "Three",
+          "start": 7.725,
+          "end": 8.101,
+          "bold": false
+        },
+        {
+          "word": "answers",
+          "start": 8.101,
+          "end": 8.584,
+          "bold": false
+        },
+        {
+          "word": "sound",
+          "start": 8.584,
+          "end": 8.96,
+          "bold": false
+        },
+        {
+          "word": "right.",
+          "start": 8.96,
+          "end": 9.336,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S02_wrong1",
+      "beat": "answer_one",
+      "narration": "Answer one: the driver steers it. But there's nothing in the cab to turn. Each pair of wheels is fixed to one solid axle, so they can't turn like a car's wheels.",
+      "emphasis": [],
+      "visual": "Card-free: a big '1' chalked on a sleeper, cab window above",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Answer",
+          "picture": "Card-free: a big '1' chalked on a sleeper, cab window above",
+          "motion": "the 1 draws itself on",
+          "join": "cut"
+        },
+        {
+          "on": "nothing",
+          "picture": "Cab dashboard, hand pats an empty spot, red X stamps over it",
+          "join": "cut"
+        },
+        {
+          "on": "Each",
+          "picture": "Cutaway: one wheelset, two wheels on one axle, spinning together",
+          "motion": "wheelset spins, axle glints as it turns",
+          "join": "whip"
+        },
+        {
+          "on": "so",
+          "picture": "Split screen: a car's front wheels swivel left and right; the train wheelset stays locked straight",
+          "motion": "car wheels swivel, train wheels refuse",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 9.636,
+      "duration": 9.099,
+      "end": 18.734,
+      "word_count": 32,
+      "captions": [
+        {
+          "word": "Answer",
+          "start": 9.636,
+          "end": 10.027,
+          "bold": false
+        },
+        {
+          "word": "one:",
+          "start": 10.027,
+          "end": 10.272,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 10.272,
+          "end": 10.517,
+          "bold": false
+        },
+        {
+          "word": "driver",
+          "start": 10.517,
+          "end": 10.909,
+          "bold": false
+        },
+        {
+          "word": "steers",
+          "start": 10.909,
+          "end": 11.301,
+          "bold": false
+        },
+        {
+          "word": "it.",
+          "start": 11.301,
+          "end": 11.497,
+          "bold": false
+        },
+        {
+          "word": "But",
+          "start": 11.697,
+          "end": 11.904,
+          "bold": false
+        },
+        {
+          "word": "there's",
+          "start": 11.904,
+          "end": 12.236,
+          "bold": false
+        },
+        {
+          "word": "nothing",
+          "start": 12.236,
+          "end": 12.609,
+          "bold": false
+        },
+        {
+          "word": "in",
+          "start": 12.609,
+          "end": 12.775,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 12.775,
+          "end": 12.982,
+          "bold": false
+        },
+        {
+          "word": "cab",
+          "start": 12.982,
+          "end": 13.189,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 13.189,
+          "end": 13.355,
+          "bold": false
+        },
+        {
+          "word": "turn.",
+          "start": 13.355,
+          "end": 13.604,
+          "bold": false
+        },
+        {
+          "word": "Each",
+          "start": 13.804,
+          "end": 14.066,
+          "bold": false
+        },
+        {
+          "word": "pair",
+          "start": 14.066,
+          "end": 14.328,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 14.328,
+          "end": 14.503,
+          "bold": false
+        },
+        {
+          "word": "wheels",
+          "start": 14.503,
+          "end": 14.852,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 14.852,
+          "end": 15.027,
+          "bold": false
+        },
+        {
+          "word": "fixed",
+          "start": 15.027,
+          "end": 15.333,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 15.333,
+          "end": 15.508,
+          "bold": false
+        },
+        {
+          "word": "one",
+          "start": 15.508,
+          "end": 15.726,
+          "bold": false
+        },
+        {
+          "word": "solid",
+          "start": 15.726,
+          "end": 16.032,
+          "bold": false
+        },
+        {
+          "word": "axle,",
+          "start": 16.032,
+          "end": 16.469,
+          "bold": false
+        },
+        {
+          "word": "so",
+          "start": 16.469,
+          "end": 16.643,
+          "bold": false
+        },
+        {
+          "word": "they",
+          "start": 16.643,
+          "end": 16.905,
+          "bold": false
+        },
+        {
+          "word": "can't",
+          "start": 16.905,
+          "end": 17.168,
+          "bold": false
+        },
+        {
+          "word": "turn",
+          "start": 17.168,
+          "end": 17.43,
+          "bold": false
+        },
+        {
+          "word": "like",
+          "start": 17.43,
+          "end": 17.692,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 17.692,
+          "end": 17.823,
+          "bold": false
+        },
+        {
+          "word": "car's",
+          "start": 17.823,
+          "end": 18.085,
+          "bold": false
+        },
+        {
+          "word": "wheels.",
+          "start": 18.085,
+          "end": 18.434,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S03_wrong2",
+      "beat": "answer_two",
+      "narration": "Answer two: the track itself moves. Closer, but not the whole track. Shoving rails, ties and gravel across before every train would take far too long.",
+      "emphasis": [],
+      "visual": "A '2' on a sleeper; the whole track section starts sliding sideways like a gate",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Answer",
+          "picture": "A '2' on a sleeper; the whole track section starts sliding sideways like a gate",
+          "motion": "whole section creeps sideways, gravel spills",
+          "join": "cut"
+        },
+        {
+          "on": "Closer",
+          "picture": "Green tick half-appears then shrinks to a small 'almost'",
+          "join": "cut"
+        },
+        {
+          "on": "Shoving",
+          "picture": "Tiny workers and a crane strain against a huge track panel, a clock spins fast",
+          "motion": "panel barely moves while the clock hands whirl",
+          "join": "cut"
+        }
+      ],
+      "sfx": [],
+      "start": 18.734,
+      "duration": 8.719,
+      "end": 27.453,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "Answer",
+          "start": 18.734,
+          "end": 19.137,
+          "bold": false
+        },
+        {
+          "word": "two:",
+          "start": 19.137,
+          "end": 19.388,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 19.388,
+          "end": 19.64,
+          "bold": false
+        },
+        {
+          "word": "track",
+          "start": 19.64,
+          "end": 19.992,
+          "bold": false
+        },
+        {
+          "word": "itself",
+          "start": 19.992,
+          "end": 20.394,
+          "bold": false
+        },
+        {
+          "word": "moves.",
+          "start": 20.394,
+          "end": 20.746,
+          "bold": false
+        },
+        {
+          "word": "Closer,",
+          "start": 20.946,
+          "end": 21.442,
+          "bold": false
+        },
+        {
+          "word": "but",
+          "start": 21.442,
+          "end": 21.648,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 21.648,
+          "end": 21.855,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 21.855,
+          "end": 22.062,
+          "bold": false
+        },
+        {
+          "word": "whole",
+          "start": 22.062,
+          "end": 22.351,
+          "bold": false
+        },
+        {
+          "word": "track.",
+          "start": 22.351,
+          "end": 22.64,
+          "bold": false
+        },
+        {
+          "word": "Shoving",
+          "start": 22.84,
+          "end": 23.236,
+          "bold": false
+        },
+        {
+          "word": "rails,",
+          "start": 23.236,
+          "end": 23.72,
+          "bold": false
+        },
+        {
+          "word": "ties",
+          "start": 23.72,
+          "end": 23.984,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 23.984,
+          "end": 24.204,
+          "bold": false
+        },
+        {
+          "word": "gravel",
+          "start": 24.204,
+          "end": 24.556,
+          "bold": false
+        },
+        {
+          "word": "across",
+          "start": 24.556,
+          "end": 24.909,
+          "bold": false
+        },
+        {
+          "word": "before",
+          "start": 24.909,
+          "end": 25.261,
+          "bold": false
+        },
+        {
+          "word": "every",
+          "start": 25.261,
+          "end": 25.569,
+          "bold": false
+        },
+        {
+          "word": "train",
+          "start": 25.569,
+          "end": 25.877,
+          "bold": false
+        },
+        {
+          "word": "would",
+          "start": 25.877,
+          "end": 26.185,
+          "bold": false
+        },
+        {
+          "word": "take",
+          "start": 26.185,
+          "end": 26.449,
+          "bold": false
+        },
+        {
+          "word": "far",
+          "start": 26.449,
+          "end": 26.669,
+          "bold": false
+        },
+        {
+          "word": "too",
+          "start": 26.669,
+          "end": 26.889,
+          "bold": false
+        },
+        {
+          "word": "long.",
+          "start": 26.889,
+          "end": 27.153,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S04_points",
+      "beat": "answer_three",
+      "narration": "Answer three is the real one. Just before the fork, two thin, tapered rails called switch points can slide. A motor beside the track pushes them about twelve centimetres, roughly the width of your hand. One point presses tight against the outer rail, and the other swings open.",
+      "emphasis": [],
+      "visual": "A '3' on a sleeper, camera swoops low to the fork",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Answer",
+          "picture": "A '3' on a sleeper, camera swoops low to the fork",
+          "motion": "swoop down to rail level",
+          "join": "whip"
+        },
+        {
+          "on": "two",
+          "picture": "Top-down macro: the two tapered switch points glow signal red, everything else fades grey",
+          "motion": "points pulse, outline traces their taper",
+          "join": "cut"
+        },
+        {
+          "on": "motor",
+          "picture": "Point machine box beside the track, rod to the points",
+          "motion": "rod pushes, both points slide across together",
+          "join": "cut"
+        },
+        {
+          "on": "twelve",
+          "picture": "A hand lays flat in the gap; a 12 cm measure line draws across",
+          "join": "cut"
+        },
+        {
+          "on": "One",
+          "picture": "Points close: left one slams against the stock rail, right one opens a gap",
+          "motion": "points slide, contact flash at the closed point, the gap opens",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "motor",
+          "sound": "switch-clunk"
+        }
+      ],
+      "start": 27.453,
+      "duration": 15.159,
+      "end": 42.612,
+      "word_count": 48,
+      "captions": [
+        {
+          "word": "Answer",
+          "start": 27.453,
+          "end": 27.877,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 27.877,
+          "end": 28.249,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 28.249,
+          "end": 28.461,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 28.461,
+          "end": 28.726,
+          "bold": false
+        },
+        {
+          "word": "real",
+          "start": 28.726,
+          "end": 29.044,
+          "bold": false
+        },
+        {
+          "word": "one.",
+          "start": 29.044,
+          "end": 29.309,
+          "bold": false
+        },
+        {
+          "word": "Just",
+          "start": 29.509,
+          "end": 29.763,
+          "bold": false
+        },
+        {
+          "word": "before",
+          "start": 29.763,
+          "end": 30.1,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 30.1,
+          "end": 30.311,
+          "bold": false
+        },
+        {
+          "word": "fork,",
+          "start": 30.311,
+          "end": 30.733,
+          "bold": false
+        },
+        {
+          "word": "two",
+          "start": 30.733,
+          "end": 30.944,
+          "bold": false
+        },
+        {
+          "word": "thin,",
+          "start": 30.944,
+          "end": 31.366,
+          "bold": false
+        },
+        {
+          "word": "tapered",
+          "start": 31.366,
+          "end": 31.746,
+          "bold": false
+        },
+        {
+          "word": "rails",
+          "start": 31.746,
+          "end": 32.041,
+          "bold": false
+        },
+        {
+          "word": "called",
+          "start": 32.041,
+          "end": 32.379,
+          "bold": false
+        },
+        {
+          "word": "switch",
+          "start": 32.379,
+          "end": 32.716,
+          "bold": false
+        },
+        {
+          "word": "points",
+          "start": 32.716,
+          "end": 33.054,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 33.054,
+          "end": 33.265,
+          "bold": false
+        },
+        {
+          "word": "slide.",
+          "start": 33.265,
+          "end": 33.56,
+          "bold": false
+        },
+        {
+          "word": "A",
+          "start": 33.76,
+          "end": 33.883,
+          "bold": false
+        },
+        {
+          "word": "motor",
+          "start": 33.883,
+          "end": 34.17,
+          "bold": false
+        },
+        {
+          "word": "beside",
+          "start": 34.17,
+          "end": 34.498,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 34.498,
+          "end": 34.703,
+          "bold": false
+        },
+        {
+          "word": "track",
+          "start": 34.703,
+          "end": 34.99,
+          "bold": false
+        },
+        {
+          "word": "pushes",
+          "start": 34.99,
+          "end": 35.318,
+          "bold": false
+        },
+        {
+          "word": "them",
+          "start": 35.318,
+          "end": 35.564,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 35.564,
+          "end": 35.852,
+          "bold": false
+        },
+        {
+          "word": "twelve",
+          "start": 35.852,
+          "end": 36.18,
+          "bold": false
+        },
+        {
+          "word": "centimetres,",
+          "start": 36.18,
+          "end": 36.877,
+          "bold": false
+        },
+        {
+          "word": "roughly",
+          "start": 36.877,
+          "end": 37.246,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 37.246,
+          "end": 37.451,
+          "bold": false
+        },
+        {
+          "word": "width",
+          "start": 37.451,
+          "end": 37.738,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 37.738,
+          "end": 37.902,
+          "bold": false
+        },
+        {
+          "word": "your",
+          "start": 37.902,
+          "end": 38.148,
+          "bold": false
+        },
+        {
+          "word": "hand.",
+          "start": 38.148,
+          "end": 38.394,
+          "bold": false
+        },
+        {
+          "word": "One",
+          "start": 38.594,
+          "end": 38.801,
+          "bold": false
+        },
+        {
+          "word": "point",
+          "start": 38.801,
+          "end": 39.09,
+          "bold": false
+        },
+        {
+          "word": "presses",
+          "start": 39.09,
+          "end": 39.462,
+          "bold": false
+        },
+        {
+          "word": "tight",
+          "start": 39.462,
+          "end": 39.751,
+          "bold": false
+        },
+        {
+          "word": "against",
+          "start": 39.751,
+          "end": 40.123,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 40.123,
+          "end": 40.329,
+          "bold": false
+        },
+        {
+          "word": "outer",
+          "start": 40.329,
+          "end": 40.618,
+          "bold": false
+        },
+        {
+          "word": "rail,",
+          "start": 40.618,
+          "end": 41.032,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 41.032,
+          "end": 41.238,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 41.238,
+          "end": 41.445,
+          "bold": false
+        },
+        {
+          "word": "other",
+          "start": 41.445,
+          "end": 41.734,
+          "bold": false
+        },
+        {
+          "word": "swings",
+          "start": 41.734,
+          "end": 42.065,
+          "bold": false
+        },
+        {
+          "word": "open.",
+          "start": 42.065,
+          "end": 42.312,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S05_flange",
+      "beat": "flange",
+      "narration": "Now look at the wheel. On its inside edge is a lip called a flange, only about three centimetres tall. The closed point catches that lip and leads it onto the new rail. The open point leaves a gap for the wheel on the other side. One wheelset follows, then the next, until all forty loaded cars have turned, and nobody steered.",
+      "emphasis": [],
+      "visual": "Huge cross-section of a wheel on the rail, inside edge toward camera",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Now",
+          "picture": "Huge cross-section of a wheel on the rail, inside edge toward camera",
+          "motion": "wheel rolls slowly toward camera",
+          "join": "cut"
+        },
+        {
+          "on": "flange",
+          "picture": "The flange lip highlights; a 3 cm height bar grows beside it",
+          "motion": "height bar grows, lip glows",
+          "join": "cut"
+        },
+        {
+          "on": "closed",
+          "picture": "Top-down: flange rides along the closed point's edge and is led onto the curve",
+          "motion": "flange slides along the blade, a bright trail marks its path",
+          "join": "whip"
+        },
+        {
+          "on": "open",
+          "picture": "Other side: the far wheel's flange passes cleanly through the open gap",
+          "motion": "flange drops through the gap, gap glows",
+          "join": "cut"
+        },
+        {
+          "on": "One",
+          "picture": "Drone view: the whole train snakes through the fork, car counter ticks 1 to 40",
+          "motion": "cars peel onto the new track one by one, counter climbs",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "closed",
+          "sound": "wheel-clack"
+        },
+        {
+          "on": "One",
+          "sound": "flange-squeal"
+        }
+      ],
+      "start": 42.612,
+      "duration": 18.25,
+      "end": 60.863,
+      "word_count": 62,
+      "captions": [
+        {
+          "word": "Now",
+          "start": 42.612,
+          "end": 42.842,
+          "bold": false
+        },
+        {
+          "word": "look",
+          "start": 42.842,
+          "end": 43.118,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 43.118,
+          "end": 43.301,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 43.301,
+          "end": 43.531,
+          "bold": false
+        },
+        {
+          "word": "wheel.",
+          "start": 43.531,
+          "end": 43.853,
+          "bold": false
+        },
+        {
+          "word": "On",
+          "start": 44.053,
+          "end": 44.236,
+          "bold": false
+        },
+        {
+          "word": "its",
+          "start": 44.236,
+          "end": 44.464,
+          "bold": false
+        },
+        {
+          "word": "inside",
+          "start": 44.464,
+          "end": 44.83,
+          "bold": false
+        },
+        {
+          "word": "edge",
+          "start": 44.83,
+          "end": 45.105,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 45.105,
+          "end": 45.288,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 45.288,
+          "end": 45.425,
+          "bold": false
+        },
+        {
+          "word": "lip",
+          "start": 45.425,
+          "end": 45.654,
+          "bold": false
+        },
+        {
+          "word": "called",
+          "start": 45.654,
+          "end": 46.019,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 46.019,
+          "end": 46.157,
+          "bold": false
+        },
+        {
+          "word": "flange,",
+          "start": 46.157,
+          "end": 46.706,
+          "bold": false
+        },
+        {
+          "word": "only",
+          "start": 46.706,
+          "end": 46.98,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 46.98,
+          "end": 47.3,
+          "bold": false
+        },
+        {
+          "word": "three",
+          "start": 47.3,
+          "end": 47.62,
+          "bold": false
+        },
+        {
+          "word": "centimetres",
+          "start": 47.62,
+          "end": 48.215,
+          "bold": false
+        },
+        {
+          "word": "tall.",
+          "start": 48.215,
+          "end": 48.489,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 48.689,
+          "end": 48.896,
+          "bold": false
+        },
+        {
+          "word": "closed",
+          "start": 48.896,
+          "end": 49.227,
+          "bold": false
+        },
+        {
+          "word": "point",
+          "start": 49.227,
+          "end": 49.517,
+          "bold": false
+        },
+        {
+          "word": "catches",
+          "start": 49.517,
+          "end": 49.889,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 49.889,
+          "end": 50.137,
+          "bold": false
+        },
+        {
+          "word": "lip",
+          "start": 50.137,
+          "end": 50.344,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 50.344,
+          "end": 50.551,
+          "bold": false
+        },
+        {
+          "word": "leads",
+          "start": 50.551,
+          "end": 50.84,
+          "bold": false
+        },
+        {
+          "word": "it",
+          "start": 50.84,
+          "end": 51.006,
+          "bold": false
+        },
+        {
+          "word": "onto",
+          "start": 51.006,
+          "end": 51.254,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 51.254,
+          "end": 51.461,
+          "bold": false
+        },
+        {
+          "word": "new",
+          "start": 51.461,
+          "end": 51.667,
+          "bold": false
+        },
+        {
+          "word": "rail.",
+          "start": 51.667,
+          "end": 51.916,
+          "bold": false
+        },
+        {
+          "word": "The",
+          "start": 52.116,
+          "end": 52.327,
+          "bold": false
+        },
+        {
+          "word": "open",
+          "start": 52.327,
+          "end": 52.58,
+          "bold": false
+        },
+        {
+          "word": "point",
+          "start": 52.58,
+          "end": 52.876,
+          "bold": false
+        },
+        {
+          "word": "leaves",
+          "start": 52.876,
+          "end": 53.214,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 53.214,
+          "end": 53.341,
+          "bold": false
+        },
+        {
+          "word": "gap",
+          "start": 53.341,
+          "end": 53.552,
+          "bold": false
+        },
+        {
+          "word": "for",
+          "start": 53.552,
+          "end": 53.763,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 53.763,
+          "end": 53.975,
+          "bold": false
+        },
+        {
+          "word": "wheel",
+          "start": 53.975,
+          "end": 54.27,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 54.27,
+          "end": 54.439,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 54.439,
+          "end": 54.651,
+          "bold": false
+        },
+        {
+          "word": "other",
+          "start": 54.651,
+          "end": 54.946,
+          "bold": false
+        },
+        {
+          "word": "side.",
+          "start": 54.946,
+          "end": 55.2,
+          "bold": false
+        },
+        {
+          "word": "One",
+          "start": 55.4,
+          "end": 55.611,
+          "bold": false
+        },
+        {
+          "word": "wheelset",
+          "start": 55.611,
+          "end": 56.035,
+          "bold": false
+        },
+        {
+          "word": "follows,",
+          "start": 56.035,
+          "end": 56.585,
+          "bold": false
+        },
+        {
+          "word": "then",
+          "start": 56.585,
+          "end": 56.839,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 56.839,
+          "end": 57.05,
+          "bold": false
+        },
+        {
+          "word": "next,",
+          "start": 57.05,
+          "end": 57.474,
+          "bold": false
+        },
+        {
+          "word": "until",
+          "start": 57.474,
+          "end": 57.77,
+          "bold": false
+        },
+        {
+          "word": "all",
+          "start": 57.77,
+          "end": 57.981,
+          "bold": false
+        },
+        {
+          "word": "forty",
+          "start": 57.981,
+          "end": 58.278,
+          "bold": false
+        },
+        {
+          "word": "loaded",
+          "start": 58.278,
+          "end": 58.616,
+          "bold": false
+        },
+        {
+          "word": "cars",
+          "start": 58.616,
+          "end": 58.87,
+          "bold": false
+        },
+        {
+          "word": "have",
+          "start": 58.87,
+          "end": 59.124,
+          "bold": false
+        },
+        {
+          "word": "turned,",
+          "start": 59.124,
+          "end": 59.632,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 59.632,
+          "end": 59.843,
+          "bold": false
+        },
+        {
+          "word": "nobody",
+          "start": 59.843,
+          "end": 60.182,
+          "bold": false
+        },
+        {
+          "word": "steered.",
+          "start": 60.182,
+          "end": 60.563,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S06_danger",
+      "beat": "danger",
+      "narration": "So the dangerous part is not the move, it's the gap. If a point stops a few millimetres short, about a pencil's width, a flange can slip into that crack and split the train across both tracks. That's why the switch only locks, and the signal only turns green, when the point is pressed fully home.",
+      "emphasis": [],
+      "visual": "Wide: point slides across and stops just short of the rail",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "So",
+          "picture": "Wide: point slides across and stops just short of the rail",
+          "motion": "point slides then halts with a judder",
+          "join": "cut"
+        },
+        {
+          "on": "If",
+          "picture": "Macro: a hairline crack of light between point and rail",
+          "motion": "the crack widens a little, light flickers through it",
+          "join": "cut"
+        },
+        {
+          "on": "pencil's",
+          "picture": "A pencil slides into the crack, fits exactly",
+          "cut": false,
+          "reveal": true
+        },
+        {
+          "on": "flange",
+          "picture": "What-if (marked with a red frame): a flange wedges into the crack, the wheelset splits across both routes",
+          "motion": "wheels drift apart onto both tracks, then the shot freezes and rewinds",
+          "join": "whip"
+        },
+        {
+          "on": "That's",
+          "picture": "Lock bar slides home through the point and clicks",
+          "motion": "lock bar slides and seats",
+          "join": "cut"
+        },
+        {
+          "on": "signal",
+          "picture": "Signal head beside the track flips from red to green",
+          "motion": "lamp fades red to green, train headlight appears behind",
+          "join": "cut"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "That's",
+          "sound": "lock-click"
+        }
+      ],
+      "start": 60.863,
+      "duration": 15.252,
+      "end": 76.115,
+      "word_count": 56,
+      "captions": [
+        {
+          "word": "So",
+          "start": 60.863,
+          "end": 61.026,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 61.026,
+          "end": 61.229,
+          "bold": false
+        },
+        {
+          "word": "dangerous",
+          "start": 61.229,
+          "end": 61.676,
+          "bold": false
+        },
+        {
+          "word": "part",
+          "start": 61.676,
+          "end": 61.92,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 61.92,
+          "end": 62.083,
+          "bold": false
+        },
+        {
+          "word": "not",
+          "start": 62.083,
+          "end": 62.286,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 62.286,
+          "end": 62.489,
+          "bold": false
+        },
+        {
+          "word": "move,",
+          "start": 62.489,
+          "end": 62.896,
+          "bold": false
+        },
+        {
+          "word": "it's",
+          "start": 62.896,
+          "end": 63.099,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 63.099,
+          "end": 63.302,
+          "bold": false
+        },
+        {
+          "word": "gap.",
+          "start": 63.302,
+          "end": 63.506,
+          "bold": false
+        },
+        {
+          "word": "If",
+          "start": 63.706,
+          "end": 63.868,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 63.868,
+          "end": 63.99,
+          "bold": false
+        },
+        {
+          "word": "point",
+          "start": 63.99,
+          "end": 64.274,
+          "bold": false
+        },
+        {
+          "word": "stops",
+          "start": 64.274,
+          "end": 64.558,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 64.558,
+          "end": 64.68,
+          "bold": false
+        },
+        {
+          "word": "few",
+          "start": 64.68,
+          "end": 64.882,
+          "bold": false
+        },
+        {
+          "word": "millimetres",
+          "start": 64.882,
+          "end": 65.41,
+          "bold": false
+        },
+        {
+          "word": "short,",
+          "start": 65.41,
+          "end": 65.856,
+          "bold": false
+        },
+        {
+          "word": "about",
+          "start": 65.856,
+          "end": 66.14,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 66.14,
+          "end": 66.262,
+          "bold": false
+        },
+        {
+          "word": "pencil's",
+          "start": 66.262,
+          "end": 66.627,
+          "bold": false
+        },
+        {
+          "word": "width,",
+          "start": 66.627,
+          "end": 67.073,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 67.073,
+          "end": 67.195,
+          "bold": false
+        },
+        {
+          "word": "flange",
+          "start": 67.195,
+          "end": 67.52,
+          "bold": false
+        },
+        {
+          "word": "can",
+          "start": 67.52,
+          "end": 67.723,
+          "bold": false
+        },
+        {
+          "word": "slip",
+          "start": 67.723,
+          "end": 67.966,
+          "bold": false
+        },
+        {
+          "word": "into",
+          "start": 67.966,
+          "end": 68.21,
+          "bold": false
+        },
+        {
+          "word": "that",
+          "start": 68.21,
+          "end": 68.453,
+          "bold": false
+        },
+        {
+          "word": "crack",
+          "start": 68.453,
+          "end": 68.737,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 68.737,
+          "end": 68.94,
+          "bold": false
+        },
+        {
+          "word": "split",
+          "start": 68.94,
+          "end": 69.224,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 69.224,
+          "end": 69.427,
+          "bold": false
+        },
+        {
+          "word": "train",
+          "start": 69.427,
+          "end": 69.711,
+          "bold": false
+        },
+        {
+          "word": "across",
+          "start": 69.711,
+          "end": 70.035,
+          "bold": false
+        },
+        {
+          "word": "both",
+          "start": 70.035,
+          "end": 70.279,
+          "bold": false
+        },
+        {
+          "word": "tracks.",
+          "start": 70.279,
+          "end": 70.603,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 70.803,
+          "end": 71.077,
+          "bold": false
+        },
+        {
+          "word": "why",
+          "start": 71.077,
+          "end": 71.273,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 71.273,
+          "end": 71.469,
+          "bold": false
+        },
+        {
+          "word": "switch",
+          "start": 71.469,
+          "end": 71.782,
+          "bold": false
+        },
+        {
+          "word": "only",
+          "start": 71.782,
+          "end": 72.017,
+          "bold": false
+        },
+        {
+          "word": "locks,",
+          "start": 72.017,
+          "end": 72.448,
+          "bold": false
+        },
+        {
+          "word": "and",
+          "start": 72.448,
+          "end": 72.644,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 72.644,
+          "end": 72.839,
+          "bold": false
+        },
+        {
+          "word": "signal",
+          "start": 72.839,
+          "end": 73.153,
+          "bold": false
+        },
+        {
+          "word": "only",
+          "start": 73.153,
+          "end": 73.388,
+          "bold": false
+        },
+        {
+          "word": "turns",
+          "start": 73.388,
+          "end": 73.662,
+          "bold": false
+        },
+        {
+          "word": "green,",
+          "start": 73.662,
+          "end": 74.092,
+          "bold": false
+        },
+        {
+          "word": "when",
+          "start": 74.092,
+          "end": 74.327,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 74.327,
+          "end": 74.523,
+          "bold": false
+        },
+        {
+          "word": "point",
+          "start": 74.523,
+          "end": 74.797,
+          "bold": false
+        },
+        {
+          "word": "is",
+          "start": 74.797,
+          "end": 74.954,
+          "bold": false
+        },
+        {
+          "word": "pressed",
+          "start": 74.954,
+          "end": 75.306,
+          "bold": false
+        },
+        {
+          "word": "fully",
+          "start": 75.306,
+          "end": 75.58,
+          "bold": false
+        },
+        {
+          "word": "home.",
+          "start": 75.58,
+          "end": 75.815,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "id": "S07_end",
+      "beat": "ending",
+      "narration": "Feel a quick sideways jolt on a train at a junction? That's a blade the width of your hand, handing your wheels to a new rail.",
+      "emphasis": [],
+      "visual": "Passenger view: coffee cup on a tray table sways as the window scene shifts sideways",
+      "camera": "push/orbit inside each shot; no camera shake",
+      "overlays": [],
+      "shots": [
+        {
+          "on": "Feel",
+          "picture": "Passenger view: coffee cup on a tray table sways as the window scene shifts sideways",
+          "motion": "cup sways, landscape slides across the window",
+          "join": "cut"
+        },
+        {
+          "on": "That's",
+          "picture": "Under the floor, x-ray: wheels pass over the closed point at full speed",
+          "motion": "wheels roll through, blade glows red for a beat, then all fades",
+          "join": "whip"
+        }
+      ],
+      "sfx": [
+        {
+          "on": "Feel",
+          "sound": "wheel-clack"
+        }
+      ],
+      "start": 76.115,
+      "duration": 6.625,
+      "end": 82.74,
+      "word_count": 26,
+      "captions": [
+        {
+          "word": "Feel",
+          "start": 76.115,
+          "end": 76.374,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 76.374,
+          "end": 76.504,
+          "bold": false
+        },
+        {
+          "word": "quick",
+          "start": 76.504,
+          "end": 76.806,
+          "bold": false
+        },
+        {
+          "word": "sideways",
+          "start": 76.806,
+          "end": 77.238,
+          "bold": false
+        },
+        {
+          "word": "jolt",
+          "start": 77.238,
+          "end": 77.498,
+          "bold": false
+        },
+        {
+          "word": "on",
+          "start": 77.498,
+          "end": 77.67,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 77.67,
+          "end": 77.8,
+          "bold": false
+        },
+        {
+          "word": "train",
+          "start": 77.8,
+          "end": 78.102,
+          "bold": false
+        },
+        {
+          "word": "at",
+          "start": 78.102,
+          "end": 78.275,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 78.275,
+          "end": 78.405,
+          "bold": false
+        },
+        {
+          "word": "junction?",
+          "start": 78.405,
+          "end": 78.837,
+          "bold": false
+        },
+        {
+          "word": "That's",
+          "start": 79.037,
+          "end": 79.302,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 79.302,
+          "end": 79.415,
+          "bold": false
+        },
+        {
+          "word": "blade",
+          "start": 79.415,
+          "end": 79.68,
+          "bold": false
+        },
+        {
+          "word": "the",
+          "start": 79.68,
+          "end": 79.869,
+          "bold": false
+        },
+        {
+          "word": "width",
+          "start": 79.869,
+          "end": 80.133,
+          "bold": false
+        },
+        {
+          "word": "of",
+          "start": 80.133,
+          "end": 80.285,
+          "bold": false
+        },
+        {
+          "word": "your",
+          "start": 80.285,
+          "end": 80.512,
+          "bold": false
+        },
+        {
+          "word": "hand,",
+          "start": 80.512,
+          "end": 80.89,
+          "bold": false
+        },
+        {
+          "word": "handing",
+          "start": 80.89,
+          "end": 81.23,
+          "bold": false
+        },
+        {
+          "word": "your",
+          "start": 81.23,
+          "end": 81.457,
+          "bold": false
+        },
+        {
+          "word": "wheels",
+          "start": 81.457,
+          "end": 81.759,
+          "bold": false
+        },
+        {
+          "word": "to",
+          "start": 81.759,
+          "end": 81.91,
+          "bold": false
+        },
+        {
+          "word": "a",
+          "start": 81.91,
+          "end": 82.024,
+          "bold": false
+        },
+        {
+          "word": "new",
+          "start": 82.024,
+          "end": 82.213,
+          "bold": false
+        },
+        {
+          "word": "rail.",
+          "start": 82.213,
+          "end": 82.44,
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Train Switch: 12 cm Steers 5,000 Tonnes",
+    "description": "",
+    "tags": []
+  },
+  "sfx_to_make": [
+    "train-rumble",
+    "switch-clunk",
+    "wheel-clack",
+    "flange-squeal",
+    "lock-click"
+  ],
+  "sources_checked": [
+    "see research_notes.md"
+  ],
+  "unverified": [],
+  "sync_note": "Timings come from the generated voiceover. Sentence timings exact; word times estimated by word length.",
+  "sfx_cues": [
+    {
+      "at": 0.2,
+      "hit": 0.2,
+      "sound": "train-rumble",
+      "from": 0.0,
+      "duration": 3.2,
+      "volume": 0.25,
+      "label": "S01_hook sfx on 'A'",
+      "frame": 6,
+      "from_frame": 0,
+      "frames": 96
+    },
+    {
+      "at": 1.611,
+      "hit": 2.461,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.24,
+      "volume": 0.3,
+      "label": "S01_hook cut on 'toward'",
+      "frame": 48,
+      "from_frame": 0,
+      "frames": 37
+    },
+    {
+      "at": 2.851,
+      "hit": 3.701,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S01_hook cut on 'driver'",
+      "frame": 86,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 4.676,
+      "hit": 5.526,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S01_hook cut on 'So'",
+      "frame": 140,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 8.786,
+      "hit": 9.636,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_wrong1 cut on 'Answer'",
+      "frame": 264,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 11.386,
+      "hit": 12.236,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_wrong1 cut on 'nothing'",
+      "frame": 342,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 12.954,
+      "hit": 13.804,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_wrong1 cut on 'Each'",
+      "frame": 389,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 15.619,
+      "hit": 16.469,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S02_wrong1 cut on 'so'",
+      "frame": 469,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 17.884,
+      "hit": 18.734,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S03_wrong2 cut on 'Answer'",
+      "frame": 537,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 20.096,
+      "hit": 20.946,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S03_wrong2 cut on 'Closer'",
+      "frame": 603,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 21.99,
+      "hit": 22.84,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S03_wrong2 cut on 'Shoving'",
+      "frame": 660,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 26.603,
+      "hit": 27.453,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_points cut on 'Answer'",
+      "frame": 798,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 29.883,
+      "hit": 30.733,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_points cut on 'two'",
+      "frame": 896,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 33.033,
+      "hit": 33.883,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_points cut on 'motor'",
+      "frame": 991,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 33.83,
+      "hit": 33.883,
+      "sound": "switch-clunk",
+      "from": 0.0,
+      "duration": 1.547,
+      "volume": 0.25,
+      "label": "S04_points sfx on 'motor'",
+      "frame": 1015,
+      "from_frame": 0,
+      "frames": 46
+    },
+    {
+      "at": 35.002,
+      "hit": 35.852,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_points cut on 'twelve'",
+      "frame": 1050,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 37.744,
+      "hit": 38.594,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S04_points cut on 'One'",
+      "frame": 1132,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 41.762,
+      "hit": 42.612,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S05_flange cut on 'Now'",
+      "frame": 1253,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 45.307,
+      "hit": 46.157,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S05_flange cut on 'flange'",
+      "frame": 1359,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 48.046,
+      "hit": 48.896,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S05_flange cut on 'closed'",
+      "frame": 1441,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 48.896,
+      "hit": 48.896,
+      "sound": "wheel-clack",
+      "from": 0.0,
+      "duration": 2.4,
+      "volume": 0.25,
+      "label": "S05_flange sfx on 'closed'",
+      "frame": 1467,
+      "from_frame": 0,
+      "frames": 72
+    },
+    {
+      "at": 51.477,
+      "hit": 52.327,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S05_flange cut on 'open'",
+      "frame": 1544,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 54.55,
+      "hit": 55.4,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S05_flange cut on 'One'",
+      "frame": 1636,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 55.4,
+      "hit": 55.4,
+      "sound": "flange-squeal",
+      "from": 0.0,
+      "duration": 2.4,
+      "volume": 0.25,
+      "label": "S05_flange sfx on 'One'",
+      "frame": 1662,
+      "from_frame": 0,
+      "frames": 72
+    },
+    {
+      "at": 60.013,
+      "hit": 60.863,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_danger cut on 'So'",
+      "frame": 1800,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 62.856,
+      "hit": 63.706,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_danger cut on 'If'",
+      "frame": 1886,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 66.345,
+      "hit": 67.195,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_danger cut on 'flange'",
+      "frame": 1990,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 69.953,
+      "hit": 70.803,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_danger cut on 'That's'",
+      "frame": 2099,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 70.423,
+      "hit": 70.803,
+      "sound": "lock-click",
+      "from": 0.0,
+      "duration": 0.1,
+      "volume": 0.25,
+      "label": "S06_danger sfx on 'That's'",
+      "frame": 2113,
+      "from_frame": 0,
+      "frames": 3
+    },
+    {
+      "at": 71.989,
+      "hit": 72.839,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S06_danger cut on 'signal'",
+      "frame": 2160,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 75.265,
+      "hit": 76.115,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S07_end cut on 'Feel'",
+      "frame": 2258,
+      "from_frame": 0,
+      "frames": 42
+    },
+    {
+      "at": 76.115,
+      "hit": 76.115,
+      "sound": "wheel-clack",
+      "from": 0.0,
+      "duration": 2.4,
+      "volume": 0.25,
+      "label": "S07_end sfx on 'Feel'",
+      "frame": 2283,
+      "from_frame": 0,
+      "frames": 72
+    },
+    {
+      "at": 78.187,
+      "hit": 79.037,
+      "sound": "whoosh",
+      "from": 0.0,
+      "duration": 1.4,
+      "volume": 0.3,
+      "label": "S07_end cut on 'That's'",
+      "frame": 2346,
+      "from_frame": 0,
+      "frames": 42
+    }
+  ]
+}
