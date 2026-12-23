@@ -23,11 +23,10 @@ Chapters
 
 [Our one-line takeaway.]
 
-[Call to action, different from the last 3 videos.]
+[Optional: one subscribe line (rule C7).]
 
 Sources: [short list]
 Diagrams are simplified illustrations.
-Music: [track, artist, licence]
 
 #tag1 #tag2 #tag3
 ----------
@@ -39,7 +38,7 @@ Music: [track, artist, licence]
 [A real question about the video]
 
 ## 5. End screen and cards
-- End screen (last 20 s): one related video only; no subscribe prompt (rule C6)
+- End screen (last 5 to 20 s): subscribe button and one related video, starting on the spoken subscribe line (rule C7)
 - Card: [ ] at [M:SS]
 
 ## 6. Shorts
@@ -53,7 +52,7 @@ None: long-form videos are standalone; Shorts are made from their own how-things
 - [ ] Playlist: [ ]
 - [ ] Altered/synthetic content question answered honestly (narration is a synthetic voice)
 - [ ] Thumbnail set (3 words max)
-- [ ] Music licence noted in log
+- [ ] Sound effect licences noted in log; no music (C3)
 
 ## 8. Before publishing
 - [ ] Owner listened to the full voiceover

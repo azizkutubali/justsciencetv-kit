@@ -48,4 +48,4 @@ Ending: what happens at the end of the journey.
 - Name terms only when the idea is already understood.
 - Include our own angle (research notes → "Our original angle").
 - Avoid stand-alone sentences of 3 words or fewer.
-- The ending line must be different from the last 3 videos' endings. No call to action of any kind, including "send this to that friend..." (rule C6).
+- The ending line must be different from the last 3 videos' endings. Shorts: no call to action of any kind, including "send this to that friend...". Long-form: one subscribe line after the ending line, nothing else (rule C7).

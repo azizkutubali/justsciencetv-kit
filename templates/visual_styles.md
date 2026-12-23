@@ -22,7 +22,6 @@ Each style says what it is good for and how to make it with Remotion (React) in 
 - Character (none / one tiny figure / group / silhouettes)
 - Caption look (position of emphasis colour, one word at a time vs. phrases) — keep upper-third placement and size rule
 - Background (sky / blueprint grid / dark gradient / paper texture)
-- Music mood (light / tense / playful)
 
 ## Always required
 - 9:16, captions upper third, bottom 25% clear.

@@ -51,7 +51,7 @@ The "casino" and "dopamine" wording in the source reel is a metaphor for anticip
 
 ## 3. Ending
 
-One short line that pays off the title or turns the hook's assumption over. A callback to "next time you see one" is fine only as ONE concrete thing to look for, never a moral (J2). No call to action (C6).
+One short line that pays off the title or turns the hook's assumption over. A callback to "next time you see one" is fine only as ONE concrete thing to look for, never a moral (J2). Shorts: no call to action. Long-form: one subscribe line after the payoff (C7).
 
 ## 4. Titles (E1: 40 characters)
 
@@ -79,7 +79,7 @@ Same engine, two levels: each chapter has its own chain, and one MAIN question o
 3. Does every link open the next?
 4. Can each "but" be drawn?
 5. Is the biggest surprise in the last third? Are there real stakes and at least one head fake?
-6. Does it end on the payoff, with no CTA?
+6. Does it end on the payoff? Shorts: no CTA after it. Long-form: only the one subscribe line (C7).
 7. Opening type and structure different from recent videos (A2)?
 
 ## 8. Practice example (opening only; verify facts before real use, B1)

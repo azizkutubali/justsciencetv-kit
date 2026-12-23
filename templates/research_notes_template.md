@@ -34,5 +34,5 @@ Date started: [YYYY-MM-DD]
 - Videos looked at: [links]
 - What we do differently: [structure / visuals / angle]
 
-## Music
-- Track, licence, link: [ ]
+## Sound effects (no music, C3)
+- File, source, licence: [ ]

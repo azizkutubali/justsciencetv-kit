@@ -24,7 +24,7 @@
     "overlays": "Arrows for forces, number badges, short term labels ('SAFETY BRAKE', 'GOVERNOR', 'BUFFER'), tiny human figure for scale.",
     "audio": {
       "voice": "to be decided (human or TTS), steady and energetic, ~195 wpm",
-      "music": "continuous low music bed under narration, no silent gaps",
+      "music": "none (rule C3): voice and sound effects only",
       "loudness": "keep one consistent level across all videos"
     }
   },

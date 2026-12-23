@@ -18,7 +18,7 @@ Alternatives:
 
 [Our one-line takeaway.]
 
-[No call to action here either (rule C6): end the description on the takeaway and the hashtags. Delete this line.]
+[No call to action here either (rule C7): end the description on the takeaway and the hashtags. Delete this line.]
 
 #tag1 #tag2 #tag3
 ----------
@@ -37,7 +37,7 @@ Alternatives:
 - [ ] Playlist: [ ]
 - [ ] Altered/synthetic content question answered honestly (narration is a synthetic voice)
 - [ ] Cover set (3 words max)
-- [ ] Music licence noted in log
+- [ ] Sound effect licences noted in log; no music (C3)
 
 ## 6. Cross-posting captions
 Instagram / Facebook Reels: [ ]
