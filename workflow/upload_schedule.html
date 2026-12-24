@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload timetable</title>
+<meta name="claude:search" content="A weekly YouTube upload timetable for a US-first audience, showing go-live times in Pacific time and India time for long videos and Shorts. Switch between US winter and summer clocks and see the upload-by time for each day. Looks like a clean weekly planner with today's row highlighted.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16171d);--bg2:light-dark(#f3efff,#23252f);--ink:light-dark(#1a1817,#f2f0f7);--soft:light-dark(#5b5866,#a9a6b5);--line:light-dark(#e2dcf3,#343747);--vio:light-dark(#5b2fd6,#a98bff);--hot:light-dark(#d1344a,#ff7a8a);--today:light-dark(#fff1c2,#3a3320)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;margin:0 0 8px}
+h2{font-size:24px;margin:36px 0 4px;font-weight:800}
+p{margin:0 0 12px;max-width:70ch}
+.sub{color:var(--soft)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0 8px}
+.seg{display:inline-flex;background:var(--bg2);border-radius:999px;padding:4px}
+.seg button{font:600 16px "Libre Franklin",sans-serif;border:0;background:none;color:var(--ink);min-height:44px;padding:0 18px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--vio);color:#fff}
+button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.note{font-size:14px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:12px}
+.day{background:var(--bg2);border-radius:14px;padding:14px 16px;border:2px solid transparent}
+.day.is-today{background:var(--today);border-color:var(--hot)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.name{font-weight:800;font-size:18px}
+.tag{font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--bg);color:var(--soft)}
+.tag.best{background:var(--vio);color:#fff}
+.tag.today{background:var(--hot);color:#fff;margin-right:6px}
+.row{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding:6px 0;font-size:15px}
+.row:first-of-type{border-top:0}
+.row b{font-size:17px}
+.big b{font-size:22px;color:var(--vio)}
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:12px}
+.step{border-left:4px solid var(--vio);padding:8px 14px;background:var(--bg2);border-radius:0 12px 12px 0}
+.step b{display:block;font-size:18px}
+ol{padding-left:22px;max-width:70ch}li{margin-bottom:6px}
+@media(prefers-reduced-motion:no-preference){.day{transition:background .2s}}
+</style>
+</head>
+<body>
+<main>
+<h1>When to upload</h1>
+<p class="sub">Go-live times for a mostly US audience, shown in YouTube's Pacific time and in India time. Upload by the "upload by" time to leave a buffer: 3 hours for long videos, 2 hours for Shorts.</p>
+
+<div class="bar">
+  <div class="seg" role="group" aria-label="US clock season">
+    <button id="win" aria-pressed="true">US winter (PST)</button>
+    <button id="sum" aria-pressed="false">US summer (PDT)</button>
+  </div>
+  <span class="note" id="season-note"></span>
+</div>
+<p class="note">US clocks in 2027: forward on Sun 14 March (summer starts), back on Sun 7 November (winter starts). India's clock never changes, so only the IST times move.</p>
+
+<h2>Long videos (16:9)</h2>
+<p class="sub">Best days: Thursday, Friday, Saturday.</p>
+<div class="grid" id="long"></div>
+
+<h2>Shorts (9:16)</h2>
+<p class="sub">Best days: Sunday and Wednesday.</p>
+<div class="grid" id="shorts"></div>
+
+<h2>Your weekly pattern</h2>
+<p class="sub">One long video a week, with two Shorts cut from it.</p>
+<div class="week" id="week"></div>
+
+<h2>Before you hit Schedule</h2>
+<ol>
+  <li>In YouTube Studio's Schedule box, check the time-zone dropdown. Type the PT times, or switch it to (GMT+05:30) India Standard Time and type the IST times. Both give the same moment.</li>
+  <li>Upload, then fill in title, description and tags from youtube_package.md. Add captions.srt and the thumbnail.</li>
+  <li>Choose <b>Schedule</b>, not Public.</li>
+  <li>Before go-live: the Checks tab is green and HD (1080p) has finished processing.</li>
+  <li>After go-live: post and pin the comment from youtube_package.md.</li>
+</ol>
+<p class="note">These are starting points from general US viewing habits. Once the channel has about 1,000 views, check Studio → Analytics → Audience → "When your viewers are on YouTube" and adjust.</p>
+</main>
+
+<script>
+{
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+// [PT go-live minutes after midnight, rating]
+const LONG=[[480,'good'],[660,'ok'],[660,'ok'],[660,'ok'],[600,'best'],[600,'best'],[480,'best']];
+const SHORT=[[420,'best'],[540,'ok'],[540,'ok'],[540,'best'],[540,'good'],[540,'good'],[420,'good']];
+
+const fmt=m=>{m=((m%1440)+1440)%1440;let h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+':'+String(mi).padStart(2,'0')+' '+ap};
+const ist=(d,m,summer)=>{const t=m+(summer?750:810);const dd=(d+Math.floor(t/1440))%7;return {day:DAYS[dd],t:fmt(t),next:dd!==d,min:t}};
+
+function usSummer(dt){
+  const y=dt.getFullYear();
+  const nth=(mo,n)=>{const f=new Date(y,mo,1);return new Date(y,mo,1+((7-f.getDay())%7)+7*(n-1))};
+  const start=nth(2,2),end=nth(10,1);
+  return dt>=start&&dt<end;
+}
+
+const now=new Date();
+let summer=usSummer(now);
+const todayIdx=now.getDay();
+
+function card(d,[m,r],summer,buf){
+  const i=ist(d,m,summer);
+  const up=ist(d,m-buf,summer);
+  const isT=d===todayIdx;
+  return `<div class="day${isT?' is-today':''}">
+    <div class="top"><span class="name">${DAYS[d]}</span><span>${isT?'<span class="tag today">Today</span>':''}<span class="tag${r==='best'?' best':''}">${r}</span></span></div>
+    <div class="row big"><span>Goes live, India</span><b>${i.next?'<small>'+i.day.slice(0,3)+'</small> ':''}${i.t}</b></div>
+    <div class="row"><span>Upload by, India</span><b>${up.day!==DAYS[d]?up.day.slice(0,3)+' ':''}${up.t}</b></div>
+    <div class="row"><span>Type in Studio (${summer?'PDT':'PST'})</span><b>${fmt(m)}</b></div>
+  </div>`;
+}
+
+function weekPlan(summer){
+  const L=ist(4,LONG[4][0],summer),S1=ist(6,SHORT[6][0],summer),S2=ist(3,SHORT[3][0],summer);
+  return [
+    ['Thursday',L.t+' IST','Long video goes live'],
+    ['Saturday',S1.t+' IST','Short 1, cut from the long video and linked to it'],
+    ['Next Wednesday',S2.t+' IST','Short 2, warms up the audience for the next long video'],
+  ].map(([d,t,w])=>`<div class="step"><span class="note">${d}</span><b>${t}</b>${w}</div>`).join('');
+}
+
+function render(){
+  document.getElementById('long').innerHTML=LONG.map((x,d)=>card(d,x,summer,180)).join('');
+  document.getElementById('shorts').innerHTML=SHORT.map((x,d)=>card(d,x,summer,120)).join('');
+  document.getElementById('week').innerHTML=weekPlan(summer);
+  document.getElementById('win').setAttribute('aria-pressed',!summer);
+  document.getElementById('sum').setAttribute('aria-pressed',summer);
+  document.getElementById('season-note').textContent=(summer===usSummer(now)?'This is the current US clock. ':'Not the current US clock. ')+(summer?'IST = PDT + 12 h 30 min.':'IST = PST + 13 h 30 min.');
+}
+
+document.getElementById('win').addEventListener('click',()=>{summer=false;render()});
+document.getElementById('sum').addEventListener('click',()=>{summer=true;render()});
+render();
+}
+</script>
+</body>
+</html>
